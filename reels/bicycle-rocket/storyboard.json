@@ -1,25 +1,27 @@
 {
   "id": "bicycle-rocket",
-  "title": "India's first rocket rode a bicycle (Thumba, 1963)",
+  "title": "India's first rocket rode a bicycle (Thumba 1963 to the Moon)",
   "autoSfx": false,
   "keywords": [
     "rocket",
     "bicycle",
     "church",
-    "President",
     "rockets",
     "laugh",
-    "church.",
+    "never",
     "Amen",
     "lab",
+    "wrong",
+    "fit",
+    "hand",
+    "arms",
     "Lift-off",
-    "Mars",
-    "Gravity",
-    "cartoon",
-    "crashed",
+    "dies",
+    "silence",
+    "tears",
     "Touchdown",
     "first",
-    "dream"
+    "bicycle."
   ],
   "keywordsAlt": [
     "space",
@@ -29,10 +31,13 @@
     "Thumba",
     "Kerala",
     "Moon",
-    "bishop's",
+    "Moon.",
     "Sarabhai",
     "Kalam",
-    "equator"
+    "Vikram",
+    "Vikram.",
+    "orange",
+    "fifty-two"
   ],
   "score": [
     {
@@ -46,21 +51,11 @@
     {
       "track": "score-thumba-church",
       "from": "bishop",
-      "to": "children",
+      "to": "carts",
       "gainDb": -19,
       "fadeIn": 1.0,
-      "fadeOut": 0.15,
-      "shift": -0.5
-    },
-    {
-      "track": "score-thumba-church",
-      "from": "move",
-      "to": "lab",
-      "gainDb": -19,
-      "fadeIn": 0.4,
       "fadeOut": 0.6,
-      "startAt": 6,
-      "shift": -1.0
+      "shift": -0.5
     },
     {
       "track": "score-thumba-countdown",
@@ -79,18 +74,17 @@
       "fadeOut": 1.0
     },
     {
-      "track": "score-thumba-mystery",
-      "from": "mars",
-      "to": "sorry",
-      "gainDb": -21,
-      "fadeIn": 0.5,
-      "fadeOut": 0.6,
-      "startAt": 6
+      "track": "somber",
+      "from": "death",
+      "to": "tears",
+      "gainDb": -20,
+      "fadeIn": 0.8,
+      "fadeOut": 0.8
     },
     {
       "track": "score-thumba-countdown",
-      "from": "moon-fall",
-      "to": "moon-fall",
+      "from": "again",
+      "to": "again",
       "gainDb": -21,
       "fadeIn": 0.5,
       "fadeOut": 0.1
@@ -259,7 +253,7 @@
     },
     {
       "id": "hook-church",
-      "narration": "Its lab? A church. Its office? The bishop's house.",
+      "narration": "Its lab? A church.",
       "transition": "whip",
       "background": {
         "kind": "sky",
@@ -298,12 +292,7 @@
           "facing": "left",
           "expression": "happy",
           "pose": "wave",
-          "enter": "pop",
-          "react": {
-            "expression": "happy",
-            "onWord": "bishop's",
-            "pose": "wave"
-          }
+          "enter": "pop"
         }
       ],
       "labels": [
@@ -313,14 +302,6 @@
           "onWord": "church",
           "x": 90,
           "y": 300,
-          "hold": 1.6
-        },
-        {
-          "kicker": "the office",
-          "title": "Bishop's house",
-          "onWord": "office",
-          "x": 90,
-          "y": 430,
           "hold": 1.6
         }
       ],
@@ -335,63 +316,57 @@
       "delivery": "light"
     },
     {
-      "id": "hook-kalam",
-      "narration": "And one young engineer here... will one day become President of India.",
-      "transition": "cut",
+      "id": "hook-dreamer",
+      "narration": "And the man who dreamed it... will never see where it ends up.",
+      "transition": "ink",
       "background": {
-        "kind": "flat",
-        "color": "#F7D8A8"
+        "kind": "night"
       },
       "camera": {
         "move": "push-in",
-        "amount": 1.18,
+        "amount": 1.15,
         "focus": [
           540,
-          1050
+          1000
         ]
       },
+      "objects": [
+        {
+          "kind": "moon",
+          "x": 800,
+          "y": 640,
+          "scale": 0.35,
+          "enter": "none"
+        }
+      ],
       "characters": [
         {
-          "who": "kalam",
-          "x": 540,
-          "y": 1300,
-          "scale": 1.5,
+          "who": "sarabhai",
+          "x": 470,
+          "y": 1330,
+          "scale": 1.35,
           "facing": "right",
-          "expression": "neutral",
+          "expression": "happy",
+          "pose": "point",
           "react": {
-            "expression": "smug",
-            "onWord": "President",
-            "pose": "arms-crossed"
+            "expression": "sad",
+            "onWord": "never",
+            "pose": "idle"
           }
         }
       ],
-      "labels": [
-        {
-          "kicker": "young engineer",
-          "title": "Abdul Kalam",
-          "onWord": "engineer",
-          "x": 90,
-          "y": 300,
-          "hold": 1.3
-        }
-      ],
-      "punch": {
-        "text": "PRESIDENT",
-        "onWord": "President",
-        "y": 420
-      },
       "sfx": [
         {
-          "sfx": "dramatic-hit",
-          "onWord": "President",
-          "gainDb": -5
+          "sfx": "heartbeat",
+          "onWord": "never",
+          "gainDb": -8
         }
       ],
       "delivery": "weighty"
     },
     {
       "id": "poor",
-      "narration": "1962. India is just fifteen years free, and millions are poor.",
+      "narration": "1962. India is fifteen years free. Millions are hungry.",
       "transition": "ink",
       "background": {
         "kind": "sunset",
@@ -423,7 +398,7 @@
     },
     {
       "id": "dream",
-      "narration": "And one scientist, Vikram Sarabhai, dreams of... rockets.",
+      "narration": "And Vikram Sarabhai wants... rockets.",
       "transition": "whip",
       "background": {
         "kind": "night"
@@ -520,7 +495,7 @@
     },
     {
       "id": "thumba",
-      "narration": "But Sarabhai finds the perfect spot. Thumba, a Kerala fishing village near Earth's magnetic equator.",
+      "narration": "He finds the perfect spot. Thumba, a fishing village in Kerala.",
       "transition": "ink",
       "background": {
         "kind": "sky",
@@ -567,27 +542,6 @@
           "expression": "happy"
         }
       ],
-      "map": {
-        "land": [],
-        "routes": [
-          {
-            "points": [
-              [
-                0,
-                940
-              ],
-              [
-                1080,
-                940
-              ]
-            ],
-            "color": "#D7372B",
-            "dashed": true,
-            "onWord": "magnetic",
-            "duration": 1.0
-          }
-        ]
-      },
       "stamp": {
         "text": "THUMBA",
         "sub": "kerala",
@@ -595,16 +549,7 @@
         "x": 540,
         "y": 470
       },
-      "labels": [
-        {
-          "kicker": "invisible line",
-          "title": "Magnetic equator",
-          "onWord": "equator",
-          "x": 90,
-          "y": 700,
-          "hold": 2.2
-        }
-      ],
+      "labels": [],
       "delivery": "normal",
       "sfx": [
         {
@@ -672,7 +617,7 @@
     },
     {
       "id": "bishop",
-      "narration": "So Sarabhai meets the bishop. On Sunday, after mass, the bishop turns to his people.",
+      "narration": "On Sunday, the bishop turns to his people.",
       "transition": "ink",
       "background": {
         "kind": "interior",
@@ -762,7 +707,7 @@
     },
     {
       "id": "amen",
-      "narration": "[pause 0.7] And the whole church answers... \"Amen.\"",
+      "narration": "[pause 0.7] The whole church answers... \"Amen.\"",
       "transition": "cut",
       "background": {
         "kind": "interior",
@@ -817,50 +762,8 @@
       "delivery": "punchline"
     },
     {
-      "id": "move",
-      "narration": "The villagers get a brand-new church.",
-      "transition": "whip",
-      "background": {
-        "kind": "sky",
-        "ground": "#E9C98B"
-      },
-      "camera": {
-        "move": "pan-right"
-      },
-      "objects": [
-        {
-          "kind": "church",
-          "x": 700,
-          "y": 1200,
-          "scale": 0.85,
-          "enter": "pop"
-        },
-        {
-          "kind": "palm",
-          "x": 150,
-          "y": 1230,
-          "scale": 0.9
-        }
-      ],
-      "crowds": [
-        {
-          "who": "fisher2",
-          "x": 120,
-          "y": 1330,
-          "rows": 1,
-          "cols": 4,
-          "spacingX": 160,
-          "scale": 0.6,
-          "march": true,
-          "facing": "right",
-          "expression": "happy"
-        }
-      ],
-      "delivery": "light"
-    },
-    {
       "id": "lab",
-      "narration": "And the old prayer hall becomes India's first rocket lab.",
+      "narration": "The prayer hall becomes a rocket lab.",
       "transition": "cut",
       "background": {
         "kind": "interior",
@@ -913,8 +816,68 @@
       "delivery": "action"
     },
     {
+      "id": "carts",
+      "narration": "Parts arrive by bullock cart... and bicycle.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 140,
+          "y": 1250,
+          "scale": 0.95
+        },
+        {
+          "kind": "church",
+          "x": 860,
+          "y": 1180,
+          "scale": 0.6
+        },
+        {
+          "kind": "bicycle",
+          "variant": "cargo",
+          "x": 470,
+          "y": 1320,
+          "scale": 1.3,
+          "enter": "slide-left",
+          "onWord": "bicycle"
+        }
+      ],
+      "characters": [
+        {
+          "who": "engineer",
+          "x": 760,
+          "y": 1330,
+          "scale": 1.0,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "hold",
+          "enter": "slide-left"
+        }
+      ],
+      "punch": {
+        "text": "BY BICYCLE",
+        "onWord": "bicycle",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "bicycle-bell",
+          "onWord": "bicycle",
+          "gainDb": -5
+        }
+      ],
+      "delivery": "light"
+    },
+    {
       "id": "launch-eve",
-      "narration": "November 21st, 1963. A small American rocket stands by the sea.",
+      "narration": "November 21st, 1963. Launch day. And everything goes wrong.",
       "transition": "ink",
       "background": {
         "kind": "sunset",
@@ -951,24 +914,170 @@
         "x": 540,
         "y": 430
       },
-      "labels": [
-        {
-          "kicker": "made by nasa",
-          "title": "Nike-Apache",
-          "onWord": "American",
-          "x": 60,
-          "y": 760,
-          "hold": 1.6
-        }
-      ],
+      "labels": [],
       "delivery": "tense",
       "sfx": [
         {
           "sfx": "stamp",
           "onWord": "November",
           "gainDb": -3
+        },
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "wrong",
+          "gainDb": -6
         }
-      ]
+      ],
+      "punch": {
+        "text": "EVERYTHING GOES WRONG",
+        "onWord": "wrong",
+        "y": 760,
+        "color": "#D7372B"
+      }
+    },
+    {
+      "id": "payload",
+      "narration": "The payload doesn't fit. Young engineers, one of them Abdul Kalam, scrape it down by hand.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 560,
+          "y": 1180,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "hold"
+        },
+        {
+          "who": "engineer",
+          "x": 820,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "scared",
+          "pose": "facepalm",
+          "react": {
+            "expression": "determined",
+            "onWord": "scrape",
+            "pose": "hold"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "young engineer",
+          "title": "Abdul Kalam",
+          "onWord": "Kalam",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        }
+      ],
+      "punch": {
+        "text": "DOESN'T FIT",
+        "onWord": "fit",
+        "y": 560,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "onWord": "scrape",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "action"
+    },
+    {
+      "id": "crane",
+      "narration": "The crane starts leaking. So they lift the rocket... with their own arms.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "rise"
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1330,
+          "scale": 1.0
+        },
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1250,
+          "scale": 0.95
+        }
+      ],
+      "characters": [
+        {
+          "who": "engineer",
+          "x": 300,
+          "y": 1360,
+          "scale": 0.9,
+          "facing": "right",
+          "expression": "scared",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "lift",
+            "pose": "arms-up"
+          }
+        },
+        {
+          "who": "kalam",
+          "x": 790,
+          "y": 1360,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "shocked",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "lift",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "punch": {
+        "text": "BY HAND",
+        "onWord": "arms",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "thud",
+          "onWord": "leaking",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "action"
     },
     {
       "id": "count-0",
@@ -1123,7 +1232,7 @@
     },
     {
       "id": "glow",
-      "narration": "Minutes later, a glowing orange cloud spreads across the sky. India... has reached space.",
+      "narration": "Minutes later, an orange cloud glows over the sea. India... has touched space.",
       "transition": "cut",
       "background": {
         "kind": "night",
@@ -1143,7 +1252,7 @@
           "x": 540,
           "y": 900,
           "scale": 1.2,
-          "onWord": "glowing",
+          "onWord": "orange",
           "enter": "none"
         },
         {
@@ -1181,8 +1290,62 @@
       "delivery": "weighty"
     },
     {
-      "id": "mars",
-      "narration": "Fifty years later, India reaches Mars on its very first try.",
+      "id": "death",
+      "narration": "Eight years later, Sarabhai dies in his sleep. He is fifty-two.",
+      "transition": "ink",
+      "background": {
+        "kind": "night"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "moon",
+          "x": 860,
+          "y": 560,
+          "scale": 0.28,
+          "enter": "none"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sarabhai",
+          "x": 540,
+          "y": 1420,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "neutral",
+          "ghost": true
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "1919 - 1971",
+          "title": "Vikram Sarabhai",
+          "onWord": "Sarabhai",
+          "x": 90,
+          "y": 300,
+          "hold": 2.4
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "dies",
+          "gainDb": -12
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "vikram-2019",
+      "narration": "2019. India sends a lander to the Moon. They name it... Vikram.",
       "transition": "whip",
       "background": {
         "kind": "space"
@@ -1192,95 +1355,57 @@
         "amount": 1.1,
         "focus": [
           540,
-          900
+          1000
         ]
       },
       "objects": [
         {
-          "kind": "planet",
+          "kind": "moon",
           "x": 540,
-          "y": 1200,
-          "scale": 1.3,
-          "onWord": "Mars",
-          "enter": "pop"
+          "y": 1500,
+          "scale": 1.1,
+          "enter": "none"
+        },
+        {
+          "kind": "lander",
+          "x": 540,
+          "y": 1000,
+          "scale": 0.9,
+          "fireAt": 0.0
         }
       ],
       "stamp": {
-        "text": "2014",
-        "sub": "mars",
-        "onWord": "Mars",
+        "text": "2019",
+        "sub": "moon",
+        "onWord": "2019",
         "x": 540,
         "y": 380
       },
-      "delivery": "action",
+      "punch": {
+        "text": "VIKRAM",
+        "onWord": "Vikram",
+        "y": 600,
+        "color": "#2EC4B6"
+      },
       "sfx": [
         {
           "sfx": "stamp",
-          "onWord": "Mars",
-          "gainDb": -3
+          "onWord": "2019",
+          "gainDb": -4
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
-      "id": "gravity",
-      "narration": "For less money than the Hollywood movie Gravity.",
+      "id": "silence",
+      "narration": "Two kilometres from the surface... silence.",
       "transition": "cut",
       "background": {
-        "kind": "flat",
-        "color": "#1B2245"
-      },
-      "camera": {
-        "move": "drift"
-      },
-      "objects": [
-        {
-          "kind": "coin",
-          "x": 300,
-          "y": 1180,
-          "scale": 2.2,
-          "text": "$74M",
-          "onWord": "less"
-        },
-        {
-          "kind": "coin",
-          "x": 750,
-          "y": 1260,
-          "scale": 3.0,
-          "text": "$100M",
-          "onWord": "Gravity"
-        }
-      ],
-      "labels": [
-        {
-          "kicker": "mars mission",
-          "title": "$74 million",
-          "onWord": "less",
-          "x": 90,
-          "y": 320,
-          "hold": 2.0
-        },
-        {
-          "kicker": "film budget",
-          "title": "$100 million",
-          "onWord": "Gravity",
-          "x": 90,
-          "y": 450,
-          "hold": 1.6
-        }
-      ],
-      "delivery": "light"
-    },
-    {
-      "id": "cartoon",
-      "narration": "But a famous American newspaper draws India as a farmer with a cow, knocking at the door of the Elite Space Club.",
-      "transition": "whip",
-      "background": {
-        "kind": "flat",
-        "color": "#E2CFA1"
+        "kind": "lunar"
       },
       "camera": {
         "move": "push-in",
-        "amount": 1.15,
+        "amount": 1.2,
         "focus": [
           540,
           900
@@ -1288,55 +1413,94 @@
       },
       "objects": [
         {
-          "kind": "newspaper",
+          "kind": "lander",
           "x": 540,
-          "y": 1280,
-          "scale": 1.15,
-          "text": "SEPT 2014",
-          "onWord": "newspaper",
-          "enter": "drop"
+          "y": 860,
+          "scale": 0.8,
+          "fireAt": 0.0
         }
       ],
-      "sfx": [
+      "labels": [
         {
-          "sfx": "newspaper-slap",
-          "onWord": "newspaper",
-          "gainDb": -4
-        }
-      ],
-      "delivery": "tense"
-    },
-    {
-      "id": "sorry",
-      "narration": "Later, they apologise.",
-      "transition": "cut",
-      "background": {
-        "kind": "flat",
-        "color": "#E2CFA1"
-      },
-      "camera": {
-        "move": "pull-out",
-        "amount": 1.1
-      },
-      "objects": [
-        {
-          "kind": "newspaper",
-          "x": 540,
-          "y": 1280,
-          "scale": 0.9,
-          "text": "SEPT 2014"
+          "kicker": "altitude",
+          "title": "2.1 km",
+          "onWord": "kilometres",
+          "x": 90,
+          "y": 300,
+          "hold": 1.4
         }
       ],
       "punch": {
-        "text": "SORRY.",
-        "onWord": "apologise",
-        "y": 480
+        "text": "SIGNAL LOST",
+        "onWord": "silence",
+        "y": 560,
+        "color": "#D7372B"
       },
-      "delivery": "punchline"
+      "sfx": [
+        {
+          "sfx": "record-scratch",
+          "onWord": "silence",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "weighty"
     },
     {
-      "id": "moon-fall",
-      "narration": "Then, 2023. Days after Russia's lander crashes, India goes for the Moon's south pole.",
+      "id": "tears",
+      "narration": "The ISRO chief breaks down in tears.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#3A4468",
+        "ground": "#232A45"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "crowds": [
+        {
+          "who": "engineer",
+          "x": 160,
+          "y": 1170,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 190,
+          "scale": 0.55,
+          "expression": "sad"
+        }
+      ],
+      "characters": [
+        {
+          "who": "engineer",
+          "x": 540,
+          "y": 1360,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "sad",
+          "pose": "facepalm",
+          "tears": true
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "isro chief",
+          "title": "K. Sivan",
+          "onWord": "chief",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "again",
+      "narration": "Four years later, they try again. Same name. Vikram.",
       "transition": "ink",
       "background": {
         "kind": "lunar"
@@ -1361,23 +1525,24 @@
       "stamp": {
         "text": "2023",
         "sub": "moon",
-        "onWord": "2023",
+        "onWord": "Four",
         "x": 540,
         "y": 340
       },
       "punch": {
-        "text": "SOUTH POLE",
-        "onWord": "south",
-        "y": 560
+        "text": "VIKRAM",
+        "onWord": "Vikram",
+        "y": 600,
+        "color": "#2EC4B6"
       },
-      "delivery": "tense",
       "sfx": [
         {
           "sfx": "stamp",
-          "onWord": "2023",
+          "onWord": "Four",
           "gainDb": -3
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
       "id": "touchdown",
@@ -1421,7 +1586,7 @@
     },
     {
       "id": "first",
-      "narration": "The first country ever to land there.",
+      "narration": "The first landing ever near the Moon's south pole.",
       "transition": "cut",
       "background": {
         "kind": "space"
@@ -1462,8 +1627,59 @@
       "delivery": "action"
     },
     {
+      "id": "name-moon",
+      "narration": "The man who never lived to see it... his name is on the Moon now.",
+      "transition": "cut",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "moon",
+          "x": 540,
+          "y": 1450,
+          "scale": 1.15,
+          "enter": "none"
+        },
+        {
+          "kind": "lander",
+          "x": 540,
+          "y": 1080,
+          "scale": 0.7,
+          "fireAt": -1.0
+        }
+      ],
+      "characters": [
+        {
+          "who": "sarabhai",
+          "x": 540,
+          "y": 760,
+          "scale": 0.8,
+          "facing": "right",
+          "expression": "happy",
+          "ghost": true,
+          "enter": "pop"
+        }
+      ],
+      "punch": {
+        "text": "VIKRAM",
+        "onWord": "name",
+        "y": 380,
+        "color": "#2EC4B6"
+      },
+      "delivery": "weighty"
+    },
+    {
       "id": "moral",
-      "narration": "So the next time someone laughs at your dream... remember: India's first rocket rode a bicycle.",
+      "narration": "And it all began... on a bicycle.",
       "transition": "ink",
       "background": {
         "kind": "sky",

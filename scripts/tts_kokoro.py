@@ -40,7 +40,7 @@ def model(lexicon):
 # Names the lexicon doesn't know (Indian pronunciations), in Kokoro phoneme tokens
 EXTRA = {
     'thumba': 't ˈ u m b ə', 'sarabhai': 's ə ɹ ˈ ɑ b I', 'vikram': 'v ˈ ɪ k ɹ ə m',
-    'kalam': 'k ə l ˈ ɑ m', 'chandrayaan': 'ʧ ˌ ʌ n d ɹ ə j ˈ ɑ n', 'isro': 'ˈ ɪ s ɹ O',
+    'kalam': 'k ə l ˈ ɑ m', 'abdul': 'ˈ ɑ b d ʊ l', 'sivan': 's ˈ ɪ v ə n', 'chandrayaan': 'ʧ ˌ ʌ n d ɹ ə j ˈ ɑ n', 'isro': 'ˈ ɪ s ɹ O',
 }
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'zero ten twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -83,8 +83,11 @@ def build_lexicon(texts, out):
                 continue
             for suf, fn in (("'s", plural), ('s', plural), ('es', plural), ('ed', lambda ph: ph + ' d'), ('ing', lambda ph: ph + ' ɪ ŋ')):
                 stem = lw[: -len(suf)] if lw.endswith(suf) else None
-                if stem and stem in base:
-                    extra[lw] = fn(base[stem])
+                for st in ((stem, stem + 'e') if stem else ()):
+                    if st in base:
+                        extra[lw] = fn(base[st])
+                        break
+                if lw in extra:
                     break
             else:
                 print(f'[kokoro] no pronunciation for "{w}" (it will be skipped)', file=sys.stderr)
