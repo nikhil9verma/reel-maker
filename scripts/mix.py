@@ -24,6 +24,15 @@ def find_audio(name, kind):
                 return p
     return None
 
+_LUFS = {}
+def track_lufs(path):
+    """Integrated loudness of a music file (cached), so score gains can be relative to a reference level."""
+    if path not in _LUFS:
+        r = subprocess.run(['ffmpeg', '-v', 'info', '-i', path, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True)
+        vals = re.findall(r'I:\s+(-?[0-9.]+) LUFS', r.stderr)
+        _LUFS[path] = float(vals[-1]) if vals else None
+    return _LUFS[path]
+
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -71,8 +80,13 @@ def main():
             ms = int(round(c['start'] * 1000))
             inputs += ['-stream_loop', '-1', '-i', mpath]
             st = c.get('startAt', 0)
+            gain = c.get('gainDb', -15)
+            ref = tl.get('scoreLufs')
+            if ref is not None and track_lufs(mpath) is not None:
+                # storyboard scoreLufs: every cue is first matched to this loudness, then gainDb applies
+                gain += ref - track_lufs(mpath)
             fc.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,atrim={st}:{st + length},asetpts=PTS-STARTPTS,"
-                      f"volume={c.get('gainDb', -15)}dB,afade=t=in:d={fi},afade=t=out:st={max(0, length - fo)}:d={fo},adelay={ms}|{ms}[sc{j}]")
+                      f"volume={gain:.2f}dB,afade=t=in:d={fi},afade=t=out:st={max(0, length - fo)}:d={fo},adelay={ms}|{ms}[sc{j}]")
             labels.append(f'[sc{j}]')
             idx += 1
         if labels:

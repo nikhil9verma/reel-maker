@@ -24,6 +24,10 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
       return <Landscape sky={palette.skyWarm} skyTop="#E9866B" ground={bg.ground ?? palette.sand} t={t} sun="#FFE08A" />;
     case 'night':
       return <Landscape sky="#2C3566" skyTop={palette.night} ground={bg.ground ?? '#3B4A3A'} t={t} night sun="#F4EFD8" />;
+    case 'space':
+      return <Space t={t} />;
+    case 'lunar':
+      return <Space t={t} lunar />;
     case 'sky':
     default:
       return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
@@ -110,3 +114,23 @@ const Landscape: React.FC<{sky: string; skyTop?: string; ground: string; t: numb
     </AbsoluteFill>
   );
 };
+
+const Space: React.FC<{t: number; lunar?: boolean}> = ({t, lunar}) => (
+  <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 35%, #263063 0%, ${palette.night} 55%, #0E1230 100%)`}}>
+    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+      {Array.from({length: 90}, (_, i) => (
+        <circle key={i} cx={(i * 263 + (i % 7) * 31) % 1080} cy={(i * 457) % 1900} r={1.5 + (i % 3)} fill="#FFF7D6" opacity={0.45 + 0.45 * Math.sin(t * 1.5 + i)} />
+      ))}
+      {lunar && (
+        <g>
+          <circle cx={820} cy={420} r={70} fill="#2F7FA6" stroke={INK} strokeWidth={6} />
+          <path d="M 790 380 q 30 -20 50 10 q -10 30 -40 20 Z M 840 440 q 20 0 20 20 q -20 10 -30 -5 Z" fill="#8DBF6A" />
+          <path d="M 0 1180 Q 300 1120 560 1170 T 1080 1150 L 1080 1920 L 0 1920 Z" fill="#BDB9AD" stroke={INK} strokeWidth={6} />
+          {[[180, 1350, 70], [700, 1280, 50], [480, 1600, 110], [900, 1520, 60], [120, 1750, 50]].map(([x, y, r], i) => (
+            <ellipse key={i} cx={x} cy={y} rx={r} ry={r * 0.32} fill="#A39E91" stroke={INK} strokeWidth={4} />
+          ))}
+        </g>
+      )}
+    </svg>
+  </AbsoluteFill>
+);

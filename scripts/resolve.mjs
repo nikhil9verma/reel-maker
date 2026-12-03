@@ -88,7 +88,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
         if (key.startsWith('label:')) sfx.push({file: AUTO_SFX.label, at: t[key], gainDb: -8});
         if (key.startsWith('route:')) sfx.push({file: AUTO_SFX.route, at: t[key], gainDb: -8});
         if (key.startsWith('marker:')) sfx.push({file: AUTO_SFX.marker, at: t[key], gainDb: -8});
-        if (key.startsWith('fire:')) sfx.push({file: AUTO_SFX.fire, at: t[key], gainDb: -5});
+        if (key.startsWith('fire:') && ['cannon', 'ship'].includes((s.objects ?? [])[Number(key.slice(5))]?.kind)) sfx.push({file: AUTO_SFX.fire, at: t[key], gainDb: -5});
         if (key.startsWith('react:')) sfx.push({file: AUTO_SFX.react, at: t[key], gainDb: -9});
       });
     }
@@ -124,6 +124,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
     scenes,
     sfx: sfx.sort((a, b) => a.at - b.at),
     music: sb.music,
+    scoreLufs: sb.scoreLufs,
     score,
     audio: fs.existsSync(mix) ? `reels/${id}/mix.wav` : undefined,
     showSafeArea,

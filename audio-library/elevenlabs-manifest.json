@@ -182,5 +182,69 @@
     "name": "soldiers-shout",
     "seconds": 2.5,
     "prompt": "group of soldiers shouting a short battle cry hooah together, outdoors"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-mystery",
+    "seconds": 20,
+    "prompt": "cinematic documentary underscore, soft tense pulse, low cello drone, gentle plucked santoor and tabla ticks, curious and mysterious, Indian coastal night, steady tempo, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-church",
+    "seconds": 18,
+    "prompt": "warm reverent underscore, soft harmonium chords and gentle strings, quiet church in an Indian village, hopeful and emotional, slow, no vocals, no drums"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-countdown",
+    "seconds": 14,
+    "prompt": "tense countdown underscore, ticking clock, deep heartbeat drum pulse, rising string tremolo building to a peak, cinematic rocket launch suspense, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-triumph",
+    "seconds": 22,
+    "prompt": "triumphant cinematic orchestral swell with Indian bansuri flute melody, big drums and brass, soaring and proud, space achievement, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "bicycle-bell",
+    "seconds": 1.5,
+    "prompt": "old bicycle bell ring twice, ding ding"
+  },
+  {
+    "kind": "sfx",
+    "name": "church-bell",
+    "seconds": 4,
+    "prompt": "single deep church bell toll ringing out, village church"
+  },
+  {
+    "kind": "sfx",
+    "name": "rocket-launch",
+    "seconds": 5,
+    "prompt": "small rocket ignition and launch roar, whoosh rising into the sky and fading, cinematic"
+  },
+  {
+    "kind": "sfx",
+    "name": "countdown-beep",
+    "seconds": 1,
+    "prompt": "single electronic mission control beep"
+  },
+  {
+    "kind": "sfx",
+    "name": "newspaper-slap",
+    "seconds": 1.5,
+    "prompt": "newspaper slapped down hard on a table, paper rustle"
+  },
+  {
+    "kind": "sfx",
+    "name": "mission-control-cheer",
+    "seconds": 4,
+    "prompt": "room full of scientists erupting in cheers and applause, celebration"
   }
 ]

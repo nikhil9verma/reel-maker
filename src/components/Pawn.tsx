@@ -250,6 +250,14 @@ function Headgear({spec, g}: {spec: CharacterSpec; g: number}) {
           <path d={`M ${100 - w * 1.2} 58 L ${100 + w * 1.2} 58`} strokeWidth={OUT + 4} />
         </g>
       );
+    case 'mitre':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 0.75} 52 L ${100 - w * 0.7} 0 Q ${100 - w * 0.35} -40 100 -62 Q ${100 + w * 0.35} -40 ${100 + w * 0.7} 0 L ${100 + w * 0.75} 52 Z`} fill={c} />
+          <path d={`M 100 -40 V 30 M ${100 - w * 0.3} -8 H ${100 + w * 0.3}`} stroke={palette.gold} strokeWidth={8} />
+          <path d={`M ${100 - w * 0.75} 44 H ${100 + w * 0.75}`} stroke={palette.gold} strokeWidth={8} />
+        </g>
+      );
     default:
       return null;
   }

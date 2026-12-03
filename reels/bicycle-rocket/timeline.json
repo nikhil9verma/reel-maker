@@ -1,0 +1,4240 @@
+{
+  "id": "bicycle-rocket",
+  "fps": 30,
+  "duration": 92.16666666666667,
+  "words": [
+    {
+      "text": "This",
+      "start": 0,
+      "end": 0.232
+    },
+    {
+      "text": "rocket",
+      "start": 0.29,
+      "end": 0.568
+    },
+    {
+      "text": "is",
+      "start": 0.603,
+      "end": 0.673
+    },
+    {
+      "text": "going",
+      "start": 0.707,
+      "end": 0.893
+    },
+    {
+      "text": "to",
+      "start": 0.916,
+      "end": 0.974
+    },
+    {
+      "text": "space.",
+      "start": 1.008,
+      "end": 1.473
+    },
+    {
+      "text": "And",
+      "start": 1.6,
+      "end": 1.728
+    },
+    {
+      "text": "right",
+      "start": 1.762,
+      "end": 1.936
+    },
+    {
+      "text": "now...",
+      "start": 1.971,
+      "end": 2.389
+    },
+    {
+      "text": "it's",
+      "start": 2.493,
+      "end": 2.667
+    },
+    {
+      "text": "riding",
+      "start": 2.701,
+      "end": 2.945
+    },
+    {
+      "text": "on",
+      "start": 2.968,
+      "end": 3.026
+    },
+    {
+      "text": "a",
+      "start": 3.049,
+      "end": 3.072
+    },
+    {
+      "text": "bicycle.",
+      "start": 3.106,
+      "end": 3.977
+    },
+    {
+      "text": "Its",
+      "start": 3.965,
+      "end": 4.151
+    },
+    {
+      "text": "lab?",
+      "start": 4.197,
+      "end": 4.568
+    },
+    {
+      "text": "A",
+      "start": 4.765,
+      "end": 4.835
+    },
+    {
+      "text": "church.",
+      "start": 4.893,
+      "end": 5.345
+    },
+    {
+      "text": "Its",
+      "start": 5.357,
+      "end": 5.508
+    },
+    {
+      "text": "office?",
+      "start": 5.53,
+      "end": 5.925
+    },
+    {
+      "text": "The",
+      "start": 6.145,
+      "end": 6.227
+    },
+    {
+      "text": "bishop's",
+      "start": 6.249,
+      "end": 6.505
+    },
+    {
+      "text": "house.",
+      "start": 6.516,
+      "end": 7.027
+    },
+    {
+      "text": "And",
+      "start": 7.015,
+      "end": 7.201
+    },
+    {
+      "text": "one",
+      "start": 7.27,
+      "end": 7.444
+    },
+    {
+      "text": "young",
+      "start": 7.479,
+      "end": 7.641
+    },
+    {
+      "text": "engineer",
+      "start": 7.687,
+      "end": 8.082
+    },
+    {
+      "text": "here...",
+      "start": 8.14,
+      "end": 8.5
+    },
+    {
+      "text": "will",
+      "start": 8.847,
+      "end": 9.056
+    },
+    {
+      "text": "one",
+      "start": 9.102,
+      "end": 9.242
+    },
+    {
+      "text": "day",
+      "start": 9.265,
+      "end": 9.392
+    },
+    {
+      "text": "become",
+      "start": 9.438,
+      "end": 9.74
+    },
+    {
+      "text": "President",
+      "start": 9.775,
+      "end": 10.193
+    },
+    {
+      "text": "of",
+      "start": 10.227,
+      "end": 10.274
+    },
+    {
+      "text": "India.",
+      "start": 10.32,
+      "end": 11.248
+    },
+    {
+      "text": "1962.",
+      "start": 11.236,
+      "end": 12.258
+    },
+    {
+      "text": "India",
+      "start": 12.626,
+      "end": 12.951
+    },
+    {
+      "text": "is",
+      "start": 12.997,
+      "end": 13.09
+    },
+    {
+      "text": "just",
+      "start": 13.124,
+      "end": 13.287
+    },
+    {
+      "text": "fifteen",
+      "start": 13.31,
+      "end": 13.681
+    },
+    {
+      "text": "years",
+      "start": 13.716,
+      "end": 13.89
+    },
+    {
+      "text": "free,",
+      "start": 13.936,
+      "end": 14.273
+    },
+    {
+      "text": "and",
+      "start": 14.388,
+      "end": 14.516
+    },
+    {
+      "text": "millions",
+      "start": 14.562,
+      "end": 14.875
+    },
+    {
+      "text": "are",
+      "start": 14.898,
+      "end": 14.98
+    },
+    {
+      "text": "poor.",
+      "start": 14.991,
+      "end": 15.386
+    },
+    {
+      "text": "And",
+      "start": 15.754,
+      "end": 15.87
+    },
+    {
+      "text": "one",
+      "start": 15.927,
+      "end": 16.078
+    },
+    {
+      "text": "scientist,",
+      "start": 16.101,
+      "end": 16.693
+    },
+    {
+      "text": "Vikram",
+      "start": 16.786,
+      "end": 17.088
+    },
+    {
+      "text": "Sarabhai,",
+      "start": 17.145,
+      "end": 17.819
+    },
+    {
+      "text": "dreams",
+      "start": 17.911,
+      "end": 18.225
+    },
+    {
+      "text": "of...",
+      "start": 18.248,
+      "end": 18.526
+    },
+    {
+      "text": "rockets.",
+      "start": 18.894,
+      "end": 19.811
+    },
+    {
+      "text": "People",
+      "start": 19.8,
+      "end": 20.067
+    },
+    {
+      "text": "laugh.",
+      "start": 20.09,
+      "end": 20.438
+    },
+    {
+      "text": "A",
+      "start": 20.519,
+      "end": 20.589
+    },
+    {
+      "text": "country",
+      "start": 20.635,
+      "end": 20.867
+    },
+    {
+      "text": "that",
+      "start": 20.89,
+      "end": 20.983
+    },
+    {
+      "text": "can't",
+      "start": 21.005,
+      "end": 21.214
+    },
+    {
+      "text": "feed",
+      "start": 21.249,
+      "end": 21.435
+    },
+    {
+      "text": "itself...",
+      "start": 21.469,
+      "end": 21.91
+    },
+    {
+      "text": "wants",
+      "start": 22.165,
+      "end": 22.374
+    },
+    {
+      "text": "space?",
+      "start": 22.386,
+      "end": 23.314
+    },
+    {
+      "text": "But",
+      "start": 23.302,
+      "end": 23.499
+    },
+    {
+      "text": "Sarabhai",
+      "start": 23.545,
+      "end": 23.894
+    },
+    {
+      "text": "finds",
+      "start": 23.928,
+      "end": 24.149
+    },
+    {
+      "text": "the",
+      "start": 24.172,
+      "end": 24.241
+    },
+    {
+      "text": "perfect",
+      "start": 24.264,
+      "end": 24.554
+    },
+    {
+      "text": "spot.",
+      "start": 24.577,
+      "end": 25.042
+    },
+    {
+      "text": "Thumba,",
+      "start": 25.41,
+      "end": 25.955
+    },
+    {
+      "text": "a",
+      "start": 26.152,
+      "end": 26.199
+    },
+    {
+      "text": "Kerala",
+      "start": 26.268,
+      "end": 26.547
+    },
+    {
+      "text": "fishing",
+      "start": 26.581,
+      "end": 26.825
+    },
+    {
+      "text": "village",
+      "start": 26.859,
+      "end": 27.103
+    },
+    {
+      "text": "near",
+      "start": 27.149,
+      "end": 27.323
+    },
+    {
+      "text": "Earth's",
+      "start": 27.369,
+      "end": 27.625
+    },
+    {
+      "text": "magnetic",
+      "start": 27.648,
+      "end": 28.042
+    },
+    {
+      "text": "equator.",
+      "start": 28.065,
+      "end": 29.017
+    },
+    {
+      "text": "But",
+      "start": 29.006,
+      "end": 29.145
+    },
+    {
+      "text": "right",
+      "start": 29.18,
+      "end": 29.366
+    },
+    {
+      "text": "in",
+      "start": 29.4,
+      "end": 29.458
+    },
+    {
+      "text": "the",
+      "start": 29.481,
+      "end": 29.55
+    },
+    {
+      "text": "middle...",
+      "start": 29.573,
+      "end": 30.026
+    },
+    {
+      "text": "stands",
+      "start": 30.304,
+      "end": 30.641
+    },
+    {
+      "text": "a",
+      "start": 30.664,
+      "end": 30.699
+    },
+    {
+      "text": "church.",
+      "start": 30.733,
+      "end": 31.616
+    },
+    {
+      "text": "So",
+      "start": 31.603,
+      "end": 31.812
+    },
+    {
+      "text": "Sarabhai",
+      "start": 31.858,
+      "end": 32.357
+    },
+    {
+      "text": "meets",
+      "start": 32.415,
+      "end": 32.659
+    },
+    {
+      "text": "the",
+      "start": 32.693,
+      "end": 32.774
+    },
+    {
+      "text": "bishop.",
+      "start": 32.809,
+      "end": 33.296
+    },
+    {
+      "text": "On",
+      "start": 33.853,
+      "end": 34.016
+    },
+    {
+      "text": "Sunday,",
+      "start": 34.074,
+      "end": 34.515
+    },
+    {
+      "text": "after",
+      "start": 34.526,
+      "end": 34.816
+    },
+    {
+      "text": "mass,",
+      "start": 34.862,
+      "end": 35.315
+    },
+    {
+      "text": "the",
+      "start": 35.442,
+      "end": 35.547
+    },
+    {
+      "text": "bishop",
+      "start": 35.581,
+      "end": 35.883
+    },
+    {
+      "text": "turns",
+      "start": 35.929,
+      "end": 36.266
+    },
+    {
+      "text": "to",
+      "start": 36.3,
+      "end": 36.358
+    },
+    {
+      "text": "his",
+      "start": 36.416,
+      "end": 36.521
+    },
+    {
+      "text": "people.",
+      "start": 36.567,
+      "end": 37.054
+    },
+    {
+      "text": "\"My",
+      "start": 37.402,
+      "end": 37.669
+    },
+    {
+      "text": "children...",
+      "start": 37.738,
+      "end": 38.319
+    },
+    {
+      "text": "a",
+      "start": 38.446,
+      "end": 38.516
+    },
+    {
+      "text": "scientist",
+      "start": 38.585,
+      "end": 39.119
+    },
+    {
+      "text": "wants",
+      "start": 39.165,
+      "end": 39.386
+    },
+    {
+      "text": "our",
+      "start": 39.42,
+      "end": 39.548
+    },
+    {
+      "text": "church.\"",
+      "start": 39.594,
+      "end": 40.5
+    },
+    {
+      "text": "And",
+      "start": 41.188,
+      "end": 41.362
+    },
+    {
+      "text": "the",
+      "start": 41.397,
+      "end": 41.466
+    },
+    {
+      "text": "whole",
+      "start": 41.489,
+      "end": 41.698
+    },
+    {
+      "text": "church",
+      "start": 41.721,
+      "end": 42.058
+    },
+    {
+      "text": "answers...",
+      "start": 42.115,
+      "end": 42.696
+    },
+    {
+      "text": "\"Amen.\"",
+      "start": 42.73,
+      "end": 43.589
+    },
+    {
+      "text": "The",
+      "start": 43.577,
+      "end": 43.705
+    },
+    {
+      "text": "villagers",
+      "start": 43.728,
+      "end": 44.029
+    },
+    {
+      "text": "get",
+      "start": 44.052,
+      "end": 44.168
+    },
+    {
+      "text": "a",
+      "start": 44.18,
+      "end": 44.203
+    },
+    {
+      "text": "brand-new",
+      "start": 44.237,
+      "end": 44.69
+    },
+    {
+      "text": "church.",
+      "start": 44.724,
+      "end": 45.607
+    },
+    {
+      "text": "And",
+      "start": 45.595,
+      "end": 45.746
+    },
+    {
+      "text": "the",
+      "start": 45.757,
+      "end": 45.827
+    },
+    {
+      "text": "old",
+      "start": 45.873,
+      "end": 46.035
+    },
+    {
+      "text": "prayer",
+      "start": 46.07,
+      "end": 46.267
+    },
+    {
+      "text": "hall",
+      "start": 46.29,
+      "end": 46.453
+    },
+    {
+      "text": "becomes",
+      "start": 46.499,
+      "end": 46.754
+    },
+    {
+      "text": "India's",
+      "start": 46.8,
+      "end": 47.09
+    },
+    {
+      "text": "first",
+      "start": 47.148,
+      "end": 47.392
+    },
+    {
+      "text": "rocket",
+      "start": 47.438,
+      "end": 47.647
+    },
+    {
+      "text": "lab.",
+      "start": 47.67,
+      "end": 48.273
+    },
+    {
+      "text": "November",
+      "start": 48.261,
+      "end": 48.656
+    },
+    {
+      "text": "21st,",
+      "start": 48.69,
+      "end": 49.271
+    },
+    {
+      "text": "1963.",
+      "start": 49.305,
+      "end": 50.362
+    },
+    {
+      "text": "A",
+      "start": 50.802,
+      "end": 50.872
+    },
+    {
+      "text": "small",
+      "start": 50.93,
+      "end": 51.197
+    },
+    {
+      "text": "American",
+      "start": 51.231,
+      "end": 51.591
+    },
+    {
+      "text": "rocket",
+      "start": 51.626,
+      "end": 51.916
+    },
+    {
+      "text": "stands",
+      "start": 51.95,
+      "end": 52.264
+    },
+    {
+      "text": "by",
+      "start": 52.298,
+      "end": 52.403
+    },
+    {
+      "text": "the",
+      "start": 52.437,
+      "end": 52.507
+    },
+    {
+      "text": "sea.",
+      "start": 52.541,
+      "end": 52.948
+    },
+    {
+      "text": "Three.",
+      "start": 53.392,
+      "end": 53.868
+    },
+    {
+      "text": "Two.",
+      "start": 54.099,
+      "end": 54.564
+    },
+    {
+      "text": "One.",
+      "start": 54.842,
+      "end": 55.55
+    },
+    {
+      "text": "Lift-off!",
+      "start": 55.538,
+      "end": 56.606
+    },
+    {
+      "text": "Minutes",
+      "start": 57.095,
+      "end": 57.467
+    },
+    {
+      "text": "later,",
+      "start": 57.513,
+      "end": 57.884
+    },
+    {
+      "text": "a",
+      "start": 57.907,
+      "end": 57.965
+    },
+    {
+      "text": "glowing",
+      "start": 58.034,
+      "end": 58.371
+    },
+    {
+      "text": "orange",
+      "start": 58.429,
+      "end": 58.8
+    },
+    {
+      "text": "cloud",
+      "start": 58.835,
+      "end": 59.206
+    },
+    {
+      "text": "spreads",
+      "start": 59.252,
+      "end": 59.612
+    },
+    {
+      "text": "across",
+      "start": 59.635,
+      "end": 59.913
+    },
+    {
+      "text": "the",
+      "start": 59.936,
+      "end": 60.006
+    },
+    {
+      "text": "sky.",
+      "start": 60.029,
+      "end": 60.54
+    },
+    {
+      "text": "India...",
+      "start": 60.888,
+      "end": 61.561
+    },
+    {
+      "text": "has",
+      "start": 61.781,
+      "end": 61.944
+    },
+    {
+      "text": "reached",
+      "start": 62.013,
+      "end": 62.315
+    },
+    {
+      "text": "space.",
+      "start": 62.372,
+      "end": 63.626
+    },
+    {
+      "text": "Fifty",
+      "start": 63.614,
+      "end": 63.904
+    },
+    {
+      "text": "years",
+      "start": 63.927,
+      "end": 64.066
+    },
+    {
+      "text": "later,",
+      "start": 64.101,
+      "end": 64.496
+    },
+    {
+      "text": "India",
+      "start": 64.623,
+      "end": 64.936
+    },
+    {
+      "text": "reaches",
+      "start": 64.982,
+      "end": 65.249
+    },
+    {
+      "text": "Mars",
+      "start": 65.295,
+      "end": 65.563
+    },
+    {
+      "text": "on",
+      "start": 65.597,
+      "end": 65.655
+    },
+    {
+      "text": "its",
+      "start": 65.678,
+      "end": 65.759
+    },
+    {
+      "text": "very",
+      "start": 65.794,
+      "end": 65.968
+    },
+    {
+      "text": "first",
+      "start": 66.025,
+      "end": 66.269
+    },
+    {
+      "text": "try.",
+      "start": 66.292,
+      "end": 67.116
+    },
+    {
+      "text": "For",
+      "start": 67.104,
+      "end": 67.255
+    },
+    {
+      "text": "less",
+      "start": 67.278,
+      "end": 67.44
+    },
+    {
+      "text": "money",
+      "start": 67.475,
+      "end": 67.695
+    },
+    {
+      "text": "than",
+      "start": 67.718,
+      "end": 67.823
+    },
+    {
+      "text": "the",
+      "start": 67.834,
+      "end": 67.904
+    },
+    {
+      "text": "Hollywood",
+      "start": 67.915,
+      "end": 68.217
+    },
+    {
+      "text": "movie",
+      "start": 68.239,
+      "end": 68.448
+    },
+    {
+      "text": "Gravity.",
+      "start": 68.46,
+      "end": 69.388
+    },
+    {
+      "text": "But",
+      "start": 69.377,
+      "end": 69.551
+    },
+    {
+      "text": "a",
+      "start": 69.574,
+      "end": 69.597
+    },
+    {
+      "text": "famous",
+      "start": 69.643,
+      "end": 69.945
+    },
+    {
+      "text": "American",
+      "start": 69.98,
+      "end": 70.339
+    },
+    {
+      "text": "newspaper",
+      "start": 70.386,
+      "end": 70.92
+    },
+    {
+      "text": "draws",
+      "start": 71.024,
+      "end": 71.291
+    },
+    {
+      "text": "India",
+      "start": 71.348,
+      "end": 71.65
+    },
+    {
+      "text": "as",
+      "start": 71.708,
+      "end": 71.801
+    },
+    {
+      "text": "a",
+      "start": 71.835,
+      "end": 71.87
+    },
+    {
+      "text": "farmer",
+      "start": 71.916,
+      "end": 72.23
+    },
+    {
+      "text": "with",
+      "start": 72.264,
+      "end": 72.403
+    },
+    {
+      "text": "a",
+      "start": 72.426,
+      "end": 72.449
+    },
+    {
+      "text": "cow,",
+      "start": 72.495,
+      "end": 72.983
+    },
+    {
+      "text": "knocking",
+      "start": 73.215,
+      "end": 73.528
+    },
+    {
+      "text": "at",
+      "start": 73.563,
+      "end": 73.621
+    },
+    {
+      "text": "the",
+      "start": 73.644,
+      "end": 73.713
+    },
+    {
+      "text": "door",
+      "start": 73.748,
+      "end": 74.003
+    },
+    {
+      "text": "of",
+      "start": 74.049,
+      "end": 74.119
+    },
+    {
+      "text": "the",
+      "start": 74.153,
+      "end": 74.223
+    },
+    {
+      "text": "Elite",
+      "start": 74.257,
+      "end": 74.513
+    },
+    {
+      "text": "Space",
+      "start": 74.536,
+      "end": 74.814
+    },
+    {
+      "text": "Club.",
+      "start": 74.837,
+      "end": 75.719
+    },
+    {
+      "text": "Later,",
+      "start": 75.707,
+      "end": 76.067
+    },
+    {
+      "text": "they",
+      "start": 76.078,
+      "end": 76.194
+    },
+    {
+      "text": "apologise.",
+      "start": 76.229,
+      "end": 77.216
+    },
+    {
+      "text": "Then,",
+      "start": 77.204,
+      "end": 77.61
+    },
+    {
+      "text": "2023.",
+      "start": 77.668,
+      "end": 78.655
+    },
+    {
+      "text": "Days",
+      "start": 78.98,
+      "end": 79.258
+    },
+    {
+      "text": "after",
+      "start": 79.293,
+      "end": 79.502
+    },
+    {
+      "text": "Russia's",
+      "start": 79.548,
+      "end": 79.861
+    },
+    {
+      "text": "lander",
+      "start": 79.907,
+      "end": 80.186
+    },
+    {
+      "text": "crashes,",
+      "start": 80.197,
+      "end": 80.696
+    },
+    {
+      "text": "India",
+      "start": 80.835,
+      "end": 81.149
+    },
+    {
+      "text": "goes",
+      "start": 81.183,
+      "end": 81.369
+    },
+    {
+      "text": "for",
+      "start": 81.403,
+      "end": 81.508
+    },
+    {
+      "text": "the",
+      "start": 81.531,
+      "end": 81.6
+    },
+    {
+      "text": "Moon's",
+      "start": 81.635,
+      "end": 81.925
+    },
+    {
+      "text": "south",
+      "start": 81.948,
+      "end": 82.18
+    },
+    {
+      "text": "pole.",
+      "start": 82.214,
+      "end": 82.853
+    },
+    {
+      "text": "Touchdown.",
+      "start": 82.841,
+      "end": 83.677
+    },
+    {
+      "text": "The",
+      "start": 84.065,
+      "end": 84.181
+    },
+    {
+      "text": "first",
+      "start": 84.216,
+      "end": 84.401
+    },
+    {
+      "text": "country",
+      "start": 84.436,
+      "end": 84.68
+    },
+    {
+      "text": "ever",
+      "start": 84.726,
+      "end": 84.888
+    },
+    {
+      "text": "to",
+      "start": 84.911,
+      "end": 84.957
+    },
+    {
+      "text": "land",
+      "start": 85.003,
+      "end": 85.154
+    },
+    {
+      "text": "there.",
+      "start": 85.177,
+      "end": 85.665
+    },
+    {
+      "text": "So",
+      "start": 85.652,
+      "end": 85.826
+    },
+    {
+      "text": "the",
+      "start": 85.872,
+      "end": 85.942
+    },
+    {
+      "text": "next",
+      "start": 85.965,
+      "end": 86.139
+    },
+    {
+      "text": "time",
+      "start": 86.162,
+      "end": 86.382
+    },
+    {
+      "text": "someone",
+      "start": 86.405,
+      "end": 86.695
+    },
+    {
+      "text": "laughs",
+      "start": 86.73,
+      "end": 86.985
+    },
+    {
+      "text": "at",
+      "start": 87.008,
+      "end": 87.066
+    },
+    {
+      "text": "your",
+      "start": 87.101,
+      "end": 87.217
+    },
+    {
+      "text": "dream...",
+      "start": 87.263,
+      "end": 87.797
+    },
+    {
+      "text": "remember:",
+      "start": 88.354,
+      "end": 88.864
+    },
+    {
+      "text": "India's",
+      "start": 88.992,
+      "end": 89.41
+    },
+    {
+      "text": "first",
+      "start": 89.456,
+      "end": 89.734
+    },
+    {
+      "text": "rocket",
+      "start": 89.804,
+      "end": 90.106
+    },
+    {
+      "text": "rode",
+      "start": 90.163,
+      "end": 90.384
+    },
+    {
+      "text": "a",
+      "start": 90.395,
+      "end": 90.418
+    },
+    {
+      "text": "bicycle.",
+      "start": 90.453,
+      "end": 91.277
+    }
+  ],
+  "keywords": [
+    "rocket",
+    "bicycle",
+    "church",
+    "President",
+    "rockets",
+    "laugh",
+    "church.",
+    "Amen",
+    "lab",
+    "Lift-off",
+    "Mars",
+    "Gravity",
+    "cartoon",
+    "crashed",
+    "Touchdown",
+    "first",
+    "dream"
+  ],
+  "keywordsAlt": [
+    "space",
+    "space?",
+    "India",
+    "India's",
+    "Thumba",
+    "Kerala",
+    "Moon",
+    "bishop's",
+    "Sarabhai",
+    "Kalam",
+    "equator"
+  ],
+  "cast": {
+    "kalam": {
+      "name": "A.P.J. Abdul Kalam",
+      "role": "YOUNG ENGINEER",
+      "skin": "#9C6A45",
+      "outfit": "#5E8FC9",
+      "outfitDark": "#3F6AA3",
+      "trim": "#F4E7C8",
+      "eyeColor": "#4A3324",
+      "hair": "short",
+      "hairColor": "#2B2B33"
+    },
+    "sarabhai": {
+      "name": "Vikram Sarabhai",
+      "role": "SCIENTIST",
+      "skin": "#C98F64",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#2F4A8A",
+      "eyeColor": "#4A3324",
+      "hair": "curly",
+      "hairColor": "#3A3A44",
+      "height": 1.05
+    },
+    "bishop": {
+      "name": "Bishop Peter Bernard Pereira",
+      "role": "BISHOP",
+      "skin": "#C98F64",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#7B45C2",
+      "trim": "#F2B33D",
+      "eyeColor": "#4A3324",
+      "headgear": "mitre",
+      "headgearColor": "#FBF6EA",
+      "hair": "short",
+      "hairColor": "#9AA0A8",
+      "height": 1.08
+    },
+    "fisher": {
+      "name": "Villager",
+      "skin": "#9C6A45",
+      "outfit": "#3E9C5A",
+      "outfitDark": "#2A6E3E",
+      "trim": "#F4E7C8",
+      "eyeColor": "#3A2A20",
+      "hair": "short",
+      "hairColor": "#1E1E26"
+    },
+    "fisher2": {
+      "name": "Villager",
+      "skin": "#C98F64",
+      "outfit": "#E7A93A",
+      "outfitDark": "#B67C1C",
+      "trim": "#F4E7C8",
+      "eyeColor": "#3A2A20",
+      "hair": "bun",
+      "hairColor": "#1E1E26"
+    },
+    "critic": {
+      "name": "Critic",
+      "skin": "#F6D2B4",
+      "outfit": "#5E667A",
+      "outfitDark": "#3F4556",
+      "trim": "#E8EBF2",
+      "eyeColor": "#5B8DEF",
+      "headgear": "top-hat",
+      "headgearColor": "#2B2F45",
+      "hair": "short",
+      "hairColor": "#A0522D",
+      "beard": "mustache"
+    },
+    "engineer": {
+      "name": "Engineer",
+      "skin": "#9C6A45",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#FF9933",
+      "eyeColor": "#3A2A20",
+      "hair": "short",
+      "hairColor": "#1E1E26"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-bike",
+      "narration": "This rocket is going to space. And right now... it's riding on a bicycle.",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          520,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1240,
+          "scale": 1
+        },
+        {
+          "kind": "palm",
+          "x": 980,
+          "y": 1200,
+          "scale": 0.8,
+          "facing": "left"
+        },
+        {
+          "kind": "bicycle",
+          "variant": "cargo",
+          "x": 520,
+          "y": 1310,
+          "scale": 1.45,
+          "enter": "none"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 830,
+          "y": 1310,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "hold",
+          "walk": false,
+          "enter": "none",
+          "react": {
+            "expression": "happy",
+            "onWord": "bicycle"
+          }
+        }
+      ],
+      "punch": {
+        "text": "BICYCLE?!",
+        "onWord": "bicycle",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "bicycle-bell",
+          "onWord": "bicycle",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 3.8449999999999998,
+      "words": [
+        {
+          "text": "This",
+          "start": 0,
+          "end": 0.232
+        },
+        {
+          "text": "rocket",
+          "start": 0.29,
+          "end": 0.568
+        },
+        {
+          "text": "is",
+          "start": 0.603,
+          "end": 0.673
+        },
+        {
+          "text": "going",
+          "start": 0.707,
+          "end": 0.893
+        },
+        {
+          "text": "to",
+          "start": 0.916,
+          "end": 0.974
+        },
+        {
+          "text": "space.",
+          "start": 1.008,
+          "end": 1.473
+        },
+        {
+          "text": "And",
+          "start": 1.6,
+          "end": 1.728
+        },
+        {
+          "text": "right",
+          "start": 1.762,
+          "end": 1.936
+        },
+        {
+          "text": "now...",
+          "start": 1.971,
+          "end": 2.389
+        },
+        {
+          "text": "it's",
+          "start": 2.493,
+          "end": 2.667
+        },
+        {
+          "text": "riding",
+          "start": 2.701,
+          "end": 2.945
+        },
+        {
+          "text": "on",
+          "start": 2.968,
+          "end": 3.026
+        },
+        {
+          "text": "a",
+          "start": 3.049,
+          "end": 3.072
+        },
+        {
+          "text": "bicycle.",
+          "start": 3.106,
+          "end": 3.977
+        }
+      ],
+      "t": {
+        "punch": 3.106,
+        "react:0": 3.106
+      }
+    },
+    {
+      "id": "hook-church",
+      "narration": "Its lab? A church. Its office? The bishop's house.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 110,
+          "y": 1250,
+          "scale": 0.9
+        },
+        {
+          "kind": "church",
+          "x": 560,
+          "y": 1240,
+          "scale": 1.15,
+          "onWord": "church",
+          "enter": "rise"
+        }
+      ],
+      "characters": [
+        {
+          "who": "bishop",
+          "x": 860,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "wave",
+          "enter": "pop",
+          "react": {
+            "expression": "happy",
+            "onWord": "bishop's",
+            "pose": "wave"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "the lab",
+          "title": "A church",
+          "onWord": "church",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        },
+        {
+          "kicker": "the office",
+          "title": "Bishop's house",
+          "onWord": "office",
+          "x": 90,
+          "y": 430,
+          "hold": 1.6
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "church-bell",
+          "onWord": "church",
+          "gainDb": -9,
+          "dur": 1.6
+        }
+      ],
+      "delivery": "light",
+      "start": 3.8449999999999998,
+      "end": 6.895,
+      "words": [
+        {
+          "text": "Its",
+          "start": 3.965,
+          "end": 4.151
+        },
+        {
+          "text": "lab?",
+          "start": 4.197,
+          "end": 4.568
+        },
+        {
+          "text": "A",
+          "start": 4.765,
+          "end": 4.835
+        },
+        {
+          "text": "church.",
+          "start": 4.893,
+          "end": 5.345
+        },
+        {
+          "text": "Its",
+          "start": 5.357,
+          "end": 5.508
+        },
+        {
+          "text": "office?",
+          "start": 5.53,
+          "end": 5.925
+        },
+        {
+          "text": "The",
+          "start": 6.145,
+          "end": 6.227
+        },
+        {
+          "text": "bishop's",
+          "start": 6.249,
+          "end": 6.505
+        },
+        {
+          "text": "house.",
+          "start": 6.516,
+          "end": 7.027
+        }
+      ],
+      "t": {
+        "label:0": 4.893,
+        "label:1": 5.53,
+        "react:0": 6.249,
+        "obj:1": 4.893
+      }
+    },
+    {
+      "id": "hook-kalam",
+      "narration": "And one young engineer here... will one day become President of India.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#F7D8A8"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.5,
+          "facing": "right",
+          "expression": "neutral",
+          "react": {
+            "expression": "smug",
+            "onWord": "President",
+            "pose": "arms-crossed"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "young engineer",
+          "title": "Abdul Kalam",
+          "onWord": "engineer",
+          "x": 90,
+          "y": 300,
+          "hold": 1.3
+        }
+      ],
+      "punch": {
+        "text": "PRESIDENT",
+        "onWord": "President",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "President",
+          "gainDb": -5
+        }
+      ],
+      "delivery": "weighty",
+      "start": 6.895,
+      "end": 11.116000000000001,
+      "words": [
+        {
+          "text": "And",
+          "start": 7.015,
+          "end": 7.201
+        },
+        {
+          "text": "one",
+          "start": 7.27,
+          "end": 7.444
+        },
+        {
+          "text": "young",
+          "start": 7.479,
+          "end": 7.641
+        },
+        {
+          "text": "engineer",
+          "start": 7.687,
+          "end": 8.082
+        },
+        {
+          "text": "here...",
+          "start": 8.14,
+          "end": 8.5
+        },
+        {
+          "text": "will",
+          "start": 8.847,
+          "end": 9.056
+        },
+        {
+          "text": "one",
+          "start": 9.102,
+          "end": 9.242
+        },
+        {
+          "text": "day",
+          "start": 9.265,
+          "end": 9.392
+        },
+        {
+          "text": "become",
+          "start": 9.438,
+          "end": 9.74
+        },
+        {
+          "text": "President",
+          "start": 9.775,
+          "end": 10.193
+        },
+        {
+          "text": "of",
+          "start": 10.227,
+          "end": 10.274
+        },
+        {
+          "text": "India.",
+          "start": 10.32,
+          "end": 11.248
+        }
+      ],
+      "t": {
+        "label:0": 7.687,
+        "punch": 9.775,
+        "react:0": 9.775
+      }
+    },
+    {
+      "id": "poor",
+      "narration": "1962. India is just fifteen years free, and millions are poor.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 180,
+          "y": 1180,
+          "rows": 2,
+          "cols": 5,
+          "spacingX": 160,
+          "scale": 0.55,
+          "expression": "sad"
+        }
+      ],
+      "stamp": {
+        "text": "1962",
+        "sub": "india",
+        "onWord": "1962",
+        "x": 540,
+        "y": 470
+      },
+      "delivery": "normal",
+      "start": 11.116000000000001,
+      "end": 15.634,
+      "words": [
+        {
+          "text": "1962.",
+          "start": 11.236,
+          "end": 12.258
+        },
+        {
+          "text": "India",
+          "start": 12.626,
+          "end": 12.951
+        },
+        {
+          "text": "is",
+          "start": 12.997,
+          "end": 13.09
+        },
+        {
+          "text": "just",
+          "start": 13.124,
+          "end": 13.287
+        },
+        {
+          "text": "fifteen",
+          "start": 13.31,
+          "end": 13.681
+        },
+        {
+          "text": "years",
+          "start": 13.716,
+          "end": 13.89
+        },
+        {
+          "text": "free,",
+          "start": 13.936,
+          "end": 14.273
+        },
+        {
+          "text": "and",
+          "start": 14.388,
+          "end": 14.516
+        },
+        {
+          "text": "millions",
+          "start": 14.562,
+          "end": 14.875
+        },
+        {
+          "text": "are",
+          "start": 14.898,
+          "end": 14.98
+        },
+        {
+          "text": "poor.",
+          "start": 14.991,
+          "end": 15.386
+        }
+      ],
+      "t": {
+        "stamp": 11.236
+      }
+    },
+    {
+      "id": "dream",
+      "narration": "And one scientist, Vikram Sarabhai, dreams of... rockets.",
+      "transition": "whip",
+      "background": {
+        "kind": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "characters": [
+        {
+          "who": "sarabhai",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "rockets",
+            "pose": "point"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "scientist",
+          "title": "Vikram Sarabhai",
+          "onWord": "Vikram",
+          "x": 90,
+          "y": 300,
+          "hold": 2
+        }
+      ],
+      "punch": {
+        "text": "ROCKETS!",
+        "onWord": "rockets",
+        "y": 560
+      },
+      "delivery": "normal",
+      "start": 15.634,
+      "end": 19.68,
+      "words": [
+        {
+          "text": "And",
+          "start": 15.754,
+          "end": 15.87
+        },
+        {
+          "text": "one",
+          "start": 15.927,
+          "end": 16.078
+        },
+        {
+          "text": "scientist,",
+          "start": 16.101,
+          "end": 16.693
+        },
+        {
+          "text": "Vikram",
+          "start": 16.786,
+          "end": 17.088
+        },
+        {
+          "text": "Sarabhai,",
+          "start": 17.145,
+          "end": 17.819
+        },
+        {
+          "text": "dreams",
+          "start": 17.911,
+          "end": 18.225
+        },
+        {
+          "text": "of...",
+          "start": 18.248,
+          "end": 18.526
+        },
+        {
+          "text": "rockets.",
+          "start": 18.894,
+          "end": 19.811
+        }
+      ],
+      "t": {
+        "label:0": 16.786,
+        "punch": 18.894,
+        "react:0": 18.894
+      }
+    },
+    {
+      "id": "laugh",
+      "narration": "People laugh. A country that can't feed itself... wants space?",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#E8EBF2"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "crowds": [
+        {
+          "who": "critic",
+          "x": 150,
+          "y": 1150,
+          "rows": 2,
+          "cols": 5,
+          "spacingX": 170,
+          "scale": 0.55,
+          "expression": "smug"
+        }
+      ],
+      "characters": [
+        {
+          "who": "critic",
+          "x": 540,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "smug",
+          "pose": "point",
+          "react": {
+            "expression": "happy",
+            "onWord": "space",
+            "pose": "shrug"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-laugh",
+          "at": 0,
+          "gainDb": -10,
+          "dur": 2.2
+        }
+      ],
+      "delivery": "light",
+      "start": 19.68,
+      "end": 23.182,
+      "words": [
+        {
+          "text": "People",
+          "start": 19.8,
+          "end": 20.067
+        },
+        {
+          "text": "laugh.",
+          "start": 20.09,
+          "end": 20.438
+        },
+        {
+          "text": "A",
+          "start": 20.519,
+          "end": 20.589
+        },
+        {
+          "text": "country",
+          "start": 20.635,
+          "end": 20.867
+        },
+        {
+          "text": "that",
+          "start": 20.89,
+          "end": 20.983
+        },
+        {
+          "text": "can't",
+          "start": 21.005,
+          "end": 21.214
+        },
+        {
+          "text": "feed",
+          "start": 21.249,
+          "end": 21.435
+        },
+        {
+          "text": "itself...",
+          "start": 21.469,
+          "end": 21.91
+        },
+        {
+          "text": "wants",
+          "start": 22.165,
+          "end": 22.374
+        },
+        {
+          "text": "space?",
+          "start": 22.386,
+          "end": 23.314
+        }
+      ],
+      "t": {
+        "react:0": 22.386
+      }
+    },
+    {
+      "id": "thumba",
+      "narration": "But Sarabhai finds the perfect spot. Thumba, a Kerala fishing village near Earth's magnetic equator.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "island",
+          "x": 760,
+          "y": 1250,
+          "scale": 0.6
+        },
+        {
+          "kind": "palm",
+          "x": 140,
+          "y": 1330,
+          "scale": 1
+        },
+        {
+          "kind": "palm",
+          "x": 940,
+          "y": 1300,
+          "scale": 0.85,
+          "facing": "left"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 330,
+          "y": 1310,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 180,
+          "scale": 0.6,
+          "expression": "happy"
+        }
+      ],
+      "map": {
+        "land": [],
+        "routes": [
+          {
+            "points": [
+              [
+                0,
+                940
+              ],
+              [
+                1080,
+                940
+              ]
+            ],
+            "color": "#D7372B",
+            "dashed": true,
+            "onWord": "magnetic",
+            "duration": 1
+          }
+        ]
+      },
+      "stamp": {
+        "text": "THUMBA",
+        "sub": "kerala",
+        "onWord": "Thumba",
+        "x": 540,
+        "y": 470
+      },
+      "labels": [
+        {
+          "kicker": "invisible line",
+          "title": "Magnetic equator",
+          "onWord": "equator",
+          "x": 90,
+          "y": 700,
+          "hold": 2.2
+        }
+      ],
+      "delivery": "normal",
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "Thumba",
+          "gainDb": -3
+        }
+      ],
+      "start": 23.182,
+      "end": 28.886,
+      "words": [
+        {
+          "text": "But",
+          "start": 23.302,
+          "end": 23.499
+        },
+        {
+          "text": "Sarabhai",
+          "start": 23.545,
+          "end": 23.894
+        },
+        {
+          "text": "finds",
+          "start": 23.928,
+          "end": 24.149
+        },
+        {
+          "text": "the",
+          "start": 24.172,
+          "end": 24.241
+        },
+        {
+          "text": "perfect",
+          "start": 24.264,
+          "end": 24.554
+        },
+        {
+          "text": "spot.",
+          "start": 24.577,
+          "end": 25.042
+        },
+        {
+          "text": "Thumba,",
+          "start": 25.41,
+          "end": 25.955
+        },
+        {
+          "text": "a",
+          "start": 26.152,
+          "end": 26.199
+        },
+        {
+          "text": "Kerala",
+          "start": 26.268,
+          "end": 26.547
+        },
+        {
+          "text": "fishing",
+          "start": 26.581,
+          "end": 26.825
+        },
+        {
+          "text": "village",
+          "start": 26.859,
+          "end": 27.103
+        },
+        {
+          "text": "near",
+          "start": 27.149,
+          "end": 27.323
+        },
+        {
+          "text": "Earth's",
+          "start": 27.369,
+          "end": 27.625
+        },
+        {
+          "text": "magnetic",
+          "start": 27.648,
+          "end": 28.042
+        },
+        {
+          "text": "equator.",
+          "start": 28.065,
+          "end": 29.017
+        }
+      ],
+      "t": {
+        "label:0": 28.065,
+        "stamp": 25.41,
+        "route:0": 27.648
+      }
+    },
+    {
+      "id": "problem",
+      "narration": "But right in the middle... stands a church.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          950
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 130,
+          "y": 1260,
+          "scale": 0.9
+        },
+        {
+          "kind": "palm",
+          "x": 960,
+          "y": 1240,
+          "scale": 0.8,
+          "facing": "left"
+        },
+        {
+          "kind": "church",
+          "x": 540,
+          "y": 1270,
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "church-bell",
+          "onWord": "church",
+          "gainDb": -5
+        }
+      ],
+      "delivery": "tense",
+      "labels": [
+        {
+          "kicker": "st mary magdalene",
+          "title": "Thumba church",
+          "onWord": "church",
+          "x": 90,
+          "y": 300,
+          "hold": 1.5
+        }
+      ],
+      "start": 28.886,
+      "end": 31.483,
+      "words": [
+        {
+          "text": "But",
+          "start": 29.006,
+          "end": 29.145
+        },
+        {
+          "text": "right",
+          "start": 29.18,
+          "end": 29.366
+        },
+        {
+          "text": "in",
+          "start": 29.4,
+          "end": 29.458
+        },
+        {
+          "text": "the",
+          "start": 29.481,
+          "end": 29.55
+        },
+        {
+          "text": "middle...",
+          "start": 29.573,
+          "end": 30.026
+        },
+        {
+          "text": "stands",
+          "start": 30.304,
+          "end": 30.641
+        },
+        {
+          "text": "a",
+          "start": 30.664,
+          "end": 30.699
+        },
+        {
+          "text": "church.",
+          "start": 30.733,
+          "end": 31.616
+        }
+      ],
+      "t": {
+        "label:0": 30.733
+      }
+    },
+    {
+      "id": "bishop",
+      "narration": "So Sarabhai meets the bishop. On Sunday, after mass, the bishop turns to his people.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "pan-left"
+      },
+      "characters": [
+        {
+          "who": "sarabhai",
+          "x": 330,
+          "y": 1220,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "neutral"
+        },
+        {
+          "who": "bishop",
+          "x": 720,
+          "y": 1220,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "neutral",
+          "react": {
+            "expression": "determined",
+            "onWord": "turns",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 60,
+          "y": 1420,
+          "rows": 1,
+          "cols": 6,
+          "spacingX": 190,
+          "scale": 0.6,
+          "expression": "neutral"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "bishop of trivandrum",
+          "title": "Peter Bernard Pereira",
+          "onWord": "bishop",
+          "x": 90,
+          "y": 300,
+          "hold": 2
+        }
+      ],
+      "delivery": "weighty",
+      "start": 31.483,
+      "end": 37.282000000000004,
+      "words": [
+        {
+          "text": "So",
+          "start": 31.603,
+          "end": 31.812
+        },
+        {
+          "text": "Sarabhai",
+          "start": 31.858,
+          "end": 32.357
+        },
+        {
+          "text": "meets",
+          "start": 32.415,
+          "end": 32.659
+        },
+        {
+          "text": "the",
+          "start": 32.693,
+          "end": 32.774
+        },
+        {
+          "text": "bishop.",
+          "start": 32.809,
+          "end": 33.296
+        },
+        {
+          "text": "On",
+          "start": 33.853,
+          "end": 34.016
+        },
+        {
+          "text": "Sunday,",
+          "start": 34.074,
+          "end": 34.515
+        },
+        {
+          "text": "after",
+          "start": 34.526,
+          "end": 34.816
+        },
+        {
+          "text": "mass,",
+          "start": 34.862,
+          "end": 35.315
+        },
+        {
+          "text": "the",
+          "start": 35.442,
+          "end": 35.547
+        },
+        {
+          "text": "bishop",
+          "start": 35.581,
+          "end": 35.883
+        },
+        {
+          "text": "turns",
+          "start": 35.929,
+          "end": 36.266
+        },
+        {
+          "text": "to",
+          "start": 36.3,
+          "end": 36.358
+        },
+        {
+          "text": "his",
+          "start": 36.416,
+          "end": 36.521
+        },
+        {
+          "text": "people.",
+          "start": 36.567,
+          "end": 37.054
+        }
+      ],
+      "t": {
+        "label:0": 32.809,
+        "react:1": 35.929
+      }
+    },
+    {
+      "id": "children",
+      "narration": "\"My children... a scientist wants our church.\"",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          950
+        ]
+      },
+      "characters": [
+        {
+          "who": "bishop",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.45,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "arms-up",
+          "talking": true
+        }
+      ],
+      "delivery": "weighty",
+      "start": 37.282000000000004,
+      "end": 41.068000000000005,
+      "words": [
+        {
+          "text": "\"My",
+          "start": 37.402,
+          "end": 37.669
+        },
+        {
+          "text": "children...",
+          "start": 37.738,
+          "end": 38.319
+        },
+        {
+          "text": "a",
+          "start": 38.446,
+          "end": 38.516
+        },
+        {
+          "text": "scientist",
+          "start": 38.585,
+          "end": 39.119
+        },
+        {
+          "text": "wants",
+          "start": 39.165,
+          "end": 39.386
+        },
+        {
+          "text": "our",
+          "start": 39.42,
+          "end": 39.548
+        },
+        {
+          "text": "church.\"",
+          "start": 39.594,
+          "end": 40.5
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "amen",
+      "narration": "[pause 0.7] And the whole church answers... \"Amen.\"",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1250
+        ]
+      },
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 90,
+          "y": 1140,
+          "rows": 3,
+          "cols": 6,
+          "spacingX": 170,
+          "spacingY": 95,
+          "scale": 0.55,
+          "expression": "neutral"
+        },
+        {
+          "who": "fisher2",
+          "x": 175,
+          "y": 1185,
+          "rows": 2,
+          "cols": 5,
+          "spacingX": 170,
+          "spacingY": 95,
+          "scale": 0.55,
+          "expression": "happy"
+        }
+      ],
+      "punch": {
+        "text": "AMEN.",
+        "onWord": "Amen",
+        "y": 520,
+        "color": "#2EC4B6"
+      },
+      "sfx": [
+        {
+          "sfx": "church-bell",
+          "onWord": "Amen",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "punchline",
+      "start": 41.068000000000005,
+      "end": 43.457,
+      "words": [
+        {
+          "text": "And",
+          "start": 41.188,
+          "end": 41.362
+        },
+        {
+          "text": "the",
+          "start": 41.397,
+          "end": 41.466
+        },
+        {
+          "text": "whole",
+          "start": 41.489,
+          "end": 41.698
+        },
+        {
+          "text": "church",
+          "start": 41.721,
+          "end": 42.058
+        },
+        {
+          "text": "answers...",
+          "start": 42.115,
+          "end": 42.696
+        },
+        {
+          "text": "\"Amen.\"",
+          "start": 42.73,
+          "end": 43.589
+        }
+      ],
+      "t": {
+        "punch": 42.73
+      }
+    },
+    {
+      "id": "move",
+      "narration": "The villagers get a brand-new church.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "objects": [
+        {
+          "kind": "church",
+          "x": 700,
+          "y": 1200,
+          "scale": 0.85,
+          "enter": "pop"
+        },
+        {
+          "kind": "palm",
+          "x": 150,
+          "y": 1230,
+          "scale": 0.9
+        }
+      ],
+      "crowds": [
+        {
+          "who": "fisher2",
+          "x": 120,
+          "y": 1330,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 160,
+          "scale": 0.6,
+          "march": true,
+          "facing": "right",
+          "expression": "happy"
+        }
+      ],
+      "delivery": "light",
+      "start": 43.457,
+      "end": 45.475,
+      "words": [
+        {
+          "text": "The",
+          "start": 43.577,
+          "end": 43.705
+        },
+        {
+          "text": "villagers",
+          "start": 43.728,
+          "end": 44.029
+        },
+        {
+          "text": "get",
+          "start": 44.052,
+          "end": 44.168
+        },
+        {
+          "text": "a",
+          "start": 44.18,
+          "end": 44.203
+        },
+        {
+          "text": "brand-new",
+          "start": 44.237,
+          "end": 44.69
+        },
+        {
+          "text": "church.",
+          "start": 44.724,
+          "end": 45.607
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "lab",
+      "narration": "And the old prayer hall becomes India's first rocket lab.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1180,
+          "scale": 0.8,
+          "enter": "rise",
+          "onWord": "rocket"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 260,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "point"
+        },
+        {
+          "who": "engineer",
+          "x": 820,
+          "y": 1330,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "determined",
+          "pose": "hold"
+        }
+      ],
+      "punch": {
+        "text": "ROCKET LAB",
+        "onWord": "lab",
+        "y": 420
+      },
+      "delivery": "action",
+      "start": 45.475,
+      "end": 48.141000000000005,
+      "words": [
+        {
+          "text": "And",
+          "start": 45.595,
+          "end": 45.746
+        },
+        {
+          "text": "the",
+          "start": 45.757,
+          "end": 45.827
+        },
+        {
+          "text": "old",
+          "start": 45.873,
+          "end": 46.035
+        },
+        {
+          "text": "prayer",
+          "start": 46.07,
+          "end": 46.267
+        },
+        {
+          "text": "hall",
+          "start": 46.29,
+          "end": 46.453
+        },
+        {
+          "text": "becomes",
+          "start": 46.499,
+          "end": 46.754
+        },
+        {
+          "text": "India's",
+          "start": 46.8,
+          "end": 47.09
+        },
+        {
+          "text": "first",
+          "start": 47.148,
+          "end": 47.392
+        },
+        {
+          "text": "rocket",
+          "start": 47.438,
+          "end": 47.647
+        },
+        {
+          "text": "lab.",
+          "start": 47.67,
+          "end": 48.273
+        }
+      ],
+      "t": {
+        "punch": 47.67,
+        "obj:0": 47.438
+      }
+    },
+    {
+      "id": "launch-eve",
+      "narration": "November 21st, 1963. A small American rocket stands by the sea.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "rise"
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1330,
+          "scale": 1
+        },
+        {
+          "kind": "palm",
+          "x": 960,
+          "y": 1300,
+          "scale": 0.8,
+          "facing": "left"
+        },
+        {
+          "kind": "rocket",
+          "x": 560,
+          "y": 1300,
+          "scale": 1
+        }
+      ],
+      "stamp": {
+        "text": "1963",
+        "sub": "21 november",
+        "onWord": "November",
+        "x": 540,
+        "y": 430
+      },
+      "labels": [
+        {
+          "kicker": "made by nasa",
+          "title": "Nike-Apache",
+          "onWord": "American",
+          "x": 60,
+          "y": 760,
+          "hold": 1.6
+        }
+      ],
+      "delivery": "tense",
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "November",
+          "gainDb": -3
+        }
+      ],
+      "start": 48.141000000000005,
+      "end": 53.272000000000006,
+      "words": [
+        {
+          "text": "November",
+          "start": 48.261,
+          "end": 48.656
+        },
+        {
+          "text": "21st,",
+          "start": 48.69,
+          "end": 49.271
+        },
+        {
+          "text": "1963.",
+          "start": 49.305,
+          "end": 50.362
+        },
+        {
+          "text": "A",
+          "start": 50.802,
+          "end": 50.872
+        },
+        {
+          "text": "small",
+          "start": 50.93,
+          "end": 51.197
+        },
+        {
+          "text": "American",
+          "start": 51.231,
+          "end": 51.591
+        },
+        {
+          "text": "rocket",
+          "start": 51.626,
+          "end": 51.916
+        },
+        {
+          "text": "stands",
+          "start": 51.95,
+          "end": 52.264
+        },
+        {
+          "text": "by",
+          "start": 52.298,
+          "end": 52.403
+        },
+        {
+          "text": "the",
+          "start": 52.437,
+          "end": 52.507
+        },
+        {
+          "text": "sea.",
+          "start": 52.541,
+          "end": 52.948
+        }
+      ],
+      "t": {
+        "label:0": 51.231,
+        "stamp": 48.261
+      }
+    },
+    {
+      "id": "count-0",
+      "narration": "Three.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "static",
+        "amount": 1.15
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1
+        }
+      ],
+      "punch": {
+        "text": "THREE",
+        "onWord": "Three",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "countdown-beep",
+          "at": 0,
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense",
+      "start": 53.272000000000006,
+      "end": 53.979,
+      "words": [
+        {
+          "text": "Three.",
+          "start": 53.392,
+          "end": 53.868
+        }
+      ],
+      "t": {
+        "punch": 53.392
+      }
+    },
+    {
+      "id": "count-1",
+      "narration": "Two.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "static",
+        "amount": 1.3
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.12
+        }
+      ],
+      "punch": {
+        "text": "TWO",
+        "onWord": "Two",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "countdown-beep",
+          "at": 0,
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense",
+      "start": 53.979,
+      "end": 54.722,
+      "words": [
+        {
+          "text": "Two.",
+          "start": 54.099,
+          "end": 54.564
+        }
+      ],
+      "t": {
+        "punch": 54.099
+      }
+    },
+    {
+      "id": "count-2",
+      "narration": "One.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "static",
+        "amount": 1.45
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.24
+        }
+      ],
+      "punch": {
+        "text": "ONE",
+        "onWord": "One",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "countdown-beep",
+          "at": 0,
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense",
+      "start": 54.722,
+      "end": 55.418,
+      "words": [
+        {
+          "text": "One.",
+          "start": 54.842,
+          "end": 55.55
+        }
+      ],
+      "t": {
+        "punch": 54.842
+      }
+    },
+    {
+      "id": "liftoff",
+      "narration": "Lift-off!",
+      "transition": "flash",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.2,
+        "focus": [
+          540,
+          900
+        ],
+        "shakeOnWord": "Lift-off"
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1330,
+          "scale": 1
+        },
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1,
+          "fireAt": 0
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "rocket-launch",
+          "at": 0,
+          "gainDb": -3,
+          "dur": 2.4
+        }
+      ],
+      "pauseAfter": 0.5,
+      "delivery": {
+        "speed": 1.08,
+        "stability": 0.35,
+        "style": 0.5,
+        "gapScale": 0.7,
+        "gainDb": 5
+      },
+      "start": 55.418,
+      "end": 56.975,
+      "words": [
+        {
+          "text": "Lift-off!",
+          "start": 55.538,
+          "end": 56.606
+        }
+      ],
+      "t": {
+        "fire:1": 55.418,
+        "shake": 55.538
+      }
+    },
+    {
+      "id": "glow",
+      "narration": "Minutes later, a glowing orange cloud spreads across the sky. India... has reached space.",
+      "transition": "cut",
+      "background": {
+        "kind": "night",
+        "ground": "#2F4A3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          700
+        ]
+      },
+      "objects": [
+        {
+          "kind": "glowcloud",
+          "x": 540,
+          "y": 900,
+          "scale": 1.2,
+          "onWord": "glowing",
+          "enter": "none"
+        },
+        {
+          "kind": "palm",
+          "x": 130,
+          "y": 1330,
+          "scale": 1
+        },
+        {
+          "kind": "palm",
+          "x": 950,
+          "y": 1300,
+          "scale": 0.85,
+          "facing": "left"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "engineer",
+          "x": 250,
+          "y": 1240,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 180,
+          "scale": 0.6,
+          "expression": "happy"
+        }
+      ],
+      "punch": {
+        "text": "SPACE",
+        "onWord": "space",
+        "y": 1050,
+        "color": "#FFB347"
+      },
+      "delivery": "weighty",
+      "start": 56.975,
+      "end": 63.494,
+      "words": [
+        {
+          "text": "Minutes",
+          "start": 57.095,
+          "end": 57.467
+        },
+        {
+          "text": "later,",
+          "start": 57.513,
+          "end": 57.884
+        },
+        {
+          "text": "a",
+          "start": 57.907,
+          "end": 57.965
+        },
+        {
+          "text": "glowing",
+          "start": 58.034,
+          "end": 58.371
+        },
+        {
+          "text": "orange",
+          "start": 58.429,
+          "end": 58.8
+        },
+        {
+          "text": "cloud",
+          "start": 58.835,
+          "end": 59.206
+        },
+        {
+          "text": "spreads",
+          "start": 59.252,
+          "end": 59.612
+        },
+        {
+          "text": "across",
+          "start": 59.635,
+          "end": 59.913
+        },
+        {
+          "text": "the",
+          "start": 59.936,
+          "end": 60.006
+        },
+        {
+          "text": "sky.",
+          "start": 60.029,
+          "end": 60.54
+        },
+        {
+          "text": "India...",
+          "start": 60.888,
+          "end": 61.561
+        },
+        {
+          "text": "has",
+          "start": 61.781,
+          "end": 61.944
+        },
+        {
+          "text": "reached",
+          "start": 62.013,
+          "end": 62.315
+        },
+        {
+          "text": "space.",
+          "start": 62.372,
+          "end": 63.626
+        }
+      ],
+      "t": {
+        "punch": 62.372,
+        "obj:0": 58.034
+      }
+    },
+    {
+      "id": "mars",
+      "narration": "Fifty years later, India reaches Mars on its very first try.",
+      "transition": "whip",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "objects": [
+        {
+          "kind": "planet",
+          "x": 540,
+          "y": 1200,
+          "scale": 1.3,
+          "onWord": "Mars",
+          "enter": "pop"
+        }
+      ],
+      "stamp": {
+        "text": "2014",
+        "sub": "mars",
+        "onWord": "Mars",
+        "x": 540,
+        "y": 380
+      },
+      "delivery": "action",
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "Mars",
+          "gainDb": -3
+        }
+      ],
+      "start": 63.494,
+      "end": 66.984,
+      "words": [
+        {
+          "text": "Fifty",
+          "start": 63.614,
+          "end": 63.904
+        },
+        {
+          "text": "years",
+          "start": 63.927,
+          "end": 64.066
+        },
+        {
+          "text": "later,",
+          "start": 64.101,
+          "end": 64.496
+        },
+        {
+          "text": "India",
+          "start": 64.623,
+          "end": 64.936
+        },
+        {
+          "text": "reaches",
+          "start": 64.982,
+          "end": 65.249
+        },
+        {
+          "text": "Mars",
+          "start": 65.295,
+          "end": 65.563
+        },
+        {
+          "text": "on",
+          "start": 65.597,
+          "end": 65.655
+        },
+        {
+          "text": "its",
+          "start": 65.678,
+          "end": 65.759
+        },
+        {
+          "text": "very",
+          "start": 65.794,
+          "end": 65.968
+        },
+        {
+          "text": "first",
+          "start": 66.025,
+          "end": 66.269
+        },
+        {
+          "text": "try.",
+          "start": 66.292,
+          "end": 67.116
+        }
+      ],
+      "t": {
+        "stamp": 65.295,
+        "obj:0": 65.295
+      }
+    },
+    {
+      "id": "gravity",
+      "narration": "For less money than the Hollywood movie Gravity.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#1B2245"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "objects": [
+        {
+          "kind": "coin",
+          "x": 300,
+          "y": 1180,
+          "scale": 2.2,
+          "text": "$74M",
+          "onWord": "less"
+        },
+        {
+          "kind": "coin",
+          "x": 750,
+          "y": 1260,
+          "scale": 3,
+          "text": "$100M",
+          "onWord": "Gravity"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "mars mission",
+          "title": "$74 million",
+          "onWord": "less",
+          "x": 90,
+          "y": 320,
+          "hold": 2
+        },
+        {
+          "kicker": "film budget",
+          "title": "$100 million",
+          "onWord": "Gravity",
+          "x": 90,
+          "y": 450,
+          "hold": 1.6
+        }
+      ],
+      "delivery": "light",
+      "start": 66.984,
+      "end": 69.25699999999999,
+      "words": [
+        {
+          "text": "For",
+          "start": 67.104,
+          "end": 67.255
+        },
+        {
+          "text": "less",
+          "start": 67.278,
+          "end": 67.44
+        },
+        {
+          "text": "money",
+          "start": 67.475,
+          "end": 67.695
+        },
+        {
+          "text": "than",
+          "start": 67.718,
+          "end": 67.823
+        },
+        {
+          "text": "the",
+          "start": 67.834,
+          "end": 67.904
+        },
+        {
+          "text": "Hollywood",
+          "start": 67.915,
+          "end": 68.217
+        },
+        {
+          "text": "movie",
+          "start": 68.239,
+          "end": 68.448
+        },
+        {
+          "text": "Gravity.",
+          "start": 68.46,
+          "end": 69.388
+        }
+      ],
+      "t": {
+        "label:0": 67.278,
+        "label:1": 68.46,
+        "obj:0": 67.278,
+        "obj:1": 68.46
+      }
+    },
+    {
+      "id": "cartoon",
+      "narration": "But a famous American newspaper draws India as a farmer with a cow, knocking at the door of the Elite Space Club.",
+      "transition": "whip",
+      "background": {
+        "kind": "flat",
+        "color": "#E2CFA1"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "objects": [
+        {
+          "kind": "newspaper",
+          "x": 540,
+          "y": 1280,
+          "scale": 1.15,
+          "text": "SEPT 2014",
+          "onWord": "newspaper",
+          "enter": "drop"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "newspaper-slap",
+          "onWord": "newspaper",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "tense",
+      "start": 69.25699999999999,
+      "end": 75.58699999999999,
+      "words": [
+        {
+          "text": "But",
+          "start": 69.377,
+          "end": 69.551
+        },
+        {
+          "text": "a",
+          "start": 69.574,
+          "end": 69.597
+        },
+        {
+          "text": "famous",
+          "start": 69.643,
+          "end": 69.945
+        },
+        {
+          "text": "American",
+          "start": 69.98,
+          "end": 70.339
+        },
+        {
+          "text": "newspaper",
+          "start": 70.386,
+          "end": 70.92
+        },
+        {
+          "text": "draws",
+          "start": 71.024,
+          "end": 71.291
+        },
+        {
+          "text": "India",
+          "start": 71.348,
+          "end": 71.65
+        },
+        {
+          "text": "as",
+          "start": 71.708,
+          "end": 71.801
+        },
+        {
+          "text": "a",
+          "start": 71.835,
+          "end": 71.87
+        },
+        {
+          "text": "farmer",
+          "start": 71.916,
+          "end": 72.23
+        },
+        {
+          "text": "with",
+          "start": 72.264,
+          "end": 72.403
+        },
+        {
+          "text": "a",
+          "start": 72.426,
+          "end": 72.449
+        },
+        {
+          "text": "cow,",
+          "start": 72.495,
+          "end": 72.983
+        },
+        {
+          "text": "knocking",
+          "start": 73.215,
+          "end": 73.528
+        },
+        {
+          "text": "at",
+          "start": 73.563,
+          "end": 73.621
+        },
+        {
+          "text": "the",
+          "start": 73.644,
+          "end": 73.713
+        },
+        {
+          "text": "door",
+          "start": 73.748,
+          "end": 74.003
+        },
+        {
+          "text": "of",
+          "start": 74.049,
+          "end": 74.119
+        },
+        {
+          "text": "the",
+          "start": 74.153,
+          "end": 74.223
+        },
+        {
+          "text": "Elite",
+          "start": 74.257,
+          "end": 74.513
+        },
+        {
+          "text": "Space",
+          "start": 74.536,
+          "end": 74.814
+        },
+        {
+          "text": "Club.",
+          "start": 74.837,
+          "end": 75.719
+        }
+      ],
+      "t": {
+        "obj:0": 70.386
+      }
+    },
+    {
+      "id": "sorry",
+      "narration": "Later, they apologise.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#E2CFA1"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "newspaper",
+          "x": 540,
+          "y": 1280,
+          "scale": 0.9,
+          "text": "SEPT 2014"
+        }
+      ],
+      "punch": {
+        "text": "SORRY.",
+        "onWord": "apologise",
+        "y": 480
+      },
+      "delivery": "punchline",
+      "start": 75.58699999999999,
+      "end": 77.08399999999999,
+      "words": [
+        {
+          "text": "Later,",
+          "start": 75.707,
+          "end": 76.067
+        },
+        {
+          "text": "they",
+          "start": 76.078,
+          "end": 76.194
+        },
+        {
+          "text": "apologise.",
+          "start": 76.229,
+          "end": 77.216
+        }
+      ],
+      "t": {
+        "punch": 76.229
+      }
+    },
+    {
+      "id": "moon-fall",
+      "narration": "Then, 2023. Days after Russia's lander crashes, India goes for the Moon's south pole.",
+      "transition": "ink",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1200
+        ]
+      },
+      "objects": [
+        {
+          "kind": "lander",
+          "x": 540,
+          "y": 1330,
+          "scale": 1.2,
+          "fireAt": 60
+        }
+      ],
+      "stamp": {
+        "text": "2023",
+        "sub": "moon",
+        "onWord": "2023",
+        "x": 540,
+        "y": 340
+      },
+      "punch": {
+        "text": "SOUTH POLE",
+        "onWord": "south",
+        "y": 560
+      },
+      "delivery": "tense",
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "2023",
+          "gainDb": -3
+        }
+      ],
+      "start": 77.08399999999999,
+      "end": 82.72099999999999,
+      "words": [
+        {
+          "text": "Then,",
+          "start": 77.204,
+          "end": 77.61
+        },
+        {
+          "text": "2023.",
+          "start": 77.668,
+          "end": 78.655
+        },
+        {
+          "text": "Days",
+          "start": 78.98,
+          "end": 79.258
+        },
+        {
+          "text": "after",
+          "start": 79.293,
+          "end": 79.502
+        },
+        {
+          "text": "Russia's",
+          "start": 79.548,
+          "end": 79.861
+        },
+        {
+          "text": "lander",
+          "start": 79.907,
+          "end": 80.186
+        },
+        {
+          "text": "crashes,",
+          "start": 80.197,
+          "end": 80.696
+        },
+        {
+          "text": "India",
+          "start": 80.835,
+          "end": 81.149
+        },
+        {
+          "text": "goes",
+          "start": 81.183,
+          "end": 81.369
+        },
+        {
+          "text": "for",
+          "start": 81.403,
+          "end": 81.508
+        },
+        {
+          "text": "the",
+          "start": 81.531,
+          "end": 81.6
+        },
+        {
+          "text": "Moon's",
+          "start": 81.635,
+          "end": 81.925
+        },
+        {
+          "text": "south",
+          "start": 81.948,
+          "end": 82.18
+        },
+        {
+          "text": "pole.",
+          "start": 82.214,
+          "end": 82.853
+        }
+      ],
+      "t": {
+        "stamp": 77.668,
+        "punch": 81.948,
+        "fire:0": 137.084
+      }
+    },
+    {
+      "id": "touchdown",
+      "narration": "Touchdown.",
+      "transition": "cut",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "static",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1200
+        ]
+      },
+      "objects": [
+        {
+          "kind": "lander",
+          "x": 540,
+          "y": 1330,
+          "scale": 1.2,
+          "fireAt": -1
+        }
+      ],
+      "punch": {
+        "text": "LANDED!",
+        "onWord": "Touchdown",
+        "y": 560,
+        "color": "#2EC4B6"
+      },
+      "sfx": [
+        {
+          "sfx": "mission-control-cheer",
+          "onWord": "Touchdown",
+          "gainDb": -14
+        }
+      ],
+      "pauseAfter": 0.4,
+      "delivery": "weighty",
+      "start": 82.72099999999999,
+      "end": 83.945,
+      "words": [
+        {
+          "text": "Touchdown.",
+          "start": 82.841,
+          "end": 83.677
+        }
+      ],
+      "t": {
+        "punch": 82.841,
+        "fire:0": 81.72099999999999
+      }
+    },
+    {
+      "id": "first",
+      "narration": "The first country ever to land there.",
+      "transition": "cut",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "moon",
+          "x": 540,
+          "y": 1350,
+          "scale": 1.15
+        }
+      ],
+      "crowds": [
+        {
+          "who": "engineer",
+          "x": 230,
+          "y": 1280,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 220,
+          "scale": 0.65,
+          "expression": "happy"
+        }
+      ],
+      "punch": {
+        "text": "FIRST EVER",
+        "onWord": "first",
+        "y": 500
+      },
+      "delivery": "action",
+      "start": 83.945,
+      "end": 85.532,
+      "words": [
+        {
+          "text": "The",
+          "start": 84.065,
+          "end": 84.181
+        },
+        {
+          "text": "first",
+          "start": 84.216,
+          "end": 84.401
+        },
+        {
+          "text": "country",
+          "start": 84.436,
+          "end": 84.68
+        },
+        {
+          "text": "ever",
+          "start": 84.726,
+          "end": 84.888
+        },
+        {
+          "text": "to",
+          "start": 84.911,
+          "end": 84.957
+        },
+        {
+          "text": "land",
+          "start": 85.003,
+          "end": 85.154
+        },
+        {
+          "text": "there.",
+          "start": 85.177,
+          "end": 85.665
+        }
+      ],
+      "t": {
+        "punch": 84.216
+      }
+    },
+    {
+      "id": "moral",
+      "narration": "So the next time someone laughs at your dream... remember: India's first rocket rode a bicycle.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          600,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1240,
+          "scale": 1
+        },
+        {
+          "kind": "bicycle",
+          "variant": "cargo",
+          "x": 520,
+          "y": 1310,
+          "scale": 1.45
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 830,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "hold"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 85.532,
+      "end": 92.16666666666667,
+      "words": [
+        {
+          "text": "So",
+          "start": 85.652,
+          "end": 85.826
+        },
+        {
+          "text": "the",
+          "start": 85.872,
+          "end": 85.942
+        },
+        {
+          "text": "next",
+          "start": 85.965,
+          "end": 86.139
+        },
+        {
+          "text": "time",
+          "start": 86.162,
+          "end": 86.382
+        },
+        {
+          "text": "someone",
+          "start": 86.405,
+          "end": 86.695
+        },
+        {
+          "text": "laughs",
+          "start": 86.73,
+          "end": 86.985
+        },
+        {
+          "text": "at",
+          "start": 87.008,
+          "end": 87.066
+        },
+        {
+          "text": "your",
+          "start": 87.101,
+          "end": 87.217
+        },
+        {
+          "text": "dream...",
+          "start": 87.263,
+          "end": 87.797
+        },
+        {
+          "text": "remember:",
+          "start": 88.354,
+          "end": 88.864
+        },
+        {
+          "text": "India's",
+          "start": 88.992,
+          "end": 89.41
+        },
+        {
+          "text": "first",
+          "start": 89.456,
+          "end": 89.734
+        },
+        {
+          "text": "rocket",
+          "start": 89.804,
+          "end": 90.106
+        },
+        {
+          "text": "rode",
+          "start": 90.163,
+          "end": 90.384
+        },
+        {
+          "text": "a",
+          "start": 90.395,
+          "end": 90.418
+        },
+        {
+          "text": "bicycle.",
+          "start": 90.453,
+          "end": 91.277
+        }
+      ],
+      "t": {}
+    }
+  ],
+  "sfx": [
+    {
+      "file": "bicycle-bell",
+      "at": 3.106,
+      "gainDb": -4
+    },
+    {
+      "file": "church-bell",
+      "at": 4.893,
+      "gainDb": -9,
+      "dur": 1.6
+    },
+    {
+      "file": "dramatic-hit",
+      "at": 9.775,
+      "gainDb": -5
+    },
+    {
+      "file": "crowd-laugh",
+      "at": 19.68,
+      "gainDb": -10,
+      "dur": 2.2
+    },
+    {
+      "file": "stamp",
+      "at": 25.41,
+      "gainDb": -3
+    },
+    {
+      "file": "church-bell",
+      "at": 30.733,
+      "gainDb": -5
+    },
+    {
+      "file": "church-bell",
+      "at": 42.73,
+      "gainDb": -6
+    },
+    {
+      "file": "stamp",
+      "at": 48.261,
+      "gainDb": -3
+    },
+    {
+      "file": "countdown-beep",
+      "at": 53.272000000000006,
+      "gainDb": -6
+    },
+    {
+      "file": "countdown-beep",
+      "at": 53.979,
+      "gainDb": -6
+    },
+    {
+      "file": "countdown-beep",
+      "at": 54.722,
+      "gainDb": -6
+    },
+    {
+      "file": "rocket-launch",
+      "at": 55.418,
+      "gainDb": -3,
+      "dur": 2.4
+    },
+    {
+      "file": "stamp",
+      "at": 65.295,
+      "gainDb": -3
+    },
+    {
+      "file": "newspaper-slap",
+      "at": 70.386,
+      "gainDb": -4
+    },
+    {
+      "file": "stamp",
+      "at": 77.668,
+      "gainDb": -3
+    },
+    {
+      "file": "mission-control-cheer",
+      "at": 82.841,
+      "gainDb": -14
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "score-thumba-mystery",
+      "from": "hook-bike",
+      "to": "problem",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8,
+      "start": 0,
+      "end": 31.483
+    },
+    {
+      "track": "score-thumba-church",
+      "from": "bishop",
+      "to": "children",
+      "gainDb": -19,
+      "fadeIn": 1,
+      "fadeOut": 0.15,
+      "shift": -0.5,
+      "start": 30.983,
+      "end": 41.068000000000005
+    },
+    {
+      "track": "score-thumba-church",
+      "from": "move",
+      "to": "lab",
+      "gainDb": -19,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "startAt": 6,
+      "shift": -1,
+      "start": 42.457,
+      "end": 48.141000000000005
+    },
+    {
+      "track": "score-thumba-countdown",
+      "from": "launch-eve",
+      "to": "count-2",
+      "gainDb": -21,
+      "fadeIn": 0.6,
+      "fadeOut": 0.1,
+      "start": 48.141000000000005,
+      "end": 55.418
+    },
+    {
+      "track": "score-thumba-triumph",
+      "from": "liftoff",
+      "to": "glow",
+      "gainDb": -19,
+      "fadeIn": 0.1,
+      "fadeOut": 1,
+      "start": 55.418,
+      "end": 63.494
+    },
+    {
+      "track": "score-thumba-mystery",
+      "from": "mars",
+      "to": "sorry",
+      "gainDb": -21,
+      "fadeIn": 0.5,
+      "fadeOut": 0.6,
+      "startAt": 6,
+      "start": 63.494,
+      "end": 77.08399999999999
+    },
+    {
+      "track": "score-thumba-countdown",
+      "from": "moon-fall",
+      "to": "moon-fall",
+      "gainDb": -21,
+      "fadeIn": 0.5,
+      "fadeOut": 0.1,
+      "start": 77.08399999999999,
+      "end": 82.72099999999999
+    },
+    {
+      "track": "score-thumba-triumph",
+      "from": "touchdown",
+      "to": "moral",
+      "gainDb": -19,
+      "fadeIn": 0.1,
+      "fadeOut": 1.5,
+      "startAt": 4,
+      "start": 82.72099999999999,
+      "end": 92.16666666666667
+    }
+  ],
+  "audio": "reels/bicycle-rocket/mix.wav",
+  "showSafeArea": false
+}

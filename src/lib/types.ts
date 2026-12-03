@@ -36,7 +36,8 @@ export type Headgear =
   | 'peaked-cap'
   | 'ushanka'
   | 'wide-hat'
-  | 'pickelhaube';
+  | 'pickelhaube'
+  | 'mitre';
 
 export type Hair = 'none' | 'short' | 'long' | 'bun' | 'curly';
 export type Beard = 'none' | 'stubble' | 'short' | 'long' | 'mustache' | 'braided';
@@ -156,7 +157,8 @@ export interface MapSpec {
   markers?: {x: number; y: number; label: string; onWord?: string; at?: number; color?: string}[];
 }
 
-export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'grave' | 'bottle' | 'island' | 'smoke' | 'coin' | 'fence';
+export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'grave' | 'bottle' | 'island' | 'smoke' | 'coin' | 'fence'
+  | 'bicycle' | 'rocket' | 'church' | 'palm' | 'glowcloud' | 'moon' | 'lander' | 'newspaper' | 'planet';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {
@@ -178,14 +180,14 @@ export interface SceneObject {
   bob?: boolean;
   /** Slow horizontal drift in px/s (ships sailing in). */
   drift?: number;
-  /** Cannon/ship fire: muzzle flash + smoke at this word/time. */
+  /** Cannon/ship fire: muzzle flash + smoke at this word/time. Rocket: lift-off. Lander: touchdown burn. */
   fireOnWord?: string;
   fireAt?: number;
   /** Draw behind characters (default true). */
   behind?: boolean;
 }
 
-export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior';
+export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar';
 
 export interface Background {
   kind: BackgroundKind;
@@ -250,6 +252,12 @@ export interface Storyboard {
   id: string;
   title: string;
   fps?: number;
+  /** Match every score cue to this loudness (LUFS) before its gainDb, so cues from different sources sit at the same level. */
+  scoreLufs?: number;
+  /** Multiplies every scene's voice speed (for slow-reading voices; capped at 1.2). */
+  voiceSpeed?: number;
+  /** Turn off automatic SFX on transitions, labels, stamps etc. (place story hits by hand). */
+  autoSfx?: boolean;
   /** Words to highlight in captions (case-insensitive, punctuation ignored). */
   keywords?: string[];
   /** Keywords drawn in the secondary accent colour. */
