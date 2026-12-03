@@ -251,7 +251,268 @@ const Island: React.FC<{t: number}> = () => (
   </g>
 );
 
+
+/** Old roadster bicycle; variant 'cargo' carries a rocket nose cone on the rear carrier. Box 480 x 300, front to the right. */
+const Bicycle: React.FC<{variant?: string; t: number; moving: boolean}> = ({variant, t, moving}) => {
+  const spin = moving ? t * 360 : 0;
+  const wheel = (cx: number) => (
+    <g transform={`translate(${cx} 230)`}>
+      <circle r={68} fill="none" {...S} strokeWidth={9} />
+      <g transform={`rotate(${spin})`}>
+        {Array.from({length: 8}, (_, i) => (
+          <path key={i} d={`M 0 0 L ${Math.cos((i * Math.PI) / 4) * 64} ${Math.sin((i * Math.PI) / 4) * 64}`} stroke={INK} strokeWidth={3} />
+        ))}
+      </g>
+      <circle r={8} fill={palette.gold} {...S} strokeWidth={3} />
+    </g>
+  );
+  return (
+    <g>
+      {variant === 'cargo' && (
+        <g transform="translate(-40 96) rotate(-8 150 40)">
+          <path d="M 0 40 Q 60 -6 210 10 L 230 10 L 230 70 L 210 70 Q 60 86 0 40 Z" fill="#E9EEF4" {...S} />
+          <path d="M 0 40 Q 30 18 70 14 L 70 66 Q 30 62 0 40 Z" fill={palette.stampRed} {...S} strokeWidth={5} />
+          <path d="M 150 8 V 72 M 185 9 V 71" stroke={palette.inkSoft} strokeWidth={5} />
+          <path d="M 120 4 L 135 76 M 190 4 L 175 76" stroke="#8B5E34" strokeWidth={7} />
+        </g>
+      )}
+      {wheel(90)}
+      {wheel(390)}
+      <path d="M 90 230 L 190 120 L 330 120 L 240 230 Z M 190 120 L 240 230 M 330 120 L 390 230 M 320 90 L 330 120" fill="none" stroke="#2F4A8A" strokeWidth={10} strokeLinejoin="round" />
+      <path d="M 300 86 Q 330 70 360 88" fill="none" {...S} strokeWidth={8} />
+      <path d="M 170 104 h 50" {...S} strokeWidth={12} />
+      <rect x={60} y={150} width={130} height={10} rx={4} fill="#5A3A22" {...S} strokeWidth={4} />
+      <circle cx={240} cy={230} r={18} fill="none" {...S} strokeWidth={5} />
+      <circle cx={356} cy={84} r={7} fill={palette.gold} {...S} strokeWidth={3} />
+    </g>
+  );
+};
+
+/** Sounding rocket on a launch rail. Box 220 x 720. fire = lift-off time. */
+const Rocket: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? t - fire : -1;
+  const lift = k > 0 ? -(k * k * 520 + k * 120) : 0;
+  const shake = k < 0 && fire !== undefined && t > fire - 1.2 ? Math.sin(t * 80) * 2 : 0;
+  const flame = 0.8 + 0.2 * Math.sin(t * 60);
+  return (
+    <g>
+      {/* launch rail */}
+      <path d="M 70 720 L 100 140 L 120 140 L 150 720" fill="none" stroke="#6E7385" strokeWidth={10} />
+      <path d="M 40 720 L 180 720" {...S} strokeWidth={10} />
+      {[260, 400, 540, 660].map((y) => (
+        <path key={y} d={`M ${78 + (720 - y) * 0.02} ${y} H ${142 - (720 - y) * 0.02}`} stroke="#6E7385" strokeWidth={6} />
+      ))}
+      {/* smoke trail */}
+      {k > 0 &&
+        Array.from({length: 14}, (_, i) => {
+          const age = i * 0.12;
+          if (age > k) return null;
+          const y = 680 + lift * (1 - age / Math.max(k, 0.01)) * 0.0 + (-(Math.max(0, k - age) ** 2 * 520 + Math.max(0, k - age) * 120)) + 40;
+          return <circle key={i} cx={110 + (random(`tr${i}`) - 0.5) * 40} cy={y} r={30 + age * 70} fill="#E6E2D6" opacity={Math.max(0, 0.85 - age * 0.45)} />;
+        })}
+      {k > 0 && k < 2.5 &&
+        Array.from({length: 8}, (_, i) => (
+          <circle key={`g${i}`} cx={110 + (i - 3.5) * 46 * (1 + k)} cy={700 - (i % 3) * 20} r={50 + k * 40} fill="#D9D6CC" opacity={Math.max(0, 0.8 - k * 0.3)} />
+        ))}
+      <g transform={`translate(${shake} ${lift})`}>
+        {k > 0 && (
+          <g>
+            <path d={`M 88 600 Q 110 ${600 + 240 * flame} 132 600 Z`} fill={palette.gold} />
+            <path d={`M 98 600 Q 110 ${600 + 140 * flame} 122 600 Z`} fill="#FFF6D6" />
+          </g>
+        )}
+        <path d="M 110 120 Q 140 170 140 230 L 140 560 L 80 560 L 80 230 Q 80 170 110 120 Z" fill="#F4F6FA" {...S} />
+        <path d="M 110 120 Q 140 170 140 230 L 80 230 Q 80 170 110 120 Z" fill={palette.stampRed} {...S} />
+        <rect x={80} y={380} width={60} height={22} fill={palette.inkSoft} />
+        <path d="M 80 560 L 50 610 L 80 600 Z M 140 560 L 170 610 L 140 600 Z" fill={palette.stampRed} {...S} strokeWidth={5} />
+        <rect x={86} y={556} width={48} height={46} fill="#9AA2B4" {...S} strokeWidth={5} />
+        <path d="M 80 230 L 140 230 L 140 560 L 80 560 Z" fill="none" {...S} />
+      </g>
+    </g>
+  );
+};
+
+/** White Kerala coast church with a tiled roof and a cross. Box 560 x 560. */
+const Church: React.FC = () => (
+  <g>
+    <path d="M 20 330 L 140 250 L 420 250 L 540 330 Z" fill="#B5553A" {...S} />
+    <rect x={40} y={330} width={480} height={230} fill="#F1EEE6" {...S} />
+    <path d="M 150 330 L 280 140 L 410 330 Z" fill="#FBF6EA" {...S} />
+    <rect x={150} y={330} width={260} height={230} fill="#FBF6EA" {...S} />
+    <path d="M 280 40 V 140 M 248 72 H 312" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+    <path d="M 280 44 V 136 M 252 72 H 308" stroke={palette.gold} strokeWidth={6} strokeLinecap="round" />
+    <circle cx={280} cy={260} r={32} fill="#7FB3D5" {...S} strokeWidth={5} />
+    <path d="M 280 228 V 292 M 248 260 H 312" stroke={INK} strokeWidth={3} />
+    <path d="M 240 560 V 440 Q 280 390 320 440 V 560 Z" fill="#6E3B2A" {...S} />
+    {[80, 440].map((x) => (
+      <path key={x} d={`M ${x} 460 V 410 Q ${x + 20} 386 ${x + 40} 410 V 460 Z`} fill="#7FB3D5" {...S} strokeWidth={5} />
+    ))}
+  </g>
+);
+
+/** Coconut palm. Box 300 x 560. */
+const Palm: React.FC<{t: number; idx: number}> = ({t, idx}) => {
+  const sway = Math.sin(t * 1.3 + idx) * 4;
+  return (
+    <g>
+      <path d="M 140 560 Q 120 300 170 110 L 190 112 Q 146 300 170 560 Z" fill="#9C7B5B" {...S} />
+      {[200, 300, 400, 480].map((y) => (
+        <path key={y} d={`M ${135 + (560 - y) * 0.05} ${y} h 34`} stroke={INK} strokeWidth={3} opacity={0.4} />
+      ))}
+      <g transform={`rotate(${sway} 180 110)`}>
+        {[-150, -110, -60, -20, 25, 70].map((a, i) => {
+          const r = (a * Math.PI) / 180;
+          const ex = 180 + Math.cos(r) * 150;
+          const ey = 110 + Math.sin(r) * 60 + 60;
+          return <path key={i} d={`M 180 110 Q ${180 + Math.cos(r) * 90} ${70 + Math.sin(r) * 50} ${ex} ${ey} Q ${180 + Math.cos(r) * 70} ${110 + Math.sin(r) * 30} 180 116 Z`} fill={i % 2 ? '#3E7D3A' : '#5A9A45'} {...S} strokeWidth={4} />;
+        })}
+        {[0, 1, 2].map((i) => (
+          <circle key={i} cx={168 + i * 14} cy={126 + (i % 2) * 8} r={12} fill="#7A5236" {...S} strokeWidth={3} />
+        ))}
+      </g>
+    </g>
+  );
+};
+
+/** Glowing orange sodium-vapour cloud that spreads after it appears. Box 800 x 500. */
+const GlowCloud: React.FC<{tt: number}> = ({tt}) => {
+  const g = Math.min(1, tt / 2.5);
+  return (
+    <g opacity={Math.min(1, tt * 1.5)}>
+      <defs>
+        <radialGradient id="sodium">
+          <stop offset="0%" stopColor="#FFE08A" stopOpacity={0.95} />
+          <stop offset="55%" stopColor="#FF8A3A" stopOpacity={0.7} />
+          <stop offset="100%" stopColor="#FF5B3A" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      {[0, 1, 2, 3, 4].map((i) => (
+        <ellipse key={i} cx={400 + (i - 2) * 110 * g} cy={250 + Math.sin(i * 2) * 50 * g} rx={120 + 140 * g} ry={80 + 70 * g} fill="url(#sodium)" />
+      ))}
+    </g>
+  );
+};
+
+/** Big moon disc with craters. Box 700 x 700. */
+const Moon: React.FC = () => (
+  <g>
+    <circle cx={350} cy={350} r={340} fill="#D9D6CC" {...S} />
+    <path d="M 120 600 A 340 340 0 0 0 690 380 A 300 300 0 0 1 120 600 Z" fill="#B8B4A8" />
+    {[[220, 220, 60], [430, 170, 40], [500, 420, 75], [260, 480, 45], [360, 330, 28], [140, 360, 30]].map(([x, y, r], i) => (
+      <g key={i}>
+        <circle cx={x} cy={y} r={r} fill="#BDB9AD" {...S} strokeWidth={4} />
+        <path d={`M ${x - r * 0.6} ${y - r * 0.3} A ${r} ${r} 0 0 1 ${x + r * 0.6} ${y - r * 0.3}`} fill="none" stroke="#A39E91" strokeWidth={5} />
+      </g>
+    ))}
+  </g>
+);
+
+/** Moon lander with gold foil body and a small rover ramp. Box 340 x 300. fire = descent burn until touchdown. */
+const Lander: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined ? t - fire : 9;
+  const descend = k < 0 ? -300 : k < 1.6 ? -300 * (1 - k / 1.6) ** 2 : 0;
+  const burning = k < 1.6;
+  const flame = 0.8 + 0.2 * Math.sin(t * 50);
+  return (
+    <g>
+      {k >= 1.6 && k < 3.5 &&
+        Array.from({length: 8}, (_, i) => (
+          <circle key={i} cx={170 + (i - 3.5) * 40 * (1 + (k - 1.6))} cy={290 - (i % 3) * 10} r={22 + (k - 1.6) * 18} fill="#CFCBBE" opacity={Math.max(0, 0.8 - (k - 1.6) * 0.45)} />
+        ))}
+      <g transform={`translate(0 ${descend})`}>
+        {burning && <path d={`M 150 230 Q 170 ${230 + 120 * flame} 190 230 Z`} fill={palette.gold} />}
+        <path d="M 70 200 L 30 290 M 270 200 L 310 290 M 110 210 L 100 290 M 230 210 L 240 290" {...S} strokeWidth={8} />
+        <path d="M 10 290 h 40 M 290 290 h 40 M 85 290 h 30 M 225 290 h 30" {...S} strokeWidth={8} />
+        <path d="M 60 110 L 280 110 L 270 220 L 70 220 Z" fill={palette.gold} {...S} />
+        <path d="M 80 140 L 260 140 M 90 180 L 250 180" stroke="#B67C1C" strokeWidth={5} />
+        <rect x={110} y={70} width={120} height={40} fill="#E8EBF2" {...S} />
+        <path d="M 170 70 V 20" {...S} strokeWidth={6} />
+        <circle cx={170} cy={16} r={12} fill="#E8EBF2" {...S} strokeWidth={4} />
+        <rect x={0} y={130} width={60} height={40} fill="#2F4A8A" {...S} strokeWidth={4} />
+        <rect x={280} y={130} width={60} height={40} fill="#2F4A8A" {...S} strokeWidth={4} />
+        {/* small tricolour patch */}
+        <rect x={140} y={186} width={60} height={12} fill="#FF9933" />
+        <rect x={140} y={198} width={60} height={12} fill="#FFFFFF" />
+        <rect x={140} y={210} width={60} height={10} fill="#138808" />
+      </g>
+    </g>
+  );
+};
+
+/** Newspaper page with a mocking cartoon: a farmer and a cow knocking at an "ELITE SPACE CLUB" door. Box 560 x 700. */
+const Newspaper: React.FC<{text?: string}> = ({text}) => (
+  <g>
+    <rect x={10} y={10} width={540} height={680} fill="#F1EEE6" {...S} />
+    <text x={280} y={86} textAnchor="middle" fontFamily={fonts.typewriter} fontSize={46} fill={INK}>
+      {text ?? 'THE DAILY WORLD'}
+    </text>
+    <path d="M 40 106 H 520 M 40 116 H 520" stroke={INK} strokeWidth={4} />
+    <rect x={50} y={140} width={460} height={380} fill="#FBF6EA" {...S} strokeWidth={4} />
+    <rect x={300} y={200} width={160} height={300} fill="#C9C3B4" {...S} strokeWidth={4} />
+    <circle cx={440} cy={360} r={8} fill={INK} />
+    <rect x={300} y={160} width={190} height={40} fill="#F4E7C8" {...S} strokeWidth={3} />
+    <text x={395} y={188} textAnchor="middle" fontFamily={fonts.title} fontSize={20} fill={INK}>
+      ELITE SPACE CLUB
+    </text>
+    {/* cow */}
+    <path d="M 120 470 V 505 M 145 472 V 505 M 205 472 V 505 M 228 470 V 505" {...S} strokeWidth={7} />
+    <ellipse cx={175} cy={440} rx={78} ry={42} fill="#FFFFFF" {...S} strokeWidth={4} />
+    <path d="M 150 412 q 20 10 10 34 q -24 4 -26 -18 Z M 205 438 q 18 -6 22 14 q -16 14 -26 -2 Z" fill={INK} />
+    <path d="M 252 430 q 18 20 8 50" fill="none" {...S} strokeWidth={4} />
+    <rect x={72} y={396} width={46} height={58} rx={20} fill="#FFFFFF" {...S} strokeWidth={4} />
+    <path d="M 78 398 q -14 -18 -4 -28 M 112 398 q 14 -18 4 -28" fill="none" {...S} strokeWidth={5} />
+    <ellipse cx={95} cy={444} rx={20} ry={12} fill="#F7B2BD" {...S} strokeWidth={3} />
+    <circle cx={86} cy={414} r={4} fill={INK} />
+    <circle cx={104} cy={414} r={4} fill={INK} />
+    {/* farmer knocking */}
+    <path d="M 262 505 L 268 390 Q 270 360 300 362 Q 322 366 318 392 L 312 505 Z" fill="#F1EEE6" {...S} strokeWidth={4} />
+    <circle cx={292} cy={340} r={26} fill="#9C6A45" {...S} strokeWidth={4} />
+    <path d="M 266 330 Q 292 300 318 330 Q 292 322 266 330 Z" fill="#E7A93A" {...S} strokeWidth={4} />
+    <path d="M 312 400 L 300 352 L 304 340" fill="none" {...S} strokeWidth={6} />
+    <path d="M 286 395 Q 300 390 300 352" fill="none" stroke="#9C6A45" strokeWidth={10} strokeLinecap="round" />
+    {[560, 600, 640].map((y) => (
+      <path key={y} d={`M 50 ${y} H 510`} stroke={INK} strokeWidth={6} opacity={0.25} />
+    ))}
+  </g>
+);
+
+/** Red planet with an orbiting probe. Box 500 x 500. */
+const Planet: React.FC<{t: number}> = ({t}) => {
+  const a = t * 1.4;
+  const px = 250 + Math.cos(a) * 230;
+  const py = 250 + Math.sin(a) * 80;
+  const front = Math.sin(a) > 0;
+  const probe = (
+    <g transform={`translate(${px} ${py})`}>
+      <rect x={-14} y={-12} width={28} height={24} fill={palette.gold} {...S} strokeWidth={3} />
+      <rect x={-46} y={-6} width={30} height={12} fill="#2F4A8A" {...S} strokeWidth={3} />
+      <rect x={16} y={-6} width={30} height={12} fill="#2F4A8A" {...S} strokeWidth={3} />
+    </g>
+  );
+  return (
+    <g>
+      {!front && probe}
+      <circle cx={250} cy={250} r={180} fill="#D0603A" {...S} />
+      <path d="M 120 380 A 180 180 0 0 0 420 200 A 160 160 0 0 1 120 380 Z" fill="#A9472A" />
+      {[[190, 180, 30], [300, 280, 40], [210, 320, 20]].map(([x, y, r], i) => (
+        <circle key={i} cx={x} cy={y} r={r} fill="#B9502F" {...S} strokeWidth={3} />
+      ))}
+      <ellipse cx={250} cy={250} rx={230} ry={80} fill="none" stroke={palette.paper} strokeWidth={3} strokeDasharray="10 12" opacity={0.6} />
+      {front && probe}
+    </g>
+  );
+};
+
 const BOX: Record<SceneObject['kind'], [number, number]> = {
+  bicycle: [480, 300],
+  rocket: [220, 720],
+  church: [560, 560],
+  palm: [300, 560],
+  glowcloud: [800, 500],
+  moon: [700, 700],
+  lander: [340, 300],
+  newspaper: [560, 700],
+  planet: [500, 500],
   ship: [600, 420],
   cannon: [300, 210],
   potatoes: [520, 170],
@@ -318,6 +579,33 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       break;
     case 'island':
       body = <Island t={tt} />;
+      break;
+    case 'bicycle':
+      body = <Bicycle variant={o.variant} t={tt} moving={(o.drift ?? 0) !== 0 || enter.startsWith('slide')} />;
+      break;
+    case 'rocket':
+      body = <Rocket t={t} fire={fire} />;
+      break;
+    case 'church':
+      body = <Church />;
+      break;
+    case 'palm':
+      body = <Palm t={t} idx={idx} />;
+      break;
+    case 'glowcloud':
+      body = <GlowCloud tt={local} />;
+      break;
+    case 'moon':
+      body = <Moon />;
+      break;
+    case 'lander':
+      body = <Lander t={t} fire={fire} />;
+      break;
+    case 'newspaper':
+      body = <Newspaper text={o.text} />;
+      break;
+    case 'planet':
+      body = <Planet t={tt} />;
       break;
     case 'smoke':
       body = (

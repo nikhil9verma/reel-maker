@@ -95,7 +95,7 @@ export const Punch: React.FC<{text: string; at: number; color?: string; hold?: n
       <div
         style={{
           fontFamily: fonts.title,
-          fontSize: 190,
+          fontSize: Math.min(190, Math.round(1400 / Math.max(1, text.length))),
           color,
           WebkitTextStroke: `18px ${palette.ink}`,
           paintOrder: 'stroke fill',

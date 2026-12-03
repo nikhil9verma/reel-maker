@@ -78,3 +78,12 @@ side-chain ducked about 8 dB under speech; SFX at cue times; limiter; two-pass l
 Each takes `x`, `y` (bottom centre), `scale`, `facing`, `enter` and an optional `onWord`/`at`; `behind: false` draws it in front of characters.
 Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide-hat` / `pickelhaube`, props `rifle` / `telescope`; punches take `y`.
 `node scripts/stills.mjs <props.json> <outdir> <frames>` renders half-res QA stills without a full render.
+
+## Added for the Thumba rocket reel (`bicycle-rocket`)
+
+- Objects: `bicycle` (variant `cargo` carries a rocket nose cone; wheels spin when it slides or drifts), `rocket` (sounding rocket on a launch rail; `fireOnWord`/`fireAt` = lift-off with flame and smoke), `church`, `palm`, `glowcloud` (spreading orange sodium cloud), `moon`, `lander` (`fireAt` = time of touchdown; hovers with a burn before it, dust after), `newspaper` (cartoon page, `text` = masthead), `planet` (Mars with an orbiting probe).
+- Backgrounds `space` and `lunar`; headgear `mitre`.
+- Storyboard `voiceSpeed`: multiplies every scene's TTS speed (George reads slowly; capped at 1.2).
+- Storyboard `scoreLufs`: each score cue is matched to this loudness before its `gainDb`, so cues from different sources sit at the same level (ElevenLabs cues can differ by 25+ dB).
+- Storyboard `autoSfx: false`: only the story SFX you place play (no automatic whooshes and pops), as the reference reels do. The automatic cannon sound now fires only for `cannon` and `ship` objects.
+- Punch words shrink with their length so long words stay on screen.

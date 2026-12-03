@@ -99,12 +99,14 @@ async function ttsChunk(voiceId, text, d, prev, next) {
 }
 
 /** One TTS call per run of scenes with the same delivery; audio is joined and word times offset. */
-async function elevenlabs(scenes, outWav, tmp) {
+async function elevenlabs(scenes, outWav, tmp, speedScale = 1) {
   const voice = await findVoice();
   console.log(`[voice] ElevenLabs voice: ${voice.name} (${voice.voice_id})`);
   const groups = [];
   for (const s of scenes) {
     const d = deliveryOf(s);
+    // storyboard voiceSpeed scales every preset (some voices read slowly); ElevenLabs caps speed at 1.2
+    d.speed = Math.min(1.2, +(d.speed * speedScale).toFixed(3));
     const key = JSON.stringify(d);
     const last = groups[groups.length - 1];
     if (last && last.key === key) last.texts.push(spoken(s.narration));
@@ -186,7 +188,7 @@ async function main() {
   const text = sb.scenes.map((s) => spoken(s.narration)).join(' ');
   const provider = a.provider ?? 'elevenlabs';
   const raw = path.join(pub, 'voice-raw.wav');
-  const words = provider === 'espeak' ? espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak')) : await elevenlabs(sb.scenes, raw, path.join(ROOT, '.cache', id, 'tts'));
+  const words = provider === 'espeak' ? espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak')) : await elevenlabs(sb.scenes, raw, path.join(ROOT, '.cache', id, 'tts'), sb.voiceSpeed ?? 1);
   const rawWords = path.join(reelDir(id), 'words-raw.json');
   writeJson(rawWords, words);
 
