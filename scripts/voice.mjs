@@ -190,7 +190,7 @@ async function main() {
   const pub = publicDir(id);
   fs.mkdirSync(pub, {recursive: true});
   const text = sb.scenes.map((s) => spoken(s.narration)).join(' ');
-  // default voice chosen by nikhi on 2026-12-03 from the voice test: Gemini 3.1 Flash TTS, Algenib, +20% tempo
+  // default voice chosen by nikhi on 2026-12-03: Gemini 3.1 Flash TTS, Algenib; tempo +8% (nikhi found +20% too fast)
   const provider = a.provider ?? process.env.VOICE_PROVIDER ?? 'gemini';
   // --out-dir writes voice.wav / words.json somewhere else (voice tests), leaving the reel untouched
   const outDir = a['out-dir'] ? path.resolve(a['out-dir']) : null;
@@ -202,7 +202,7 @@ async function main() {
   if (provider === 'espeak') words = espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak'));
   else if (provider === 'gemini') {
     const {gemini} = await import('./tts_alt.mjs');
-    words = await gemini(id, sb.scenes, raw, tmp, {model: a.model ?? 'gemini-3.1-flash-tts-preview', voice: a.voice ?? 'Algenib', tempo: Number(a.tempo ?? (a.model && !a.model.startsWith('gemini-3.1') ? 1 : 1.2)), reuse: !!a.reuse});
+    words = await gemini(id, sb.scenes, raw, tmp, {model: a.model ?? 'gemini-3.1-flash-tts-preview', voice: a.voice ?? 'Algenib', tempo: Number(a.tempo ?? process.env.VOICE_TEMPO ?? 1.08), reuse: !!a.reuse});
   } else if (provider === 'kokoro') {
     const {kokoro} = await import('./tts_alt.mjs');
     words = await kokoro(id, sb.scenes, raw, tmp, {voice: a.voice, speed: Number(a.speed ?? 1)});

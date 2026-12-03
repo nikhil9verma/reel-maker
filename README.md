@@ -67,7 +67,7 @@ side-chain ducked about 8 dB under speech; SFX at cue times; limiter; two-pass l
 
 ## Voice (chosen 2026-12-03)
 
-Default narration: **Gemini 3.1 Flash TTS, voice Algenib** (deep, gravelly), sped up 20%, with per-line acting directions from `reels/<id>/voice-directions.json`. Picked by nikhi from a blind-ish test against Gemini 3.8 (Indian storyteller), Kokoro and ElevenLabs George. `--provider elevenlabs|kokoro` still work. Free Gemini key: 10 TTS requests/day per model (a reel takes about 6). QA with `node scripts/critic.mjs <id> <audio-or-video>`.
+Default narration: **Gemini 3.1 Flash TTS, voice Algenib** (deep, gravelly), sped up 8% (nikhi: +20% was too fast; keep it a bit slow), with per-line acting directions from `reels/<id>/voice-directions.json`. Picked by nikhi from a blind-ish test against Gemini 3.8 (Indian storyteller), Kokoro and ElevenLabs George. `--provider elevenlabs|kokoro` still work. Free Gemini key: 10 TTS requests/day per model (a reel takes about 6). QA with `node scripts/critic.mjs <id> <audio-or-video>`.
 
 ## Status of external services (2026-12-03)
 
