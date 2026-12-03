@@ -6,6 +6,8 @@ usage: tighten.py raw_audio words_raw.json config.json out.wav words_out.json
 - Gaps between words longer than the target are shortened (cut from the middle of the gap,
   with a 12 ms crossfade so there are no clicks). Targets: sentence end, comma, other.
 - Deliberate silences (scene pauseAfter, [beat]) are inserted after given word indices.
+- Scaled pause targets are capped at cfg maxPause (default 0.8 s).
+- Optional per-word gainDb (scene delivery) shifts the voice level, applied per word chunk.
 - Leading silence is trimmed to 60 ms. Output: 48 kHz mono 16-bit WAV, word times updated.
 """
 import json, subprocess, sys
@@ -43,6 +45,10 @@ def main():
         e = int(w['end'] * SR)
         # audio from cursor up to the end of this word
         chunk = x[cursor:e]
+        gains = cfg.get('gainDb') or []
+        g = gains[i] if i < len(gains) else 0
+        if g:
+            chunk = chunk * np.float32(10 ** (g / 20))
         if segs and len(chunk) > fade and len(segs[-1]) > fade:
             # crossfade with previous segment tail
             tail = segs[-1][-fade:]
@@ -63,6 +69,7 @@ def main():
             target = cfg['sentenceGap'] if t[-1:] in '.!?' else cfg['commaGap'] if t[-1:] in ',;:—' else cfg['maxGap']
             scales = cfg.get('gapScale') or []
             target *= scales[i] if i < len(scales) else 1
+            target = min(target, cfg.get('maxPause', 0.8))
             if gap > target:
                 keep = int(target * SR)
                 half = keep // 2
