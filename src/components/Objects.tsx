@@ -1,0 +1,342 @@
+import React from 'react';
+import {interpolate, random, spring, useVideoConfig} from 'remotion';
+import {fonts, INK, palette} from '../brand/theme';
+import type {SceneObject} from '../lib/types';
+
+/**
+ * Drawn set pieces in the brand style (ink-navy outline, flat fill, one shadow tone).
+ * Each object is drawn in its own local box with the anchor at bottom centre.
+ */
+
+const S = {stroke: INK, strokeWidth: 6, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
+
+const UnionFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h} fill="#22397A" />
+    <path d={`M 0 0 L ${w} ${h} M ${w} 0 L 0 ${h}`} stroke="#FFFFFF" strokeWidth={h * 0.22} />
+    <path d={`M 0 0 L ${w} ${h} M ${w} 0 L 0 ${h}`} stroke="#C8323A" strokeWidth={h * 0.08} />
+    <path d={`M ${w / 2} 0 V ${h} M 0 ${h / 2} H ${w}`} stroke="#FFFFFF" strokeWidth={h * 0.32} />
+    <path d={`M ${w / 2} 0 V ${h} M 0 ${h / 2} H ${w}`} stroke="#C8323A" strokeWidth={h * 0.18} />
+  </g>
+);
+
+const UsFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    {Array.from({length: 7}, (_, i) => (
+      <rect key={i} y={(i * 2 * h) / 13} width={w} height={h / 13} fill="#C8323A" />
+    ))}
+    {Array.from({length: 6}, (_, i) => (
+      <rect key={i} y={((i * 2 + 1) * h) / 13} width={w} height={h / 13} fill="#FFFFFF" />
+    ))}
+    <rect width={w * 0.42} height={(h * 7) / 13} fill="#22397A" />
+    {Array.from({length: 12}, (_, i) => (
+      <circle key={i} cx={w * 0.06 + (i % 4) * w * 0.1} cy={h * 0.08 + Math.floor(i / 4) * h * 0.15} r={h * 0.035} fill="#FFFFFF" />
+    ))}
+  </g>
+);
+
+/** Waving flag on a pole. Box 220 x 300. */
+const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
+  const w = 170;
+  const h = 110;
+  const wave = (k: number) => Math.sin(t * 5 + k) * 8;
+  const clip = `M 0 ${wave(0)} Q ${w / 2} ${wave(1) - 10} ${w} ${wave(2)} L ${w} ${h + wave(2)} Q ${w / 2} ${h + wave(1) - 10} 0 ${h + wave(0)} Z`;
+  const id = `flagclip-${variant}`;
+  return (
+    <g>
+      <rect x={20} y={0} width={10} height={300} rx={4} fill="#8B5E34" {...S} strokeWidth={4} />
+      <circle cx={25} cy={-4} r={10} fill={palette.gold} {...S} strokeWidth={4} />
+      <g transform="translate(30 10)">
+        <defs>
+          <clipPath id={id}>
+            <path d={clip} />
+          </clipPath>
+        </defs>
+        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
+        <path d={clip} fill="none" {...S} strokeWidth={5} />
+      </g>
+    </g>
+  );
+};
+
+/** 1850s steam frigate. Box 600 x 420, bow to the right. */
+const Ship: React.FC<{variant?: string; t: number; fire?: number}> = ({variant, t, fire}) => {
+  const hull = variant === 'us' ? '#2E3B5E' : '#25283A';
+  const smoke = Array.from({length: 5}, (_, i) => {
+    const k = (t * 0.5 + i / 5) % 1;
+    return {x: 300 - k * 120, y: 70 - k * 160, r: 26 + k * 40, o: 0.7 * (1 - k)};
+  });
+  return (
+    <g>
+      {/* masts and furled sails */}
+      {[140, 300, 450].map((mx, i) => (
+        <g key={i}>
+          <rect x={mx - 5} y={20 + i * 10} width={10} height={300} fill="#8B5E34" {...S} strokeWidth={4} />
+          {[70, 150].map((yy) => (
+            <rect key={yy} x={mx - 70} y={yy + i * 10} width={140} height={18} rx={9} fill={palette.paper} {...S} strokeWidth={4} />
+          ))}
+        </g>
+      ))}
+      {/* funnel + smoke */}
+      {smoke.map((p, i) => (
+        <circle key={i} cx={p.x} cy={p.y + 100} r={p.r} fill="#6E7385" opacity={p.o} />
+      ))}
+      <rect x={265} y={170} width={44} height={120} fill="#1E2340" {...S} />
+      <rect x={265} y={190} width={44} height={14} fill={palette.stampRed} />
+      {/* ensign at the stern */}
+      <g transform="translate(30 150)">
+        <rect x={0} y={0} width={6} height={150} fill="#8B5E34" />
+        <g transform="translate(-86 4)">
+          {variant === 'us' ? <UsFlag w={86} h={56} /> : (
+            <g>
+              <rect width={86} height={56} fill="#C8323A" />
+              <g transform="scale(0.5)"><UnionFlag w={86} h={56} /></g>
+            </g>
+          )}
+          <rect width={86} height={56} fill="none" {...S} strokeWidth={4} />
+        </g>
+      </g>
+      {/* hull */}
+      <path d="M 10 290 L 590 290 L 540 410 L 60 410 Z" fill={hull} {...S} />
+      <rect x={24} y={318} width={545} height={22} fill={palette.paper} />
+      {Array.from({length: 9}, (_, i) => (
+        <rect key={i} x={70 + i * 52} y={321} width={22} height={16} fill={INK} />
+      ))}
+      <path d="M 10 290 L 590 290 L 540 410 L 60 410 Z" fill="none" {...S} />
+      {/* bow sprit */}
+      <path d="M 585 292 L 660 240" {...S} strokeWidth={10} />
+      {fire !== undefined && t >= fire && t < fire + 1.4 && <MuzzleBlast x={570} y={330} k={(t - fire) / 1.4} big />}
+    </g>
+  );
+};
+
+const MuzzleBlast: React.FC<{x: number; y: number; k: number; big?: boolean}> = ({x, y, k, big}) => {
+  const r = (big ? 90 : 60) * (0.4 + k);
+  return (
+    <g opacity={1 - k}>
+      {k < 0.25 && <path d={`M ${x} ${y} l ${r * 1.2} -${r * 0.4} l -${r * 0.3} ${r * 0.4} l ${r * 0.9} ${r * 0.3} l -${r * 1.1} ${r * 0.1} Z`} fill={palette.gold} {...S} strokeWidth={4} />}
+      {[0, 1, 2, 3].map((i) => (
+        <circle key={i} cx={x + r * 0.8 + i * r * 0.35} cy={y - i * r * 0.18} r={r * (0.5 + i * 0.12)} fill="#D9D6CC" opacity={0.85} {...S} strokeWidth={3} />
+      ))}
+    </g>
+  );
+};
+
+/** Wheeled field cannon. Box 300 x 200, muzzle to the right. */
+const Cannon: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const recoil = fire !== undefined && t >= fire && t < fire + 0.3 ? -20 * (1 - (t - fire) / 0.3) : 0;
+  return (
+    <g>
+      <g transform={`translate(${recoil} 0)`}>
+        <path d="M 40 120 L 250 70 Q 270 66 272 84 L 274 100 Q 272 112 256 114 L 60 160 Q 30 160 30 140 Z" fill="#3F4556" {...S} />
+        <rect x={262} y={70} width={18} height={46} rx={6} fill="#2A2F3D" {...S} strokeWidth={4} />
+      </g>
+      <path d="M 20 190 L 160 140 L 170 160 L 40 200 Z" fill="#8B5E34" {...S} />
+      <circle cx={120} cy={150} r={50} fill="#A0703F" {...S} />
+      <circle cx={120} cy={150} r={10} fill={INK} />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <path key={i} d={`M 120 150 L ${120 + Math.cos((i * Math.PI) / 3) * 46} ${150 + Math.sin((i * Math.PI) / 3) * 46}`} {...S} strokeWidth={5} />
+      ))}
+      {fire !== undefined && t >= fire && t < fire + 1.2 && <MuzzleBlast x={284} y={92} k={(t - fire) / 1.2} />}
+    </g>
+  );
+};
+
+/** Potato patch: rows of leaves with potatoes peeking out. Box 520 x 160. */
+const Potatoes: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <ellipse cx={260} cy={130} rx={260} ry={34} fill="#7A5236" {...S} />
+    {Array.from({length: 7}, (_, i) => {
+      const x = 50 + i * 70;
+      const sway = Math.sin(t * 2 + i) * 4;
+      return (
+        <g key={i}>
+          <ellipse cx={x + 8} cy={128} rx={22} ry={15} fill="#C99A5B" {...S} strokeWidth={4} />
+          <circle cx={x + 2} cy={124} r={2.5} fill={INK} />
+          <path d={`M ${x} 118 q ${-20 + sway} -40 ${-6 + sway} -70 M ${x} 118 q ${18 + sway} -36 ${10 + sway} -62`} {...S} strokeWidth={5} fill="none" />
+          <ellipse cx={x - 8 + sway} cy={52} rx={16} ry={10} fill={palette.grass} {...S} strokeWidth={4} />
+          <ellipse cx={x + 14 + sway} cy={58} rx={15} ry={9} fill={palette.grass} {...S} strokeWidth={4} />
+        </g>
+      );
+    })}
+  </g>
+);
+
+/** Settler's log cabin. Box 420 x 330. */
+const Cabin: React.FC = () => (
+  <g>
+    <path d="M 20 130 L 210 20 L 400 130 Z" fill="#6E3B2A" {...S} />
+    <rect x={40} y={130} width={340} height={200} fill="#A0703F" {...S} />
+    {[0, 1, 2, 3, 4].map((i) => (
+      <path key={i} d={`M 40 ${165 + i * 36} H 380`} {...S} strokeWidth={4} opacity={0.6} />
+    ))}
+    <rect x={180} y={220} width={70} height={110} fill="#5A3A22" {...S} />
+    <rect x={80} y={180} width={64} height={56} fill="#FFE7A8" {...S} />
+    <path d="M 112 180 V 236 M 80 208 H 144" {...S} strokeWidth={4} />
+    <rect x={300} y={40} width={36} height={70} fill="#6E7385" {...S} />
+  </g>
+);
+
+/** Tombstone with painted text. Box 260 x 300. */
+const Grave: React.FC<{text?: string}> = ({text}) => {
+  const lines = (text ?? 'R.I.P.').split('|');
+  return (
+    <g>
+      <ellipse cx={130} cy={292} rx={140} ry={18} fill="#5E8C46" {...S} strokeWidth={4} />
+      <path d="M 40 290 L 40 110 Q 40 20 130 20 Q 220 20 220 110 L 220 290 Z" fill="#B8BCC8" {...S} />
+      <path d="M 196 100 Q 196 46 140 40" {...S} strokeWidth={4} opacity={0.4} fill="none" />
+      {lines.map((l, i) => (
+        <text key={i} x={130} y={110 + i * 56} textAnchor="middle" fontFamily={fonts.title} fontSize={i === 0 ? 50 : 44} fill={INK}>
+          {l}
+        </text>
+      ))}
+      {[60, 92, 170, 200].map((fx, i) => (
+        <g key={i}>
+          <path d={`M ${fx} 292 v -22`} stroke="#3E7D3A" strokeWidth={4} />
+          <circle cx={fx} cy={266} r={8} fill={i % 2 ? palette.gold : palette.accent} {...S} strokeWidth={3} />
+        </g>
+      ))}
+    </g>
+  );
+};
+
+/** Whisky bottle. Box 90 x 220. */
+const Bottle: React.FC = () => (
+  <g>
+    <path d="M 32 0 H 58 V 60 Q 86 80 86 110 V 210 Q 86 220 76 220 H 14 Q 4 220 4 210 V 110 Q 4 80 32 60 Z" fill="#B5651D" opacity={0.95} {...S} />
+    <rect x={12} y={120} width={66} height={56} fill={palette.parchment} {...S} strokeWidth={4} />
+    <text x={45} y={156} textAnchor="middle" fontFamily={fonts.title} fontSize={22} fill={INK}>
+      XXX
+    </text>
+    <rect x={30} y={-10} width={30} height={16} rx={4} fill="#5A3A22" {...S} strokeWidth={4} />
+  </g>
+);
+
+/** Gold coin with a value. Box 160 x 160. */
+const Coin: React.FC<{text?: string; t: number}> = ({text, t}) => {
+  const spin = Math.abs(Math.cos(t * 3));
+  return (
+    <g transform={`translate(80 80) scale(${0.35 + 0.65 * spin} 1) translate(-80 -80)`}>
+      <circle cx={80} cy={80} r={76} fill={palette.gold} {...S} />
+      <circle cx={80} cy={80} r={58} fill="none" stroke="#B67C1C" strokeWidth={6} />
+      <text x={80} y={98} textAnchor="middle" fontFamily={fonts.title} fontSize={52} fill={INK}>
+        {text ?? '$'}
+      </text>
+    </g>
+  );
+};
+
+/** Wooden fence segment. Box 400 x 140. */
+const Fence: React.FC = () => (
+  <g>
+    <rect x={0} y={50} width={400} height={18} fill="#A0703F" {...S} strokeWidth={4} />
+    <rect x={0} y={96} width={400} height={18} fill="#A0703F" {...S} strokeWidth={4} />
+    {[10, 110, 210, 310].map((x) => (
+      <path key={x} d={`M ${x} 140 V 20 L ${x + 20} 0 L ${x + 40} 20 V 140 Z`} fill="#C08A50" {...S} strokeWidth={4} />
+    ))}
+  </g>
+);
+
+/** Small island with a tree, for sea backgrounds. Box 600 x 220. */
+const Island: React.FC<{t: number}> = () => (
+  <g>
+    <path d="M 0 200 Q 80 80 220 90 Q 330 40 460 100 Q 560 120 600 200 Z" fill={palette.grass} {...S} />
+    <path d="M 0 200 Q 300 230 600 200" fill="none" stroke={palette.sand} strokeWidth={14} />
+    {[180, 260, 420].map((x, i) => (
+      <g key={i}>
+        <rect x={x - 6} y={40 - i * 6} width={12} height={60} fill="#8B5E34" {...S} strokeWidth={4} />
+        <path d={`M ${x} ${-30 - i * 6} L ${x + 34} ${44 - i * 6} L ${x - 34} ${44 - i * 6} Z`} fill="#3E7D3A" {...S} strokeWidth={4} />
+      </g>
+    ))}
+  </g>
+);
+
+const BOX: Record<SceneObject['kind'], [number, number]> = {
+  ship: [600, 420],
+  cannon: [300, 210],
+  potatoes: [520, 170],
+  cabin: [420, 330],
+  flag: [220, 300],
+  grave: [260, 310],
+  bottle: [90, 220],
+  island: [600, 220],
+  smoke: [300, 300],
+  coin: [160, 160],
+  fence: [400, 140],
+};
+
+export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number; at?: number; fire?: number; idx: number}> = ({o, t, sceneStart, at, fire, idx}) => {
+  const {fps} = useVideoConfig();
+  const appear = at ?? sceneStart;
+  if (t < appear) return null;
+  const local = t - appear;
+  const enter = o.enter ?? (at !== undefined ? 'pop' : 'none');
+  const s = enter === 'none' ? 1 : spring({frame: Math.round(local * fps) - idx * 2, fps, config: {damping: 12, stiffness: 160}});
+  let dx = 0;
+  let dy = 0;
+  let sc = 1;
+  if (enter === 'pop') sc = s;
+  if (enter === 'drop') dy = interpolate(s, [0, 1], [-1400, 0]);
+  if (enter === 'rise') dy = interpolate(s, [0, 1], [500, 0]);
+  if (enter === 'slide-left') dx = interpolate(s, [0, 1], [-1200, 0]);
+  if (enter === 'slide-right') dx = interpolate(s, [0, 1], [1200, 0]);
+  dx += (o.drift ?? 0) * (t - sceneStart);
+  if (o.bob) dy += Math.sin(t * 2.2 + idx) * 8;
+  const rot = o.bob ? Math.sin(t * 1.7 + idx) * 1.5 : 0;
+  const [w, h] = BOX[o.kind];
+  const scale = (o.scale ?? 1) * sc;
+  const flip = o.facing === 'left' ? `translate(${w} 0) scale(-1 1)` : '';
+  const tt = t - sceneStart;
+  let body: React.ReactNode = null;
+  switch (o.kind) {
+    case 'ship':
+      body = <Ship variant={o.variant} t={t} fire={fire} />;
+      break;
+    case 'cannon':
+      body = <Cannon t={t} fire={fire} />;
+      break;
+    case 'potatoes':
+      body = <Potatoes t={tt} />;
+      break;
+    case 'cabin':
+      body = <Cabin />;
+      break;
+    case 'flag':
+      body = <Flag variant={o.variant} t={t} />;
+      break;
+    case 'grave':
+      body = <Grave text={o.text} />;
+      break;
+    case 'bottle':
+      body = <Bottle />;
+      break;
+    case 'coin':
+      body = <Coin text={o.text} t={tt} />;
+      break;
+    case 'fence':
+      body = <Fence />;
+      break;
+    case 'island':
+      body = <Island t={tt} />;
+      break;
+    case 'smoke':
+      body = (
+        <g>
+          {Array.from({length: 6}, (_, i) => (
+            <circle key={i} cx={150 + (random(`sm${i}`) - 0.5) * 160} cy={240 - i * 34 - tt * 20} r={40 + i * 8} fill="#D9D6CC" opacity={0.6} />
+          ))}
+        </g>
+      );
+      break;
+  }
+  return (
+    <svg
+      width={w * scale}
+      height={h * scale}
+      viewBox={`0 0 ${w} ${h}`}
+      style={{position: 'absolute', left: o.x - (w * scale) / 2 + dx, top: o.y - h * scale + dy, overflow: 'visible', transform: `rotate(${rot}deg)`, transformOrigin: 'bottom center'}}
+    >
+      <g transform={flip}>{body}</g>
+    </svg>
+  );
+};

@@ -85,7 +85,7 @@ export const HistoryStamp: React.FC<{text: string; sub?: string; at: number; x?:
 };
 
 /** Big single-word punch in the middle of the frame. */
-export const Punch: React.FC<{text: string; at: number; color?: string; hold?: number}> = ({text, at, color = palette.accent, hold = 1.1}) => {
+export const Punch: React.FC<{text: string; at: number; color?: string; hold?: number; y?: number}> = ({text, at, color = palette.accent, hold = 1.1, y = 810}) => {
   const {frame, fps, t} = useT();
   if (t < at || t > at + hold) return null;
   const s = spring({frame: frame - Math.round(at * fps), fps, config: {damping: 8, stiffness: 320}});
@@ -102,7 +102,7 @@ export const Punch: React.FC<{text: string; at: number; color?: string; hold?: n
           transform: `scale(${interpolate(s, [0, 1], [0.3, 1])}) rotate(${interpolate(s, [0, 1], [-14, -4])}deg)`,
           opacity: out,
           textShadow: `0 12px 0 ${palette.ink}`,
-          marginTop: -300,
+          marginTop: (y - 960) * 2,
         }}
       >
         {text.toUpperCase()}

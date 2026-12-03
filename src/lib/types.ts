@@ -34,11 +34,13 @@ export type Headgear =
   | 'hood'
   | 'tall-crown'
   | 'peaked-cap'
-  | 'ushanka';
+  | 'ushanka'
+  | 'wide-hat'
+  | 'pickelhaube';
 
 export type Hair = 'none' | 'short' | 'long' | 'bun' | 'curly';
 export type Beard = 'none' | 'stubble' | 'short' | 'long' | 'mustache' | 'braided';
-export type Prop = 'none' | 'spear' | 'sword' | 'scroll' | 'shield' | 'torch' | 'cigar' | 'map' | 'goblet';
+export type Prop = 'none' | 'spear' | 'sword' | 'scroll' | 'shield' | 'torch' | 'cigar' | 'map' | 'goblet' | 'rifle' | 'telescope';
 
 /** Reference sheet for one character. Keep these stable across a reel (and a series). */
 export interface CharacterSpec {
@@ -65,6 +67,8 @@ export interface CharacterSpec {
   height?: number;
   /** 1 = standard. Wider for heavy characters. */
   girth?: number;
+  /** Animal variant of the pawn silhouette (no costume, animal features). */
+  animal?: 'pig';
 }
 
 export interface Placement {
@@ -88,6 +92,8 @@ export interface Placement {
   sweat?: boolean;
   tears?: boolean;
   anger?: boolean;
+  /** Ghost: halo, translucent, floats. */
+  ghost?: boolean;
 }
 
 export interface Crowd {
@@ -126,6 +132,8 @@ export interface StampCue {
 
 export interface PunchCue {
   text: string;
+  /** Vertical centre in px (default 810). */
+  y?: number;
   onWord?: string;
   at?: number;
   color?: string;
@@ -146,6 +154,35 @@ export interface MapSpec {
   land: {d: string; fill?: string; label?: string; labelAt?: [number, number]}[];
   routes?: Route[];
   markers?: {x: number; y: number; label: string; onWord?: string; at?: number; color?: string}[];
+}
+
+export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'grave' | 'bottle' | 'island' | 'smoke' | 'coin' | 'fence';
+
+/** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
+export interface SceneObject {
+  kind: ObjectKind;
+  /** Centre-bottom position in the 1080x1920 frame. */
+  x: number;
+  y: number;
+  scale?: number;
+  facing?: 'left' | 'right';
+  /** Variant, e.g. flag: 'us' | 'uk'; ship: 'uk' | 'us'. */
+  variant?: string;
+  /** Text painted on the object (grave, coin). */
+  text?: string;
+  enter?: 'none' | 'pop' | 'drop' | 'slide-left' | 'slide-right' | 'rise';
+  /** Appear on a word / at a time (otherwise visible from scene start). */
+  onWord?: string;
+  at?: number;
+  /** Gentle bob (ships on water). */
+  bob?: boolean;
+  /** Slow horizontal drift in px/s (ships sailing in). */
+  drift?: number;
+  /** Cannon/ship fire: muzzle flash + smoke at this word/time. */
+  fireOnWord?: string;
+  fireAt?: number;
+  /** Draw behind characters (default true). */
+  behind?: boolean;
 }
 
 export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior';
@@ -195,6 +232,7 @@ export interface Scene {
   stamp?: StampCue;
   punch?: PunchCue;
   map?: MapSpec;
+  objects?: SceneObject[];
   impactOnWord?: string;
   /** Transition INTO this scene. */
   transition?: Transition;

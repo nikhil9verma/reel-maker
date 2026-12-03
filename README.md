@@ -68,3 +68,11 @@ side-chain ducked about 8 dB under speech; SFX at cue times; limiter; two-pass l
 - **ElevenLabs:** key works on the **free plan** (10,000 credits/month). TTS with timestamps and sound effects work. "Spuds Oxley - Grandpa" (`NOpBlnGInO9m6vDvFkFC`) is in the account, but ElevenLabs does not allow library voices over the API on the free plan, and the Music API needs a paid plan. Free-plan output is also non-commercial with attribution required. Until upgrading, `ELEVENLABS_VOICE_ID` can point at a premade voice (the test used George, `JBFqnCBsd6RMkjVDRZzb`).
 - **OpenAI images:** key works, but the account has no API credits (HTTP 429 `insufficient_quota`). Image scenes fall back to drawn backgrounds until credits are added.
 - **Pixabay:** blocks automated downloads (HTTP 403), so the library is in-house synthesised plus ElevenLabs SFX.
+
+## Scene objects (added for the Pig War reel)
+
+`objects` in a scene places drawn set pieces: `ship` (variant `uk`/`us`, `bob`, `drift`, `fireOnWord`), `cannon` (`fireOnWord` adds smoke and a cannon SFX),
+`potatoes`, `cabin`, `flag` (`us`/`uk`), `grave` (`text`, `|` for a new line), `bottle`, `coin` (`text`), `fence`, `island`, `smoke`.
+Each takes `x`, `y` (bottom centre), `scale`, `facing`, `enter` and an optional `onWord`/`at`; `behind: false` draws it in front of characters.
+Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide-hat` / `pickelhaube`, props `rifle` / `telescope`; punches take `y`.
+`node scripts/stills.mjs <props.json> <outdir> <frames>` renders half-res QA stills without a full render.
