@@ -65,7 +65,7 @@ async function elevenlabs(text, outMp3) {
     model_id: process.env.ELEVENLABS_MODEL || 'eleven_multilingual_v2',
     voice_settings: {stability: 0.42, similarity_boost: 0.82, style: 0.3, use_speaker_boost: true, speed: Number(process.env.ELEVENLABS_SPEED || 1.06)},
   };
-  const res = await el(`/v1/text-to-speech/${voice.voice_id}/with-timestamps?output_format=mp3_44100_192`, {method: 'POST', body: JSON.stringify(body)});
+  const res = await el(`/v1/text-to-speech/${voice.voice_id}/with-timestamps?output_format=${process.env.ELEVENLABS_FORMAT || "mp3_44100_128"}`, {method: 'POST', body: JSON.stringify(body)});
   const j = await res.json();
   fs.writeFileSync(outMp3, Buffer.from(j.audio_base64, 'base64'));
   return charsToWords(j.alignment);

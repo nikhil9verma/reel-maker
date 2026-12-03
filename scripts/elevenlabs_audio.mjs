@@ -40,7 +40,7 @@ for (const item of manifest) {
         : await call('/v1/sound-generation', {text: item.prompt, duration_seconds: item.seconds, prompt_influence: 0.5});
     fs.writeFileSync(out, buf);
     const rel = path.relative(path.join(ROOT, 'audio-library'), out);
-    fs.appendFileSync(log, `| \`${rel}\` | ElevenLabs ${item.kind === 'music' ? 'Music' : 'Sound Effects'} API, prompt: "${item.prompt}" | Generated ${new Date().toISOString().slice(0, 10)} on our ElevenLabs account; usable commercially on a paid plan (see ElevenLabs terms) | 
+    fs.appendFileSync(log, `| \`${rel}\` | ElevenLabs ${item.kind === 'music' ? 'Music' : 'Sound Effects'} API, prompt: "${item.prompt}" | Generated ${new Date().toISOString().slice(0, 10)} on our ElevenLabs account (${process.env.ELEVENLABS_PLAN || "free"} plan). Free-plan output: non-commercial, attribution to ElevenLabs required; regenerate after upgrading for full commercial rights | 
 `);
     console.log(`[elevenlabs] ${item.kind}/${item.name} ok`);
   } catch (e) {

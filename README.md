@@ -65,6 +65,6 @@ side-chain ducked about 8 dB under speech; SFX at cue times; limiter; two-pass l
 
 ## Status of external services (2026-12-03)
 
-- **ElevenLabs:** code ready; the key supplied so far was a key *ID*, not a key, so no real voice has been generated yet.
+- **ElevenLabs:** key works on the **free plan** (10,000 credits/month). TTS with timestamps and sound effects work. "Spuds Oxley - Grandpa" (`NOpBlnGInO9m6vDvFkFC`) is in the account, but ElevenLabs does not allow library voices over the API on the free plan, and the Music API needs a paid plan. Free-plan output is also non-commercial with attribution required. Until upgrading, `ELEVENLABS_VOICE_ID` can point at a premade voice (the test used George, `JBFqnCBsd6RMkjVDRZzb`).
 - **OpenAI images:** key works, but the account has no API credits (HTTP 429 `insufficient_quota`). Image scenes fall back to drawn backgrounds until credits are added.
-- **Pixabay:** blocks automated downloads (HTTP 403), so the library is in-house synthesised for now.
+- **Pixabay:** blocks automated downloads (HTTP 403), so the library is in-house synthesised plus ElevenLabs SFX.

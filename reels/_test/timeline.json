@@ -1,122 +1,122 @@
 {
   "id": "_test",
   "fps": 30,
-  "duration": 10.9,
+  "duration": 7.6,
   "words": [
     {
       "text": "This",
-      "start": 0.06,
-      "end": 0.412
+      "start": 0,
+      "end": 0.186
     },
     {
       "text": "is",
-      "start": 0.43,
-      "end": 0.737
+      "start": 0.232,
+      "end": 0.313
     },
     {
       "text": "a",
-      "start": 0.755,
-      "end": 1.022
+      "start": 0.348,
+      "end": 0.371
     },
     {
       "text": "pipeline",
-      "start": 1.04,
-      "end": 1.556
+      "start": 0.417,
+      "end": 0.846
     },
     {
       "text": "test.",
-      "start": 1.574,
-      "end": 1.931
+      "start": 0.869,
+      "end": 1.31
     },
     {
       "text": "The",
-      "start": 2.219,
-      "end": 2.462
+      "start": 1.6,
+      "end": 1.716
     },
     {
       "text": "king",
-      "start": 2.48,
-      "end": 2.855
+      "start": 1.751,
+      "end": 1.925
     },
     {
       "text": "was",
-      "start": 2.873,
-      "end": 3.268
+      "start": 1.959,
+      "end": 2.064
     },
     {
       "text": "sure",
-      "start": 3.286,
-      "end": 3.678
+      "start": 2.098,
+      "end": 2.319
     },
     {
       "text": "he",
-      "start": 3.696,
-      "end": 3.972
+      "start": 2.365,
+      "end": 2.423
     },
     {
       "text": "would",
-      "start": 3.99,
-      "end": 4.31
+      "start": 2.457,
+      "end": 2.597
     },
     {
       "text": "win.",
-      "start": 4.328,
-      "end": 4.692
+      "start": 2.62,
+      "end": 2.979
     },
     {
       "text": "Then",
-      "start": 5.53,
+      "start": 3.857,
+      "end": 4.09
+    },
+    {
+      "text": "the",
+      "start": 4.112,
+      "end": 4.182
+    },
+    {
+      "text": "map",
+      "start": 4.205,
+      "end": 4.379
+    },
+    {
+      "text": "changed.",
+      "start": 4.437,
+      "end": 4.959
+    },
+    {
+      "text": "And",
+      "start": 4.982,
+      "end": 5.133
+    },
+    {
+      "text": "his",
+      "start": 5.179,
+      "end": 5.284
+    },
+    {
+      "text": "army",
+      "start": 5.318,
+      "end": 5.55
+    },
+    {
+      "text": "marched",
+      "start": 5.596,
       "end": 5.91
     },
     {
       "text": "the",
-      "start": 5.928,
-      "end": 6.171
-    },
-    {
-      "text": "map",
-      "start": 6.189,
-      "end": 6.574
-    },
-    {
-      "text": "changed.",
-      "start": 6.592,
-      "end": 7.111
-    },
-    {
-      "text": "And",
-      "start": 7.399,
-      "end": 7.744
-    },
-    {
-      "text": "his",
-      "start": 7.762,
-      "end": 8.114
-    },
-    {
-      "text": "army",
-      "start": 8.132,
-      "end": 8.481
-    },
-    {
-      "text": "marched",
-      "start": 8.499,
-      "end": 9.023
-    },
-    {
-      "text": "the",
-      "start": 9.041,
-      "end": 9.285
+      "start": 5.967,
+      "end": 6.037
     },
     {
       "text": "wrong",
-      "start": 9.303,
-      "end": 9.729
+      "start": 6.06,
+      "end": 6.246
     },
     {
       "text": "way.",
-      "start": 9.747,
-      "end": 10.087
+      "start": 6.303,
+      "end": 6.802
     }
   ],
   "keywords": [
@@ -223,73 +223,73 @@
         }
       ],
       "start": 0,
-      "end": 5.41,
+      "end": 3.737,
       "words": [
         {
           "text": "This",
-          "start": 0.06,
-          "end": 0.412
+          "start": 0,
+          "end": 0.186
         },
         {
           "text": "is",
-          "start": 0.43,
-          "end": 0.737
+          "start": 0.232,
+          "end": 0.313
         },
         {
           "text": "a",
-          "start": 0.755,
-          "end": 1.022
+          "start": 0.348,
+          "end": 0.371
         },
         {
           "text": "pipeline",
-          "start": 1.04,
-          "end": 1.556
+          "start": 0.417,
+          "end": 0.846
         },
         {
           "text": "test.",
-          "start": 1.574,
-          "end": 1.931
+          "start": 0.869,
+          "end": 1.31
         },
         {
           "text": "The",
-          "start": 2.219,
-          "end": 2.462
+          "start": 1.6,
+          "end": 1.716
         },
         {
           "text": "king",
-          "start": 2.48,
-          "end": 2.855
+          "start": 1.751,
+          "end": 1.925
         },
         {
           "text": "was",
-          "start": 2.873,
-          "end": 3.268
+          "start": 1.959,
+          "end": 2.064
         },
         {
           "text": "sure",
-          "start": 3.286,
-          "end": 3.678
+          "start": 2.098,
+          "end": 2.319
         },
         {
           "text": "he",
-          "start": 3.696,
-          "end": 3.972
+          "start": 2.365,
+          "end": 2.423
         },
         {
           "text": "would",
-          "start": 3.99,
-          "end": 4.31
+          "start": 2.457,
+          "end": 2.597
         },
         {
           "text": "win.",
-          "start": 4.328,
-          "end": 4.692
+          "start": 2.62,
+          "end": 2.979
         }
       ],
       "t": {
-        "label:0": 2.48,
-        "stamp": 1.574,
-        "react:0": 3.286
+        "label:0": 1.751,
+        "stamp": 0.869,
+        "react:0": 2.098
       }
     },
     {
@@ -354,33 +354,33 @@
           }
         ]
       },
-      "start": 5.41,
-      "end": 7.279,
+      "start": 3.737,
+      "end": 4.862,
       "words": [
         {
           "text": "Then",
-          "start": 5.53,
-          "end": 5.91
+          "start": 3.857,
+          "end": 4.09
         },
         {
           "text": "the",
-          "start": 5.928,
-          "end": 6.171
+          "start": 4.112,
+          "end": 4.182
         },
         {
           "text": "map",
-          "start": 6.189,
-          "end": 6.574
+          "start": 4.205,
+          "end": 4.379
         },
         {
           "text": "changed.",
-          "start": 6.592,
-          "end": 7.111
+          "start": 4.437,
+          "end": 4.959
         }
       ],
       "t": {
-        "route:0": 6.189,
-        "marker:0": 5.51
+        "route:0": 4.205,
+        "marker:0": 3.837
       }
     },
     {
@@ -438,107 +438,107 @@
         }
       ],
       "pauseAfter": 0.8,
-      "start": 7.279,
-      "end": 10.9,
+      "start": 4.862,
+      "end": 7.6,
       "words": [
         {
           "text": "And",
-          "start": 7.399,
-          "end": 7.744
+          "start": 4.982,
+          "end": 5.133
         },
         {
           "text": "his",
-          "start": 7.762,
-          "end": 8.114
+          "start": 5.179,
+          "end": 5.284
         },
         {
           "text": "army",
-          "start": 8.132,
-          "end": 8.481
+          "start": 5.318,
+          "end": 5.55
         },
         {
           "text": "marched",
-          "start": 8.499,
-          "end": 9.023
+          "start": 5.596,
+          "end": 5.91
         },
         {
           "text": "the",
-          "start": 9.041,
-          "end": 9.285
+          "start": 5.967,
+          "end": 6.037
         },
         {
           "text": "wrong",
-          "start": 9.303,
-          "end": 9.729
+          "start": 6.06,
+          "end": 6.246
         },
         {
           "text": "way.",
-          "start": 9.747,
-          "end": 10.087
+          "start": 6.303,
+          "end": 6.802
         }
       ],
       "t": {
-        "punch": 9.303,
-        "react:0": 9.303,
-        "impact": 9.303,
-        "shake": 9.303
+        "punch": 6.06,
+        "react:0": 6.06,
+        "impact": 6.06,
+        "shake": 6.06
       }
     }
   ],
   "sfx": [
     {
       "file": "stamp",
-      "at": 1.574,
+      "at": 0.869,
       "gainDb": 0
     },
     {
       "file": "tape-rip",
-      "at": 2.48,
+      "at": 1.751,
       "gainDb": -8
     },
     {
       "file": "boing-soft",
-      "at": 3.286,
+      "at": 2.098,
       "gainDb": -9
     },
     {
       "file": "swoosh-ink",
-      "at": 5.36,
+      "at": 3.6870000000000003,
       "gainDb": -4
     },
     {
       "file": "blip",
-      "at": 5.51,
+      "at": 3.837,
       "gainDb": -8
     },
     {
       "file": "scribble",
-      "at": 6.189,
+      "at": 4.205,
       "gainDb": -8
     },
     {
       "file": "whoosh-fast",
-      "at": 7.229,
+      "at": 4.812,
       "gainDb": -4
     },
     {
       "file": "footsteps-march",
-      "at": 7.379,
+      "at": 4.962,
       "gainDb": -8
     },
     {
       "file": "pop",
-      "at": 9.303,
+      "at": 6.06,
       "gainDb": -3
     },
     {
       "file": "impact-boom",
-      "at": 9.303,
+      "at": 6.06,
       "gainDb": 0
     },
     {
       "file": "boing-soft",
-      "at": 9.303,
+      "at": 6.06,
       "gainDb": -9
     }
   ],

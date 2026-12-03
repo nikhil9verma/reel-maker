@@ -37,7 +37,7 @@ def main():
     ap.add_argument('--music-gain', type=float, default=None, help='music level in dB before ducking (default -15)')
     ap.add_argument('--no-music', action='store_true')
     ap.add_argument('--lufs', type=float, default=-14.0)
-    ap.add_argument('--tp', type=float, default=-1.0)
+    ap.add_argument('--tp', type=float, default=-1.5)
     a = ap.parse_args()
 
     rdir = os.path.join(ROOT, 'reels', a.reel)
