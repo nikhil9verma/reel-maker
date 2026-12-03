@@ -65,6 +65,10 @@ Mix chain: voice high-pass, presence EQ and light compression; music looped to l
 side-chain ducked about 8 dB under speech; SFX at cue times; limiter; two-pass loudnorm to
 −14 LUFS integrated, true peak ≤ −1 dBTP. The mixer prints the measured result.
 
+## Voice (chosen 2026-12-03)
+
+Default narration: **Gemini 3.1 Flash TTS, voice Algenib** (deep, gravelly), sped up 20%, with per-line acting directions from `reels/<id>/voice-directions.json`. Picked by nikhi from a blind-ish test against Gemini 3.8 (Indian storyteller), Kokoro and ElevenLabs George. `--provider elevenlabs|kokoro` still work. Free Gemini key: 10 TTS requests/day per model (a reel takes about 6). QA with `node scripts/critic.mjs <id> <audio-or-video>`.
+
 ## Status of external services (2026-12-03)
 
 - **ElevenLabs:** key works on the **free plan** (10,000 credits/month). TTS with timestamps and sound effects work. "Spuds Oxley - Grandpa" (`NOpBlnGInO9m6vDvFkFC`) is in the account, but ElevenLabs does not allow library voices over the API on the free plan, and the Music API needs a paid plan. Free-plan output is also non-commercial with attribution required. Until upgrading, `ELEVENLABS_VOICE_ID` can point at a premade voice (the test used George, `JBFqnCBsd6RMkjVDRZzb`).
