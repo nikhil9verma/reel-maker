@@ -67,6 +67,7 @@ function charsToWords(al) {
  *  action    race against time, things happening fast (run-on, faster, +1 dB)
  *  weighty   big moments: the fall, the death, troops called (lower, quieter -2 dB, more pauses, NOT much slower)
  *  punchline the reveal after a beat (deadpan, room around it)
+ *  trailer   'documentary trailer' mode: breathless ~220 wpm, almost no pauses, wide pitch swings
  * gapScale multiplies the pause targets in tighten.py for that scene's words (pauses are capped at 0.8 s).
  * gainDb shifts the voice level for that scene (applied in tighten.py).
  */
@@ -77,6 +78,7 @@ export const DELIVERY = {
   action: {speed: 1.08, stability: 0.35, style: 0.5, gapScale: 0.7, gainDb: 1},
   weighty: {speed: 0.95, stability: 0.6, style: 0.4, gapScale: 1.5, gainDb: -2},
   punchline: {speed: 0.95, stability: 0.5, style: 0.45, gapScale: 1.4, gainDb: -1},
+  trailer: {speed: 1.12, stability: 0.3, style: 0.6, gapScale: 0.5, gainDb: 0},
 };
 export const deliveryOf = (scene) => {
   const d = scene.delivery ?? 'normal';
