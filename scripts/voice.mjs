@@ -59,19 +59,26 @@ function charsToWords(al) {
 
 /**
  * Delivery presets: the voice changes with the scene's weight.
- *  light     setup, jokes, quick facts (faster, brighter)
+ * Tuned on nikhi's reference reels (editing-style.md section 13): the overall pace barely
+ * changes; what changes is phrasing (pause length), pitch (via stability/style) and loudness.
+ *  light     setup, jokes, quick facts (a little faster, brighter)
  *  normal    default storytelling
- *  tense     stakes rising (a little slower, more intense)
- *  weighty   big moments: troops called, war looming (slow, heavy, longer pauses)
- *  punchline the reveal after a beat (slower, deadpan, room around it)
- * gapScale multiplies the pause targets in tighten.py for that scene's words.
+ *  tense     stakes rising (more intense, slightly longer breaths)
+ *  action    race against time, things happening fast (run-on, faster, +1 dB)
+ *  weighty   big moments: the fall, the death, troops called (lower, quieter -2 dB, more pauses, NOT much slower)
+ *  punchline the reveal after a beat (deadpan, room around it)
+ *  trailer   'documentary trailer' mode: breathless ~220 wpm, almost no pauses, wide pitch swings
+ * gapScale multiplies the pause targets in tighten.py for that scene's words (pauses are capped at 0.8 s).
+ * gainDb shifts the voice level for that scene (applied in tighten.py).
  */
 export const DELIVERY = {
-  light: {speed: 1.1, stability: 0.4, style: 0.25, gapScale: 0.9},
-  normal: {speed: 1.04, stability: 0.42, style: 0.3, gapScale: 1},
-  tense: {speed: 0.97, stability: 0.5, style: 0.45, gapScale: 1.3},
-  weighty: {speed: 0.9, stability: 0.55, style: 0.55, gapScale: 1.8},
-  punchline: {speed: 0.93, stability: 0.35, style: 0.5, gapScale: 1.5},
+  light: {speed: 1.08, stability: 0.4, style: 0.3, gapScale: 0.9, gainDb: 0},
+  normal: {speed: 1.04, stability: 0.42, style: 0.35, gapScale: 1, gainDb: 0},
+  tense: {speed: 1.0, stability: 0.45, style: 0.45, gapScale: 1.2, gainDb: 0},
+  action: {speed: 1.08, stability: 0.35, style: 0.5, gapScale: 0.7, gainDb: 1},
+  weighty: {speed: 0.95, stability: 0.6, style: 0.4, gapScale: 1.5, gainDb: -2},
+  punchline: {speed: 0.95, stability: 0.5, style: 0.45, gapScale: 1.4, gainDb: -1},
+  trailer: {speed: 1.12, stability: 0.3, style: 0.6, gapScale: 0.5, gainDb: 0},
 };
 export const deliveryOf = (scene) => {
   const d = scene.delivery ?? 'normal';
@@ -186,10 +193,15 @@ async function main() {
   // where to insert deliberate silence: after the last word of a [beat] or of a scene with pauseAfter
   const inserts = [];
   const gapScale = [];
+  const gainDb = [];
   let k = 0;
   for (const s of sb.scenes) {
-    const gs = deliveryOf(s).gapScale ?? 1;
-    tokens(s.narration).forEach(() => gapScale.push(gs));
+    const d = deliveryOf(s);
+    const gs = d.gapScale ?? 1;
+    tokens(s.narration).forEach(() => {
+      gapScale.push(gs);
+      gainDb.push(d.gainDb ?? 0);
+    });
     const parts = s.narration.split(/\[(?:beat|pause\s*([\d.]+)?)\]/i);
     // parts alternates text, captured-duration, text...
     for (let p = 0; p < parts.length; p += 2) {
@@ -199,7 +211,12 @@ async function main() {
     if (s.pauseAfter) inserts.push({afterWord: k - 1, seconds: s.pauseAfter});
   }
   const cfg = path.join(ROOT, '.cache', id, 'tighten.json');
-  writeJson(cfg, {inserts, gapScale, maxGap: Number(a['max-gap'] ?? 0.28), sentenceGap: Number(a['sentence-gap'] ?? 0.34), commaGap: Number(a['comma-gap'] ?? 0.18)});
+  writeJson(cfg, {
+    inserts, gapScale, gainDb,
+    maxGap: Number(a['max-gap'] ?? 0.28), sentenceGap: Number(a['sentence-gap'] ?? 0.38), commaGap: Number(a['comma-gap'] ?? 0.22),
+    // no natural pause longer than this, even on weighty scenes (reference reels never exceed 0.8 s)
+    maxPause: Number(a['max-pause'] ?? 0.8),
+  });
   execFileSync('python3', [path.join(ROOT, 'scripts', 'tighten.py'), raw, rawWords, cfg, path.join(pub, 'voice.wav'), path.join(reelDir(id), 'words.json')], {stdio: 'inherit'});
 }
 

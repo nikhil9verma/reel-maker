@@ -239,8 +239,8 @@ export interface Scene {
   /** Transition INTO this scene. */
   transition?: Transition;
   sfx?: SfxCue[];
-  /** Voice delivery for this scene: light | normal | tense | weighty | punchline, or explicit settings. */
-  delivery?: 'light' | 'normal' | 'tense' | 'weighty' | 'punchline' | {speed?: number; stability?: number; style?: number; gapScale?: number};
+  /** Voice delivery for this scene: light | normal | tense | action | weighty | punchline | trailer, or explicit settings (see editing-style.md section 13). */
+  delivery?: 'light' | 'normal' | 'tense' | 'action' | 'weighty' | 'punchline' | 'trailer' | {speed?: number; stability?: number; style?: number; gapScale?: number; gainDb?: number};
   /** Hold silence (seconds) after this scene's narration, e.g. before a reveal. */
   pauseAfter?: number;
   notes?: string;
