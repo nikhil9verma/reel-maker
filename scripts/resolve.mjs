@@ -1,0 +1,127 @@
+#!/usr/bin/env node
+/**
+ * storyboard.json + words.json  ->  timeline.json
+ * Maps each scene's narration onto TTS word timestamps and turns every
+ * onWord / at cue into absolute seconds. Also adds automatic SFX for brand beats.
+ *
+ * Usage: node scripts/resolve.mjs <reelId>
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import {args, norm, publicDir, readJson, reelDir, tokens, writeJson} from './lib.mjs';
+
+const AUTO_SFX = {
+  transition: {whip: 'whoosh-fast', ink: 'swoosh-ink', flash: 'riser-short'},
+  stamp: 'stamp',
+  punch: 'pop',
+  impact: 'impact-boom',
+  label: 'tape-rip',
+  route: 'scribble',
+  marker: 'blip',
+  react: 'boing-soft',
+};
+
+export function resolve(id, {showSafeArea = false} = {}) {
+  const dir = reelDir(id);
+  const sb = readJson(path.join(dir, 'storyboard.json'));
+  const words = readJson(path.join(dir, 'words.json'));
+  const fps = sb.fps ?? 30;
+
+  // 1. assign words to scenes by token count, checking text as we go
+  let k = 0;
+  const sceneWords = sb.scenes.map((s) => {
+    const toks = tokens(s.narration);
+    const ws = words.slice(k, k + toks.length);
+    toks.forEach((tok, j) => {
+      if (ws[j] && norm(ws[j].text) !== norm(tok)) console.warn(`[resolve] scene ${s.id}: expected "${tok}" got "${ws[j].text}"`);
+    });
+    k += toks.length;
+    return ws;
+  });
+  if (k !== words.length) console.warn(`[resolve] narration has ${k} words but TTS returned ${words.length}`);
+
+  // 2. scene boundaries: a scene starts just before its first word
+  const LEAD = 0.12;
+  const starts = sceneWords.map((ws, i) => (i === 0 ? 0 : Math.max(0, (ws[0]?.start ?? 0) - LEAD)));
+  const lastWord = words[words.length - 1];
+  const tail = sb.scenes[sb.scenes.length - 1].pauseAfter ?? 0.9;
+  const duration = Math.round(((lastWord?.end ?? 1) + tail) * fps) / fps;
+
+  const sfx = [];
+  const auto = sb.autoSfx !== false;
+  const scenes = sb.scenes.map((s, i) => {
+    const start = starts[i];
+    const end = i + 1 < starts.length ? starts[i + 1] : duration;
+    const ws = sceneWords[i];
+    const find = (word) => {
+      if (!word) return undefined;
+      const n = norm(word);
+      const w = ws.find((x) => norm(x.text) === n) ?? ws.find((x) => norm(x.text).startsWith(n));
+      if (!w) console.warn(`[resolve] scene ${s.id}: onWord "${word}" not found`);
+      return w?.start;
+    };
+    const when = (cue, dflt = 0.15) => find(cue?.onWord) ?? (cue?.at !== undefined ? start + cue.at : start + dflt);
+    const t = {};
+    (s.labels ?? []).forEach((l, j) => (t[`label:${j}`] = when(l)));
+    if (s.stamp) t.stamp = when(s.stamp);
+    if (s.punch) t.punch = when(s.punch);
+    (s.map?.routes ?? []).forEach((r, j) => (t[`route:${j}`] = when(r, 0.3 + j * 0.6)));
+    (s.map?.markers ?? []).forEach((m, j) => (t[`marker:${j}`] = when(m, 0.2 + j * 0.4)));
+    (s.characters ?? []).forEach((c, j) => c.react && (t[`react:${j}`] = when(c.react, (end - start) / 2)));
+    if (s.impactOnWord) t.impact = find(s.impactOnWord);
+    if (s.camera?.shakeOnWord || s.camera?.shakeAt !== undefined) t.shake = find(s.camera.shakeOnWord) ?? start + (s.camera.shakeAt ?? 0);
+    if (t.impact !== undefined && t.shake === undefined) t.shake = t.impact;
+
+    for (const c of s.sfx ?? []) sfx.push({file: c.sfx, at: when(c, 0), gainDb: c.gainDb ?? 0});
+    if (auto) {
+      const tr = s.transition;
+      if (i > 0 && tr && AUTO_SFX.transition[tr]) sfx.push({file: AUTO_SFX.transition[tr], at: Math.max(0, start - 0.05), gainDb: -4});
+      if (t.stamp !== undefined) sfx.push({file: AUTO_SFX.stamp, at: t.stamp, gainDb: 0});
+      if (t.punch !== undefined) sfx.push({file: AUTO_SFX.punch, at: t.punch, gainDb: -3});
+      if (t.impact !== undefined) sfx.push({file: AUTO_SFX.impact, at: t.impact, gainDb: 0});
+      Object.keys(t).forEach((key) => {
+        if (key.startsWith('label:')) sfx.push({file: AUTO_SFX.label, at: t[key], gainDb: -8});
+        if (key.startsWith('route:')) sfx.push({file: AUTO_SFX.route, at: t[key], gainDb: -8});
+        if (key.startsWith('marker:')) sfx.push({file: AUTO_SFX.marker, at: t[key], gainDb: -8});
+        if (key.startsWith('react:')) sfx.push({file: AUTO_SFX.react, at: t[key], gainDb: -9});
+      });
+    }
+
+    const background = {...s.background};
+    if (background.kind === 'image' && !background.src) {
+      const f = `reels/${id}/bg-${s.id}.png`;
+      if (fs.existsSync(path.join(publicDir(id), `bg-${s.id}.png`))) background.src = f;
+      else {
+        console.warn(`[resolve] scene ${s.id}: image background missing, using "${background.fallback ?? 'sky'}" (run npm run images -- ${id})`);
+        Object.assign(background, {kind: background.fallback ?? 'sky'});
+      }
+    }
+    return {...s, background, start, end, words: ws, t};
+  });
+
+  const mix = path.join(publicDir(id), 'mix.wav');
+  const timeline = {
+    id,
+    fps,
+    duration,
+    words,
+    keywords: sb.keywords ?? [],
+    keywordsAlt: sb.keywordsAlt ?? [],
+    cast: sb.cast,
+    scenes,
+    sfx: sfx.sort((a, b) => a.at - b.at),
+    music: sb.music,
+    audio: fs.existsSync(mix) ? `reels/${id}/mix.wav` : undefined,
+    showSafeArea,
+  };
+  writeJson(path.join(dir, 'timeline.json'), timeline);
+  return timeline;
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const a = args();
+  const id = a._[0];
+  if (!id) throw new Error('usage: resolve.mjs <reelId> [--safe]');
+  const tl = resolve(id, {showSafeArea: !!a.safe});
+  console.log(`[resolve] ${id}: ${tl.scenes.length} scenes, ${tl.duration.toFixed(2)} s, ${tl.sfx.length} sfx cues`);
+}

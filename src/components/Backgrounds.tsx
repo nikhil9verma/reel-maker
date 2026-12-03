@@ -1,0 +1,112 @@
+import React from 'react';
+import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {INK, palette} from '../brand/theme';
+import type {Background} from '../lib/types';
+
+/** Flat layered backgrounds in the brand palette (ink outline, flat fill, one shadow tone). */
+export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) => {
+  switch (bg.kind) {
+    case 'image':
+      return (
+        <AbsoluteFill style={{background: palette.parchment}}>
+          {bg.src && <Img src={staticFile(bg.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
+        </AbsoluteFill>
+      );
+    case 'parchment':
+      return <Parchment />;
+    case 'flat':
+      return <AbsoluteFill style={{background: bg.color ?? palette.paper}} />;
+    case 'interior':
+      return <Interior bg={bg} />;
+    case 'sea':
+      return <Landscape sky={palette.sky} ground={bg.ground ?? palette.sea} t={t} sea sun="#FFF1C2" />;
+    case 'sunset':
+      return <Landscape sky={palette.skyWarm} skyTop="#E9866B" ground={bg.ground ?? palette.sand} t={t} sun="#FFE08A" />;
+    case 'night':
+      return <Landscape sky="#2C3566" skyTop={palette.night} ground={bg.ground ?? '#3B4A3A'} t={t} night sun="#F4EFD8" />;
+    case 'sky':
+    default:
+      return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
+  }
+};
+
+const Parchment: React.FC = () => (
+  <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, ${palette.paper} 0%, ${palette.parchment} 55%, ${palette.parchmentDark} 100%)`}}>
+    <svg width={1080} height={1920} style={{position: 'absolute', opacity: 0.35, mixBlendMode: 'multiply'}}>
+      <filter id="fibres">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="3" seed={7} />
+        <feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.42  0 0 0 0 0.25  0 0 0 0.9 -0.25" />
+      </filter>
+      <rect width={1080} height={1920} filter="url(#fibres)" />
+    </svg>
+  </AbsoluteFill>
+);
+
+const Interior: React.FC<{bg: Background}> = ({bg}) => (
+  <AbsoluteFill style={{background: bg.color ?? '#C9A77C'}}>
+    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+      {[0, 1, 2, 3, 4].map((i) => (
+        <rect key={i} x={i * 240 - 40} y={0} width={120} height={1300} fill={palette.shadow} opacity={0.25} />
+      ))}
+      <rect x={0} y={1300} width={1080} height={620} fill={bg.ground ?? '#8A5B3A'} stroke={INK} strokeWidth={6} />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <line key={i} x1={i * 180} y1={1300} x2={i * 180 - 120} y2={1920} stroke={INK} strokeWidth={3} opacity={0.3} />
+      ))}
+    </svg>
+  </AbsoluteFill>
+);
+
+const Landscape: React.FC<{sky: string; skyTop?: string; ground: string; t: number; sea?: boolean; night?: boolean; sun: string}> = ({sky, skyTop, ground, t, sea, night, sun}) => {
+  const horizon = 1250;
+  const top = skyTop ?? sky;
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(${top}, ${sky} 70%)`}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {night &&
+          Array.from({length: 40}, (_, i) => (
+            <circle key={i} cx={(i * 263) % 1080} cy={(i * 137) % 900 + 120} r={2 + (i % 3)} fill="#FFF7D6" opacity={0.5 + 0.5 * Math.sin(t * 2 + i)} />
+          ))}
+        <circle cx={760} cy={520} r={night ? 90 : 120} fill={sun} opacity={0.95} />
+        {!night &&
+          [0, 1, 2].map((i) => {
+            const x = ((i * 410 + t * 18) % 1500) - 250;
+            return (
+              <g key={i} transform={`translate(${x} ${300 + i * 170})`} opacity={0.9}>
+                <ellipse cx={0} cy={0} rx={110} ry={36} fill="#FFFFFF" />
+                <ellipse cx={-50} cy={-22} rx={60} ry={34} fill="#FFFFFF" />
+                <ellipse cx={40} cy={-26} rx={54} ry={30} fill="#FFFFFF" />
+              </g>
+            );
+          })}
+        {/* distant hills */}
+        <path d={`M 0 ${horizon - 80} Q 200 ${horizon - 220} 420 ${horizon - 90} T 820 ${horizon - 120} T 1080 ${horizon - 70} L 1080 ${horizon} L 0 ${horizon} Z`} fill={night ? '#2A3350' : '#9DB8A8'} opacity={0.8} />
+        {sea ? (
+          <g>
+            <rect x={0} y={horizon} width={1080} height={1920 - horizon} fill={ground} />
+            {Array.from({length: 9}, (_, row) => (
+              <path
+                key={row}
+                d={Array.from({length: 14}, (_, k) => {
+                  const x0 = k * 90 - 90 + ((t * 40 * (row % 2 ? 1 : -1)) % 90);
+                  return `M ${x0} ${horizon + 60 + row * 80} q 22 -16 45 0 q 22 16 45 0`;
+                }).join(' ')}
+                fill="none"
+                stroke={palette.seaDark}
+                strokeWidth={6}
+                strokeLinecap="round"
+                opacity={0.6}
+              />
+            ))}
+          </g>
+        ) : (
+          <g>
+            <path d={`M 0 ${horizon} Q 540 ${horizon - 40} 1080 ${horizon} L 1080 1920 L 0 1920 Z`} fill={ground} stroke={INK} strokeWidth={6} />
+            {Array.from({length: 18}, (_, i) => (
+              <path key={i} d={`M ${(i * 211) % 1080} ${horizon + 80 + ((i * 97) % 600)} q 10 -16 20 0`} fill="none" stroke={INK} strokeWidth={4} opacity={0.25} />
+            ))}
+          </g>
+        )}
+      </svg>
+    </AbsoluteFill>
+  );
+};

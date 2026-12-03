@@ -1,0 +1,551 @@
+{
+  "id": "_test",
+  "fps": 30,
+  "duration": 10.9,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.06,
+      "end": 0.412
+    },
+    {
+      "text": "is",
+      "start": 0.43,
+      "end": 0.737
+    },
+    {
+      "text": "a",
+      "start": 0.755,
+      "end": 1.022
+    },
+    {
+      "text": "pipeline",
+      "start": 1.04,
+      "end": 1.556
+    },
+    {
+      "text": "test.",
+      "start": 1.574,
+      "end": 1.931
+    },
+    {
+      "text": "The",
+      "start": 2.219,
+      "end": 2.462
+    },
+    {
+      "text": "king",
+      "start": 2.48,
+      "end": 2.855
+    },
+    {
+      "text": "was",
+      "start": 2.873,
+      "end": 3.268
+    },
+    {
+      "text": "sure",
+      "start": 3.286,
+      "end": 3.678
+    },
+    {
+      "text": "he",
+      "start": 3.696,
+      "end": 3.972
+    },
+    {
+      "text": "would",
+      "start": 3.99,
+      "end": 4.31
+    },
+    {
+      "text": "win.",
+      "start": 4.328,
+      "end": 4.692
+    },
+    {
+      "text": "Then",
+      "start": 5.53,
+      "end": 5.91
+    },
+    {
+      "text": "the",
+      "start": 5.928,
+      "end": 6.171
+    },
+    {
+      "text": "map",
+      "start": 6.189,
+      "end": 6.574
+    },
+    {
+      "text": "changed.",
+      "start": 6.592,
+      "end": 7.111
+    },
+    {
+      "text": "And",
+      "start": 7.399,
+      "end": 7.744
+    },
+    {
+      "text": "his",
+      "start": 7.762,
+      "end": 8.114
+    },
+    {
+      "text": "army",
+      "start": 8.132,
+      "end": 8.481
+    },
+    {
+      "text": "marched",
+      "start": 8.499,
+      "end": 9.023
+    },
+    {
+      "text": "the",
+      "start": 9.041,
+      "end": 9.285
+    },
+    {
+      "text": "wrong",
+      "start": 9.303,
+      "end": 9.729
+    },
+    {
+      "text": "way.",
+      "start": 9.747,
+      "end": 10.087
+    }
+  ],
+  "keywords": [
+    "king",
+    "map",
+    "wrong"
+  ],
+  "keywordsAlt": [
+    "test"
+  ],
+  "cast": {
+    "king": {
+      "name": "The Smug King",
+      "role": "TEST KING",
+      "skin": "#E8B48F",
+      "outfit": "#7B45C2",
+      "outfitDark": "#55288F",
+      "trim": "#F2B33D",
+      "eyeColor": "#7A4E2D",
+      "headgear": "crown",
+      "headgearColor": "#F2B33D",
+      "hair": "short",
+      "hairColor": "#2B1D14",
+      "beard": "long",
+      "cape": true,
+      "capeColor": "#D7372B",
+      "prop": "goblet",
+      "height": 1.12,
+      "girth": 1.12
+    },
+    "general": {
+      "name": "The General",
+      "role": "TEST GENERAL",
+      "skin": "#F6D2B4",
+      "outfit": "#3D6FD8",
+      "outfitDark": "#2A4FA3",
+      "trim": "#F2B33D",
+      "eyeColor": "#3E7CC9",
+      "headgear": "crested-helmet",
+      "headgearColor": "#C9A24A",
+      "beard": "stubble",
+      "hairColor": "#5A3A22",
+      "prop": "map"
+    },
+    "soldier": {
+      "name": "Soldier",
+      "skin": "#C98F64",
+      "outfit": "#7B45C2",
+      "outfitDark": "#55288F",
+      "eyeColor": "#4A3324",
+      "headgear": "round-helmet",
+      "headgearColor": "#9AA3B5",
+      "prop": "spear",
+      "height": 0.9
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "This is a pipeline test. The king was sure he would win.",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          960
+        ]
+      },
+      "characters": [
+        {
+          "who": "king",
+          "x": 560,
+          "y": 1230,
+          "scale": 1.1,
+          "expression": "smug",
+          "pose": "hold",
+          "enter": "pop",
+          "react": {
+            "expression": "happy",
+            "onWord": "sure",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "stamp": {
+        "text": "TEST",
+        "sub": "pipeline check",
+        "onWord": "test",
+        "x": 560,
+        "y": 560
+      },
+      "labels": [
+        {
+          "kicker": "the king",
+          "title": "Smug Royal",
+          "onWord": "king",
+          "x": 90,
+          "y": 260,
+          "hold": 1.6
+        }
+      ],
+      "start": 0,
+      "end": 5.41,
+      "words": [
+        {
+          "text": "This",
+          "start": 0.06,
+          "end": 0.412
+        },
+        {
+          "text": "is",
+          "start": 0.43,
+          "end": 0.737
+        },
+        {
+          "text": "a",
+          "start": 0.755,
+          "end": 1.022
+        },
+        {
+          "text": "pipeline",
+          "start": 1.04,
+          "end": 1.556
+        },
+        {
+          "text": "test.",
+          "start": 1.574,
+          "end": 1.931
+        },
+        {
+          "text": "The",
+          "start": 2.219,
+          "end": 2.462
+        },
+        {
+          "text": "king",
+          "start": 2.48,
+          "end": 2.855
+        },
+        {
+          "text": "was",
+          "start": 2.873,
+          "end": 3.268
+        },
+        {
+          "text": "sure",
+          "start": 3.286,
+          "end": 3.678
+        },
+        {
+          "text": "he",
+          "start": 3.696,
+          "end": 3.972
+        },
+        {
+          "text": "would",
+          "start": 3.99,
+          "end": 4.31
+        },
+        {
+          "text": "win.",
+          "start": 4.328,
+          "end": 4.692
+        }
+      ],
+      "t": {
+        "label:0": 2.48,
+        "stamp": 1.574,
+        "react:0": 3.286
+      }
+    },
+    {
+      "id": "s2",
+      "narration": "[beat] Then the map changed.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "map": {
+        "land": [
+          {
+            "d": "M 120 380 C 260 280, 520 320, 620 420 C 760 560, 900 500, 930 680 C 960 860, 760 960, 640 920 C 520 880, 380 1000, 240 900 C 100 800, 40 500, 120 380 Z",
+            "label": "Kingdom",
+            "labelAt": [
+              400,
+              500
+            ]
+          },
+          {
+            "d": "M 200 1060 C 420 1000, 700 1040, 880 1120 C 960 1180, 900 1240, 760 1250 C 520 1270, 260 1250, 180 1190 C 120 1140, 140 1090, 200 1060 Z",
+            "label": "Rivals",
+            "labelAt": [
+              540,
+              1150
+            ]
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                380,
+                620
+              ],
+              [
+                520,
+                760
+              ],
+              [
+                600,
+                920
+              ],
+              [
+                560,
+                1100
+              ]
+            ],
+            "onWord": "map",
+            "duration": 1
+          }
+        ],
+        "markers": [
+          {
+            "x": 380,
+            "y": 620,
+            "label": "Capital",
+            "at": 0.1
+          }
+        ]
+      },
+      "start": 5.41,
+      "end": 7.279,
+      "words": [
+        {
+          "text": "Then",
+          "start": 5.53,
+          "end": 5.91
+        },
+        {
+          "text": "the",
+          "start": 5.928,
+          "end": 6.171
+        },
+        {
+          "text": "map",
+          "start": 6.189,
+          "end": 6.574
+        },
+        {
+          "text": "changed.",
+          "start": 6.592,
+          "end": 7.111
+        }
+      ],
+      "t": {
+        "route:0": 6.189,
+        "marker:0": 5.51
+      }
+    },
+    {
+      "id": "s3",
+      "narration": "And his army marched the wrong way.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "prompt": "a wide sunny ancient plain with distant hills, a small stone fortress far away on the left, a few olive trees at the edges, clear sky"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "crowds": [
+        {
+          "who": "soldier",
+          "x": 40,
+          "y": 1250,
+          "rows": 3,
+          "cols": 6,
+          "spacingX": 150,
+          "spacingY": 70,
+          "scale": 0.45,
+          "facing": "left",
+          "march": true
+        }
+      ],
+      "characters": [
+        {
+          "who": "general",
+          "x": 760,
+          "y": 1330,
+          "scale": 0.95,
+          "expression": "shocked",
+          "pose": "facepalm",
+          "enter": "slide-right",
+          "sweat": true,
+          "react": {
+            "expression": "angry",
+            "onWord": "wrong",
+            "pose": "point"
+          }
+        }
+      ],
+      "impactOnWord": "wrong",
+      "punch": {
+        "text": "Oops",
+        "onWord": "wrong"
+      },
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "at": 0.1,
+          "gainDb": -8
+        }
+      ],
+      "pauseAfter": 0.8,
+      "start": 7.279,
+      "end": 10.9,
+      "words": [
+        {
+          "text": "And",
+          "start": 7.399,
+          "end": 7.744
+        },
+        {
+          "text": "his",
+          "start": 7.762,
+          "end": 8.114
+        },
+        {
+          "text": "army",
+          "start": 8.132,
+          "end": 8.481
+        },
+        {
+          "text": "marched",
+          "start": 8.499,
+          "end": 9.023
+        },
+        {
+          "text": "the",
+          "start": 9.041,
+          "end": 9.285
+        },
+        {
+          "text": "wrong",
+          "start": 9.303,
+          "end": 9.729
+        },
+        {
+          "text": "way.",
+          "start": 9.747,
+          "end": 10.087
+        }
+      ],
+      "t": {
+        "punch": 9.303,
+        "react:0": 9.303,
+        "impact": 9.303,
+        "shake": 9.303
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "stamp",
+      "at": 1.574,
+      "gainDb": 0
+    },
+    {
+      "file": "tape-rip",
+      "at": 2.48,
+      "gainDb": -8
+    },
+    {
+      "file": "boing-soft",
+      "at": 3.286,
+      "gainDb": -9
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 5.36,
+      "gainDb": -4
+    },
+    {
+      "file": "blip",
+      "at": 5.51,
+      "gainDb": -8
+    },
+    {
+      "file": "scribble",
+      "at": 6.189,
+      "gainDb": -8
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 7.229,
+      "gainDb": -4
+    },
+    {
+      "file": "footsteps-march",
+      "at": 7.379,
+      "gainDb": -8
+    },
+    {
+      "file": "pop",
+      "at": 9.303,
+      "gainDb": -3
+    },
+    {
+      "file": "impact-boom",
+      "at": 9.303,
+      "gainDb": 0
+    },
+    {
+      "file": "boing-soft",
+      "at": 9.303,
+      "gainDb": -9
+    }
+  ],
+  "music": {
+    "track": "epic-tension",
+    "gainDb": -15
+  },
+  "audio": "reels/_test/mix.wav",
+  "showSafeArea": false
+}

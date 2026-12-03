@@ -1,0 +1,11 @@
+node_modules/
+out/
+build/
+.cache/
+*.log
+.env
+.env.*
+!.env.example
+public/reels/*/voice-raw.*
+public/reels/*/mix-pre.wav
+__pycache__/
