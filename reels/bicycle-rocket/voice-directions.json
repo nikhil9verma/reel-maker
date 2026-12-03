@@ -4,8 +4,7 @@
   "breakBefore": [
     "poor",
     "bishop",
-    "launch-eve",
-    "liftoff"
+    "launch-eve"
   ],
   "scenes": {
     "hook-bike": {
@@ -21,7 +20,7 @@
       "style": "warm, a small wonder-filled lift on 'rockets'"
     },
     "laugh": {
-      "style": "mocking, imitating the sneering critics"
+      "style": "mocking, a sneer, quick"
     },
     "thumba": {
       "style": "energised, the plot moving, brisk"
@@ -40,9 +39,6 @@
     },
     "lab": {
       "style": "excited, building momentum"
-    },
-    "carts": {
-      "style": "light and amused, a grin on 'bicycle'"
     },
     "launch-eve": {
       "style": "hushed suspense, then dread on 'everything goes wrong'"
@@ -69,13 +65,10 @@
       "style": "breathless wonder, then proud and slow on 'India has touched space'"
     },
     "moral": {
-      "style": "lowest and most intimate of the story, a knowing smile, final"
+      "style": "lowest and most intimate of the story, warm, a knowing smile on the last line"
     },
     "hook-kalam": {
       "style": "drops low and quiet, full of awe, like sharing a secret"
-    },
-    "telegram": {
-      "style": "warm and amused, then playful, imitating a giddy scientist on 'Gee whiz, wonderful rocket shot'"
     }
   }
 }

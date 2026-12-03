@@ -16,12 +16,11 @@
     "hand",
     "arms",
     "Lift-off",
-    "whiz",
+    "dream",
     "bicycle."
   ],
   "keywordsAlt": [
     "space",
-    "space?",
     "space.",
     "India",
     "India's",
@@ -29,8 +28,7 @@
     "Kerala",
     "Sarabhai",
     "Kalam",
-    "orange",
-    "telegram"
+    "orange"
   ],
   "score": [
     {
@@ -44,7 +42,7 @@
     {
       "track": "score-thumba-church",
       "from": "bishop",
-      "to": "carts",
+      "to": "lab",
       "gainDb": -19,
       "fadeIn": 1.0,
       "fadeOut": 0.6,
@@ -340,7 +338,7 @@
     },
     {
       "id": "poor",
-      "narration": "1962. India is fifteen years free. Millions are hungry.",
+      "narration": "1962. India can barely feed itself.",
       "transition": "ink",
       "background": {
         "kind": "sunset",
@@ -372,7 +370,7 @@
     },
     {
       "id": "dream",
-      "narration": "And Vikram Sarabhai wants... rockets.",
+      "narration": "But Vikram Sarabhai wants... rockets.",
       "transition": "whip",
       "background": {
         "kind": "night"
@@ -420,7 +418,7 @@
     },
     {
       "id": "laugh",
-      "narration": "People laugh. A country that can't feed itself... wants space?",
+      "narration": "People laugh.",
       "transition": "cut",
       "background": {
         "kind": "flat",
@@ -449,12 +447,7 @@
           "scale": 1.15,
           "facing": "right",
           "expression": "smug",
-          "pose": "point",
-          "react": {
-            "expression": "happy",
-            "onWord": "space",
-            "pose": "shrug"
-          }
+          "pose": "point"
         }
       ],
       "sfx": [
@@ -469,7 +462,7 @@
     },
     {
       "id": "thumba",
-      "narration": "He finds the perfect spot. Thumba, a fishing village in Kerala.",
+      "narration": "He picks Thumba, a fishing village in Kerala.",
       "transition": "ink",
       "background": {
         "kind": "sky",
@@ -591,7 +584,7 @@
     },
     {
       "id": "bishop",
-      "narration": "On Sunday, the bishop turns to his people.",
+      "narration": "The bishop asks his people.",
       "transition": "ink",
       "background": {
         "kind": "interior",
@@ -619,7 +612,7 @@
           "expression": "neutral",
           "react": {
             "expression": "determined",
-            "onWord": "turns",
+            "onWord": "asks",
             "pose": "arms-up"
           }
         }
@@ -790,68 +783,8 @@
       "delivery": "action"
     },
     {
-      "id": "carts",
-      "narration": "Parts arrive by bullock cart... and bicycle.",
-      "transition": "whip",
-      "background": {
-        "kind": "sky",
-        "ground": "#E9C98B"
-      },
-      "camera": {
-        "move": "pan-right"
-      },
-      "objects": [
-        {
-          "kind": "palm",
-          "x": 140,
-          "y": 1250,
-          "scale": 0.95
-        },
-        {
-          "kind": "church",
-          "x": 860,
-          "y": 1180,
-          "scale": 0.6
-        },
-        {
-          "kind": "bicycle",
-          "variant": "cargo",
-          "x": 470,
-          "y": 1320,
-          "scale": 1.3,
-          "enter": "slide-left",
-          "onWord": "bicycle"
-        }
-      ],
-      "characters": [
-        {
-          "who": "engineer",
-          "x": 760,
-          "y": 1330,
-          "scale": 1.0,
-          "facing": "left",
-          "expression": "happy",
-          "pose": "hold",
-          "enter": "slide-left"
-        }
-      ],
-      "punch": {
-        "text": "BY BICYCLE",
-        "onWord": "bicycle",
-        "y": 470
-      },
-      "sfx": [
-        {
-          "sfx": "bicycle-bell",
-          "onWord": "bicycle",
-          "gainDb": -5
-        }
-      ],
-      "delivery": "light"
-    },
-    {
       "id": "launch-eve",
-      "narration": "November 21st, 1963. Launch day. And everything goes wrong.",
+      "narration": "November 21st, 1963. And everything goes wrong.",
       "transition": "ink",
       "background": {
         "kind": "sunset",
@@ -911,7 +844,7 @@
     },
     {
       "id": "payload",
-      "narration": "The payload doesn't fit. Young engineers, one of them Abdul Kalam, scrape it down by hand.",
+      "narration": "The payload doesn't fit. Kalam and his team scrape it down by hand.",
       "transition": "cut",
       "background": {
         "kind": "interior",
@@ -986,7 +919,7 @@
     },
     {
       "id": "crane",
-      "narration": "The crane starts leaking. So they lift the rocket... with their own arms.",
+      "narration": "The crane leaks. So they lift the rocket... with their own arms.",
       "transition": "cut",
       "background": {
         "kind": "sunset",
@@ -1047,7 +980,7 @@
       "sfx": [
         {
           "sfx": "thud",
-          "onWord": "leaking",
+          "onWord": "leaks",
           "gainDb": -6
         }
       ],
@@ -1206,7 +1139,7 @@
     },
     {
       "id": "glow",
-      "narration": "Minutes later, an orange cloud glows over the sea. India... has touched space.",
+      "narration": "Minutes later, an orange cloud glows over the sea. India... has reached space.",
       "transition": "cut",
       "background": {
         "kind": "night",
@@ -1264,62 +1197,8 @@
       "delivery": "weighty"
     },
     {
-      "id": "telegram",
-      "narration": "That night, Sarabhai sends a telegram home. \"Gee whiz... wonderful rocket shot.\"",
-      "transition": "cut",
-      "background": {
-        "kind": "night",
-        "ground": "#2F4A3A"
-      },
-      "camera": {
-        "move": "push-in",
-        "amount": 1.12,
-        "focus": [
-          540,
-          1050
-        ]
-      },
-      "objects": [
-        {
-          "kind": "newspaper",
-          "x": 770,
-          "y": 1250,
-          "scale": 0.75,
-          "text": "GEE WHIZ|WONDERFUL|ROCKET SHOT",
-          "onWord": "telegram",
-          "enter": "drop",
-          "variant": "telegram"
-        }
-      ],
-      "characters": [
-        {
-          "who": "sarabhai",
-          "x": 330,
-          "y": 1330,
-          "scale": 1.2,
-          "facing": "right",
-          "expression": "happy",
-          "pose": "arms-up"
-        }
-      ],
-      "punch": {
-        "text": "GEE WHIZ!",
-        "onWord": "whiz",
-        "y": 480,
-        "color": "#FFB347"
-      },
-      "sfx": [
-        {
-          "sfx": "newspaper-slap",
-          "onWord": "telegram",
-          "gainDb": -8
-        }
-      ],
-      "delivery": "light"
-    },
-    {
       "id": "moral",
-      "narration": "And it all began... on a bicycle.",
+      "narration": "So the next time someone laughs at your dream... remember: India's first rocket rode a bicycle.",
       "transition": "ink",
       "background": {
         "kind": "sky",
