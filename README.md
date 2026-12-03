@@ -12,7 +12,9 @@ timeline.json ──► mix.py ──► mix.wav     (music ducked under voice, 
 ```
 
 The production brief and style analysis live in the project files (`reel-production-system.md`,
-`editing-style.md`). The brand rules are in [docs/BRAND.md](docs/BRAND.md).
+`editing-style.md`). The brand rules are in [docs/BRAND.md](docs/BRAND.md); the full animation style guide (art style,
+measured colors, characters, text, camera, transitions, composition) is [docs/STYLE-GUIDE.md](docs/STYLE-GUIDE.md).
+Read it before storyboarding a reel.
 
 ## Setup
 

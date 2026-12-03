@@ -3,6 +3,9 @@
 Original look for the page, built to be clearly different from the stickman-history genre
 (see the "do not copy" list in `editing-style.md`).
 
+The complete animation reference, with colors measured from the reference videos, scene palettes,
+expressions, text, camera and composition rules, is [STYLE-GUIDE.md](STYLE-GUIDE.md).
+
 ![King sheet](character-sheet-king.png)
 ![General sheet](character-sheet-general.png)
 
