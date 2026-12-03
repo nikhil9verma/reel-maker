@@ -196,6 +196,7 @@ async function main() {
   const outDir = a['out-dir'] ? path.resolve(a['out-dir']) : null;
   if (outDir) fs.mkdirSync(outDir, {recursive: true});
   const raw = path.join(outDir ?? pub, 'voice-raw.wav');
+  if (provider === 'gemini') a.model ??= 'gemini-3.1-flash-tts-preview';
   const tmp = path.join(ROOT, '.cache', id, `tts-${provider}${a.model ? '-' + a.model : ''}`);
   let words;
   if (provider === 'espeak') words = espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak'));
