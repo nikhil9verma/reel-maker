@@ -1,0 +1,22 @@
+{
+  "_about": "Campfire-story mode. Clipped present-tense phrases; weighty lines lower and quieter, not slower; a hush before reveals; the lowest, most intimate read at the end.",
+  "persona": "A gripping storyteller telling an unbelievable true war story at night. Deep, brisk and alive, never an announcer. Tight pauses.",
+  "breakBefore": ["orders", "traveler"],
+  "scenes": {
+    "hook": {"style": "low and intense, leaning in, letting the absurdity land on 'still fighting'"},
+    "year": {"style": "a hush, then a quiet, disbelieving reveal on 'nineteen seventy-four'"},
+    "land": {"style": "steady storyteller, setting the scene, brisk"},
+    "orders": {"style": "hard and military, each order like a hammer, then grave on 'by your own hand'"},
+    "ends": {"style": "soft, almost relieved, then flat on 'the war ends'"},
+    "leaflets": {"style": "wry, a dry smirk on 'he calls them a trick'"},
+    "letters": {"style": "quieter, stung, then bitter on 'a trick'"},
+    "men": {"style": "low and heavy, grieving, quiet"},
+    "villagers": {"style": "lowest and coldest, sober and serious, no drama"},
+    "traveler": {"style": "suspense rising, then a gasp of surprise on 'finds him'"},
+    "refuse": {"style": "firm and stubborn, then proud and absolute on 'only his commander'"},
+    "bookseller": {"style": "building curiosity, a beat, then a gentle amused reveal on 'a bookseller'"},
+    "order": {"style": "slow-burning, solemn, then very quiet on 'stop fighting'"},
+    "rifle": {"style": "barely above a whisper, heartbroken"},
+    "end": {"style": "lowest and most intimate of the story, heavy with meaning, a long breath on 'twenty-nine years'"}
+  }
+}

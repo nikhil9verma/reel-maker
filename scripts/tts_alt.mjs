@@ -94,7 +94,7 @@ export async function gemini(id, scenes, outWav, tmp, {model = 'gemini-3.8-flash
       console.log(`[voice] group ${g + 1}/${groups.length} cached ${f}: missed ${res.missed}/${n}, extra ${extra}`);
       if (!best || bad < best.bad) best = {wav, res, bad};
     }
-    for (let attempt = cached.length + 1; attempt <= 3 && !(best && best.bad <= 0.08); attempt++) {
+    for (let attempt = cached.length + 1; attempt <= 3 && !(best && best.bad <= Number(process.env.VOICE_MAX_BAD ?? 0.1)); attempt++) {
       let r;
       if (model.startsWith('gemini-3.8')) {
         // one request, one content item per scene, each with its own style
