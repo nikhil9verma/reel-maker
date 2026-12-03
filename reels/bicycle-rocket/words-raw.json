@@ -1,1212 +1,742 @@
 [
   {
     "text": "This",
-    "start": 0.32,
-    "end": 0.56
+    "start": 0,
+    "end": 0.31
   },
   {
     "text": "rocket",
-    "start": 0.56,
-    "end": 1.11
+    "start": 0.32,
+    "end": 0.87
   },
   {
     "text": "is",
-    "start": 1.28,
-    "end": 1.56
+    "start": 0.88,
+    "end": 1.12
   },
   {
     "text": "going",
-    "start": 1.6,
-    "end": 1.86
+    "start": 1.12,
+    "end": 1.33
   },
   {
     "text": "to",
-    "start": 1.92,
-    "end": 2.15
+    "start": 1.36,
+    "end": 1.59
   },
   {
     "text": "space.",
-    "start": 2.16,
-    "end": 2.67
+    "start": 1.6,
+    "end": 2.13
   },
   {
     "text": "And",
-    "start": 2.88,
-    "end": 3.09
+    "start": 2.56,
+    "end": 2.79
   },
   {
     "text": "right",
-    "start": 3.12,
-    "end": 3.21
+    "start": 2.8,
+    "end": 3.03
   },
   {
     "text": "now...",
-    "start": 3.28,
-    "end": 3.4
+    "start": 3.04,
+    "end": 3.17
   },
   {
     "text": "it's",
-    "start": 3.76,
-    "end": 4.21
+    "start": 3.6,
+    "end": 3.9
   },
   {
     "text": "riding",
-    "start": 4.24,
-    "end": 4.63
+    "start": 3.92,
+    "end": 4.39
   },
   {
     "text": "on",
-    "start": 4.64,
-    "end": 4.79
+    "start": 4.4,
+    "end": 4.55
   },
   {
     "text": "a",
-    "start": 4.8,
-    "end": 4.84
+    "start": 4.56,
+    "end": 4.67
   },
   {
     "text": "bicycle.",
-    "start": 4.96,
-    "end": 6.25
+    "start": 4.72,
+    "end": 5.21
   },
   {
     "text": "Its",
-    "start": 6.8,
-    "end": 7.11
+    "start": 5.92,
+    "end": 6.23
   },
   {
     "text": "lab?",
-    "start": 7.12,
-    "end": 7.39
+    "start": 6.24,
+    "end": 6.48
   },
   {
     "text": "A",
-    "start": 7.6,
-    "end": 7.73
+    "start": 6.96,
+    "end": 7.19
   },
   {
     "text": "church.",
-    "start": 7.84,
-    "end": 8.17
-  },
-  {
-    "text": "Its",
-    "start": 8.32,
-    "end": 8.49
-  },
-  {
-    "text": "office?",
-    "start": 8.56,
-    "end": 8.86
-  },
-  {
-    "text": "The",
-    "start": 9.12,
-    "end": 9.2
-  },
-  {
-    "text": "bishop's",
-    "start": 9.28,
-    "end": 10
-  },
-  {
-    "text": "house.",
-    "start": 10,
-    "end": 10.71
+    "start": 7.2,
+    "end": 8.09
   },
   {
     "text": "And",
-    "start": 10.72,
-    "end": 10.88
+    "start": 8.16,
+    "end": 8.39
   },
   {
     "text": "one",
-    "start": 10.96,
-    "end": 11.27
+    "start": 8.4,
+    "end": 8.63
   },
   {
     "text": "young",
-    "start": 11.28,
-    "end": 11.59
+    "start": 8.64,
+    "end": 8.88
   },
   {
     "text": "engineer",
-    "start": 11.6,
-    "end": 12.23
+    "start": 8.88,
+    "end": 9.35
   },
   {
     "text": "here...",
-    "start": 12.24,
-    "end": 12.35
+    "start": 9.36,
+    "end": 9.47
   },
   {
     "text": "will",
-    "start": 12.72,
-    "end": 12.96
+    "start": 9.68,
+    "end": 9.92
   },
   {
     "text": "one",
-    "start": 12.96,
-    "end": 13.19
+    "start": 9.92,
+    "end": 10.15
   },
   {
     "text": "day",
-    "start": 13.2,
-    "end": 13.51
+    "start": 10.16,
+    "end": 10.37
   },
   {
     "text": "become",
-    "start": 13.52,
-    "end": 13.73
+    "start": 10.4,
+    "end": 10.71
   },
   {
     "text": "President",
-    "start": 13.84,
-    "end": 14.38
+    "start": 10.72,
+    "end": 11.16
   },
   {
     "text": "of",
-    "start": 14.4,
-    "end": 14.49
+    "start": 11.2,
+    "end": 11.32
   },
   {
     "text": "India.",
-    "start": 14.56,
-    "end": 14.92
+    "start": 11.44,
+    "end": 11.87
   },
   {
     "text": "1962.",
-    "start": 15.491,
-    "end": 16.371
+    "start": 12.373,
+    "end": 13.153
   },
   {
     "text": "India",
-    "start": 17.171,
-    "end": 17.561
+    "start": 13.493,
+    "end": 13.883
   },
   {
-    "text": "is",
-    "start": 17.571,
-    "end": 17.801
+    "text": "can",
+    "start": 13.893,
+    "end": 14.043
   },
   {
-    "text": "just",
-    "start": 17.811,
-    "end": 18.021
-  },
-  {
-    "text": "fifteen",
-    "start": 18.051,
-    "end": 18.521
-  },
-  {
-    "text": "years",
-    "start": 18.531,
-    "end": 18.761
-  },
-  {
-    "text": "free,",
-    "start": 18.771,
-    "end": 19.021
-  },
-  {
-    "text": "and",
-    "start": 19.331,
-    "end": 19.571
-  },
-  {
-    "text": "millions",
-    "start": 19.571,
-    "end": 20.131
-  },
-  {
-    "text": "are",
-    "start": 20.131,
-    "end": 20.241
-  },
-  {
-    "text": "poor.",
-    "start": 20.291,
-    "end": 20.951
-  },
-  {
-    "text": "And",
-    "start": 21.011,
-    "end": 21.171
-  },
-  {
-    "text": "one",
-    "start": 21.171,
-    "end": 21.481
-  },
-  {
-    "text": "scientist,",
-    "start": 21.491,
-    "end": 22.081
-  },
-  {
-    "text": "Vikram",
-    "start": 22.211,
-    "end": 22.681
-  },
-  {
-    "text": "Sarabhai,",
-    "start": 22.691,
-    "end": 23.341
-  },
-  {
-    "text": "dreams",
-    "start": 23.491,
-    "end": 23.891
-  },
-  {
-    "text": "of...",
-    "start": 23.891,
-    "end": 23.941
-  },
-  {
-    "text": "rockets.",
-    "start": 24.211,
-    "end": 24.821
-  },
-  {
-    "text": "People",
-    "start": 25.731,
-    "end": 26.051
-  },
-  {
-    "text": "laugh.",
-    "start": 26.051,
-    "end": 26.671
-  },
-  {
-    "text": "A",
-    "start": 26.691,
-    "end": 26.841
-  },
-  {
-    "text": "country",
-    "start": 26.851,
-    "end": 27.091
-  },
-  {
-    "text": "that",
-    "start": 27.091,
-    "end": 27.211
-  },
-  {
-    "text": "can't",
-    "start": 27.251,
-    "end": 27.461
+    "text": "barely",
+    "start": 14.053,
+    "end": 14.343
   },
   {
     "text": "feed",
-    "start": 27.571,
-    "end": 27.801
+    "start": 14.373,
+    "end": 14.613
   },
   {
-    "text": "itself...",
-    "start": 27.811,
-    "end": 28.081
-  },
-  {
-    "text": "wants",
-    "start": 28.291,
-    "end": 28.671
-  },
-  {
-    "text": "space?",
-    "start": 28.691,
-    "end": 29.481
+    "text": "itself.",
+    "start": 14.613,
+    "end": 14.903
   },
   {
     "text": "But",
-    "start": 29.491,
-    "end": 29.641
+    "start": 15.253,
+    "end": 15.293
+  },
+  {
+    "text": "Vikram",
+    "start": 15.413,
+    "end": 15.963
   },
   {
     "text": "Sarabhai",
-    "start": 29.651,
-    "end": 30.441
+    "start": 15.973,
+    "end": 16.603
   },
   {
-    "text": "finds",
-    "start": 30.451,
-    "end": 30.601
+    "text": "wants...",
+    "start": 16.613,
+    "end": 16.743
   },
   {
-    "text": "the",
-    "start": 30.611,
-    "end": 30.651
+    "text": "rockets.",
+    "start": 17.013,
+    "end": 17.593
   },
   {
-    "text": "perfect",
-    "start": 30.771,
-    "end": 31.321
+    "text": "People",
+    "start": 18.053,
+    "end": 18.363
   },
   {
-    "text": "spot.",
-    "start": 31.331,
-    "end": 31.611
+    "text": "laugh.",
+    "start": 18.373,
+    "end": 18.703
+  },
+  {
+    "text": "He",
+    "start": 19.333,
+    "end": 19.373
+  },
+  {
+    "text": "picks",
+    "start": 19.573,
+    "end": 19.963
   },
   {
     "text": "Thumba,",
-    "start": 31.891,
-    "end": 32.541
+    "start": 19.973,
+    "end": 20.603
   },
   {
     "text": "a",
-    "start": 32.611,
-    "end": 32.671
-  },
-  {
-    "text": "Kerala",
-    "start": 32.691,
-    "end": 33.171
+    "start": 20.613,
+    "end": 20.673
   },
   {
     "text": "fishing",
-    "start": 33.171,
-    "end": 33.401
+    "start": 20.693,
+    "end": 20.933
   },
   {
     "text": "village",
-    "start": 33.411,
-    "end": 33.801
-  },
-  {
-    "text": "near",
-    "start": 33.811,
-    "end": 34.001
-  },
-  {
-    "text": "Earth's",
-    "start": 34.051,
-    "end": 34.441
-  },
-  {
-    "text": "magnetic",
-    "start": 34.451,
-    "end": 34.901
-  },
-  {
-    "text": "equator.",
-    "start": 34.931,
-    "end": 35.341
-  },
-  {
-    "text": "But",
-    "start": 35.942,
-    "end": 36.252
-  },
-  {
-    "text": "right",
-    "start": 36.262,
-    "end": 36.532
+    "start": 20.933,
+    "end": 21.243
   },
   {
     "text": "in",
-    "start": 36.582,
-    "end": 36.812
+    "start": 21.253,
+    "end": 21.323
   },
   {
-    "text": "the",
-    "start": 36.822,
-    "end": 36.982
-  },
-  {
-    "text": "middle...",
-    "start": 36.982,
-    "end": 37.292
-  },
-  {
-    "text": "stands",
-    "start": 37.702,
-    "end": 38.252
-  },
-  {
-    "text": "a",
-    "start": 38.262,
-    "end": 38.322
-  },
-  {
-    "text": "church.",
-    "start": 38.422,
-    "end": 39.282
-  },
-  {
-    "text": "So",
-    "start": 39.302,
-    "end": 39.472
-  },
-  {
-    "text": "Sarabhai",
-    "start": 39.622,
-    "end": 40.332
-  },
-  {
-    "text": "meets",
-    "start": 40.342,
-    "end": 40.502
-  },
-  {
-    "text": "the",
-    "start": 40.502,
-    "end": 40.582
-  },
-  {
-    "text": "bishop.",
-    "start": 40.582,
-    "end": 41.362
-  },
-  {
-    "text": "On",
-    "start": 41.382,
-    "end": 41.622
-  },
-  {
-    "text": "Sunday,",
-    "start": 41.622,
-    "end": 42.172
-  },
-  {
-    "text": "after",
-    "start": 42.182,
-    "end": 42.412
-  },
-  {
-    "text": "mass,",
-    "start": 42.422,
-    "end": 42.792
-  },
-  {
-    "text": "the",
-    "start": 42.902,
-    "end": 43.062
-  },
-  {
-    "text": "bishop",
-    "start": 43.062,
-    "end": 43.372
-  },
-  {
-    "text": "turns",
-    "start": 43.462,
-    "end": 43.692
-  },
-  {
-    "text": "to",
-    "start": 43.702,
-    "end": 43.852
-  },
-  {
-    "text": "his",
-    "start": 43.862,
-    "end": 44.092
-  },
-  {
-    "text": "people.",
-    "start": 44.102,
-    "end": 44.222
-  },
-  {
-    "text": "\"My",
-    "start": 44.982,
-    "end": 45.382
-  },
-  {
-    "text": "children...",
-    "start": 45.382,
-    "end": 45.812
-  },
-  {
-    "text": "a",
-    "start": 46.342,
-    "end": 46.582
-  },
-  {
-    "text": "scientist",
-    "start": 46.582,
-    "end": 47.252
-  },
-  {
-    "text": "wants",
-    "start": 47.302,
-    "end": 47.692
-  },
-  {
-    "text": "our",
-    "start": 47.702,
-    "end": 47.932
-  },
-  {
-    "text": "church.\"",
-    "start": 47.942,
-    "end": 48.322
-  },
-  {
-    "text": "And",
-    "start": 49.222,
-    "end": 49.412
-  },
-  {
-    "text": "the",
-    "start": 49.462,
-    "end": 49.602
-  },
-  {
-    "text": "whole",
-    "start": 49.702,
-    "end": 50.172
-  },
-  {
-    "text": "church",
-    "start": 50.182,
-    "end": 50.582
-  },
-  {
-    "text": "answers...",
-    "start": 50.582,
-    "end": 51.082
-  },
-  {
-    "text": "\"Amen.\"",
-    "start": 51.862,
-    "end": 52.292
-  },
-  {
-    "text": "The",
-    "start": 53.028,
-    "end": 53.258
-  },
-  {
-    "text": "villagers",
-    "start": 53.268,
-    "end": 53.898
-  },
-  {
-    "text": "get",
-    "start": 53.908,
-    "end": 54.138
-  },
-  {
-    "text": "a",
-    "start": 54.148,
-    "end": 54.298
-  },
-  {
-    "text": "brand-new",
-    "start": 54.298,
-    "end": 54.969
-  },
-  {
-    "text": "church.",
-    "start": 55.028,
-    "end": 55.768
-  },
-  {
-    "text": "And",
-    "start": 55.828,
-    "end": 56.138
-  },
-  {
-    "text": "the",
-    "start": 56.148,
-    "end": 56.348
-  },
-  {
-    "text": "old",
-    "start": 56.388,
-    "end": 56.698
-  },
-  {
-    "text": "prayer",
-    "start": 56.708,
-    "end": 57.098
-  },
-  {
-    "text": "hall",
-    "start": 57.108,
-    "end": 57.498
-  },
-  {
-    "text": "becomes",
-    "start": 57.508,
-    "end": 57.828
-  },
-  {
-    "text": "India's",
-    "start": 57.828,
-    "end": 58.538
-  },
-  {
-    "text": "first",
-    "start": 58.548,
-    "end": 58.788
-  },
-  {
-    "text": "rocket",
-    "start": 58.788,
-    "end": 59.348
-  },
-  {
-    "text": "lab.",
-    "start": 59.348,
-    "end": 59.748
-  },
-  {
-    "text": "November",
-    "start": 60.548,
-    "end": 61.088
-  },
-  {
-    "text": "21st,",
-    "start": 61.108,
-    "end": 61.858
-  },
-  {
-    "text": "1963.",
-    "start": 62.148,
-    "end": 62.978
-  },
-  {
-    "text": "A",
-    "start": 63.428,
-    "end": 63.578
-  },
-  {
-    "text": "small",
-    "start": 63.588,
-    "end": 63.978
-  },
-  {
-    "text": "American",
-    "start": 63.988,
-    "end": 64.538
-  },
-  {
-    "text": "rocket",
-    "start": 64.548,
-    "end": 64.938
-  },
-  {
-    "text": "stands",
-    "start": 64.948,
-    "end": 65.258
-  },
-  {
-    "text": "by",
-    "start": 65.268,
-    "end": 65.418
-  },
-  {
-    "text": "the",
-    "start": 65.428,
-    "end": 65.578
-  },
-  {
-    "text": "sea.",
-    "start": 65.588,
-    "end": 65.648
-  },
-  {
-    "text": "Three.",
-    "start": 66.708,
-    "end": 67.158
-  },
-  {
-    "text": "Two.",
-    "start": 68.548,
-    "end": 68.888
-  },
-  {
-    "text": "One.",
-    "start": 70.308,
-    "end": 70.678
-  },
-  {
-    "text": "Lift-off!",
-    "start": 70.678,
-    "end": 73.125
-  },
-  {
-    "text": "Minutes",
-    "start": 74.04,
-    "end": 74.59
-  },
-  {
-    "text": "later,",
-    "start": 74.6,
-    "end": 74.89
-  },
-  {
-    "text": "a",
-    "start": 75.16,
-    "end": 75.37
-  },
-  {
-    "text": "glowing",
-    "start": 75.4,
-    "end": 75.84
-  },
-  {
-    "text": "orange",
-    "start": 75.88,
-    "end": 76.27
-  },
-  {
-    "text": "cloud",
-    "start": 76.28,
-    "end": 76.67
-  },
-  {
-    "text": "spreads",
-    "start": 76.68,
-    "end": 77.07
-  },
-  {
-    "text": "across",
-    "start": 77.08,
-    "end": 77.39
-  },
-  {
-    "text": "the",
-    "start": 77.4,
-    "end": 77.55
-  },
-  {
-    "text": "sky.",
-    "start": 77.56,
-    "end": 77.7
-  },
-  {
-    "text": "India...",
-    "start": 79.08,
-    "end": 79.56
-  },
-  {
-    "text": "has",
-    "start": 80.2,
-    "end": 80.51
-  },
-  {
-    "text": "reached",
-    "start": 80.52,
-    "end": 81.15
-  },
-  {
-    "text": "space.",
-    "start": 81.16,
-    "end": 81.72
-  },
-  {
-    "text": "Fifty",
-    "start": 82.28,
-    "end": 82.68
-  },
-  {
-    "text": "years",
-    "start": 82.68,
-    "end": 82.91
-  },
-  {
-    "text": "later,",
-    "start": 82.92,
-    "end": 83.23
-  },
-  {
-    "text": "India",
-    "start": 83.24,
-    "end": 83.64
-  },
-  {
-    "text": "reaches",
-    "start": 83.64,
-    "end": 83.88
-  },
-  {
-    "text": "Mars",
-    "start": 83.88,
-    "end": 84.24
-  },
-  {
-    "text": "on",
-    "start": 84.28,
-    "end": 84.42
-  },
-  {
-    "text": "its",
-    "start": 84.44,
-    "end": 84.68
-  },
-  {
-    "text": "very",
-    "start": 84.68,
-    "end": 84.81
-  },
-  {
-    "text": "first",
-    "start": 84.92,
-    "end": 85.15
-  },
-  {
-    "text": "try.",
-    "start": 85.16,
-    "end": 85.38
-  },
-  {
-    "text": "For",
-    "start": 86.04,
-    "end": 86.27
-  },
-  {
-    "text": "less",
-    "start": 86.28,
-    "end": 86.67
-  },
-  {
-    "text": "money",
-    "start": 86.68,
-    "end": 87.07
-  },
-  {
-    "text": "than",
-    "start": 87.08,
-    "end": 87.31
-  },
-  {
-    "text": "the",
-    "start": 87.32,
-    "end": 87.39
-  },
-  {
-    "text": "Hollywood",
-    "start": 87.4,
-    "end": 87.95
-  },
-  {
-    "text": "movie",
-    "start": 87.96,
-    "end": 88.33
-  },
-  {
-    "text": "Gravity.",
-    "start": 88.36,
-    "end": 88.85
+    "text": "Kerala.",
+    "start": 21.333,
+    "end": 21.683
   },
   {
     "text": "But",
-    "start": 89.56,
-    "end": 89.71
+    "start": 22.053,
+    "end": 22.223
   },
   {
-    "text": "a",
-    "start": 89.72,
-    "end": 89.8
+    "text": "right",
+    "start": 22.293,
+    "end": 22.443
   },
   {
-    "text": "famous",
-    "start": 89.8,
-    "end": 90.11
-  },
-  {
-    "text": "American",
-    "start": 90.12,
-    "end": 90.51
-  },
-  {
-    "text": "newspaper",
-    "start": 90.52,
-    "end": 90.91
-  },
-  {
-    "text": "draws",
-    "start": 90.92,
-    "end": 91.23
-  },
-  {
-    "text": "India",
-    "start": 91.24,
-    "end": 91.48
-  },
-  {
-    "text": "as",
-    "start": 91.48,
-    "end": 91.58
-  },
-  {
-    "text": "a",
-    "start": 91.64,
-    "end": 91.72
-  },
-  {
-    "text": "farmer",
-    "start": 91.72,
-    "end": 91.95
-  },
-  {
-    "text": "with",
-    "start": 91.96,
-    "end": 92.09
-  },
-  {
-    "text": "a",
-    "start": 92.12,
-    "end": 92.19
-  },
-  {
-    "text": "cow,",
-    "start": 92.2,
-    "end": 92.58
-  },
-  {
-    "text": "knocking",
-    "start": 92.6,
-    "end": 92.99
-  },
-  {
-    "text": "at",
-    "start": 93,
-    "end": 93.07
+    "text": "in",
+    "start": 22.453,
+    "end": 22.523
   },
   {
     "text": "the",
-    "start": 93.08,
-    "end": 93.15
+    "start": 22.533,
+    "end": 22.603
   },
   {
-    "text": "door",
-    "start": 93.16,
-    "end": 93.31
+    "text": "middle...",
+    "start": 22.613,
+    "end": 22.803
   },
   {
-    "text": "of",
-    "start": 93.32,
-    "end": 93.4
+    "text": "stands",
+    "start": 23.093,
+    "end": 23.483
   },
   {
-    "text": "the",
-    "start": 93.4,
-    "end": 93.49
+    "text": "a",
+    "start": 23.493,
+    "end": 23.643
   },
   {
-    "text": "Elite",
-    "start": 93.56,
-    "end": 94.03
-  },
-  {
-    "text": "Space",
-    "start": 94.04,
-    "end": 94.46
-  },
-  {
-    "text": "Club.",
-    "start": 94.52,
-    "end": 94.83
-  },
-  {
-    "text": "Later,",
-    "start": 95.56,
-    "end": 96.03
-  },
-  {
-    "text": "they",
-    "start": 96.04,
-    "end": 96.19
-  },
-  {
-    "text": "apologise.",
-    "start": 96.2,
-    "end": 96.73
-  },
-  {
-    "text": "Then,",
-    "start": 97.349,
-    "end": 98.039
-  },
-  {
-    "text": "2023.",
-    "start": 98.149,
-    "end": 99.049
-  },
-  {
-    "text": "Days",
-    "start": 99.829,
-    "end": 100.219
-  },
-  {
-    "text": "after",
-    "start": 100.229,
-    "end": 100.459
-  },
-  {
-    "text": "Russia's",
-    "start": 100.469,
-    "end": 100.939
-  },
-  {
-    "text": "lander",
-    "start": 100.949,
-    "end": 101.339
-  },
-  {
-    "text": "crashes,",
-    "start": 101.349,
-    "end": 101.809
-  },
-  {
-    "text": "India",
-    "start": 101.909,
-    "end": 102.379
-  },
-  {
-    "text": "goes",
-    "start": 102.389,
-    "end": 102.619
-  },
-  {
-    "text": "for",
-    "start": 102.629,
-    "end": 102.779
-  },
-  {
-    "text": "the",
-    "start": 102.789,
-    "end": 102.949
-  },
-  {
-    "text": "Moon's",
-    "start": 102.949,
-    "end": 103.419
-  },
-  {
-    "text": "south",
-    "start": 103.429,
-    "end": 103.689
-  },
-  {
-    "text": "pole.",
-    "start": 103.749,
-    "end": 103.989
-  },
-  {
-    "text": "Touchdown.",
-    "start": 105.109,
-    "end": 105.759
+    "text": "church.",
+    "start": 23.653,
+    "end": 23.893
   },
   {
     "text": "The",
-    "start": 106.549,
-    "end": 106.669
+    "start": 24.289,
+    "end": 24.439
   },
   {
-    "text": "first",
-    "start": 106.789,
-    "end": 107.099
+    "text": "bishop",
+    "start": 24.449,
+    "end": 24.759
   },
   {
-    "text": "country",
-    "start": 107.109,
-    "end": 107.559
+    "text": "asks",
+    "start": 24.769,
+    "end": 24.999
   },
   {
-    "text": "ever",
-    "start": 107.669,
-    "end": 107.989
+    "text": "his",
+    "start": 25.009,
+    "end": 25.239
   },
   {
-    "text": "to",
-    "start": 107.989,
-    "end": 108.219
+    "text": "people.",
+    "start": 25.249,
+    "end": 25.639
   },
   {
-    "text": "land",
-    "start": 108.229,
-    "end": 108.619
+    "text": "\"My",
+    "start": 25.889,
+    "end": 26.179
   },
   {
-    "text": "there.",
-    "start": 108.629,
-    "end": 108.759
-  },
-  {
-    "text": "So",
-    "start": 109.829,
-    "end": 109.999
-  },
-  {
-    "text": "the",
-    "start": 110.469,
-    "end": 110.699
-  },
-  {
-    "text": "next",
-    "start": 110.709,
-    "end": 111.029
-  },
-  {
-    "text": "time",
-    "start": 111.029,
-    "end": 111.259
-  },
-  {
-    "text": "someone",
-    "start": 111.269,
-    "end": 111.579
-  },
-  {
-    "text": "laughs",
-    "start": 111.589,
-    "end": 111.989
-  },
-  {
-    "text": "at",
-    "start": 111.989,
-    "end": 112.129
-  },
-  {
-    "text": "your",
-    "start": 112.149,
-    "end": 112.299
-  },
-  {
-    "text": "dream...",
-    "start": 112.309,
-    "end": 112.469
-  },
-  {
-    "text": "remember:",
-    "start": 113.109,
-    "end": 113.459
-  },
-  {
-    "text": "India's",
-    "start": 114.069,
-    "end": 114.649
-  },
-  {
-    "text": "first",
-    "start": 114.789,
-    "end": 115.099
-  },
-  {
-    "text": "rocket",
-    "start": 115.109,
-    "end": 115.559
-  },
-  {
-    "text": "rode",
-    "start": 115.909,
-    "end": 116.299
+    "text": "children...",
+    "start": 26.209,
+    "end": 26.579
   },
   {
     "text": "a",
-    "start": 116.309,
-    "end": 116.389
+    "start": 26.929,
+    "end": 27.159
+  },
+  {
+    "text": "scientist",
+    "start": 27.169,
+    "end": 27.779
+  },
+  {
+    "text": "wants",
+    "start": 27.809,
+    "end": 28.199
+  },
+  {
+    "text": "our",
+    "start": 28.209,
+    "end": 28.439
+  },
+  {
+    "text": "church.\"",
+    "start": 28.449,
+    "end": 28.829
+  },
+  {
+    "text": "The",
+    "start": 29.409,
+    "end": 29.639
+  },
+  {
+    "text": "whole",
+    "start": 29.649,
+    "end": 29.869
+  },
+  {
+    "text": "church",
+    "start": 29.889,
+    "end": 30.289
+  },
+  {
+    "text": "answers...",
+    "start": 30.289,
+    "end": 30.649
+  },
+  {
+    "text": "\"Amen.\"",
+    "start": 31.169,
+    "end": 31.679
+  },
+  {
+    "text": "The",
+    "start": 32.369,
+    "end": 32.409
+  },
+  {
+    "text": "prayer",
+    "start": 32.529,
+    "end": 32.839
+  },
+  {
+    "text": "hall",
+    "start": 32.849,
+    "end": 33.089
+  },
+  {
+    "text": "becomes",
+    "start": 33.089,
+    "end": 33.319
+  },
+  {
+    "text": "a",
+    "start": 33.329,
+    "end": 33.399
+  },
+  {
+    "text": "rocket",
+    "start": 33.409,
+    "end": 33.719
+  },
+  {
+    "text": "lab.",
+    "start": 33.729,
+    "end": 33.949
+  },
+  {
+    "text": "November",
+    "start": 34.352,
+    "end": 34.722
+  },
+  {
+    "text": "21st,",
+    "start": 34.752,
+    "end": 35.472
+  },
+  {
+    "text": "1963.",
+    "start": 35.472,
+    "end": 36.362
+  },
+  {
+    "text": "And",
+    "start": 37.632,
+    "end": 38.182
+  },
+  {
+    "text": "everything",
+    "start": 38.192,
+    "end": 38.482
+  },
+  {
+    "text": "goes",
+    "start": 38.512,
+    "end": 38.902
+  },
+  {
+    "text": "wrong.",
+    "start": 38.912,
+    "end": 39.252
+  },
+  {
+    "text": "The",
+    "start": 39.472,
+    "end": 39.512
+  },
+  {
+    "text": "payload",
+    "start": 39.632,
+    "end": 40.032
+  },
+  {
+    "text": "doesn't",
+    "start": 40.112,
+    "end": 40.342
+  },
+  {
+    "text": "fit.",
+    "start": 40.352,
+    "end": 40.832
+  },
+  {
+    "text": "Kalam",
+    "start": 40.832,
+    "end": 41.222
+  },
+  {
+    "text": "and",
+    "start": 41.232,
+    "end": 41.312
+  },
+  {
+    "text": "his",
+    "start": 41.312,
+    "end": 41.462
+  },
+  {
+    "text": "team",
+    "start": 41.472,
+    "end": 41.622
+  },
+  {
+    "text": "scrape",
+    "start": 41.632,
+    "end": 41.942
+  },
+  {
+    "text": "it",
+    "start": 41.952,
+    "end": 42.022
+  },
+  {
+    "text": "down",
+    "start": 42.032,
+    "end": 42.182
+  },
+  {
+    "text": "by",
+    "start": 42.192,
+    "end": 42.422
+  },
+  {
+    "text": "hand.",
+    "start": 42.432,
+    "end": 42.622
+  },
+  {
+    "text": "The",
+    "start": 42.992,
+    "end": 43.102
+  },
+  {
+    "text": "crane",
+    "start": 43.152,
+    "end": 43.462
+  },
+  {
+    "text": "leaks.",
+    "start": 43.472,
+    "end": 43.842
+  },
+  {
+    "text": "So",
+    "start": 43.872,
+    "end": 44.022
+  },
+  {
+    "text": "they",
+    "start": 44.032,
+    "end": 44.112
+  },
+  {
+    "text": "lift",
+    "start": 44.112,
+    "end": 44.272
+  },
+  {
+    "text": "the",
+    "start": 44.352,
+    "end": 44.502
+  },
+  {
+    "text": "rocket...",
+    "start": 44.512,
+    "end": 44.822
+  },
+  {
+    "text": "with",
+    "start": 45.152,
+    "end": 45.382
+  },
+  {
+    "text": "their",
+    "start": 45.392,
+    "end": 45.622
+  },
+  {
+    "text": "own",
+    "start": 45.632,
+    "end": 46.022
+  },
+  {
+    "text": "arms.",
+    "start": 46.032,
+    "end": 46.292
+  },
+  {
+    "text": "Three.",
+    "start": 47.312,
+    "end": 47.712
+  },
+  {
+    "text": "Two.",
+    "start": 48.832,
+    "end": 49.192
+  },
+  {
+    "text": "One.",
+    "start": 50.032,
+    "end": 50.342
+  },
+  {
+    "text": "Lift-off!",
+    "start": 50.342,
+    "end": 51.97
+  },
+  {
+    "text": "Minutes",
+    "start": 52.112,
+    "end": 52.502
+  },
+  {
+    "text": "later,",
+    "start": 52.512,
+    "end": 52.902
+  },
+  {
+    "text": "an",
+    "start": 52.912,
+    "end": 53.042
+  },
+  {
+    "text": "orange",
+    "start": 53.072,
+    "end": 53.482
+  },
+  {
+    "text": "cloud",
+    "start": 53.552,
+    "end": 53.952
+  },
+  {
+    "text": "glows",
+    "start": 53.952,
+    "end": 54.582
+  },
+  {
+    "text": "over",
+    "start": 54.592,
+    "end": 54.822
+  },
+  {
+    "text": "the",
+    "start": 54.832,
+    "end": 54.982
+  },
+  {
+    "text": "sea.",
+    "start": 54.992,
+    "end": 55.192
+  },
+  {
+    "text": "India...",
+    "start": 55.712,
+    "end": 56.212
+  },
+  {
+    "text": "has",
+    "start": 56.432,
+    "end": 56.742
+  },
+  {
+    "text": "reached",
+    "start": 56.752,
+    "end": 57.302
+  },
+  {
+    "text": "space.",
+    "start": 57.312,
+    "end": 57.802
+  },
+  {
+    "text": "So",
+    "start": 58.272,
+    "end": 58.422
+  },
+  {
+    "text": "the",
+    "start": 58.432,
+    "end": 58.582
+  },
+  {
+    "text": "next",
+    "start": 58.592,
+    "end": 58.742
+  },
+  {
+    "text": "time",
+    "start": 58.752,
+    "end": 58.902
+  },
+  {
+    "text": "someone",
+    "start": 58.912,
+    "end": 59.142
+  },
+  {
+    "text": "laughs",
+    "start": 59.152,
+    "end": 59.462
+  },
+  {
+    "text": "at",
+    "start": 59.472,
+    "end": 59.542
+  },
+  {
+    "text": "your",
+    "start": 59.552,
+    "end": 59.702
+  },
+  {
+    "text": "dream...",
+    "start": 59.712,
+    "end": 59.892
+  },
+  {
+    "text": "remember:",
+    "start": 60.352,
+    "end": 60.712
+  },
+  {
+    "text": "India's",
+    "start": 61.152,
+    "end": 61.632
+  },
+  {
+    "text": "first",
+    "start": 61.712,
+    "end": 61.862
+  },
+  {
+    "text": "rocket",
+    "start": 61.872,
+    "end": 62.212
+  },
+  {
+    "text": "rode",
+    "start": 62.592,
+    "end": 62.902
+  },
+  {
+    "text": "a",
+    "start": 62.912,
+    "end": 62.982
   },
   {
     "text": "bicycle.",
-    "start": 116.469,
-    "end": 116.859
+    "start": 62.992,
+    "end": 63.472
   }
 ]
