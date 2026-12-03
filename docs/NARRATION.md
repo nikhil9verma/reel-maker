@@ -37,4 +37,4 @@ Rules:
 - Put story SFX on concrete events, about 2–4 dB under the voice, not on every cut.
 
 ## QA
-Run `python3 scripts/analyze_reference.py public/reels/<id>/final.mp4` (or any render) and compare its summary to the targets above: pace 150–165 wpm overall (campfire) or about 190 (trailer), max pause 0.8 s or less, bed 12–18 dB under the voice, and a picture change every 2.5–5.5 s.
+Run `python3 scripts/analyze_reference.py out/<id>/<id>.mp4` (or any render) and compare its summary to the targets above: pace 150–165 wpm overall (campfire) or about 190 (trailer), max pause 0.8 s or less, bed 12–18 dB under the voice, and a picture change every 2.5–5.5 s.
