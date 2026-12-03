@@ -1,0 +1,589 @@
+import React from 'react';
+import {INK, palette} from '../brand/theme';
+import type {CharacterSpec, Expression, Pose} from '../lib/types';
+
+/**
+ * "Pawn" character: the brand's original silhouette.
+ * One egg-shaped piece (no separate head), face in the top third, costume painted on
+ * the lower half, noodle arms with mitten hands, stubby legs. Ink-navy outline.
+ *
+ * Local coordinates: 200 x 300 box, feet at the bottom centre (100, 300).
+ */
+
+const OUT = 5; // outline width
+
+interface FaceDef {
+  browL: number; // degrees, positive = inner end down (angry)
+  browR: number;
+  browY: number; // offset (negative = raised)
+  lid: number; // 0..1 upper lid coverage
+  pupil: number; // pupil radius scale
+  mouth: 'line' | 'smile' | 'grin' | 'smirk' | 'grit' | 'o' | 'frown' | 'wobble' | 'firm';
+  look?: number; // pupil x offset
+}
+
+const FACES: Record<Expression, FaceDef> = {
+  neutral: {browL: 0, browR: 0, browY: 0, lid: 0.18, pupil: 1, mouth: 'line'},
+  happy: {browL: -8, browR: -8, browY: -5, lid: 0.12, pupil: 1, mouth: 'grin'},
+  smug: {browL: 6, browR: -14, browY: -2, lid: 0.5, pupil: 1, mouth: 'smirk'},
+  angry: {browL: 28, browR: 28, browY: 6, lid: 0.3, pupil: 0.9, mouth: 'grit'},
+  scared: {browL: -22, browR: -22, browY: -8, lid: 0, pupil: 0.6, mouth: 'wobble'},
+  shocked: {browL: -6, browR: -6, browY: -14, lid: 0, pupil: 0.45, mouth: 'o'},
+  sad: {browL: -20, browR: -20, browY: -2, lid: 0.38, pupil: 1, mouth: 'frown'},
+  determined: {browL: 16, browR: 16, browY: 3, lid: 0.32, pupil: 1, mouth: 'firm'},
+  sly: {browL: 4, browR: -10, browY: 0, lid: 0.52, pupil: 1, mouth: 'smirk', look: 4},
+};
+
+/** [upperAngle, elbowBend] in degrees; 0 = hanging down, + = outward/up, - = across the body. */
+type ArmPose = [number, number];
+const POSES: Record<Pose, {back: ArmPose; front: ArmPose}> = {
+  idle: {back: [14, 8], front: [14, -8]},
+  point: {back: [12, 6], front: [95, 0]},
+  'arms-up': {back: [155, 15], front: [155, 15]},
+  'arms-crossed': {back: [-60, -33], front: [-60, -33]},
+  wave: {back: [12, 6], front: [140, 35]},
+  hold: {back: [14, 8], front: [35, -55]},
+  facepalm: {back: [14, 8], front: [-120, -46]},
+  shrug: {back: [40, 110], front: [40, 110]},
+};
+
+export interface PawnProps {
+  spec: CharacterSpec;
+  expression?: Expression;
+  pose?: Pose;
+  facing?: 'left' | 'right';
+  /** 0..1 mouth opening for lip flap. */
+  mouthOpen?: number;
+  /** Seconds since the character appeared; drives idle motion and blinks. */
+  t: number;
+  walk?: boolean;
+  seed?: number;
+  sweat?: boolean;
+  tears?: boolean;
+  anger?: boolean;
+  /** Pixel height of the character on screen (default 420). */
+  size?: number;
+}
+
+const rad = (d: number) => (d * Math.PI) / 180;
+
+const shade = (hex: string, amt: number) => {
+  const n = parseInt(hex.replace('#', ''), 16);
+  const r = Math.max(0, Math.min(255, ((n >> 16) & 255) + amt));
+  const g = Math.max(0, Math.min(255, ((n >> 8) & 255) + amt));
+  const b = Math.max(0, Math.min(255, (n & 255) + amt));
+  return `#${((r << 16) | (g << 8) | b).toString(16).padStart(6, '0')}`;
+};
+
+function bodyPath(g: number) {
+  const x = (dx: number) => 100 + dx * g;
+  return [
+    `M 100 30`,
+    `C ${x(46)} 30, ${x(63)} 92, ${x(63)} 172`,
+    `C ${x(63)} 238, ${x(50)} 272, 100 272`,
+    `C ${x(-50)} 272, ${x(-63)} 238, ${x(-63)} 172`,
+    `C ${x(-63)} 92, ${x(-46)} 30, 100 30 Z`,
+  ].join(' ');
+}
+
+function Arm({
+  side,
+  pose,
+  sleeve,
+  skin,
+  g,
+  wave,
+}: {
+  side: 1 | -1;
+  pose: ArmPose;
+  sleeve: string;
+  skin: string;
+  g: number;
+  wave: number;
+}) {
+  const sx = 100 + side * 54 * g;
+  const sy = 160;
+  const [a, bend] = pose;
+  const a1 = rad(a);
+  const a2 = rad(a + bend + wave);
+  const L1 = 40;
+  const L2 = 36;
+  const ex = sx + side * Math.sin(a1) * L1;
+  const ey = sy + Math.cos(a1) * L1;
+  const hx = ex + side * Math.sin(a2) * L2;
+  const hy = ey + Math.cos(a2) * L2;
+  const d = `M ${sx} ${sy} L ${ex} ${ey} L ${hx} ${hy}`;
+  return (
+    <g>
+      <path d={d} stroke={INK} strokeWidth={18 + OUT} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} stroke={sleeve} strokeWidth={18 - OUT + 2} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx={hx} cy={hy} r={12} fill={skin} stroke={INK} strokeWidth={OUT} />
+      <circle cx={hx - side * 5} cy={hy - 6} r={5} fill={skin} stroke={INK} strokeWidth={3.5} />
+    </g>
+  );
+}
+
+export function handPosition(pose: Pose, g = 1, side: 1 | -1 = 1): [number, number] {
+  const [a, bend] = POSES[pose][side === 1 ? 'front' : 'back'];
+  const sx = 100 + side * 54 * g;
+  const ex = sx + side * Math.sin(rad(a)) * 40;
+  const ey = 160 + Math.cos(rad(a)) * 40;
+  return [ex + side * Math.sin(rad(a + bend)) * 36, ey + Math.cos(rad(a + bend)) * 36];
+}
+
+function Headgear({spec, g}: {spec: CharacterSpec; g: number}) {
+  const c = spec.headgearColor ?? palette.gold;
+  const dark = shade(c, -40);
+  const w = 46 * g;
+  switch (spec.headgear) {
+    case 'crown':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 0.75} 50 L ${100 - w * 0.8} 14 L ${100 - w * 0.4} 34 L 100 6 L ${100 + w * 0.4} 34 L ${100 + w * 0.8} 14 L ${100 + w * 0.75} 50 Z`} fill={c} />
+          <circle cx={100} cy={36} r={5} fill={palette.stampRed} strokeWidth={3} />
+        </g>
+      );
+    case 'tall-crown':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 0.62} 52 L ${100 - w * 0.55} -18 Q 100 -34 ${100 + w * 0.55} -18 L ${100 + w * 0.62} 52 Z`} fill={c} />
+          <path d={`M ${100 - w * 0.6} 30 L ${100 + w * 0.6} 30`} stroke={dark} strokeWidth={6} />
+          <path d={`M ${100 - w * 0.62} 52 L ${100 - w * 0.55} -18 Q 100 -34 ${100 + w * 0.55} -18 L ${100 + w * 0.62} 52 Z`} fill="none" />
+        </g>
+      );
+    case 'crested-helmet':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M 100 -26 C ${100 + w * 1.3} -26, ${100 + w * 1.25} 30, ${100 + w * 1.1} 34 L ${100 + w * 0.2} 22 L ${100 - w * 0.2} 22 C ${100 - w * 0.6} 0, ${100 - w * 0.6} -26, 100 -26 Z`} fill={palette.stampRed} />
+          <path d={`M ${100 - w * 1.05} 60 C ${100 - w} 2, ${100 + w} 2, ${100 + w * 1.05} 60 Z`} fill={c} />
+          <path d={`M ${100 - w * 1.05} 60 L ${100 + w * 1.05} 60`} stroke={dark} strokeWidth={6} />
+        </g>
+      );
+    case 'round-helmet':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 1.25} 56 C ${100 - w} 2, ${100 + w} 2, ${100 + w * 1.25} 56 Z`} fill={c} />
+          <path d={`M ${100 - w * 1.35} 56 L ${100 + w * 1.35} 56`} strokeWidth={OUT + 3} stroke={INK} />
+        </g>
+      );
+    case 'turban':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <ellipse cx={100} cy={34} rx={w * 1.05} ry={30} fill={c} />
+          <path d={`M ${100 - w} 40 Q 100 14 ${100 + w} 30`} fill="none" stroke={dark} strokeWidth={5} />
+          <path d={`M ${100 - w * 0.9} 26 Q 100 50 ${100 + w * 0.9} 22`} fill="none" stroke={dark} strokeWidth={5} />
+          <circle cx={100} cy={18} r={7} fill={palette.accentAlt} />
+        </g>
+      );
+    case 'fez':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 0.6} 40 L ${100 - w * 0.45} -8 L ${100 + w * 0.45} -8 L ${100 + w * 0.6} 40 Z`} fill={c} />
+          <path d={`M 100 -8 Q ${100 + w * 0.9} 0 ${100 + w * 0.7} 30`} fill="none" stroke={INK} strokeWidth={3} />
+          <circle cx={100 + w * 0.7} cy={32} r={5} fill={INK} />
+        </g>
+      );
+    case 'laurel':
+      return (
+        <g stroke={INK} strokeWidth={3}>
+          {[-1, 1].map((s) =>
+            [0, 1, 2, 3].map((i) => (
+              <ellipse key={`${s}${i}`} cx={100 + s * (14 + i * 11) * g} cy={44 + i * 5} rx={9} ry={5} transform={`rotate(${s * (20 + i * 15)} ${100 + s * (14 + i * 11) * g} ${44 + i * 5})`} fill={c} />
+            )),
+          )}
+        </g>
+      );
+    case 'bicorne':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 1.5} 44 Q 100 -30 ${100 + w * 1.5} 44 Q 100 26 ${100 - w * 1.5} 44 Z`} fill={c} />
+          <circle cx={100 + w * 0.3} cy={22} r={7} fill={palette.stampRed} strokeWidth={3} />
+        </g>
+      );
+    case 'top-hat':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <rect x={100 - w * 0.62} y={-30} width={w * 1.24} height={68} rx={4} fill={c} />
+          <rect x={100 - w * 0.62} y={20} width={w * 1.24} height={10} fill={dark} />
+          <ellipse cx={100} cy={40} rx={w * 1.1} ry={9} fill={c} />
+        </g>
+      );
+    case 'hood':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 1.3} 150 C ${100 - w * 1.5} 0, ${100 + w * 1.5} 0, ${100 + w * 1.3} 150 L ${100 + w * 0.95} 150 C ${100 + w * 1.05} 60, ${100 - w * 1.05} 60, ${100 - w * 0.95} 150 Z`} fill={c} />
+        </g>
+      );
+    case 'peaked-cap':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 1.05} 50 C ${100 - w * 1.1} 6, ${100 + w * 1.1} 6, ${100 + w * 1.05} 50 Z`} fill={c} />
+          <path d={`M ${100 - w * 0.2} 50 Q ${100 + w * 1.4} 46 ${100 + w * 1.5} 60 L ${100 + w * 0.2} 58 Z`} fill={INK} />
+          <rect x={100 - w * 1.05} y={40} width={w * 2.1} height={10} fill={dark} />
+          <circle cx={100} cy={30} r={6} fill={palette.gold} strokeWidth={3} />
+        </g>
+      );
+    case 'ushanka':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 1.15} 58 C ${100 - w * 1.15} 4, ${100 + w * 1.15} 4, ${100 + w * 1.15} 58 Z`} fill={c} />
+          <rect x={100 - w * 1.25} y={44} width={22} height={52} rx={10} fill={c} />
+          <rect x={100 + w * 1.25 - 22} y={44} width={22} height={52} rx={10} fill={c} />
+          <rect x={100 - w * 1.1} y={36} width={w * 2.2} height={16} rx={8} fill={shade(c, 30)} />
+        </g>
+      );
+    default:
+      return null;
+  }
+}
+
+function HairBack({spec, g}: {spec: CharacterSpec; g: number}) {
+  const c = spec.hairColor ?? '#3B2A20';
+  if (spec.hair === 'long')
+    return <path d={`M ${100 - 58 * g} 70 C ${100 - 64 * g} 20, ${100 + 64 * g} 20, ${100 + 58 * g} 70 L ${100 + 66 * g} 160 L ${100 - 66 * g} 160 Z`} fill={c} stroke={INK} strokeWidth={OUT} />;
+  return null;
+}
+
+function HairFront({spec, g}: {spec: CharacterSpec; g: number}) {
+  const c = spec.hairColor ?? '#3B2A20';
+  switch (spec.hair) {
+    case 'short':
+    case 'long':
+      return <path d={`M ${100 - 42 * g} 56 C ${100 - 40 * g} 22, ${100 + 40 * g} 22, ${100 + 42 * g} 56 Q ${100 + 10 * g} 40 ${100 - 6 * g} 52 Q ${100 - 22 * g} 40 ${100 - 42 * g} 56 Z`} fill={c} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />;
+    case 'curly':
+      return (
+        <g fill={c} stroke={INK} strokeWidth={OUT}>
+          {[-30, -12, 6, 24].map((dx, i) => (
+            <circle key={i} cx={100 + dx * g + 3} cy={38 + (i % 2) * 4} r={15} />
+          ))}
+        </g>
+      );
+    case 'bun':
+      return (
+        <g fill={c} stroke={INK} strokeWidth={OUT}>
+          <circle cx={100} cy={22} r={16} />
+          <path d={`M ${100 - 42 * g} 58 C ${100 - 40 * g} 26, ${100 + 40 * g} 26, ${100 + 42 * g} 58 Q 100 42 ${100 - 42 * g} 58 Z`} />
+        </g>
+      );
+    default:
+      return null;
+  }
+}
+
+function Beard({spec, g}: {spec: CharacterSpec; g: number}) {
+  const c = spec.hairColor ?? '#3B2A20';
+  const s = {fill: c, stroke: INK, strokeWidth: OUT, strokeLinejoin: 'round' as const};
+  switch (spec.beard) {
+    case 'stubble':
+      return (
+        <g fill={c} opacity={0.45}>
+          {[-24, -14, -4, 6, 16, -19, -9, 1, 11, 21].map((dx, i) => (
+            <circle key={i} cx={100 + dx * g} cy={i < 5 ? 140 : 147} r={1.8} />
+          ))}
+        </g>
+      );
+    case 'short':
+      return <path d={`M ${100 - 38 * g} 116 Q ${100 - 34 * g} 166 100 168 Q ${100 + 34 * g} 166 ${100 + 38 * g} 116 Q ${100 + 26 * g} 148 100 146 Q ${100 - 26 * g} 148 ${100 - 38 * g} 116 Z`} {...s} />;
+    case 'long':
+      return <path d={`M ${100 - 38 * g} 116 Q ${100 - 36 * g} 186 100 200 Q ${100 + 36 * g} 186 ${100 + 38 * g} 116 Q ${100 + 26 * g} 150 100 148 Q ${100 - 26 * g} 150 ${100 - 38 * g} 116 Z`} {...s} />;
+    case 'braided':
+      return (
+        <g {...s}>
+          <path d={`M ${100 - 38 * g} 116 Q ${100 - 34 * g} 168 100 170 Q ${100 + 34 * g} 168 ${100 + 38 * g} 116 Q ${100 + 26 * g} 148 100 146 Q ${100 - 26 * g} 148 ${100 - 38 * g} 116 Z`} />
+          <rect x={92} y={168} width={16} height={44} rx={8} />
+          <path d="M 92 182 L 108 182 M 92 196 L 108 196" fill="none" />
+        </g>
+      );
+    case 'mustache':
+      return <path d={`M 100 122 C 88 112, 70 116, 64 128 C 76 124, 90 128, 100 126 C 110 128, 124 124, 136 128 C 130 116, 112 112, 100 122 Z`} {...s} />;
+    default:
+      return null;
+  }
+}
+
+function Mouth({kind, open, cx}: {kind: FaceDef['mouth']; open: number; cx: number}) {
+  const y = 128;
+  const s = {stroke: INK, strokeWidth: OUT, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
+  if (open > 0.15) {
+    const h = 6 + open * 16;
+    return (
+      <g>
+        <ellipse cx={cx} cy={y + 2} rx={11 + open * 3} ry={h / 2 + 2} fill="#7A2230" {...s} />
+        <ellipse cx={cx} cy={y + h / 2 - 1} rx={6} ry={Math.max(1, h / 5)} fill="#E46A6A" />
+      </g>
+    );
+  }
+  switch (kind) {
+    case 'smile':
+      return <path d={`M ${cx - 14} ${y} Q ${cx} ${y + 14} ${cx + 14} ${y}`} fill="none" {...s} />;
+    case 'grin':
+      return <path d={`M ${cx - 18} ${y - 4} Q ${cx} ${y + 26} ${cx + 18} ${y - 4} Z`} fill="#7A2230" {...s} />;
+    case 'smirk':
+      return <path d={`M ${cx - 12} ${y + 3} Q ${cx + 4} ${y + 8} ${cx + 16} ${y - 6}`} fill="none" {...s} />;
+    case 'grit':
+      return (
+        <g>
+          <rect x={cx - 17} y={y - 7} width={34} height={16} rx={5} fill="#FFFFFF" {...s} />
+          <path d={`M ${cx - 17} ${y + 1} L ${cx + 17} ${y + 1} M ${cx - 6} ${y - 7} L ${cx - 6} ${y + 9} M ${cx + 6} ${y - 7} L ${cx + 6} ${y + 9}`} {...s} strokeWidth={3} />
+        </g>
+      );
+    case 'o':
+      return <ellipse cx={cx} cy={y + 3} rx={10} ry={14} fill="#7A2230" {...s} />;
+    case 'frown':
+      return <path d={`M ${cx - 13} ${y + 7} Q ${cx} ${y - 6} ${cx + 13} ${y + 7}`} fill="none" {...s} />;
+    case 'wobble':
+      return <path d={`M ${cx - 15} ${y + 3} q 5 -6 10 0 q 5 6 10 0 q 5 -6 10 0`} fill="none" {...s} />;
+    case 'firm':
+      return <path d={`M ${cx - 12} ${y + 2} L ${cx + 12} ${y + 1}`} fill="none" {...s} />;
+    default:
+      return <path d={`M ${cx - 9} ${y + 2} Q ${cx} ${y + 6} ${cx + 9} ${y + 2}`} fill="none" {...s} />;
+  }
+}
+
+function Eye({cx, cy, lid, pupil, look, iris, browAngle, browY, side}: {cx: number; cy: number; lid: number; pupil: number; look: number; iris: string; browAngle: number; browY: number; side: 1 | -1}) {
+  const rx = 14;
+  const ry = 18;
+  const clipId = `eye-${cx.toFixed(1)}-${cy}`;
+  const lidH = ry * 2 * lid;
+  return (
+    <g>
+      <defs>
+        <clipPath id={clipId}>
+          <ellipse cx={cx} cy={cy} rx={rx} ry={ry} />
+        </clipPath>
+      </defs>
+      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="#FFFFFF" />
+      <g clipPath={`url(#${clipId})`}>
+        <circle cx={cx + look} cy={cy + 3} r={9.5 * Math.max(0.55, pupil)} fill={iris} />
+        <circle cx={cx + look} cy={cy + 3} r={5 * pupil} fill={INK} />
+        <circle cx={cx + look - 3} cy={cy - 1} r={2.6} fill="#FFFFFF" />
+      </g>
+      {lid > 0.02 && (
+        <path
+          d={`M ${cx - rx - 1} ${cy - ry + lidH} Q ${cx} ${cy - ry + lidH + 4} ${cx + rx + 1} ${cy - ry + lidH} L ${cx + rx + 1} ${cy - ry - 3} L ${cx - rx - 1} ${cy - ry - 3} Z`}
+          clipPath={`url(#${clipId})`}
+          fill="var(--lid)"
+          stroke={INK}
+          strokeWidth={3.5}
+        />
+      )}
+      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="none" stroke={INK} strokeWidth={OUT - 1} />
+      <path
+        d={`M ${cx - 13} ${cy - 26 + browY} L ${cx + 13} ${cy - 26 + browY}`}
+        stroke={INK}
+        strokeWidth={6.5}
+        strokeLinecap="round"
+        transform={`rotate(${side * browAngle} ${cx} ${cy - 26 + browY})`}
+      />
+    </g>
+  );
+}
+
+function PropItem({prop, hand, t}: {prop: CharacterSpec['prop']; hand: [number, number]; t: number}) {
+  const [x, y] = hand;
+  const s = {stroke: INK, strokeWidth: OUT, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
+  switch (prop) {
+    case 'spear':
+      return (
+        <g {...s}>
+          <path d={`M ${x} ${y + 60} L ${x} ${y - 150}`} strokeWidth={14} stroke={INK} />
+          <path d={`M ${x} ${y + 60} L ${x} ${y - 150}`} strokeWidth={6} stroke="#8B5E34" />
+          <path d={`M ${x - 11} ${y - 148} L ${x} ${y - 186} L ${x + 11} ${y - 148} Z`} fill="#C9D1DE" />
+        </g>
+      );
+    case 'sword':
+      return (
+        <g {...s}>
+          <path d={`M ${x - 5} ${y - 12} L ${x - 5} ${y - 104} L ${x} ${y - 118} L ${x + 5} ${y - 104} L ${x + 5} ${y - 12} Z`} fill="#D9DFEA" />
+          <rect x={x - 17} y={y - 16} width={34} height={8} rx={3} fill={palette.gold} />
+        </g>
+      );
+    case 'torch': {
+      const f = Math.sin(t * 18) * 3;
+      return (
+        <g {...s}>
+          <path d={`M ${x} ${y + 10} L ${x + 4} ${y - 60}`} strokeWidth={12} />
+          <path d={`M ${x} ${y + 10} L ${x + 4} ${y - 60}`} strokeWidth={6} stroke="#8B5E34" />
+          <path d={`M ${x + 4} ${y - 62} C ${x - 18} ${y - 80}, ${x + f} ${y - 110}, ${x + 6} ${y - 122} C ${x + 14} ${y - 104}, ${x + 26} ${y - 84}, ${x + 4} ${y - 62} Z`} fill={palette.gold} />
+          <path d={`M ${x + 4} ${y - 68} C ${x - 4} ${y - 80}, ${x + f} ${y - 94}, ${x + 6} ${y - 100} C ${x + 10} ${y - 90}, ${x + 14} ${y - 80}, ${x + 4} ${y - 68} Z`} fill={palette.accent} strokeWidth={0} />
+        </g>
+      );
+    }
+    case 'scroll':
+      return (
+        <g {...s}>
+          <rect x={x - 8} y={y - 40} width={44} height={56} rx={4} fill={palette.paper} />
+          <rect x={x - 12} y={y - 46} width={52} height={10} rx={5} fill={palette.parchmentDark} />
+          <path d={`M ${x} ${y - 24} h 28 M ${x} ${y - 12} h 22 M ${x} ${y} h 26`} strokeWidth={3} />
+        </g>
+      );
+    case 'shield':
+      return (
+        <g {...s}>
+          <circle cx={x} cy={y} r={42} fill={palette.gold} />
+          <circle cx={x} cy={y} r={28} fill={palette.stampRed} />
+          <circle cx={x} cy={y} r={8} fill={palette.gold} />
+        </g>
+      );
+    case 'map':
+      return (
+        <g {...s}>
+          <rect x={x - 10} y={y - 44} width={60} height={46} fill={palette.parchment} transform={`rotate(-8 ${x} ${y})`} />
+          <path d={`M ${x} ${y - 30} q 14 -8 26 4 q 8 10 18 2`} fill="none" stroke={palette.stampRed} strokeWidth={3} strokeDasharray="5 4" />
+        </g>
+      );
+    case 'goblet':
+      return (
+        <g {...s}>
+          <path d={`M ${x - 14} ${y - 36} L ${x + 14} ${y - 36} Q ${x + 12} ${y - 12} ${x} ${y - 10} Q ${x - 12} ${y - 12} ${x - 14} ${y - 36} Z`} fill={palette.gold} />
+          <path d={`M ${x} ${y - 10} L ${x} ${y + 4} M ${x - 10} ${y + 6} L ${x + 10} ${y + 6}`} />
+        </g>
+      );
+    default:
+      return null;
+  }
+}
+
+export const Pawn: React.FC<PawnProps> = ({
+  spec,
+  expression = 'neutral',
+  pose = 'idle',
+  facing = 'right',
+  mouthOpen = 0,
+  t,
+  walk = false,
+  seed = 0,
+  sweat,
+  tears,
+  anger,
+  size = 420,
+}) => {
+  const g = spec.girth ?? 1;
+  const hScale = spec.height ?? 1;
+  const face = FACES[expression];
+  const outfit = spec.outfit;
+  const outfitDark = spec.outfitDark ?? shade(outfit, -45);
+  const trim = spec.trim ?? palette.gold;
+  const skin = spec.skin;
+  const lidColor = shade(skin, -18);
+
+  // Blink every ~3.4 s (seeded), lasting ~0.12 s.
+  const period = 3.4 + (seed % 7) * 0.23;
+  const phase = (t + seed * 0.71) % period;
+  const blink = phase < 0.12 ? 1 - Math.abs(phase - 0.06) / 0.06 : 0;
+  const lid = Math.max(face.lid, blink);
+
+  const breathe = 1 + Math.sin(t * 2.4 + seed) * 0.012;
+  const bob = walk ? Math.abs(Math.sin(t * 9)) * -10 : 0;
+  const legSwing = walk ? Math.sin(t * 9) * 22 : 0;
+  const waveAnim = pose === 'wave' ? Math.sin(t * 10) * 25 : 0;
+  const shrugLift = pose === 'shrug' ? -6 : 0;
+  const scared = expression === 'scared' ? Math.sin(t * 50) * 1.5 : 0;
+
+  const poseDef = POSES[pose];
+  const fx = 6; // features shift toward facing direction
+  const look = (face.look ?? 0) + 2;
+  const sleeve = outfitDark;
+  const capeColor = spec.capeColor ?? palette.stampRed;
+  const frontHand = handPosition(pose, g, 1);
+
+  const pxScale = (size / 300) * hScale;
+
+  return (
+    <svg
+      width={200 * pxScale}
+      height={330 * pxScale}
+      viewBox="0 -30 200 330"
+      style={{overflow: 'visible', display: 'block', ['--lid' as string]: lidColor}}
+    >
+      <g transform={`translate(${scared} ${bob}) ${facing === 'left' ? 'translate(200 0) scale(-1 1)' : ''}`}>
+        {/* ground shadow */}
+        <ellipse cx={100} cy={296 - bob} rx={60 * g} ry={8} fill={palette.shadow} />
+        {/* cape */}
+        {spec.cape && (
+          <path
+            d={`M ${100 - 50 * g} 140 Q ${100 - 90 * g} ${260 + Math.sin(t * 3) * 6} ${100 - 70 * g} 282 L ${100 + 40 * g} 282 Q ${100 + 30 * g} 200 ${100 + 40 * g} 140 Z`}
+            fill={capeColor}
+            stroke={INK}
+            strokeWidth={OUT}
+            strokeLinejoin="round"
+          />
+        )}
+        {/* legs */}
+        {[-1, 1].map((s) => (
+          <g key={s} transform={`rotate(${s * legSwing} ${100 + s * 22} 262)`}>
+            <rect x={100 + s * 22 - 11} y={250} width={22} height={40} rx={10} fill={outfitDark} stroke={INK} strokeWidth={OUT} />
+            <ellipse cx={100 + s * 22 + 8} cy={290} rx={17} ry={9} fill={INK} />
+          </g>
+        ))}
+        <HairBack spec={spec} g={g} />
+        {/* back arm */}
+        <g transform={`translate(0 ${shrugLift})`}>
+          <Arm side={-1} pose={poseDef.back} sleeve={sleeve} skin={skin} g={g} wave={0} />
+        </g>
+        <g transform={`translate(100 272) scale(1 ${breathe}) translate(-100 -272)`}>
+          {/* body */}
+          <defs>
+            <clipPath id={`pawn-body-${g}`}>
+              <path d={bodyPath(g)} />
+            </clipPath>
+          </defs>
+          <path d={bodyPath(g)} fill={skin} />
+          <g clipPath={`url(#pawn-body-${g})`}>
+            <rect x={0} y={150} width={200} height={140} fill={outfit} />
+            {/* soft single shadow tone on the far side */}
+            <path d={`M ${100 + 40 * g} 30 C ${100 + 70 * g} 80, ${100 + 70 * g} 240, ${100 + 30 * g} 280 L 200 280 L 200 30 Z`} fill={palette.shadow} opacity={0.5} />
+            <rect x={0} y={150} width={200} height={13} fill={outfitDark} />
+            <rect x={94} y={150} width={13} height={13} fill={trim} stroke={INK} strokeWidth={3} />
+            <path d={`M ${100 - 30 * g} 150 L 100 182 L ${100 + 30 * g} 150`} fill="none" stroke={trim} strokeWidth={5} />
+          </g>
+          <path d={bodyPath(g)} fill="none" stroke={INK} strokeWidth={OUT} />
+          <HairFront spec={spec} g={g} />
+          {/* face */}
+          <g transform={`translate(${fx} 0)`}>
+            <Eye cx={78} cy={92} lid={lid} pupil={face.pupil} look={look} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browL} browY={face.browY} side={-1} />
+            <Eye cx={122} cy={92} lid={lid} pupil={face.pupil} look={look} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browR} browY={face.browY} side={1} />
+            <path d="M 104 104 q 7 6 0 11" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
+            {(expression === 'happy' || expression === 'smug') && (
+              <g fill={palette.accent} opacity={0.35}>
+                <ellipse cx={64} cy={118} rx={9} ry={5} />
+                <ellipse cx={136} cy={118} rx={9} ry={5} />
+              </g>
+            )}
+            <Beard spec={spec} g={g} />
+            <Mouth kind={face.mouth} open={mouthOpen} cx={100} />
+            {spec.prop === 'cigar' && (
+              <g>
+                <rect x={110} y={124} width={30} height={9} rx={3} fill="#7A4B2A" stroke={INK} strokeWidth={3.5} />
+                <circle cx={141} cy={128} r={3} fill={palette.accent} />
+              </g>
+            )}
+          </g>
+          <Headgear spec={spec} g={g} />
+          {/* emotion extras */}
+          {sweat && (
+            <path d={`M 150 ${60 + ((t * 40) % 30)} q 8 14 0 18 q -8 -4 0 -18 Z`} fill="#9ED8F5" stroke={INK} strokeWidth={3} />
+          )}
+          {tears && (
+            <g fill="#9ED8F5" stroke={INK} strokeWidth={2.5}>
+              <path d={`M 70 ${112 + ((t * 60) % 50)} q 5 9 0 12 q -5 -3 0 -12 Z`} />
+              <path d={`M 132 ${112 + ((t * 60 + 25) % 50)} q 5 9 0 12 q -5 -3 0 -12 Z`} />
+            </g>
+          )}
+          {anger && (
+            <g stroke={palette.stampRed} strokeWidth={5} strokeLinecap="round" fill="none" transform={`translate(146 40) scale(${1 + Math.sin(t * 12) * 0.12})`}>
+              <path d="M -10 -4 q 6 0 6 -6 M 4 -10 q 0 6 6 6 M 10 4 q -6 0 -6 6 M -4 10 q 0 -6 -6 -6" />
+            </g>
+          )}
+        </g>
+        {/* front arm + prop */}
+        <g transform={`translate(0 ${shrugLift})`}>
+          {pose === 'arms-crossed' && <Arm side={-1} pose={poseDef.back} sleeve={sleeve} skin={skin} g={g} wave={0} />}
+          {spec.prop && spec.prop !== 'cigar' && spec.prop !== 'shield' && pose !== 'arms-crossed' && pose !== 'facepalm' && <PropItem prop={spec.prop} hand={frontHand} t={t} />}
+          <Arm side={1} pose={poseDef.front} sleeve={sleeve} skin={skin} g={g} wave={waveAnim} />
+          {spec.prop === 'shield' && <PropItem prop="shield" hand={[100 - 30 * g, 200]} t={t} />}
+        </g>
+      </g>
+    </svg>
+  );
+};

@@ -1,0 +1,70 @@
+# reel-maker
+
+Code-driven production pipeline for animated history Instagram Reels (1080×1920, 30 fps).
+One `storyboard.json` per reel drives everything: narration, art, animation, captions, SFX and the final mix.
+
+```
+reels/<id>/storyboard.json ──► voice.mjs ──► words.json + voice.wav   (ElevenLabs, word timestamps, tightened pauses)
+                          ├──► images.mjs ─► bg-<scene>.png            (OpenAI, environment plates only)
+                          └──► resolve.mjs ► timeline.json             (scenes + cues → absolute seconds)
+timeline.json ──► mix.py ──► mix.wav     (music ducked under voice, SFX on cues, −14 LUFS / −1 dBTP)
+              └─► Remotion "Reel" ──► out/<id>/<id>.mp4 + qa/contact-sheet.png
+```
+
+The production brief and style analysis live in the project files (`reel-production-system.md`,
+`editing-style.md`). The brand rules are in [docs/BRAND.md](docs/BRAND.md).
+
+## Setup
+
+```bash
+npm install
+pip install numpy scipy          # audio synthesis + pause tightening
+cp .env.example .env             # add ELEVENLABS_API_KEY and OPENAI_API_KEY (never commit .env)
+```
+
+Needs `ffmpeg`. In a container without Remotion's own browser, set `REMOTION_BROWSER` to a
+chrome-headless-shell binary (the render script finds the Playwright one automatically).
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run voices` | List ElevenLabs voices and resolve the preferred one ("Spuds Oxley"; adds it from the voice library if needed) |
+| `npm run voice -- <id>` | TTS with timestamps → `public/reels/<id>/voice.wav`, `reels/<id>/words.json` |
+| `npm run images -- <id>` | Generate image backgrounds for scenes with `background.kind = "image"` |
+| `npm run render -- <id>` | Full pipeline: voice → images → resolve → mix → render → mux → QA contact sheet |
+| `npm run render -- <id> --skip-voice --skip-images` | Re-render after editing visuals only |
+| `npm run render -- <id> --safe` | Draws the Instagram UI zones and 4:5 / 1:1 crops on top, for checking layout |
+| `npm run sfx` | Re-synthesise the in-house SFX and music library |
+| `node scripts/elevenlabs_audio.mjs` | Generate the ElevenLabs SFX/music listed in `audio-library/elevenlabs-manifest.json` |
+| `npm run studio` | Remotion Studio for live preview (default props: the test reel) |
+| `npx remotion still src/index.ts CharacterSheet out/sheet.png --props='{"spec":{...}}'` | Character reference sheet |
+| `npm run test-render` | Pipeline self-test with an offline espeak voice (no API calls) |
+
+## Writing a storyboard
+
+See `reels/_test/storyboard.json` for a working example and `src/lib/types.ts` for every field.
+
+- **No hand timing.** Each scene has its `narration`; scene boundaries come from the TTS word timestamps.
+- **Cues anchor to words**: `"onWord": "betrayed"` fires on the first matching word in that scene. `"at": 1.2` is seconds from scene start.
+- `[beat]` in narration inserts a deliberate silence (0.55 s; `[pause 0.8]` for a custom length). `pauseAfter` adds silence after a scene, e.g. before a reveal.
+- Long natural pauses are tightened to 0.34 s after sentences, 0.18 s after commas, 0.28 s elsewhere (`--max-gap` etc. to change).
+- Per scene: `background`, `camera` (push-in, pull-out, pan, rise, drift, shake on a word), `characters` (expression, pose, entrance, mid-scene `react`, lip-flap with `talking`), `crowds`, `labels` (tape labels), `stamp` (the signature date stamp), `punch` (big word), `map` (land shapes, self-drawing routes, markers), `impactOnWord`, `transition` (cut, ink, whip, flash), `sfx`.
+- Automatic SFX: transitions get whooshes, stamps get the stamp hit, punches pop, impacts boom, labels/routes/markers/reactions get small cues. Set `"autoSfx": false` to turn off.
+- `keywords` / `keywordsAlt` are highlighted in captions (accent orange / teal).
+
+## Audio
+
+`audio-library/` holds the sound library; every file's source and licence is logged in
+[audio-library/LICENSES.md](audio-library/LICENSES.md). The mixer finds files by name in
+`sfx/`, `music/` and their `elevenlabs/`, `pixabay/`, `other/` subfolders.
+
+Mix chain: voice high-pass, presence EQ and light compression; music looped to length, faded and
+side-chain ducked about 8 dB under speech; SFX at cue times; limiter; two-pass loudnorm to
+−14 LUFS integrated, true peak ≤ −1 dBTP. The mixer prints the measured result.
+
+## Status of external services (2026-12-03)
+
+- **ElevenLabs:** key works on the **free plan** (10,000 credits/month). TTS with timestamps and sound effects work. "Spuds Oxley - Grandpa" (`NOpBlnGInO9m6vDvFkFC`) is in the account, but ElevenLabs does not allow library voices over the API on the free plan, and the Music API needs a paid plan. Free-plan output is also non-commercial with attribution required. Until upgrading, `ELEVENLABS_VOICE_ID` can point at a premade voice (the test used George, `JBFqnCBsd6RMkjVDRZzb`).
+- **OpenAI images:** key works, but the account has no API credits (HTTP 429 `insufficient_quota`). Image scenes fall back to drawn backgrounds until credits are added.
+- **Pixabay:** blocks automated downloads (HTTP 403), so the library is in-house synthesised plus ElevenLabs SFX.

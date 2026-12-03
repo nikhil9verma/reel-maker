@@ -1,0 +1,52 @@
+import {factions, palette, skinTones} from '../brand/theme';
+import type {CharacterSpec} from './types';
+
+/** Example cast used by the character sheet and the pipeline test. Real reels define their own cast in storyboard.json. */
+export const sampleCast: Record<string, CharacterSpec> = {
+  king: {
+    name: 'The Smug King',
+    role: 'KING · EXAMPLE',
+    skin: skinTones[1],
+    outfit: factions.purple.main,
+    outfitDark: factions.purple.dark,
+    trim: factions.purple.trim,
+    eyeColor: '#7A4E2D',
+    headgear: 'crown',
+    headgearColor: palette.gold,
+    hair: 'short',
+    hairColor: '#2B1D14',
+    beard: 'long',
+    cape: true,
+    capeColor: palette.stampRed,
+    prop: 'goblet',
+    height: 1.12,
+    girth: 1.12,
+  },
+  hero: {
+    name: 'The Underdog',
+    role: 'GENERAL · EXAMPLE',
+    skin: skinTones[0],
+    outfit: factions.blue.main,
+    outfitDark: factions.blue.dark,
+    trim: factions.blue.trim,
+    eyeColor: '#3E7CC9',
+    headgear: 'crested-helmet',
+    headgearColor: '#C9A24A',
+    hair: 'none',
+    beard: 'stubble',
+    hairColor: '#5A3A22',
+    prop: 'spear',
+  },
+  soldier: {
+    name: 'Soldier',
+    role: 'CROWD · EXAMPLE',
+    skin: skinTones[2],
+    outfit: factions.gold.main,
+    outfitDark: factions.gold.dark,
+    eyeColor: '#4A3324',
+    headgear: 'round-helmet',
+    headgearColor: '#9AA3B5',
+    prop: 'spear',
+    height: 0.9,
+  },
+};

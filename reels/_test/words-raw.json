@@ -1,0 +1,117 @@
+[
+  {
+    "text": "This",
+    "start": 0,
+    "end": 0.186
+  },
+  {
+    "text": "is",
+    "start": 0.244,
+    "end": 0.325
+  },
+  {
+    "text": "a",
+    "start": 0.372,
+    "end": 0.395
+  },
+  {
+    "text": "pipeline",
+    "start": 0.453,
+    "end": 0.882
+  },
+  {
+    "text": "test.",
+    "start": 0.917,
+    "end": 1.358
+  },
+  {
+    "text": "The",
+    "start": 1.66,
+    "end": 1.776
+  },
+  {
+    "text": "king",
+    "start": 1.823,
+    "end": 1.997
+  },
+  {
+    "text": "was",
+    "start": 2.043,
+    "end": 2.148
+  },
+  {
+    "text": "sure",
+    "start": 2.194,
+    "end": 2.415
+  },
+  {
+    "text": "he",
+    "start": 2.473,
+    "end": 2.531
+  },
+  {
+    "text": "would",
+    "start": 2.577,
+    "end": 2.717
+  },
+  {
+    "text": "win.",
+    "start": 2.752,
+    "end": 3.111
+  },
+  {
+    "text": "Then",
+    "start": 3.529,
+    "end": 3.762
+  },
+  {
+    "text": "the",
+    "start": 3.796,
+    "end": 3.866
+  },
+  {
+    "text": "map",
+    "start": 3.901,
+    "end": 4.075
+  },
+  {
+    "text": "changed.",
+    "start": 4.145,
+    "end": 4.667
+  },
+  {
+    "text": "And",
+    "start": 4.702,
+    "end": 4.853
+  },
+  {
+    "text": "his",
+    "start": 4.911,
+    "end": 5.016
+  },
+  {
+    "text": "army",
+    "start": 5.062,
+    "end": 5.294
+  },
+  {
+    "text": "marched",
+    "start": 5.352,
+    "end": 5.666
+  },
+  {
+    "text": "the",
+    "start": 5.735,
+    "end": 5.805
+  },
+  {
+    "text": "wrong",
+    "start": 5.84,
+    "end": 6.026
+  },
+  {
+    "text": "way.",
+    "start": 6.095,
+    "end": 6.594
+  }
+]

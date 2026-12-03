@@ -1,0 +1,249 @@
+/**
+ * Storyboard schema. One JSON file per reel (reels/<id>/storyboard.json) drives
+ * the video (Remotion), the voice (ElevenLabs), the art (OpenAI) and the mix (ffmpeg).
+ *
+ * Timing: authors never hand-time scenes. `scripts/resolve.mjs` maps each scene's
+ * narration onto the word timestamps that came back from TTS and writes
+ * reels/<id>/timeline.json with absolute seconds. Cues anchor to a word with
+ * `onWord` (first match inside the scene) or to a scene-relative `at` in seconds.
+ */
+
+export type Expression =
+  | 'neutral'
+  | 'happy'
+  | 'smug'
+  | 'angry'
+  | 'scared'
+  | 'shocked'
+  | 'sad'
+  | 'determined'
+  | 'sly';
+
+export type Pose = 'idle' | 'point' | 'arms-up' | 'arms-crossed' | 'wave' | 'hold' | 'facepalm' | 'shrug';
+
+export type Headgear =
+  | 'none'
+  | 'crown'
+  | 'crested-helmet'
+  | 'round-helmet'
+  | 'turban'
+  | 'fez'
+  | 'laurel'
+  | 'bicorne'
+  | 'top-hat'
+  | 'hood'
+  | 'tall-crown'
+  | 'peaked-cap'
+  | 'ushanka';
+
+export type Hair = 'none' | 'short' | 'long' | 'bun' | 'curly';
+export type Beard = 'none' | 'stubble' | 'short' | 'long' | 'mustache' | 'braided';
+export type Prop = 'none' | 'spear' | 'sword' | 'scroll' | 'shield' | 'torch' | 'cigar' | 'map' | 'goblet';
+
+/** Reference sheet for one character. Keep these stable across a reel (and a series). */
+export interface CharacterSpec {
+  name: string;
+  /** Kicker shown on name cards, e.g. "KING OF PERSIA". */
+  role?: string;
+  skin: string;
+  /** Main costume colour (lower body tunic). */
+  outfit: string;
+  /** Darker costume tone for belt, sleeves. */
+  outfitDark?: string;
+  /** Trim / accessory colour. */
+  trim?: string;
+  eyeColor?: string;
+  headgear?: Headgear;
+  headgearColor?: string;
+  hair?: Hair;
+  hairColor?: string;
+  beard?: Beard;
+  cape?: boolean;
+  capeColor?: string;
+  prop?: Prop;
+  /** 1 = standard. Use 1.15 for big/important characters, 0.85 for soldiers. */
+  height?: number;
+  /** 1 = standard. Wider for heavy characters. */
+  girth?: number;
+}
+
+export interface Placement {
+  /** Key into storyboard.cast. */
+  who: string;
+  /** Centre-bottom position in the 1080x1920 frame. */
+  x: number;
+  y: number;
+  scale?: number;
+  facing?: 'left' | 'right';
+  expression?: Expression;
+  /** Expression change mid-scene, anchored to a word or a time. */
+  react?: {expression: Expression; onWord?: string; at?: number; pose?: Pose};
+  pose?: Pose;
+  /** Lip-flap while narration is playing. Default false (narrator is off-screen). */
+  talking?: boolean;
+  walk?: boolean;
+  /** Entrance animation. */
+  enter?: 'none' | 'pop' | 'slide-left' | 'slide-right' | 'drop';
+  /** Little extras. */
+  sweat?: boolean;
+  tears?: boolean;
+  anger?: boolean;
+}
+
+export interface Crowd {
+  who: string;
+  x: number;
+  y: number;
+  rows: number;
+  cols: number;
+  spacingX?: number;
+  spacingY?: number;
+  scale?: number;
+  facing?: 'left' | 'right';
+  march?: boolean;
+  expression?: Expression;
+}
+
+export interface LabelCue {
+  kicker?: string;
+  title: string;
+  x?: number;
+  y?: number;
+  onWord?: string;
+  at?: number;
+  hold?: number;
+  tilt?: number;
+}
+
+export interface StampCue {
+  text: string;
+  sub?: string;
+  onWord?: string;
+  at?: number;
+  x?: number;
+  y?: number;
+}
+
+export interface PunchCue {
+  text: string;
+  onWord?: string;
+  at?: number;
+  color?: string;
+}
+
+export interface Route {
+  /** Points in frame coordinates. */
+  points: [number, number][];
+  color?: string;
+  onWord?: string;
+  at?: number;
+  duration?: number;
+  dashed?: boolean;
+}
+
+export interface MapSpec {
+  /** Land shapes as SVG path data in 1080x1920 frame coordinates. */
+  land: {d: string; fill?: string; label?: string; labelAt?: [number, number]}[];
+  routes?: Route[];
+  markers?: {x: number; y: number; label: string; onWord?: string; at?: number; color?: string}[];
+}
+
+export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior';
+
+export interface Background {
+  kind: BackgroundKind;
+  /** For kind=image: file under public/ (written by scripts/images.mjs). */
+  src?: string;
+  /** For kind=image: prompt (brand style prefix is added automatically). */
+  prompt?: string;
+  color?: string;
+  ground?: string;
+  /** For kind=image: drawn background to use if the image could not be generated. */
+  fallback?: Exclude<BackgroundKind, 'image'>;
+}
+
+export type CameraMove = 'static' | 'push-in' | 'pull-out' | 'pan-left' | 'pan-right' | 'rise' | 'drift';
+
+export interface Camera {
+  move: CameraMove;
+  /** Zoom amount, 1 = none. */
+  amount?: number;
+  /** Focus point for push-in. */
+  focus?: [number, number];
+  shakeOnWord?: string;
+  shakeAt?: number;
+}
+
+export type Transition = 'cut' | 'ink' | 'whip' | 'flash';
+
+export interface SfxCue {
+  /** File name in audio-library/sfx without extension, or a path. */
+  sfx: string;
+  onWord?: string;
+  at?: number;
+  gainDb?: number;
+}
+
+export interface Scene {
+  id: string;
+  narration: string;
+  background: Background;
+  camera?: Camera;
+  characters?: Placement[];
+  crowds?: Crowd[];
+  labels?: LabelCue[];
+  stamp?: StampCue;
+  punch?: PunchCue;
+  map?: MapSpec;
+  impactOnWord?: string;
+  /** Transition INTO this scene. */
+  transition?: Transition;
+  sfx?: SfxCue[];
+  /** Hold silence (seconds) after this scene's narration, e.g. before a reveal. */
+  pauseAfter?: number;
+  notes?: string;
+}
+
+export interface Storyboard {
+  id: string;
+  title: string;
+  fps?: number;
+  /** Words to highlight in captions (case-insensitive, punctuation ignored). */
+  keywords?: string[];
+  /** Keywords drawn in the secondary accent colour. */
+  keywordsAlt?: string[];
+  cast: Record<string, CharacterSpec>;
+  music?: {track: string; gainDb?: number; startAt?: number};
+  scenes: Scene[];
+}
+
+export interface Word {
+  text: string;
+  start: number;
+  end: number;
+}
+
+/** Output of scripts/resolve.mjs: storyboard plus absolute timing. */
+export interface ResolvedScene extends Scene {
+  start: number;
+  end: number;
+  words: Word[];
+  /** Absolute times of resolved cues. */
+  t: Record<string, number>;
+}
+
+export interface Timeline {
+  id: string;
+  fps: number;
+  duration: number;
+  words: Word[];
+  keywords: string[];
+  keywordsAlt: string[];
+  cast: Record<string, CharacterSpec>;
+  scenes: ResolvedScene[];
+  sfx: {file: string; at: number; gainDb: number}[];
+  music?: {track: string; gainDb?: number; startAt?: number};
+  /** Mixed audio under public/ (set after mixing), used for preview in Studio. */
+  audio?: string;
+  showSafeArea?: boolean;
+}
