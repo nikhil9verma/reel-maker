@@ -124,5 +124,63 @@
     "name": "el-triumph",
     "seconds": 60,
     "prompt": "instrumental triumphant orchestral brass fanfare building to victory, cinematic, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-story-intro",
+    "seconds": 22,
+    "dir": "music",
+    "prompt": "cinematic documentary storytelling underscore, curious plucked strings and soft clarinet over warm low strings, 19th century frontier folk feel, gently intriguing, steady tempo, no vocals, no drums"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-escalation",
+    "seconds": 22,
+    "dir": "music",
+    "prompt": "cinematic military march underscore building tension, steady snare drum pattern, low strings ostinato, french horn swells, rising stakes, documentary film score, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-war-looms",
+    "seconds": 16,
+    "dir": "music",
+    "prompt": "intense epic war drums and pounding timpani, dark low brass, tense string tremolo, cinematic standoff before battle, building to a peak, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-resolution",
+    "seconds": 22,
+    "dir": "music",
+    "prompt": "warm hopeful orchestral strings and gentle piano, relief after tension, calm and slightly whimsical, documentary film ending, no vocals, no drums"
+  },
+  {
+    "kind": "sfx",
+    "name": "snare-roll",
+    "seconds": 3,
+    "prompt": "military snare drum roll crescendo ending in one hard hit"
+  },
+  {
+    "kind": "sfx",
+    "name": "bugle-call",
+    "seconds": 3,
+    "prompt": "old army bugle call, short rallying call to arms, outdoor"
+  },
+  {
+    "kind": "sfx",
+    "name": "timpani-crescendo",
+    "seconds": 3,
+    "prompt": "orchestral timpani roll crescendo with cymbal swell ending in a huge hit"
+  },
+  {
+    "kind": "sfx",
+    "name": "sad-trombone",
+    "seconds": 2.5,
+    "prompt": "comedic sad trombone wah wah wah waaah"
+  },
+  {
+    "kind": "sfx",
+    "name": "soldiers-shout",
+    "seconds": 2.5,
+    "prompt": "group of soldiers shouting a short battle cry hooah together, outdoors"
   }
 ]

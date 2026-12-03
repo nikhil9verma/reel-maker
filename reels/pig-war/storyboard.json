@@ -21,10 +21,50 @@
     "share",
     "whisky"
   ],
-  "music": {
-    "track": "mischief",
-    "gainDb": -17
-  },
+  "score": [
+    {
+      "track": "score-war-looms",
+      "from": "hook-shot",
+      "to": "hook-ships",
+      "gainDb": -17,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "track": "score-story-intro",
+      "from": "island-map",
+      "to": "ten-hundred",
+      "gainDb": -15,
+      "fadeIn": 0.6,
+      "fadeOut": 0.4
+    },
+    {
+      "track": "score-escalation",
+      "from": "arrest",
+      "to": "dug-in",
+      "gainDb": -13,
+      "fadeIn": 0.8,
+      "fadeOut": 0.8
+    },
+    {
+      "track": "score-war-looms",
+      "from": "two-thousand",
+      "to": "one-shot",
+      "gainDb": -10,
+      "fadeIn": 0.3,
+      "fadeOut": 0.12,
+      "endShift": -0.8
+    },
+    {
+      "track": "score-resolution",
+      "from": "squabble",
+      "to": "america-wins",
+      "gainDb": -15,
+      "fadeIn": 1.0,
+      "fadeOut": 1.2,
+      "shift": -0.8
+    }
+  ],
   "cast": {
     "cutlar": {
       "name": "Lyman Cutlar",
@@ -249,7 +289,8 @@
           "onWord": "shot",
           "gainDb": -2
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
       "id": "hook-ships",
@@ -311,7 +352,8 @@
           "onWord": "Britain",
           "gainDb": -6
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
       "id": "island-map",
@@ -386,7 +428,8 @@
         "onWord": "1859",
         "x": 540,
         "y": 470
-      }
+      },
+      "delivery": "light"
     },
     {
       "id": "both-claim",
@@ -461,7 +504,8 @@
           "onWord": "live",
           "gainDb": -8
         }
-      ]
+      ],
+      "delivery": "light"
     },
     {
       "id": "potatoes",
@@ -530,7 +574,8 @@
           "onWord": "pig",
           "gainDb": -6
         }
-      ]
+      ],
+      "delivery": "light"
     },
     {
       "id": "again",
@@ -571,7 +616,8 @@
           "at": 0.0,
           "gainDb": -8
         }
-      ]
+      ],
+      "delivery": "punchline"
     },
     {
       "id": "shoots",
@@ -621,7 +667,8 @@
           "gainDb": -1
         }
       ],
-      "pauseAfter": 0.25
+      "pauseAfter": 0.25,
+      "delivery": "tense"
     },
     {
       "id": "british-company",
@@ -656,7 +703,8 @@
           "y": 300,
           "hold": 2.0
         }
-      ]
+      ],
+      "delivery": "normal"
     },
     {
       "id": "ten-hundred",
@@ -723,7 +771,8 @@
           "onWord": "hundred",
           "gainDb": -4
         }
-      ]
+      ],
+      "delivery": "light"
     },
     {
       "id": "arrest",
@@ -774,11 +823,12 @@
           "onWord": "arrest",
           "gainDb": -4
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
       "id": "call-army",
-      "narration": "So the Americans call the army.",
+      "narration": "[beat] So the Americans call in the army.",
       "transition": "cut",
       "background": {
         "kind": "sky",
@@ -818,8 +868,14 @@
           "sfx": "footsteps-march",
           "at": 0.0,
           "gainDb": -8
+        },
+        {
+          "sfx": "bugle-call",
+          "onWord": "army",
+          "gainDb": -6
         }
-      ]
+      ],
+      "delivery": "weighty"
     },
     {
       "id": "pickett",
@@ -878,12 +934,18 @@
           "sfx": "thud",
           "onWord": "Captain",
           "gainDb": -4
+        },
+        {
+          "sfx": "soldiers-shout",
+          "onWord": "soldiers",
+          "gainDb": -10
         }
-      ]
+      ],
+      "delivery": "weighty"
     },
     {
       "id": "warships",
-      "narration": "Britain answers with warships.",
+      "narration": "[beat] Britain answers... with warships.",
       "transition": "whip",
       "background": {
         "kind": "sea"
@@ -930,8 +992,14 @@
           "sfx": "steam-whistle",
           "at": 0.0,
           "gainDb": -8
+        },
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "warships",
+          "gainDb": -4
         }
-      ]
+      ],
+      "delivery": "weighty"
     },
     {
       "id": "dug-in",
@@ -1001,6 +1069,11 @@
       },
       "sfx": [
         {
+          "sfx": "snare-roll",
+          "at": 0.0,
+          "gainDb": -8
+        },
+        {
           "sfx": "thud",
           "onWord": "fourteen",
           "gainDb": -6
@@ -1015,7 +1088,8 @@
           "onWord": "dug",
           "gainDb": -6
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
       "id": "two-thousand",
@@ -1077,13 +1151,19 @@
         {
           "sfx": "war-horn",
           "onWord": "Facing",
-          "gainDb": -10
+          "gainDb": -8
+        },
+        {
+          "sfx": "timpani-crescendo",
+          "onWord": "carrying",
+          "gainDb": -6
         }
-      ]
+      ],
+      "delivery": "weighty"
     },
     {
       "id": "one-shot",
-      "narration": "One wrong shot, and two nations go to war.",
+      "narration": "One wrong shot... and two nations go to war.",
       "transition": "cut",
       "background": {
         "kind": "sunset",
@@ -1123,18 +1203,27 @@
         {
           "sfx": "heartbeat",
           "at": 0.0,
-          "gainDb": -4
+          "gainDb": -4,
+          "dur": 3.85
         },
         {
           "sfx": "tension-drone",
           "at": 0.0,
-          "gainDb": -10
+          "gainDb": -10,
+          "dur": 3.85
+        },
+        {
+          "sfx": "riser",
+          "at": 0.0,
+          "gainDb": -12,
+          "dur": 3.85
         }
-      ]
+      ],
+      "delivery": "weighty"
     },
     {
       "id": "over-a-pig",
-      "narration": "[beat] Over a pig.",
+      "narration": "[pause 0.9] Over a pig.",
       "transition": "cut",
       "background": {
         "kind": "flat",
@@ -1171,7 +1260,8 @@
           "gainDb": -10
         }
       ],
-      "pauseAfter": 0.2
+      "pauseAfter": 0.2,
+      "delivery": "punchline"
     },
     {
       "id": "admiral",
@@ -1235,7 +1325,8 @@
           "onWord": "no",
           "gainDb": -6
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
       "id": "squabble",
@@ -1286,7 +1377,8 @@
           "y": 300,
           "hold": 2.6
         }
-      ]
+      ],
+      "delivery": "normal"
     },
     {
       "id": "share",
@@ -1356,7 +1448,8 @@
         "onWord": "twelve",
         "x": 540,
         "y": 560
-      }
+      },
+      "delivery": "light"
     },
     {
       "id": "whisky",
@@ -1408,7 +1501,8 @@
           "onWord": "whisky",
           "gainDb": -4
         }
-      ]
+      ],
+      "delivery": "light"
     },
     {
       "id": "kaiser",
@@ -1454,7 +1548,8 @@
           "y": 300,
           "hold": 2.0
         }
-      ]
+      ],
+      "delivery": "normal"
     },
     {
       "id": "america-wins",
@@ -1520,7 +1615,8 @@
           "onWord": "gets",
           "gainDb": -6
         }
-      ]
+      ],
+      "delivery": "normal"
     },
     {
       "id": "casualties",
@@ -1564,7 +1660,8 @@
           "at": 0.0,
           "gainDb": -10
         }
-      ]
+      ],
+      "delivery": "tense"
     },
     {
       "id": "one-pig",
@@ -1614,12 +1711,18 @@
       },
       "sfx": [
         {
-          "sfx": "pig-oink",
+          "sfx": "sad-trombone",
           "onWord": "pig",
           "gainDb": -6
+        },
+        {
+          "sfx": "pig-oink",
+          "at": 1.6,
+          "gainDb": -8
         }
       ],
-      "pauseAfter": 1.6
+      "pauseAfter": 1.8,
+      "delivery": "punchline"
     }
   ]
 }

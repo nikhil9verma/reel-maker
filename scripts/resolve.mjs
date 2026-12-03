@@ -77,7 +77,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
     if (s.camera?.shakeOnWord || s.camera?.shakeAt !== undefined) t.shake = find(s.camera.shakeOnWord) ?? start + (s.camera.shakeAt ?? 0);
     if (t.impact !== undefined && t.shake === undefined) t.shake = t.impact;
 
-    for (const c of s.sfx ?? []) sfx.push({file: c.sfx, at: when(c, 0), gainDb: c.gainDb ?? 0});
+    for (const c of s.sfx ?? []) sfx.push({file: c.sfx, at: when(c, 0), gainDb: c.gainDb ?? 0, ...(c.dur ? {dur: c.dur} : {})});
     if (auto) {
       const tr = s.transition;
       if (i > 0 && tr && AUTO_SFX.transition[tr]) sfx.push({file: AUTO_SFX.transition[tr], at: Math.max(0, start - 0.05), gainDb: -4});
@@ -105,6 +105,13 @@ export function resolve(id, {showSafeArea = false} = {}) {
     return {...s, background, start, end, words: ws, t};
   });
 
+  const byId = Object.fromEntries(scenes.map((s) => [s.id, s]));
+  const score = (sb.score ?? []).map((c) => {
+    const a = byId[c.from];
+    const b = byId[c.to ?? c.from];
+    if (!a || !b) throw new Error(`[resolve] score cue ${c.track}: unknown scene ${c.from}/${c.to}`);
+    return {...c, start: Math.max(0, a.start + (c.shift ?? 0)), end: b.end + (c.endShift ?? 0)};
+  });
   const mix = path.join(publicDir(id), 'mix.wav');
   const timeline = {
     id,
@@ -117,6 +124,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
     scenes,
     sfx: sfx.sort((a, b) => a.at - b.at),
     music: sb.music,
+    score,
     audio: fs.existsSync(mix) ? `reels/${id}/mix.wav` : undefined,
     showSafeArea,
   };

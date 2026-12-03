@@ -219,6 +219,8 @@ export interface SfxCue {
   onWord?: string;
   at?: number;
   gainDb?: number;
+  /** Cut the effect after this many seconds (hard stop before a silence). */
+  dur?: number;
 }
 
 export interface Scene {
@@ -237,6 +239,8 @@ export interface Scene {
   /** Transition INTO this scene. */
   transition?: Transition;
   sfx?: SfxCue[];
+  /** Voice delivery for this scene: light | normal | tense | weighty | punchline, or explicit settings. */
+  delivery?: 'light' | 'normal' | 'tense' | 'weighty' | 'punchline' | {speed?: number; stability?: number; style?: number; gapScale?: number};
   /** Hold silence (seconds) after this scene's narration, e.g. before a reveal. */
   pauseAfter?: number;
   notes?: string;
@@ -252,7 +256,24 @@ export interface Storyboard {
   keywordsAlt?: string[];
   cast: Record<string, CharacterSpec>;
   music?: {track: string; gainDb?: number; startAt?: number};
+  /** Scene-driven score: each cue plays from scene `from` to the end of scene `to` (default: same scene). */
+  score?: ScoreCue[];
   scenes: Scene[];
+}
+
+export interface ScoreCue {
+  track: string;
+  from: string;
+  to?: string;
+  gainDb?: number;
+  /** Offset into the track (s). */
+  startAt?: number;
+  fadeIn?: number;
+  fadeOut?: number;
+  /** Seconds to start before/after the scene boundary (negative = earlier). */
+  shift?: number;
+  /** Seconds added to the end (negative = stop early, e.g. to cut the music before a reveal). */
+  endShift?: number;
 }
 
 export interface Word {
@@ -281,6 +302,7 @@ export interface Timeline {
   scenes: ResolvedScene[];
   sfx: {file: string; at: number; gainDb: number}[];
   music?: {track: string; gainDb?: number; startAt?: number};
+  score?: {track: string; start: number; end: number; gainDb?: number; startAt?: number; fadeIn?: number; fadeOut?: number}[];
   /** Mixed audio under public/ (set after mixing), used for preview in Studio. */
   audio?: string;
   showSafeArea?: boolean;

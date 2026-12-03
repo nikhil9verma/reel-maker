@@ -61,6 +61,8 @@ def main():
             gap = (nxt - e) / SR
             t = w['text']
             target = cfg['sentenceGap'] if t[-1:] in '.!?' else cfg['commaGap'] if t[-1:] in ',;:—' else cfg['maxGap']
+            scales = cfg.get('gapScale') or []
+            target *= scales[i] if i < len(scales) else 1
             if gap > target:
                 keep = int(target * SR)
                 half = keep // 2

@@ -1,6 +1,6 @@
 # Publishing kit: The Pig War (1859)
 
-**File:** `pig-war.mp4` (1080×1920, 30 fps, H.264 + AAC, about 70 s). **Cover:** `cover.png` (1080×1920; reads in the 4:5 and 1:1 crops).
+**File:** `pig-war.mp4` (1080×1920, 30 fps, H.264 + AAC, about 74 s). **Cover:** `cover.png` (1080×1920; reads in the 4:5 and 1:1 crops).
 
 **Before posting:** the voice is ElevenLabs "George" on the free plan. ElevenLabs free-plan output must credit ElevenLabs and is not licensed for commercial use. Keep the credit line in the caption (included below) or regenerate the voice after upgrading the plan.
 
@@ -63,6 +63,6 @@ Pig War, 1859, San Juan Island, Britain vs USA, Hudson's Bay Company, George Pic
 
 - Narration: ElevenLabs TTS, premade voice "George", free plan (attribution required, non-commercial).
 - SFX: in-house synthesised library plus ElevenLabs sound effects (same free-plan terms), logged in `audio-library/LICENSES.md`.
-- Music: in-house synthesised "mischief" bed (own work).
+- Music: 4-cue score generated with ElevenLabs sound generation (free plan: non-commercial, attribution required).
 - Art and animation: original, drawn by code in the reel-maker pipeline.
 - Source: US National Park Service, San Juan Island National Historical Park.

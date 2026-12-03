@@ -108,3 +108,10 @@ SFX, transitions) is `storyboard.json`; timing comes from the voice track (`time
 | 23 | america-wins | America gets the island. | Map, island turns blue, US flag | ink, ding |
 | 24 | casualties | Total casualties of the Pig War? | Soldiers shrug at sunset | riser |
 | 25 | one-pig | One pig. | Grave "PIG 1859", ghost pig | flash, 1 PIG stamp, oink, loops to scene 1 |
+
+## 7. Revision 2 (nikhi's feedback: no depth, wrong music)
+
+- **Voice paced by scene weight** (`delivery`): light setup at 1.10× speed, tense at 0.97×, weighty moments (army called, Pickett lands, warships, 2,000 men, "two nations go to war") at 0.90× with pauses 1.8× longer, punchlines at 0.93× after silence. Voice generated in 17 runs with neighbouring text passed for continuity. Length grew from 69.5 s to 73.7 s.
+- **Score instead of one loop:** war-drum sting under the hook, curious storytelling cue (setup), building military march (arrest to dug in), war drums and brass at the peak (2,000 men, one wrong shot), **0.8 s of total silence** before "Over a pig", warm resolution cue from the admiral's quote to the Kaiser, then silence, a riser and a sad trombone for "One pig".
+- **Bigger SFX on key beats:** bugle call on "army", soldiers' shout, braam on "warships", snare roll as troops dig in, timpani build on "carrying over two thousand men", heartbeat, drone and riser for the standoff, hard-cut into the silence.
+- Mix: −14.0 LUFS integrated, −1.3 dBTP, loudness range 4.5 LU (was 3.6).

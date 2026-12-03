@@ -57,18 +57,75 @@ function charsToWords(al) {
   return words.filter((w) => /[\p{L}\p{N}]/u.test(w.text));
 }
 
-async function elevenlabs(text, outMp3) {
-  const voice = await findVoice();
-  console.log(`[voice] ElevenLabs voice: ${voice.name} (${voice.voice_id})`);
+/**
+ * Delivery presets: the voice changes with the scene's weight.
+ *  light     setup, jokes, quick facts (faster, brighter)
+ *  normal    default storytelling
+ *  tense     stakes rising (a little slower, more intense)
+ *  weighty   big moments: troops called, war looming (slow, heavy, longer pauses)
+ *  punchline the reveal after a beat (slower, deadpan, room around it)
+ * gapScale multiplies the pause targets in tighten.py for that scene's words.
+ */
+export const DELIVERY = {
+  light: {speed: 1.1, stability: 0.4, style: 0.25, gapScale: 0.9},
+  normal: {speed: 1.04, stability: 0.42, style: 0.3, gapScale: 1},
+  tense: {speed: 0.97, stability: 0.5, style: 0.45, gapScale: 1.3},
+  weighty: {speed: 0.9, stability: 0.55, style: 0.55, gapScale: 1.8},
+  punchline: {speed: 0.93, stability: 0.35, style: 0.5, gapScale: 1.5},
+};
+export const deliveryOf = (scene) => {
+  const d = scene.delivery ?? 'normal';
+  return typeof d === 'string' ? {...DELIVERY.normal, ...(DELIVERY[d] ?? {})} : {...DELIVERY.normal, ...d};
+};
+
+async function ttsChunk(voiceId, text, d, prev, next) {
   const body = {
     text,
     model_id: process.env.ELEVENLABS_MODEL || 'eleven_multilingual_v2',
-    voice_settings: {stability: 0.42, similarity_boost: 0.82, style: 0.3, use_speaker_boost: true, speed: Number(process.env.ELEVENLABS_SPEED || 1.06)},
+    voice_settings: {stability: d.stability, similarity_boost: 0.82, style: d.style, use_speaker_boost: true, speed: d.speed},
+    ...(prev ? {previous_text: prev} : {}),
+    ...(next ? {next_text: next} : {}),
   };
-  const res = await el(`/v1/text-to-speech/${voice.voice_id}/with-timestamps?output_format=${process.env.ELEVENLABS_FORMAT || "mp3_44100_128"}`, {method: 'POST', body: JSON.stringify(body)});
+  const res = await el(`/v1/text-to-speech/${voiceId}/with-timestamps?output_format=${process.env.ELEVENLABS_FORMAT || 'mp3_44100_128'}`, {method: 'POST', body: JSON.stringify(body)});
   const j = await res.json();
-  fs.writeFileSync(outMp3, Buffer.from(j.audio_base64, 'base64'));
-  return charsToWords(j.alignment);
+  return {audio: Buffer.from(j.audio_base64, 'base64'), words: charsToWords(j.alignment)};
+}
+
+/** One TTS call per run of scenes with the same delivery; audio is joined and word times offset. */
+async function elevenlabs(scenes, outWav, tmp) {
+  const voice = await findVoice();
+  console.log(`[voice] ElevenLabs voice: ${voice.name} (${voice.voice_id})`);
+  const groups = [];
+  for (const s of scenes) {
+    const d = deliveryOf(s);
+    const key = JSON.stringify(d);
+    const last = groups[groups.length - 1];
+    if (last && last.key === key) last.texts.push(spoken(s.narration));
+    else groups.push({key, d, texts: [spoken(s.narration)]});
+  }
+  fs.mkdirSync(tmp, {recursive: true});
+  const words = [];
+  const files = [];
+  let offset = 0;
+  for (let g = 0; g < groups.length; g++) {
+    const text = groups[g].texts.join(' ');
+    const prev = groups.slice(0, g).map((x) => x.texts.join(' ')).join(' ').slice(-300);
+    const next = groups.slice(g + 1).map((x) => x.texts.join(' ')).join(' ').slice(0, 300);
+    const {audio, words: ws} = await ttsChunk(voice.voice_id, text, groups[g].d, prev, next);
+    const mp3 = path.join(tmp, `g${g}.mp3`);
+    const wav = path.join(tmp, `g${g}.wav`);
+    fs.writeFileSync(mp3, audio);
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', mp3, '-ar', '44100', '-ac', '1', wav]);
+    const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav]).toString());
+    ws.forEach((w) => words.push({text: w.text, start: +(w.start + offset).toFixed(3), end: +(w.end + offset).toFixed(3)}));
+    files.push(wav);
+    offset += dur;
+    console.log(`[voice] group ${g + 1}/${groups.length} speed ${groups[g].d.speed}: "${text.slice(0, 50)}..."`);
+  }
+  const list = path.join(tmp, 'list.txt');
+  fs.writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c:a', 'pcm_s16le', outWav]);
+  return words;
 }
 
 /** Offline stand-in: espeak-ng word by word so timings are exact. Only for testing the pipeline. */
@@ -121,15 +178,18 @@ async function main() {
   fs.mkdirSync(pub, {recursive: true});
   const text = sb.scenes.map((s) => spoken(s.narration)).join(' ');
   const provider = a.provider ?? 'elevenlabs';
-  const raw = path.join(pub, provider === 'espeak' ? 'voice-raw.wav' : 'voice-raw.mp3');
-  const words = provider === 'espeak' ? espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak')) : await elevenlabs(text, raw);
+  const raw = path.join(pub, 'voice-raw.wav');
+  const words = provider === 'espeak' ? espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak')) : await elevenlabs(sb.scenes, raw, path.join(ROOT, '.cache', id, 'tts'));
   const rawWords = path.join(reelDir(id), 'words-raw.json');
   writeJson(rawWords, words);
 
   // where to insert deliberate silence: after the last word of a [beat] or of a scene with pauseAfter
   const inserts = [];
+  const gapScale = [];
   let k = 0;
   for (const s of sb.scenes) {
+    const gs = deliveryOf(s).gapScale ?? 1;
+    tokens(s.narration).forEach(() => gapScale.push(gs));
     const parts = s.narration.split(/\[(?:beat|pause\s*([\d.]+)?)\]/i);
     // parts alternates text, captured-duration, text...
     for (let p = 0; p < parts.length; p += 2) {
@@ -139,7 +199,7 @@ async function main() {
     if (s.pauseAfter) inserts.push({afterWord: k - 1, seconds: s.pauseAfter});
   }
   const cfg = path.join(ROOT, '.cache', id, 'tighten.json');
-  writeJson(cfg, {inserts, maxGap: Number(a['max-gap'] ?? 0.28), sentenceGap: Number(a['sentence-gap'] ?? 0.34), commaGap: Number(a['comma-gap'] ?? 0.18)});
+  writeJson(cfg, {inserts, gapScale, maxGap: Number(a['max-gap'] ?? 0.28), sentenceGap: Number(a['sentence-gap'] ?? 0.34), commaGap: Number(a['comma-gap'] ?? 0.18)});
   execFileSync('python3', [path.join(ROOT, 'scripts', 'tighten.py'), raw, rawWords, cfg, path.join(pub, 'voice.wav'), path.join(reelDir(id), 'words.json')], {stdio: 'inherit'});
 }
 
