@@ -314,4 +314,6 @@ export interface Timeline {
   /** Mixed audio under public/ (set after mixing), used for preview in Studio. */
   audio?: string;
   showSafeArea?: boolean;
+  /** Channel watermark text; default 'anime.history.reels', false hides it. */
+  watermark?: string | false;
 }

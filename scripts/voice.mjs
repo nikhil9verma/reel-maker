@@ -5,6 +5,11 @@
  *   node scripts/voice.mjs --list                    # list voices, find "Spuds Oxley"
  *   node scripts/voice.mjs <reelId>                  # ElevenLabs (default)
  *   node scripts/voice.mjs <reelId> --provider espeak  # offline stand-in for pipeline tests only
+ *   node scripts/voice.mjs <reelId> --provider gemini [--model gemini-3.8-flash-tts] [--voice en-in-storyteller-7] [--tempo 1.1]
+ *   node scripts/voice.mjs <reelId> --provider kokoro [--voice am_michael] [--speed 1.05]   # local, open source
+ *   add --out-dir <dir> to write voice.wav + words.json there instead of the reel (voice tests)
+ * Gemini/Kokoro have no timestamps: scripts/align.py recovers word times; acting directions
+ * per scene come from reels/<id>/voice-directions.json (see scripts/tts_alt.mjs).
  *
  * ElevenLabs returns character-level timestamps, which become word timestamps.
  * Then scripts/tighten.py shortens long pauses (reels need tight pacing) and inserts
@@ -13,6 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
+import {pathToFileURL} from 'node:url';
 import {args, loadEnv, publicDir, readJson, redact, reelDir, ROOT, spoken, tokens, writeJson} from './lib.mjs';
 
 loadEnv();
@@ -185,9 +191,21 @@ async function main() {
   fs.mkdirSync(pub, {recursive: true});
   const text = sb.scenes.map((s) => spoken(s.narration)).join(' ');
   const provider = a.provider ?? 'elevenlabs';
-  const raw = path.join(pub, 'voice-raw.wav');
-  const words = provider === 'espeak' ? espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak')) : await elevenlabs(sb.scenes, raw, path.join(ROOT, '.cache', id, 'tts'), sb.voiceSpeed ?? 1);
-  const rawWords = path.join(reelDir(id), 'words-raw.json');
+  // --out-dir writes voice.wav / words.json somewhere else (voice tests), leaving the reel untouched
+  const outDir = a['out-dir'] ? path.resolve(a['out-dir']) : null;
+  if (outDir) fs.mkdirSync(outDir, {recursive: true});
+  const raw = path.join(outDir ?? pub, 'voice-raw.wav');
+  const tmp = path.join(ROOT, '.cache', id, `tts-${provider}${a.model ? '-' + a.model : ''}`);
+  let words;
+  if (provider === 'espeak') words = espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak'));
+  else if (provider === 'gemini') {
+    const {gemini} = await import('./tts_alt.mjs');
+    words = await gemini(id, sb.scenes, raw, tmp, {model: a.model, voice: a.voice, tempo: Number(a.tempo ?? 1), reuse: !!a.reuse});
+  } else if (provider === 'kokoro') {
+    const {kokoro} = await import('./tts_alt.mjs');
+    words = await kokoro(id, sb.scenes, raw, tmp, {voice: a.voice, speed: Number(a.speed ?? 1)});
+  } else words = await elevenlabs(sb.scenes, raw, path.join(ROOT, '.cache', id, 'tts'), sb.voiceSpeed ?? 1);
+  const rawWords = path.join(outDir ?? reelDir(id), 'words-raw.json');
   writeJson(rawWords, words);
 
   // where to insert deliberate silence: after the last word of a [beat] or of a scene with pauseAfter
@@ -217,10 +235,10 @@ async function main() {
     // no natural pause longer than this, even on weighty scenes (reference reels never exceed 0.8 s)
     maxPause: Number(a['max-pause'] ?? 0.8),
   });
-  execFileSync('python3', [path.join(ROOT, 'scripts', 'tighten.py'), raw, rawWords, cfg, path.join(pub, 'voice.wav'), path.join(reelDir(id), 'words.json')], {stdio: 'inherit'});
+  execFileSync('python3', [path.join(ROOT, 'scripts', 'tighten.py'), raw, rawWords, cfg, path.join(outDir ?? pub, 'voice.wav'), path.join(outDir ?? reelDir(id), 'words.json')], {stdio: 'inherit'});
 }
 
-main().catch((e) => {
+if (import.meta.url === pathToFileURL(process.argv[1]).href) main().catch((e) => {
   console.error(redact(e.stack || e));
   process.exit(1);
 });

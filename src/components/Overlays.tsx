@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, interpolate, random, spring, useCurrentFrame, useVideoConfig} from 'remotion';
-import {fonts, palette, SAFE} from '../brand/theme';
+import {fonts, palette, SAFE, WATERMARK} from '../brand/theme';
 
 const useT = () => {
   const frame = useCurrentFrame();
@@ -159,5 +159,20 @@ export const SafeAreaGuide: React.FC = () => (
     <div style={{position: 'absolute', right: 0, top: SAFE.top, width: SAFE.right, height: 1920 - SAFE.top - SAFE.bottom, background: 'rgba(255,128,0,0.25)'}} />
     <div style={{position: 'absolute', left: 0, top: (1920 - 1350) / 2, width: 1080, height: 1350, border: '4px dashed rgba(0,160,255,0.8)'}} />
     <div style={{position: 'absolute', left: 0, top: (1920 - 1080) / 2, width: 1080, height: 1080, border: '4px dashed rgba(0,255,120,0.8)'}} />
+  </AbsoluteFill>
+);
+
+/** Channel watermark, always on top (see WATERMARK in theme.ts). */
+export const Watermark: React.FC<{text?: string}> = ({text = WATERMARK.text}) => (
+  <AbsoluteFill style={{pointerEvents: 'none'}}>
+    <div
+      style={{
+        position: 'absolute', left: WATERMARK.x, top: WATERMARK.y, fontFamily: fonts.body, fontWeight: 700,
+        fontSize: WATERMARK.size, letterSpacing: 0.5, color: palette.white, opacity: WATERMARK.opacity,
+        textShadow: '0 2px 6px rgba(30,35,64,0.75), 0 0 2px rgba(30,35,64,0.9)',
+      }}
+    >
+      {text}
+    </div>
   </AbsoluteFill>
 );

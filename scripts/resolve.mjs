@@ -128,6 +128,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
     score,
     audio: fs.existsSync(mix) ? `reels/${id}/mix.wav` : undefined,
     showSafeArea,
+    ...(sb.watermark !== undefined ? {watermark: sb.watermark} : {}),
   };
   writeJson(path.join(dir, 'timeline.json'), timeline);
   return timeline;

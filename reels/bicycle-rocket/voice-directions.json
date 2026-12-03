@@ -1,0 +1,121 @@
+{
+  "_about": "Per-scene acting directions for expressive TTS (Gemini). style = sustained delivery for the line; tags = inline vocal events placed in the text with <...> (converted to [...] for Gemini 3.1). Campfire-story mode: brisk, clipped phrases; weighty lines lower and quieter, not slower; hush before reveals, lift on the reveal; lowest at the end.",
+  "persona": "A warm Indian storyteller telling a friend an amazing true story at night. Brisk and lively, never robotic, never announcer-like. Tight pauses.",
+  "breakBefore": [
+    "poor",
+    "problem",
+    "move",
+    "glow",
+    "moon-fall"
+  ],
+  "scenes": {
+    "hook-bike": {
+      "style": "hushed and intriguing, leaning in close, brisk; a smile breaking through on 'bicycle'",
+      "text": "This rocket is going to space. And right now... it's riding on a bicycle."
+    },
+    "hook-church": {
+      "style": "playful, amused disbelief, quick and bouncy",
+      "text": "Its lab? A church. Its office? The bishop's house."
+    },
+    "hook-kalam": {
+      "style": "drops low and quiet, full of awe, like sharing a secret; not slow",
+      "text": "And one young engineer here... will one day become President of India."
+    },
+    "poor": {
+      "style": "matter-of-fact, a little sombre, steady pace",
+      "text": "1962. India is just fifteen years free, and millions are poor."
+    },
+    "dream": {
+      "style": "warm and admiring, a small wonder-filled lift on 'rockets'",
+      "text": "And one scientist, Vikram Sarabhai, dreams of... rockets."
+    },
+    "laugh": {
+      "style": "mocking, imitating the sneering critics, quick",
+      "text": "People laugh. A country that can't feed itself... wants space?"
+    },
+    "thumba": {
+      "style": "energised, the plot moving forward, brisk",
+      "text": "But Sarabhai finds the perfect spot. Thumba, a Kerala fishing village near Earth's magnetic equator."
+    },
+    "problem": {
+      "style": "sudden tension, quieter, suspenseful",
+      "text": "But right in the middle... stands a church."
+    },
+    "bishop": {
+      "style": "gentle and serious, slowing a touch, the room going quiet",
+      "text": "So Sarabhai meets the bishop. On Sunday, after mass, the bishop turns to his people."
+    },
+    "children": {
+      "style": "soft, tender, like an old priest speaking to his flock",
+      "text": "\"My children... a scientist wants our church.\""
+    },
+    "amen": {
+      "style": "quiet build, then warm and moved on 'Amen', almost smiling through emotion",
+      "text": "And the whole church answers... <short pause> \"Amen.\""
+    },
+    "move": {
+      "style": "light and warm, relieved",
+      "text": "The villagers get a brand-new church."
+    },
+    "lab": {
+      "style": "excited, building momentum, faster",
+      "text": "And the old prayer hall becomes India's first rocket lab."
+    },
+    "launch-eve": {
+      "style": "hushed suspense, the night before something huge",
+      "text": "November 21st, 1963. A small American rocket stands by the sea."
+    },
+    "count-0": {
+      "style": "tense whisper-like countdown, heavy",
+      "text": "Three."
+    },
+    "count-1": {
+      "style": "tense, heavier, a little louder",
+      "text": "Two."
+    },
+    "count-2": {
+      "style": "tense, holding breath",
+      "text": "One."
+    },
+    "liftoff": {
+      "style": "explosive joy, shouted with full energy",
+      "text": "Lift-off!"
+    },
+    "glow": {
+      "style": "breathless wonder, quiet and emotional, then proud and slow on 'India has reached space'",
+      "text": "Minutes later, a glowing orange cloud spreads across the sky. India... has reached space."
+    },
+    "mars": {
+      "style": "fast, proud, punchy, montage energy",
+      "text": "Fifty years later, India reaches Mars on its very first try."
+    },
+    "gravity": {
+      "style": "cheeky and amused, a grin in the voice",
+      "text": "For less money than the Hollywood movie Gravity."
+    },
+    "cartoon": {
+      "style": "edgy, a sting of insult, building indignation",
+      "text": "But a famous American newspaper draws India as a farmer with a cow, knocking at the door of the Elite Space Club."
+    },
+    "sorry": {
+      "style": "dry, deadpan, quietly satisfied",
+      "text": "Later, they apologise."
+    },
+    "moon-fall": {
+      "style": "urgent, tense, stakes high, brisk",
+      "text": "Then, 2023. Days after Russia's lander crashes, India goes for the Moon's south pole."
+    },
+    "touchdown": {
+      "style": "a held breath, then a quiet, overwhelmed, triumphant whisper",
+      "text": "Touchdown."
+    },
+    "first": {
+      "style": "proud and soaring, full voice",
+      "text": "The first country ever to land there."
+    },
+    "moral": {
+      "style": "lowest and most intimate of the whole story, warm, steady, a knowing smile on the last line",
+      "text": "So the next time someone laughs at your dream... remember: India's first rocket rode a bicycle."
+    }
+  }
+}
