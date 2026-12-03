@@ -476,6 +476,25 @@ const Newspaper: React.FC<{text?: string}> = ({text}) => (
   </g>
 );
 
+/** Telegram form (same 560 x 700 box as the newspaper): header strip and typed message lines. */
+const Telegram: React.FC<{text?: string}> = ({text}) => (
+  <g>
+    <rect x={10} y={10} width={540} height={680} fill="#F4E7C8" {...S} />
+    <rect x={10} y={10} width={540} height={110} fill="#E7A93A" {...S} />
+    <text x={280} y={86} textAnchor="middle" fontFamily={fonts.title} fontSize={54} fill={INK}>
+      TELEGRAM
+    </text>
+    {(text ?? '').split('|').map((line, i) => (
+      <text key={i} x={50} y={210 + i * 70} fontFamily={fonts.typewriter} fontSize={44} fill={INK}>
+        {line}
+      </text>
+    ))}
+    {[480, 540, 600].map((y) => (
+      <path key={y} d={`M 50 ${y} H 510`} stroke={INK} strokeWidth={5} opacity={0.2} />
+    ))}
+  </g>
+);
+
 /** Red planet with an orbiting probe. Box 500 x 500. */
 const Planet: React.FC<{t: number}> = ({t}) => {
   const a = t * 1.4;
@@ -602,7 +621,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       body = <Lander t={t} fire={fire} />;
       break;
     case 'newspaper':
-      body = <Newspaper text={o.text} />;
+      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : <Newspaper text={o.text} />;
       break;
     case 'planet':
       body = <Planet t={tt} />;

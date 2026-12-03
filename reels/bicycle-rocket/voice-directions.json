@@ -5,8 +5,7 @@
     "poor",
     "bishop",
     "launch-eve",
-    "death",
-    "again"
+    "liftoff"
   ],
   "scenes": {
     "hook-bike": {
@@ -14,9 +13,6 @@
     },
     "hook-church": {
       "style": "playful disbelief, quick"
-    },
-    "hook-dreamer": {
-      "style": "suddenly low and quiet, a sad secret"
     },
     "poor": {
       "style": "matter-of-fact, sombre, steady"
@@ -72,32 +68,14 @@
     "glow": {
       "style": "breathless wonder, then proud and slow on 'India has touched space'"
     },
-    "death": {
-      "style": "very quiet, grieving, gentle"
-    },
-    "vikram-2019": {
-      "style": "hopeful, building, a proud lift on 'Vikram'"
-    },
-    "silence": {
-      "style": "tense whisper, then near-silent on 'silence'"
-    },
-    "tears": {
-      "style": "heavy, quiet, heartbroken"
-    },
-    "again": {
-      "style": "determined, rising hope"
-    },
-    "touchdown": {
-      "style": "a held breath, then an overwhelmed triumphant whisper"
-    },
-    "first": {
-      "style": "proud and soaring, full voice"
-    },
-    "name-moon": {
-      "style": "lowest and most intimate of the story, moved, warm"
-    },
     "moral": {
-      "style": "warm, a knowing smile, slow and final"
+      "style": "lowest and most intimate of the story, a knowing smile, final"
+    },
+    "hook-kalam": {
+      "style": "drops low and quiet, full of awe, like sharing a secret"
+    },
+    "telegram": {
+      "style": "warm and amused, then playful, imitating a giddy scientist on 'Gee whiz, wonderful rocket shot'"
     }
   }
 }

@@ -1,14 +1,14 @@
 {
   "id": "bicycle-rocket",
-  "title": "India's first rocket rode a bicycle (Thumba 1963 to the Moon)",
+  "title": "India's first rocket rode a bicycle (Thumba, 1963)",
   "autoSfx": false,
   "keywords": [
     "rocket",
     "bicycle",
     "church",
+    "President",
     "rockets",
     "laugh",
-    "never",
     "Amen",
     "lab",
     "wrong",
@@ -16,28 +16,21 @@
     "hand",
     "arms",
     "Lift-off",
-    "dies",
-    "silence",
-    "tears",
-    "Touchdown",
-    "first",
+    "whiz",
     "bicycle."
   ],
   "keywordsAlt": [
     "space",
     "space?",
+    "space.",
     "India",
     "India's",
     "Thumba",
     "Kerala",
-    "Moon",
-    "Moon.",
     "Sarabhai",
     "Kalam",
-    "Vikram",
-    "Vikram.",
     "orange",
-    "fifty-two"
+    "telegram"
   ],
   "score": [
     {
@@ -68,35 +61,10 @@
     {
       "track": "score-thumba-triumph",
       "from": "liftoff",
-      "to": "glow",
-      "gainDb": -19,
-      "fadeIn": 0.1,
-      "fadeOut": 1.0
-    },
-    {
-      "track": "somber",
-      "from": "death",
-      "to": "tears",
-      "gainDb": -20,
-      "fadeIn": 0.8,
-      "fadeOut": 0.8
-    },
-    {
-      "track": "score-thumba-countdown",
-      "from": "again",
-      "to": "again",
-      "gainDb": -21,
-      "fadeIn": 0.5,
-      "fadeOut": 0.1
-    },
-    {
-      "track": "score-thumba-triumph",
-      "from": "touchdown",
       "to": "moral",
       "gainDb": -19,
       "fadeIn": 0.1,
-      "fadeOut": 1.5,
-      "startAt": 4
+      "fadeOut": 1.5
     }
   ],
   "cast": {
@@ -316,50 +284,56 @@
       "delivery": "light"
     },
     {
-      "id": "hook-dreamer",
-      "narration": "And the man who dreamed it... will never see where it ends up.",
-      "transition": "ink",
+      "id": "hook-kalam",
+      "narration": "And one young engineer here... will one day become President of India.",
+      "transition": "cut",
       "background": {
-        "kind": "night"
+        "kind": "flat",
+        "color": "#F7D8A8"
       },
       "camera": {
         "move": "push-in",
-        "amount": 1.15,
+        "amount": 1.18,
         "focus": [
           540,
-          1000
+          1050
         ]
       },
-      "objects": [
-        {
-          "kind": "moon",
-          "x": 800,
-          "y": 640,
-          "scale": 0.35,
-          "enter": "none"
-        }
-      ],
       "characters": [
         {
-          "who": "sarabhai",
-          "x": 470,
-          "y": 1330,
-          "scale": 1.35,
+          "who": "kalam",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.5,
           "facing": "right",
-          "expression": "happy",
-          "pose": "point",
+          "expression": "neutral",
           "react": {
-            "expression": "sad",
-            "onWord": "never",
-            "pose": "idle"
+            "expression": "smug",
+            "onWord": "President",
+            "pose": "arms-crossed"
           }
         }
       ],
+      "labels": [
+        {
+          "kicker": "young engineer",
+          "title": "Abdul Kalam",
+          "onWord": "engineer",
+          "x": 90,
+          "y": 300,
+          "hold": 1.3
+        }
+      ],
+      "punch": {
+        "text": "PRESIDENT",
+        "onWord": "President",
+        "y": 420
+      },
       "sfx": [
         {
-          "sfx": "heartbeat",
-          "onWord": "never",
-          "gainDb": -8
+          "sfx": "dramatic-hit",
+          "onWord": "President",
+          "gainDb": -5
         }
       ],
       "delivery": "weighty"
@@ -1290,392 +1264,58 @@
       "delivery": "weighty"
     },
     {
-      "id": "death",
-      "narration": "Eight years later, Sarabhai dies in his sleep. He is fifty-two.",
-      "transition": "ink",
-      "background": {
-        "kind": "night"
-      },
-      "camera": {
-        "move": "pull-out",
-        "amount": 1.12,
-        "focus": [
-          540,
-          1000
-        ]
-      },
-      "objects": [
-        {
-          "kind": "moon",
-          "x": 860,
-          "y": 560,
-          "scale": 0.28,
-          "enter": "none"
-        }
-      ],
-      "characters": [
-        {
-          "who": "sarabhai",
-          "x": 540,
-          "y": 1420,
-          "scale": 1.15,
-          "facing": "right",
-          "expression": "neutral",
-          "ghost": true
-        }
-      ],
-      "labels": [
-        {
-          "kicker": "1919 - 1971",
-          "title": "Vikram Sarabhai",
-          "onWord": "Sarabhai",
-          "x": 90,
-          "y": 300,
-          "hold": 2.4
-        }
-      ],
-      "sfx": [
-        {
-          "sfx": "dramatic-hit",
-          "onWord": "dies",
-          "gainDb": -12
-        }
-      ],
-      "delivery": "weighty"
-    },
-    {
-      "id": "vikram-2019",
-      "narration": "2019. India sends a lander to the Moon. They name it... Vikram.",
-      "transition": "whip",
-      "background": {
-        "kind": "space"
-      },
-      "camera": {
-        "move": "push-in",
-        "amount": 1.1,
-        "focus": [
-          540,
-          1000
-        ]
-      },
-      "objects": [
-        {
-          "kind": "moon",
-          "x": 540,
-          "y": 1500,
-          "scale": 1.1,
-          "enter": "none"
-        },
-        {
-          "kind": "lander",
-          "x": 540,
-          "y": 1000,
-          "scale": 0.9,
-          "fireAt": 0.0
-        }
-      ],
-      "stamp": {
-        "text": "2019",
-        "sub": "moon",
-        "onWord": "2019",
-        "x": 540,
-        "y": 380
-      },
-      "punch": {
-        "text": "VIKRAM",
-        "onWord": "Vikram",
-        "y": 600,
-        "color": "#2EC4B6"
-      },
-      "sfx": [
-        {
-          "sfx": "stamp",
-          "onWord": "2019",
-          "gainDb": -4
-        }
-      ],
-      "delivery": "tense"
-    },
-    {
-      "id": "silence",
-      "narration": "Two kilometres from the surface... silence.",
+      "id": "telegram",
+      "narration": "That night, Sarabhai sends a telegram home. \"Gee whiz... wonderful rocket shot.\"",
       "transition": "cut",
       "background": {
-        "kind": "lunar"
-      },
-      "camera": {
-        "move": "push-in",
-        "amount": 1.2,
-        "focus": [
-          540,
-          900
-        ]
-      },
-      "objects": [
-        {
-          "kind": "lander",
-          "x": 540,
-          "y": 860,
-          "scale": 0.8,
-          "fireAt": 0.0
-        }
-      ],
-      "labels": [
-        {
-          "kicker": "altitude",
-          "title": "2.1 km",
-          "onWord": "kilometres",
-          "x": 90,
-          "y": 300,
-          "hold": 1.4
-        }
-      ],
-      "punch": {
-        "text": "SIGNAL LOST",
-        "onWord": "silence",
-        "y": 560,
-        "color": "#D7372B"
-      },
-      "sfx": [
-        {
-          "sfx": "record-scratch",
-          "onWord": "silence",
-          "gainDb": -10
-        }
-      ],
-      "delivery": "weighty"
-    },
-    {
-      "id": "tears",
-      "narration": "The ISRO chief breaks down in tears.",
-      "transition": "cut",
-      "background": {
-        "kind": "interior",
-        "color": "#3A4468",
-        "ground": "#232A45"
+        "kind": "night",
+        "ground": "#2F4A3A"
       },
       "camera": {
         "move": "push-in",
         "amount": 1.12,
         "focus": [
           540,
-          1100
-        ]
-      },
-      "crowds": [
-        {
-          "who": "engineer",
-          "x": 160,
-          "y": 1170,
-          "rows": 1,
-          "cols": 5,
-          "spacingX": 190,
-          "scale": 0.55,
-          "expression": "sad"
-        }
-      ],
-      "characters": [
-        {
-          "who": "engineer",
-          "x": 540,
-          "y": 1360,
-          "scale": 1.3,
-          "facing": "right",
-          "expression": "sad",
-          "pose": "facepalm",
-          "tears": true
-        }
-      ],
-      "labels": [
-        {
-          "kicker": "isro chief",
-          "title": "K. Sivan",
-          "onWord": "chief",
-          "x": 90,
-          "y": 300,
-          "hold": 1.6
-        }
-      ],
-      "delivery": "weighty"
-    },
-    {
-      "id": "again",
-      "narration": "Four years later, they try again. Same name. Vikram.",
-      "transition": "ink",
-      "background": {
-        "kind": "lunar"
-      },
-      "camera": {
-        "move": "push-in",
-        "amount": 1.1,
-        "focus": [
-          540,
-          1200
+          1050
         ]
       },
       "objects": [
         {
-          "kind": "lander",
-          "x": 540,
-          "y": 1330,
-          "scale": 1.2,
-          "fireAt": 60
-        }
-      ],
-      "stamp": {
-        "text": "2023",
-        "sub": "moon",
-        "onWord": "Four",
-        "x": 540,
-        "y": 340
-      },
-      "punch": {
-        "text": "VIKRAM",
-        "onWord": "Vikram",
-        "y": 600,
-        "color": "#2EC4B6"
-      },
-      "sfx": [
-        {
-          "sfx": "stamp",
-          "onWord": "Four",
-          "gainDb": -3
-        }
-      ],
-      "delivery": "tense"
-    },
-    {
-      "id": "touchdown",
-      "narration": "Touchdown.",
-      "transition": "cut",
-      "background": {
-        "kind": "lunar"
-      },
-      "camera": {
-        "move": "static",
-        "amount": 1.15,
-        "focus": [
-          540,
-          1200
-        ]
-      },
-      "objects": [
-        {
-          "kind": "lander",
-          "x": 540,
-          "y": 1330,
-          "scale": 1.2,
-          "fireAt": -1.0
-        }
-      ],
-      "punch": {
-        "text": "LANDED!",
-        "onWord": "Touchdown",
-        "y": 560,
-        "color": "#2EC4B6"
-      },
-      "sfx": [
-        {
-          "sfx": "mission-control-cheer",
-          "onWord": "Touchdown",
-          "gainDb": -14
-        }
-      ],
-      "pauseAfter": 0.4,
-      "delivery": "weighty"
-    },
-    {
-      "id": "first",
-      "narration": "The first landing ever near the Moon's south pole.",
-      "transition": "cut",
-      "background": {
-        "kind": "space"
-      },
-      "camera": {
-        "move": "pull-out",
-        "amount": 1.15,
-        "focus": [
-          540,
-          1000
-        ]
-      },
-      "objects": [
-        {
-          "kind": "moon",
-          "x": 540,
-          "y": 1350,
-          "scale": 1.15
-        }
-      ],
-      "crowds": [
-        {
-          "who": "engineer",
-          "x": 230,
-          "y": 1280,
-          "rows": 1,
-          "cols": 4,
-          "spacingX": 220,
-          "scale": 0.65,
-          "expression": "happy"
-        }
-      ],
-      "punch": {
-        "text": "FIRST EVER",
-        "onWord": "first",
-        "y": 500
-      },
-      "delivery": "action"
-    },
-    {
-      "id": "name-moon",
-      "narration": "The man who never lived to see it... his name is on the Moon now.",
-      "transition": "cut",
-      "background": {
-        "kind": "space"
-      },
-      "camera": {
-        "move": "pull-out",
-        "amount": 1.15,
-        "focus": [
-          540,
-          1100
-        ]
-      },
-      "objects": [
-        {
-          "kind": "moon",
-          "x": 540,
-          "y": 1450,
-          "scale": 1.15,
-          "enter": "none"
-        },
-        {
-          "kind": "lander",
-          "x": 540,
-          "y": 1080,
-          "scale": 0.7,
-          "fireAt": -1.0
+          "kind": "newspaper",
+          "x": 770,
+          "y": 1250,
+          "scale": 0.75,
+          "text": "GEE WHIZ|WONDERFUL|ROCKET SHOT",
+          "onWord": "telegram",
+          "enter": "drop",
+          "variant": "telegram"
         }
       ],
       "characters": [
         {
           "who": "sarabhai",
-          "x": 540,
-          "y": 760,
-          "scale": 0.8,
+          "x": 330,
+          "y": 1330,
+          "scale": 1.2,
           "facing": "right",
           "expression": "happy",
-          "ghost": true,
-          "enter": "pop"
+          "pose": "arms-up"
         }
       ],
       "punch": {
-        "text": "VIKRAM",
-        "onWord": "name",
-        "y": 380,
-        "color": "#2EC4B6"
+        "text": "GEE WHIZ!",
+        "onWord": "whiz",
+        "y": 480,
+        "color": "#FFB347"
       },
-      "delivery": "weighty"
+      "sfx": [
+        {
+          "sfx": "newspaper-slap",
+          "onWord": "telegram",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "light"
     },
     {
       "id": "moral",
