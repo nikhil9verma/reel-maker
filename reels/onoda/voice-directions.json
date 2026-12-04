@@ -40,16 +40,18 @@
       "style": "firm and stubborn, then proud and absolute on 'only his commander'"
     },
     "bookseller": {
-      "style": "slow-building intrigue on 'So Japan finds his old commander', then a held breath, voice dropping low and close on 'He's now...', and a soft, wry, bittersweet reveal on 'a bookseller', with a tiny disbelieving smile, the ironic payoff of the whole story"
+      "style": "intrigued and building, then dropping close and low, then a wry, bittersweet smile in the voice on the reveal",
+      "text": "So Japan finds his old commander. <long pause> He's now... <short pause> <chuckle> a bookseller."
     },
     "order": {
       "style": "slow-burning, solemn, then very quiet on 'stop fighting'"
     },
     "rifle": {
-      "style": "barely above a whisper, heartbroken"
+      "style": "a breathless, heartbroken near-whisper",
+      "text": "<sigh> Onoda lowers his rifle."
     },
     "end": {
-      "style": "the lowest, warmest, most intimate line of the story: a long exhale on 'After twenty-nine years', then a gentle, resolved, final close on 'his war is finally over', like the last line of a bedtime story"
+      "style": "the lowest, warmest, most intimate line: a long exhale on 'After twenty-nine years', then a gentle, resolved close on 'his war is finally over'"
     },
     "sword": {
       "style": "quiet and dignified, a soldier's final act, heavy on 'his sword'"

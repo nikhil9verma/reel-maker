@@ -26,6 +26,7 @@ def save(path, x):
 def main():
     src, words_in, cfg_path, out_wav, words_out = sys.argv[1:6]
     x = load(src)
+    peak = float(np.max(np.abs(x))) or 1.0
     words = json.load(open(words_in))
     cfg = json.load(open(cfg_path))
     inserts = {i['afterWord']: i['seconds'] for i in cfg.get('inserts', [])}
@@ -71,12 +72,30 @@ def main():
             target *= scales[i] if i < len(scales) else 1
             target = min(target, cfg.get('maxPause', 0.8))
             if gap > target:
-                keep = int(target * SR)
-                half = keep // 2
-                segs.append(x[e:e + half])
-                out_len += half
-                cursor = nxt - (keep - half)
-                removed_total += gap - target
+                # ASR word ends/starts can be early/late (numbers, trailing consonants): trust the audio.
+                # Extend the kept region over any speech energy that continues past e or starts before nxt.
+                fr = int(0.01 * SR)
+                thr = 10 ** (-38 / 20) * peak
+                e2 = e
+                while e2 + fr <= nxt and np.sqrt(np.mean(x[e2:e2 + fr] ** 2)) > thr:
+                    e2 += fr
+                n2 = nxt
+                while n2 - fr >= e2 and np.sqrt(np.mean(x[n2 - fr:n2] ** 2)) > thr:
+                    n2 -= fr
+                if e2 > e:
+                    segs.append(x[e:e2])
+                    out_len += e2 - e
+                    e = e2
+                gap2 = (n2 - e) / SR
+                if gap2 > target:
+                    keep = int(target * SR)
+                    half = keep // 2
+                    segs.append(x[e:e + half])
+                    out_len += half
+                    cursor = n2 - (keep - half)
+                    removed_total += gap2 - target
+                else:
+                    cursor = e
         if i in inserts:
             # finish the natural gap first (up to 0.15 s of room tone), then add digital silence
             add = int(inserts[i] * SR)
