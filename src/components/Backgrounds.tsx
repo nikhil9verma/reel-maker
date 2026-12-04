@@ -34,6 +34,12 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
       return <Underwater t={t} deep={bg.color === 'deep'} />;
     case 'subinterior':
       return <SubInterior t={t} calm={bg.color === 'calm'} />;
+    case 'town':
+      return <Town t={t} mode={bg.color === 'ruins' ? 'ruins' : bg.color === 'night' ? 'night' : bg.color === 'rubble' ? 'rubble' : 'day'} />;
+    case 'office':
+      return <Office t={t} />;
+    case 'tunnel':
+      return <Tunnel t={t} />;
     case 'sky':
     default:
       return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
@@ -276,3 +282,151 @@ const SubInterior: React.FC<{t: number; calm?: boolean}> = ({t, calm}) => {
     </AbsoluteFill>
   );
 };
+
+/** One 1940s Japanese wooden house with a tiled roof. Local box ~ w x h, bottom at y=0. */
+const House: React.FC<{x: number; w: number; h: number; wall: string; roof: string; broken?: boolean; burning?: number}> = ({x, w, h, wall, roof, broken, burning = 0}) => {
+  const r = h * 0.38;
+  return (
+    <g transform={`translate(${x} 0)`}>
+      {broken ? (
+        <path d={`M 0 0 L 0 ${-h * 0.55} L ${w * 0.25} ${-h * 0.7} L ${w * 0.45} ${-h * 0.42} L ${w * 0.7} ${-h * 0.6} L ${w} ${-h * 0.3} L ${w} 0 Z`} fill={wall} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      ) : (
+        <>
+          <rect x={0} y={-h + r} width={w} height={h - r} fill={wall} stroke={INK} strokeWidth={5} />
+          {[0.18, 0.5].map((k) => (
+            <rect key={k} x={w * k} y={-h + r + (h - r) * 0.2} width={w * 0.24} height={(h - r) * 0.42} fill="#E8D9B0" stroke={INK} strokeWidth={4} />
+          ))}
+          <path d={`M ${w * 0.5} ${-h + r} L ${w * 0.5} ${-h + r + (h - r) * 0.62}`} stroke={INK} strokeWidth={3} />
+          <path d={`M ${-w * 0.1} ${-h + r} Q ${w * 0.1} ${-h + r * 0.35} ${w * 0.2} ${-h + r * 0.1} L ${w * 0.8} ${-h + r * 0.1} Q ${w * 0.9} ${-h + r * 0.35} ${w * 1.1} ${-h + r} Z`} fill={roof} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          {[0.25, 0.4, 0.55, 0.7].map((k) => (
+            <path key={k} d={`M ${w * k} ${-h + r * 0.15} L ${w * k - w * 0.02} ${-h + r}`} stroke={INK} strokeWidth={2.5} opacity={0.5} />
+          ))}
+        </>
+      )}
+      {burning > 0 && (
+        <g opacity={burning}>
+          {[0.2, 0.5, 0.8].map((k, i) => (
+            <path key={k} d={`M ${w * k - 30} ${-h * 0.5} Q ${w * k} ${-h * 0.5 - 120 - Math.sin(burning * 9 + i) * 20} ${w * k + 30} ${-h * 0.5} Z`} fill="#FF8A3A" stroke={INK} strokeWidth={3} />
+          ))}
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Hiroshima / Nagasaki street, 1945. day | ruins (red sky, burnt shells) | night (dark, glowing fires) | rubble (dusty daylight after the blast). */
+const Town: React.FC<{t: number; mode: 'day' | 'ruins' | 'night' | 'rubble'}> = ({t, mode}) => {
+  const horizon = 1300;
+  const sky = {day: 'linear-gradient(#9FD3EA, #E6F2EE 75%)', ruins: 'linear-gradient(#5A1E1A, #C8502C 60%, #F09A4A)', night: 'linear-gradient(#0E1230, #3A1E2A 70%, #7A2E22)', rubble: 'linear-gradient(#8C8478, #D9C7A8 75%)'}[mode];
+  const broken = mode !== 'day';
+  const wall = {day: '#C9A27A', ruins: '#4A3530', night: '#2A2030', rubble: '#8A7A66'}[mode];
+  const roof = {day: '#4A5568', ruins: '#2A2228', night: '#1A1622', rubble: '#5A5048'}[mode];
+  const ground = {day: '#B9A27E', ruins: '#5A3A2E', night: '#2A1E26', rubble: '#9A8A70'}[mode];
+  const far = {day: '#A9C4B8', ruins: '#7A2A22', night: '#241A2E', rubble: '#A89C88'}[mode];
+  return (
+    <AbsoluteFill style={{background: sky}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {mode === 'day' && <circle cx={820} cy={420} r={95} fill="#FFF1C2" />}
+        {mode === 'day' &&
+          [0, 1].map((i) => {
+            const x = ((i * 520 + t * 14) % 1500) - 250;
+            return (
+              <g key={i} transform={`translate(${x} ${300 + i * 200})`} opacity={0.9}>
+                <ellipse cx={0} cy={0} rx={110} ry={34} fill="#FFFFFF" />
+                <ellipse cx={-46} cy={-20} rx={58} ry={32} fill="#FFFFFF" />
+              </g>
+            );
+          })}
+        {mode === 'night' &&
+          Array.from({length: 26}, (_, i) => <circle key={i} cx={(i * 263) % 1080} cy={(i * 137) % 700 + 120} r={2 + (i % 3)} fill="#FFE8C8" opacity={0.3 + 0.3 * Math.sin(t * 2 + i)} />)}
+        {/* hills */}
+        <path d={`M 0 ${horizon - 170} Q 220 ${horizon - 330} 470 ${horizon - 190} T 860 ${horizon - 230} T 1080 ${horizon - 160} L 1080 ${horizon} L 0 ${horizon} Z`} fill={far} opacity={0.85} />
+        {/* smoke columns over the ruined city */}
+        {broken &&
+          [140, 520, 900].map((x, i) => (
+            <g key={x} opacity={mode === 'rubble' ? 0.35 : 0.6}>
+              {Array.from({length: 6}, (_, k) => (
+                <circle key={k} cx={x + Math.sin(t * 0.8 + k + i) * 30 + k * 12} cy={horizon - 220 - k * 120 - ((t * 30) % 120)} r={50 + k * 16} fill={mode === 'night' ? '#3A2A30' : '#4A3A36'} />
+              ))}
+            </g>
+          ))}
+        {/* far row of houses */}
+        <g transform={`translate(0 ${horizon - 60})`} opacity={0.75}>
+          {[-40, 200, 430, 660, 890].map((x, i) => (
+            <House key={x} x={x} w={200} h={180 + (i % 2) * 40} wall={wall} roof={roof} broken={broken && i % 2 === 0} />
+          ))}
+        </g>
+        {/* ground / street */}
+        <rect x={0} y={horizon - 60} width={1080} height={1920 - horizon + 60} fill={ground} stroke={INK} strokeWidth={6} />
+        {/* near houses at the sides */}
+        <g transform={`translate(0 ${horizon + 20})`}>
+          <House x={-120} w={330} h={420} wall={wall} roof={roof} broken={broken} burning={mode === 'night' ? 0.8 + 0.2 * Math.sin(t * 7) : mode === 'ruins' ? 0.6 + 0.2 * Math.sin(t * 6) : 0} />
+          <House x={870} w={330} h={380} wall={wall} roof={roof} broken={broken} burning={mode === 'night' ? 0.8 + 0.2 * Math.sin(t * 6 + 1) : mode === 'ruins' ? 0.6 + 0.2 * Math.sin(t * 7) : 0} />
+        </g>
+        {/* utility pole */}
+        <g transform={broken ? 'rotate(14 300 1330)' : undefined}>
+          <rect x={290} y={760} width={20} height={570} fill={mode === 'day' ? '#6B4A30' : '#2A1E1E'} stroke={INK} strokeWidth={4} />
+          <rect x={250} y={800} width={100} height={14} fill={mode === 'day' ? '#6B4A30' : '#2A1E1E'} stroke={INK} strokeWidth={4} />
+          {!broken && <path d="M 250 806 Q 640 860 1080 790 M 0 830 Q 130 850 250 806" fill="none" stroke={INK} strokeWidth={3} />}
+        </g>
+        {/* street texture */}
+        {Array.from({length: 14}, (_, i) => (
+          <path key={i} d={`M ${(i * 211) % 1080} ${horizon + 120 + ((i * 97) % 480)} q 14 -10 28 0`} fill="none" stroke={INK} strokeWidth={4} opacity={0.2} />
+        ))}
+        {broken &&
+          Array.from({length: 9}, (_, i) => (
+            <rect key={i} x={(i * 173) % 1000} y={horizon + 200 + ((i * 131) % 380)} width={40 + (i % 3) * 20} height={16} rx={4} fill={roof} transform={`rotate(${(i * 37) % 60 - 30} ${(i * 173) % 1000} ${horizon + 200 + ((i * 131) % 380)})`} stroke={INK} strokeWidth={3} />
+          ))}
+      </svg>
+      {mode === 'night' && <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 85%, rgba(255,120,40,0.25), transparent 60%)'}} />}
+    </AbsoluteFill>
+  );
+};
+
+/** Mitsubishi design office in Nagasaki: plaster wall, a big window onto the hills, drafting board. */
+const Office: React.FC<{t: number}> = ({t}) => (
+  <AbsoluteFill style={{background: '#D8C9A8'}}>
+    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+      {/* wood panelling */}
+      <rect x={0} y={980} width={1080} height={320} fill="#9A6B44" stroke={INK} strokeWidth={5} />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <line key={i} x1={i * 200 + 40} y1={980} x2={i * 200 + 40} y2={1300} stroke={INK} strokeWidth={3} opacity={0.4} />
+      ))}
+      {/* window */}
+      <rect x={300} y={330} width={480} height={520} fill="#9FD3EA" stroke={INK} strokeWidth={8} />
+      <path d="M 300 700 Q 420 600 540 690 T 780 660 L 780 850 L 300 850 Z" fill="#8DAF8A" stroke={INK} strokeWidth={4} />
+      <path d="M 300 780 Q 480 740 780 770 L 780 850 L 300 850 Z" fill="#6A8E78" />
+      <ellipse cx={460 + Math.sin(t * 0.3) * 20} cy={430} rx={70} ry={22} fill="#FFFFFF" opacity={0.9} />
+      <path d="M 540 330 L 540 850 M 300 590 L 780 590" stroke={INK} strokeWidth={8} />
+      <rect x={280} y={850} width={520} height={26} fill="#7A5236" stroke={INK} strokeWidth={5} />
+      {/* calendar */}
+      <rect x={860} y={420} width={150} height={190} fill="#FBF6EA" stroke={INK} strokeWidth={5} />
+      <rect x={860} y={420} width={150} height={46} fill="#D7372B" stroke={INK} strokeWidth={5} />
+      <text x={935} y={560} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={84} fill={INK} textAnchor="middle">9</text>
+      <text x={935} y={456} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={30} fill="#FFFFFF" textAnchor="middle">AUG</text>
+      {/* floor */}
+      <rect x={0} y={1300} width={1080} height={620} fill="#6E4A32" stroke={INK} strokeWidth={6} />
+      {Array.from({length: 8}, (_, i) => (
+        <line key={i} x1={0} y1={1340 + i * 75} x2={1080} y2={1340 + i * 75} stroke={INK} strokeWidth={3} opacity={0.25} />
+      ))}
+    </svg>
+  </AbsoluteFill>
+);
+
+/** Air-raid tunnel shelter cut into a hillside: dark arch, a little light at the mouth. */
+const Tunnel: React.FC<{t: number}> = ({t}) => (
+  <AbsoluteFill style={{background: '#2A2420'}}>
+    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+      <path d="M 40 1300 L 40 600 Q 540 60 1040 600 L 1040 1300 Z" fill="#4A3E34" stroke={INK} strokeWidth={8} />
+      <path d="M 180 1300 L 180 720 Q 540 320 900 720 L 900 1300 Z" fill="#1A1614" />
+      {[0, 1, 2, 3].map((i) => (
+        <path key={i} d={`M ${60 + i * 25} ${1300 - i * 10} L ${60 + i * 25} ${620 - i * 20}`} stroke="#3A3028" strokeWidth={14} opacity={0.6} />
+      ))}
+      <circle cx={540} cy={620} r={260} fill="#F2D49A" opacity={0.12 + 0.03 * Math.sin(t * 3)} />
+      <rect x={0} y={1300} width={1080} height={620} fill="#3A3028" stroke={INK} strokeWidth={6} />
+      {Array.from({length: 10}, (_, i) => (
+        <ellipse key={i} cx={(i * 197) % 1080} cy={1360 + ((i * 83) % 500)} rx={30 + (i % 3) * 14} ry={12} fill="#2A2420" />
+      ))}
+    </svg>
+  </AbsoluteFill>
+);

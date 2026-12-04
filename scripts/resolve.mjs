@@ -56,8 +56,12 @@ export function resolve(id, {showSafeArea = false} = {}) {
     const ws = sceneWords[i];
     const find = (word) => {
       if (!word) return undefined;
-      const n = norm(word);
-      const w = ws.find((x) => norm(x.text) === n) ?? ws.find((x) => norm(x.text).startsWith(n));
+      // "word#2" = the second occurrence of the word in this scene
+      const [base, nth] = String(word).split('#');
+      const n = norm(base);
+      const k = Math.max(1, Number(nth) || 1);
+      const exact = ws.filter((x) => norm(x.text) === n);
+      const w = exact[k - 1] ?? ws.filter((x) => norm(x.text).startsWith(n))[k - 1];
       if (!w) console.warn(`[resolve] scene ${s.id}: onWord "${word}" not found`);
       return w?.start;
     };
@@ -66,9 +70,15 @@ export function resolve(id, {showSafeArea = false} = {}) {
     (s.labels ?? []).forEach((l, j) => (t[`label:${j}`] = when(l)));
     if (s.stamp) t.stamp = when(s.stamp);
     if (s.punch) t.punch = when(s.punch);
+    if (s.whiteoutOnWord) t.whiteout = find(s.whiteoutOnWord);
     (s.map?.routes ?? []).forEach((r, j) => (t[`route:${j}`] = when(r, 0.3 + j * 0.6)));
     (s.map?.markers ?? []).forEach((m, j) => (t[`marker:${j}`] = when(m, 0.2 + j * 0.4)));
-    (s.characters ?? []).forEach((c, j) => c.react && (t[`react:${j}`] = when(c.react, (end - start) / 2)));
+    (s.characters ?? []).forEach((c, j) => {
+      if (c.onWord || c.at !== undefined) t[`char:${j}`] = when(c);
+      if (!c.react) return;
+      const list = Array.isArray(c.react) ? c.react : [c.react];
+      list.forEach((r, k) => (t[`react:${j}:${k}`] = when(r, ((end - start) * (k + 1)) / (list.length + 1))));
+    });
     (s.objects ?? []).forEach((o, j) => {
       if (o.onWord || o.at !== undefined) t[`obj:${j}`] = when(o);
       if (o.fireOnWord || o.fireAt !== undefined) t[`fire:${j}`] = find(o.fireOnWord) ?? start + (o.fireAt ?? 0);

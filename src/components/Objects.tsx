@@ -779,7 +779,111 @@ const Globe: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   );
 };
 
+
+/** Atomic mushroom cloud that boils up from the ground over ~2.5 s. variant 'far' = small and hazy, already risen. Box 700 x 1000. */
+const Mushroom: React.FC<{tt: number; far?: boolean}> = ({tt, far}) => {
+  const k = far ? 1 : Math.min(1, tt / 2.6);
+  const e = 1 - Math.pow(1 - k, 3);
+  const top = 980 - e * 760;
+  const capR = 120 + e * 170;
+  const boil = (i: number) => Math.sin(tt * 2 + i * 1.7) * 10;
+  const capCol = far ? '#C8B8A8' : '#EDE3D2';
+  const shade = far ? '#9A8A7A' : '#B8A48E';
+  return (
+    <g opacity={far ? 0.75 : 1}>
+      {/* stem */}
+      <path d={`M ${350 - 40 - e * 20} 1000 Q ${350 - 30} ${(1000 + top) / 2} ${350 - 50} ${top + capR * 0.5} L ${350 + 50} ${top + capR * 0.5} Q ${350 + 30} ${(1000 + top) / 2} ${350 + 40 + e * 20} 1000 Z`} fill={shade} {...S} />
+      {/* ring skirt */}
+      <ellipse cx={350} cy={top + capR * 0.75} rx={capR * 0.8} ry={capR * 0.16} fill={shade} {...S} strokeWidth={4} />
+      {/* cap puffs */}
+      {[-1.1, -0.55, 0, 0.55, 1.1].map((dx, i) => (
+        <circle key={i} cx={350 + dx * capR * 0.75 + boil(i)} cy={top + Math.abs(dx) * capR * 0.35 + boil(i + 3) * 0.5} r={capR * (0.62 - Math.abs(dx) * 0.12)} fill={capCol} {...S} strokeWidth={5} />
+      ))}
+      <ellipse cx={350} cy={top + capR * 0.45} rx={capR * 0.9} ry={capR * 0.25} fill={shade} opacity={0.5} />
+      {/* fire glow at the base */}
+      {!far && <ellipse cx={350} cy={990} rx={220 + 60 * e} ry={60} fill="#FF8A3A" opacity={0.6 * (1 - k * 0.5)} />}
+      {!far && <circle cx={350} cy={top + capR * 0.2} r={capR * 0.5} fill="#FFB060" opacity={0.25 * (1 - k)} />}
+    </g>
+  );
+};
+
+/** 1940s steam locomotive and one coach in profile, heading right; windows glow at night. Box 900 x 320. */
+const Train: React.FC<{t: number; night?: boolean}> = ({t, night}) => (
+  <g>
+    {/* coach */}
+    <rect x={20} y={90} width={430} height={170} rx={14} fill={night ? '#3A2A2A' : '#6B3A2A'} {...S} />
+    <rect x={10} y={76} width={450} height={26} rx={10} fill="#2A2228" {...S} />
+    {[60, 160, 260, 360].map((x) => (
+      <rect key={x} x={x} y={120} width={70} height={60} rx={6} fill={night ? '#F4C76A' : '#BFE3F0'} {...S} strokeWidth={4} />
+    ))}
+    {/* locomotive */}
+    <rect x={480} y={70} width={150} height={190} fill="#2A2A33" {...S} />
+    <rect x={500} y={95} width={70} height={60} rx={6} fill={night ? '#F4C76A' : '#BFE3F0'} {...S} strokeWidth={4} />
+    <rect x={620} y={140} width={240} height={120} rx={50} fill="#2A2A33" {...S} />
+    <rect x={770} y={70} width={44} height={80} fill="#2A2A33" {...S} />
+    <path d="M 860 260 L 900 260 L 880 220 Z" fill="#8A93A6" {...S} strokeWidth={4} />
+    {night && <circle cx={866} cy={196} r={14} fill="#FFE8A8" {...S} strokeWidth={3} />}
+    {/* smoke */}
+    {[0, 1, 2, 3].map((i) => {
+      const p = (t * 0.9 + i * 0.25) % 1;
+      return <circle key={i} cx={792 - p * 380} cy={60 - p * 120} r={22 + p * 40} fill={night ? '#5A5260' : '#D9D6CC'} opacity={0.8 * (1 - p)} />;
+    })}
+    {/* wheels */}
+    {[80, 190, 340, 430, 540, 640, 760].map((x, i) => (
+      <g key={x} transform={`rotate(${t * 400 + i * 20} ${x} 268)`}>
+        <circle cx={x} cy={268} r={34} fill="#3A3A44" {...S} />
+        <path d={`M ${x - 30} 268 L ${x + 30} 268 M ${x} 238 L ${x} 298`} stroke={INK} strokeWidth={4} />
+      </g>
+    ))}
+    <rect x={0} y={300} width={900} height={14} fill="#5A4A3E" />
+  </g>
+);
+
+/** Collapsed house: beams, tiles and plaster in a heap. Box 700 x 300. */
+const Rubble: React.FC = () => (
+  <g>
+    <path d="M 10 300 Q 120 160 260 200 Q 360 90 470 170 Q 600 150 690 300 Z" fill="#8A7A66" {...S} />
+    {[[90, 230, -25], [240, 180, 18], [380, 150, -8], [520, 200, 30], [300, 250, 70]].map(([x, y, r], i) => (
+      <rect key={i} x={x} y={y} width={170} height={20} rx={4} fill="#6B4A30" {...S} strokeWidth={4} transform={`rotate(${r} ${x + 85} ${y + 10})`} />
+    ))}
+    {Array.from({length: 10}, (_, i) => (
+      <rect key={i} x={40 + i * 62} y={220 + ((i * 37) % 60)} width={44} height={18} rx={3} fill="#4A5568" stroke={INK} strokeWidth={3} transform={`rotate(${(i * 29) % 50 - 25} ${60 + i * 62} ${230 + ((i * 37) % 60)})`} />
+    ))}
+    {/* the half wall still standing */}
+    <path d="M 560 300 L 560 60 L 620 30 L 640 140 L 690 120 L 690 300 Z" fill="#C9A27A" {...S} />
+    <rect x={590} y={90} width={60} height={70} fill="#E8D9B0" stroke={INK} strokeWidth={4} />
+  </g>
+);
+
+/** Small tin of burn ointment. Box 160 x 120. */
+const Ointment: React.FC = () => (
+  <g>
+    <ellipse cx={80} cy={100} rx={70} ry={18} fill="#B8BCC6" {...S} />
+    <rect x={10} y={50} width={140} height={50} fill="#D9DCE3" {...S} />
+    <ellipse cx={80} cy={50} rx={70} ry={18} fill="#EEF0F4" {...S} />
+    <rect x={56} y={60} width={48} height={32} fill="#FBF6EA" stroke={INK} strokeWidth={3} />
+    <path d="M 80 64 L 80 88 M 68 76 L 92 76" stroke={palette.stampRed} strokeWidth={6} />
+  </g>
+);
+
+/** A bomb drifting down under a parachute. Box 200 x 360. */
+const Parachute: React.FC<{tt: number}> = ({tt}) => {
+  const sway = Math.sin(tt * 2) * 8;
+  return (
+    <g transform={`rotate(${sway} 100 300)`}>
+      <path d="M 10 90 Q 100 -20 190 90 Q 145 70 100 90 Q 55 70 10 90 Z" fill="#F1EEE6" {...S} strokeWidth={5} />
+      <path d="M 12 90 L 92 250 M 100 90 L 100 250 M 188 90 L 108 250" stroke={INK} strokeWidth={3} />
+      <rect x={80} y={250} width={40} height={90} rx={18} fill="#5E667A" {...S} strokeWidth={4} />
+    </g>
+  );
+};
+
 const BOX: Record<SceneObject['kind'], [number, number]> = {
+  mushroom: [700, 1000],
+  train: [900, 320],
+  rubble: [700, 300],
+  ointment: [160, 120],
+  parachute: [200, 360],
   submarine: [900, 300],
   destroyer: [760, 340],
   depthcharge: [400, 900],
@@ -829,6 +933,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
   if (enter === 'slide-left') dx = interpolate(s, [0, 1], [-1200, 0]);
   if (enter === 'slide-right') dx = interpolate(s, [0, 1], [1200, 0]);
   dx += (o.drift ?? 0) * (t - sceneStart);
+  dy += (o.fall ?? 0) * (t - sceneStart);
   if (o.bob) dy += Math.sin(t * 2.2 + idx) * 8;
   const rot = o.bob ? Math.sin(t * 1.7 + idx) * 1.5 : 0;
   const [w, h] = BOX[o.kind];
@@ -926,6 +1031,21 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       break;
     case 'globe':
       body = <Globe t={t} fire={fire} />;
+      break;
+    case 'mushroom':
+      body = <Mushroom tt={local} far={o.variant === 'far'} />;
+      break;
+    case 'train':
+      body = <Train t={t} night={o.variant === 'night'} />;
+      break;
+    case 'rubble':
+      body = <Rubble />;
+      break;
+    case 'ointment':
+      body = <Ointment />;
+      break;
+    case 'parachute':
+      body = <Parachute tt={local} />;
       break;
     case 'smoke':
       body = (
