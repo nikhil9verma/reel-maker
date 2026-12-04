@@ -839,7 +839,7 @@
     },
     {
       "id": "bookseller",
-      "narration": "So Japan finds his old commander. He's now... a bookseller.",
+      "narration": "So Japan finds his old commander. [pause 0.2] He's now... [pause 0.35] a bookseller.",
       "transition": "whip",
       "background": {
         "kind": "interior",
@@ -1126,7 +1126,7 @@
         "color": "#2EC4B6"
       },
       "delivery": "weighty",
-      "pauseAfter": 0.8
+      "pauseAfter": 0.5
     }
   ]
 }

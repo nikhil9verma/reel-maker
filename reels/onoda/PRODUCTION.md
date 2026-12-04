@@ -1,6 +1,6 @@
 # The soldier who fought World War II until 1974 (Hiroo Onoda): production notes
 
-Narration mode: **campfire story** (editing-style.md section 13): clipped present-tense phrases, a repetition build ("leaflets... a trick. Letters from his own family... a trick."), a "but" turn at about 36 s, one human detail (photos from home), continuous score that changes per act, one story SFX on each turn, phrase captions with highlighted keywords. The ending loops back to the hook (still fighting / a war already over). No call to action. Length 58 s, 130 words.
+Narration mode: **campfire story** (editing-style.md section 13): clipped present-tense phrases, a repetition build ("leaflets... a trick. Letters from his own family... a trick."), a "but" turn at about 36 s, one human detail (photos from home), continuous score that changes per act, one story SFX on each turn, phrase captions with highlighted keywords. The ending loops back to the hook (still fighting / a war already over). No call to action. Length 59.8 s, 130 words.
 
 ## 1. Story selection
 
@@ -92,3 +92,9 @@ Not in the script but worth knowing: historians (Beatrice Trefalt) and his ghost
 
 - Voice: Algenib at +8% tempo. Gemini 3.1 Flash TTS (the model nikhi picked) was at its free daily limit, so parts 1–2 were made with Gemini 3.8 Flash TTS and part 3 with Gemini 3.8 Flash-Lite TTS, all with the Algenib voice. The ASR check heard every script word.
 - Pipeline additions: background `jungle` (`color: "night"` for moonlit), objects `plane`, `leaflets`, `bush`, `books`, `letter`, and newspaper variant `order` (header "ORDERS"). Gemini retakes now stop at ≤10% word mismatch (`VOICE_MAX_BAD`), so names like "Onoda" heard as "Onora" no longer burn the daily quota.
+
+## 8. Revision 2 (2026-12-04, nikhi's notes)
+
+- **Ending:** the story now closes on the surrender: "Onoda lowers his rifle. Days later, he hands over his sword. After twenty-nine years... his war is finally over." (sword surrendered 11 March 1974). New sword close-up with an "11 MARCH 1974" stamp, last shot "FINALLY OVER" with the music fading out. The traveler line was shortened to "1974. A young traveler finds him." to stay under 60 s.
+- **Voice:** whole narration re-recorded with Algenib on Gemini 3.8 Flash-Lite (all Gemini TTS models were at their daily free limit after that). The bookseller line, the second "a trick" and the rifle line were then re-performed in post with `scripts/reshape.py` (WORLD vocoder: pitch contour, pace, level) plus added pauses: "So Japan finds his old commander" rises, "He's now..." drops low and close, "a bookseller" lifts and falls like a wry smile. Gemini's critic scored the voice 6/10 before and 8.5/10 after.
+- **Fix:** `tighten.py` no longer cuts off word tails when the ASR end time is early (the "1974" at 0:05 was clipped).

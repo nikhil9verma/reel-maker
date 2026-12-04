@@ -1,6 +1,6 @@
 # Publishing kit: The soldier who fought World War II until 1974
 
-**File:** `onoda.mp4` (1080×1920, 30 fps, about 58 s, watermark "anime.history.reels"). **Cover:** `cover.png` (Onoda, "STILL FIGHTING" and the 1974 stamp sit inside the 4:5 and 1:1 crops).
+**File:** `onoda.mp4` (1080×1920, 30 fps, 59.8 s, watermark "anime.history.reels"). **Cover:** `cover.png` (Onoda, "STILL FIGHTING" and the 1974 stamp sit inside the 4:5 and 1:1 crops).
 
 **Before posting:** the voice is Google Gemini TTS (Algenib). Some music cues and SFX are ElevenLabs free-plan generations, which must credit ElevenLabs and are **not licensed for commercial use**. Keep the credit line in the caption.
 
