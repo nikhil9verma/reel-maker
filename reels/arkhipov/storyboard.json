@@ -474,13 +474,13 @@
           "y": 1440,
           "scale": 0.95,
           "facing": "right",
-          "expression": "sad",
+          "expression": "scared",
           "pose": "idle",
           "sweat": true,
           "react": {
-            "expression": "shocked",
+            "expression": "sad",
             "onWord": "faint",
-            "pose": "arms-up"
+            "pose": "idle"
           }
         },
         {
@@ -712,8 +712,8 @@
         {
           "who": "arkhipov",
           "x": 540,
-          "y": 1420,
-          "scale": 1.6,
+          "y": 1500,
+          "scale": 1.45,
           "facing": "right",
           "expression": "neutral",
           "pose": "idle",
@@ -737,7 +737,7 @@
       "punch": {
         "text": "NO.",
         "onWord": "no",
-        "y": 560,
+        "y": 360,
         "color": "#2EC4B6"
       },
       "sfx": [
@@ -831,10 +831,20 @@
       },
       "objects": [
         {
+          "kind": "newspaper",
+          "text": "HAVANA:|B-59 HAD A|NUCLEAR|TORPEDO.|ONE OFFICER|SAID NO.",
+          "x": 320,
+          "y": 1190,
+          "scale": 0.66,
+          "onWord": "learns",
+          "enter": "pop",
+          "variant": "news"
+        },
+        {
           "kind": "grave",
-          "x": 540,
-          "y": 1420,
-          "scale": 1.3,
+          "x": 790,
+          "y": 1190,
+          "scale": 0.95,
           "text": "ARKHIPOV|1926-1998",
           "onWord": "died",
           "enter": "rise"

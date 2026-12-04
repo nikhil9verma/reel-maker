@@ -728,10 +728,10 @@ const Torpedo: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   );
 };
 
-/** Thermometer whose red column rises to `text` degrees (default 50) over 1.2 s. Box 200 x 620. */
+/** Thermometer whose red column rises to `text` degrees (default 50) over 0.6 s. Box 200 x 620. */
 const Thermometer: React.FC<{tt: number; text?: string}> = ({tt, text}) => {
   const deg = Number(text ?? 50);
-  const k = Math.min(1, tt / 1.2);
+  const k = Math.min(1, tt / 0.6);
   const ease = 1 - Math.pow(1 - k, 3);
   const top = 520 - ease * (deg / 60) * 440;
   const shown = Math.round(ease * deg);
@@ -889,7 +889,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       body = <Lander t={t} fire={fire} />;
       break;
     case 'newspaper':
-      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : <Newspaper text={o.text} />;
+      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : o.variant === 'news' ? <Telegram text={o.text} header="NEWS · 2002" /> : <Newspaper text={o.text} />;
       break;
     case 'planet':
       body = <Planet t={tt} />;

@@ -106,3 +106,11 @@ Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide
 
 - Narration is a single Eleven v4 take with inline acting tags (`reels/onoda/el/script-v4.txt`), voice "Obsidian" (deep, gravelly storyteller, ElevenLabs library voice `acrqYoDVmcpJemOxjC39`), made through the ElevenLabs connector. Signed download URLs (elevenlabsusercontent.com) are blocked here; download via `GET https://api.elevenlabs.io/v1/history/<historyItemId>/audio` with the API key instead.
 - `scripts/ride.py` evens out sentence-to-sentence loudness jumps (keeps ~45% of each line's deviation, ramps sit in the gaps) and trims silences from their middle with 25 ms crossfades. It never touches pitch or tempo, so the take keeps its studio quality. Word times come from `align.py`.
+
+## Added for the Arkhipov reel (`arkhipov`)
+
+- Backgrounds `underwater` (`"color": "deep"` darker) and `subinterior` (submarine compartment with a pulsing red emergency lamp; `"color": "calm"` = steady pale light).
+- Objects: `submarine` (`variant: "surfaced"`), `destroyer`, `depthcharge` (sinks, bursts at `fireOnWord`), `torpedo` (nuclear, pulses red from `fireOnWord`), `thermometer` (`text` = degrees), `globe` (red alarm glow from `fireOnWord`); newspaper variant `news` (header "NEWS · 2002").
+- In-house SFX: `sonar-ping`, `depth-charge`, `klaxon`, `hull-creak`.
+- `ride.py` reads the quiet (weighty) words from `RIDE_QUIET` (comma-separated). It trims silences, so add a deliberate beat (e.g. before a one-word reveal) afterwards by inserting silence and shifting words.json.
+- A new ElevenLabs account needs its API key in `.env` with **History** read permission: the connector generates the take, and the audio is downloaded via `/v1/history/<id>/audio`.
