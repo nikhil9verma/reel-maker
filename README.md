@@ -114,3 +114,15 @@ Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide
 - In-house SFX: `sonar-ping`, `depth-charge`, `klaxon`, `hull-creak`.
 - `ride.py` reads the quiet (weighty) words from `RIDE_QUIET` (comma-separated). It trims silences, so add a deliberate beat (e.g. before a one-word reveal) afterwards by inserting silence and shifting words.json.
 - A new ElevenLabs account needs its API key in `.env` with **History** read permission: the connector generates the take, and the audio is downloaded via `/v1/history/<id>/audio`.
+
+## Added for the Yamaguchi reel (`yamaguchi`): expressions that follow the story
+
+- `react` can be a **list**: `[{"expression": "shocked", "onWord": "morning"}, {"expression": "terrified", "onWord": "flash...", "pose": "arms-up"}]`. Each cue can also switch `tears`, `sweat`, `anger` on/off, and `pop: false` skips the squash for quiet changes (grief → tender).
+- Faces **morph** over 0.25 s between expressions (brows, lids, pupils interpolate; mouth and eye style switch halfway).
+- New expressions: `terrified` (tall scream mouth, tiny pupils, tremble), `pain` (eyes squeezed shut), `grief` (heavy lids, trembling mouth, eyes down), `relieved` (closed happy eyes, soft smile, blush), `tender`, `skeptical` (one brow up), `exhausted`, `hopeful`.
+- **Bug fix:** eyebrows were mirrored, so `angry` looked worried and `sad`/`scared` looked angry. Re-rendering an older reel will now show the intended brows.
+- Characters take `onWord`/`at` to appear mid-scene, and `bandage: true` (head wrap drawn under the brows + cheek dressing).
+- `onWord: "word#2"` targets the second occurrence of a word in a scene.
+- Scene `whiteoutOnWord`: atomic-flash white-out (burns to white, holds, fades over ~1.9 s).
+- Backgrounds: `town` (1940s Japanese street; `color`: `ruins`, `night`, `rubble`), `office`, `tunnel`. Objects: `mushroom` (grows over 2.6 s; `variant: "far"`), `train` (`variant: "night"`), `rubble`, `ointment`, `parachute`; objects take `fall` (px/s).
+- Keep faces above the caption line (`CAPTION_Y` 1330): put feet around y 1290 so expressions stay readable.

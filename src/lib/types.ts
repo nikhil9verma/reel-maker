@@ -17,7 +17,16 @@ export type Expression =
   | 'shocked'
   | 'sad'
   | 'determined'
-  | 'sly';
+  | 'sly'
+  // Added for the Yamaguchi reel: a wider emotional range, so faces track each scene.
+  | 'terrified'
+  | 'pain'
+  | 'grief'
+  | 'relieved'
+  | 'tender'
+  | 'skeptical'
+  | 'exhausted'
+  | 'hopeful';
 
 export type Pose = 'idle' | 'point' | 'arms-up' | 'arms-crossed' | 'wave' | 'hold' | 'facepalm' | 'shrug';
 
@@ -72,6 +81,18 @@ export interface CharacterSpec {
   animal?: 'pig';
 }
 
+export interface ReactCue {
+  expression: Expression;
+  onWord?: string;
+  at?: number;
+  pose?: Pose;
+  tears?: boolean;
+  sweat?: boolean;
+  anger?: boolean;
+  /** Squash-and-stretch pop on the change (default true). */
+  pop?: boolean;
+}
+
 export interface Placement {
   /** Key into storyboard.cast. */
   who: string;
@@ -81,8 +102,10 @@ export interface Placement {
   scale?: number;
   facing?: 'left' | 'right';
   expression?: Expression;
-  /** Expression change mid-scene, anchored to a word or a time. */
-  react?: {expression: Expression; onWord?: string; at?: number; pose?: Pose};
+  /** Expression change(s) mid-scene, anchored to a word or a time. An array chains several
+   *  changes (e.g. hopeful → shocked → terrified). Faces morph over ~0.25 s, and a reaction can
+   *  switch the emotion extras (tears, sweat, anger) on or off. */
+  react?: ReactCue | ReactCue[];
   pose?: Pose;
   /** Lip-flap while narration is playing. Default false (narrator is off-screen). */
   talking?: boolean;
@@ -95,6 +118,11 @@ export interface Placement {
   anger?: boolean;
   /** Ghost: halo, translucent, floats. */
   ghost?: boolean;
+  /** Wounded: head bandage + cheek dressing. */
+  bandage?: boolean;
+  /** Appear on a word / at a time (with `enter`), otherwise from scene start. */
+  onWord?: string;
+  at?: number;
 }
 
 export interface Crowd {
@@ -160,7 +188,8 @@ export interface MapSpec {
 export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'grave' | 'bottle' | 'island' | 'smoke' | 'coin' | 'fence'
   | 'bicycle' | 'rocket' | 'church' | 'palm' | 'glowcloud' | 'moon' | 'lander' | 'newspaper' | 'planet'
   | 'plane' | 'leaflets' | 'bush' | 'books' | 'letter'
-  | 'submarine' | 'destroyer' | 'depthcharge' | 'torpedo' | 'thermometer' | 'globe';
+  | 'submarine' | 'destroyer' | 'depthcharge' | 'torpedo' | 'thermometer' | 'globe'
+  | 'mushroom' | 'train' | 'rubble' | 'ointment' | 'parachute';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {
@@ -182,6 +211,8 @@ export interface SceneObject {
   bob?: boolean;
   /** Slow horizontal drift in px/s (ships sailing in). */
   drift?: number;
+  /** Vertical fall in px/s (parachutes, debris). */
+  fall?: number;
   /** Cannon/ship fire: muzzle flash + smoke at this word/time. Rocket: lift-off. Lander: touchdown burn. */
   fireOnWord?: string;
   fireAt?: number;
@@ -189,7 +220,7 @@ export interface SceneObject {
   behind?: boolean;
 }
 
-export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior';
+export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel';
 
 export interface Background {
   kind: BackgroundKind;
@@ -240,6 +271,8 @@ export interface Scene {
   map?: MapSpec;
   objects?: SceneObject[];
   impactOnWord?: string;
+  /** Atomic flash: the frame burns to white on this word, holds, then fades over ~1.4 s. */
+  whiteoutOnWord?: string;
   /** Transition INTO this scene. */
   transition?: Transition;
   sfx?: SfxCue[];

@@ -18,8 +18,13 @@ interface FaceDef {
   browY: number; // offset (negative = raised)
   lid: number; // 0..1 upper lid coverage
   pupil: number; // pupil radius scale
-  mouth: 'line' | 'smile' | 'grin' | 'smirk' | 'grit' | 'o' | 'frown' | 'wobble' | 'firm';
+  mouth: 'line' | 'smile' | 'grin' | 'smirk' | 'grit' | 'o' | 'frown' | 'wobble' | 'firm' | 'scream' | 'softsmile' | 'tremble' | 'pressed';
   look?: number; // pupil x offset
+  lookY?: number; // pupil y offset (positive = looking down)
+  browYR?: number; // right brow offset when different from browY (raised-brow skepticism)
+  eyes?: 'open' | 'squeeze' | 'happy'; // squeeze = shut tight (pain), happy = closed arcs (relief)
+  shake?: number; // body tremble amplitude in px
+  blush?: boolean;
 }
 
 const FACES: Record<Expression, FaceDef> = {
@@ -32,7 +37,38 @@ const FACES: Record<Expression, FaceDef> = {
   sad: {browL: -20, browR: -20, browY: -2, lid: 0.38, pupil: 1, mouth: 'frown'},
   determined: {browL: 16, browR: 16, browY: 3, lid: 0.32, pupil: 1, mouth: 'firm'},
   sly: {browL: 4, browR: -10, browY: 0, lid: 0.52, pupil: 1, mouth: 'smirk', look: 4},
+  terrified: {browL: -26, browR: -26, browY: -14, lid: 0, pupil: 0.38, mouth: 'scream', shake: 2.4},
+  pain: {browL: 22, browR: 22, browY: 4, lid: 0, pupil: 1, mouth: 'grit', eyes: 'squeeze', shake: 1.2},
+  grief: {browL: -26, browR: -26, browY: 2, lid: 0.55, pupil: 1, mouth: 'tremble', lookY: 4},
+  relieved: {browL: -18, browR: -18, browY: -6, lid: 0, pupil: 1, mouth: 'softsmile', eyes: 'happy', blush: true},
+  tender: {browL: -14, browR: -14, browY: -2, lid: 0.34, pupil: 1.1, mouth: 'softsmile', lookY: 2, blush: true},
+  skeptical: {browL: -12, browR: 18, browY: -8, browYR: 4, lid: 0.42, pupil: 1, mouth: 'pressed', look: 5},
+  exhausted: {browL: -12, browR: -12, browY: 2, lid: 0.62, pupil: 1, mouth: 'line', lookY: 5},
+  hopeful: {browL: -12, browR: -12, browY: -8, lid: 0.08, pupil: 1.12, mouth: 'smile', lookY: -3},
 };
+
+const MOUTH_PRIORITY = 0.5; // mouths and eye styles switch halfway through a morph
+
+/** Blend two faces; numbers interpolate, categorical parts switch at the midpoint. */
+function blendFace(a: FaceDef, b: FaceDef, k: number): FaceDef {
+  if (k >= 1) return b;
+  const m = (x: number, y: number) => x + (y - x) * k;
+  const late = k >= MOUTH_PRIORITY;
+  return {
+    browL: m(a.browL, b.browL),
+    browR: m(a.browR, b.browR),
+    browY: m(a.browY, b.browY),
+    browYR: m(a.browYR ?? a.browY, b.browYR ?? b.browY),
+    lid: m(a.lid, b.lid),
+    pupil: m(a.pupil, b.pupil),
+    look: m(a.look ?? 0, b.look ?? 0),
+    lookY: m(a.lookY ?? 0, b.lookY ?? 0),
+    shake: m(a.shake ?? 0, b.shake ?? 0),
+    mouth: late ? b.mouth : a.mouth,
+    eyes: late ? b.eyes : a.eyes,
+    blush: late ? b.blush : a.blush,
+  };
+}
 
 /** [upperAngle, elbowBend] in degrees; 0 = hanging down, + = outward/up, - = across the body. */
 type ArmPose = [number, number];
@@ -50,6 +86,9 @@ const POSES: Record<Pose, {back: ArmPose; front: ArmPose}> = {
 export interface PawnProps {
   spec: CharacterSpec;
   expression?: Expression;
+  /** Expression being morphed away from, with morph 0..1 (1 = fully `expression`). */
+  fromExpression?: Expression;
+  morph?: number;
   pose?: Pose;
   facing?: 'left' | 'right';
   /** 0..1 mouth opening for lip flap. */
@@ -62,6 +101,8 @@ export interface PawnProps {
   tears?: boolean;
   anger?: boolean;
   ghost?: boolean;
+  /** Head bandage and a dressing on the cheek (wounded). */
+  bandage?: boolean;
   /** Pixel height of the character on screen (default 420). */
   size?: number;
 }
@@ -350,7 +391,7 @@ function Beard({spec, g}: {spec: CharacterSpec; g: number}) {
   }
 }
 
-function Mouth({kind, open, cx}: {kind: FaceDef['mouth']; open: number; cx: number}) {
+function Mouth({kind, open, cx, t = 0}: {kind: FaceDef['mouth']; open: number; cx: number; t?: number}) {
   const y = 128;
   const s = {stroke: INK, strokeWidth: OUT, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
   if (open > 0.15) {
@@ -384,12 +425,58 @@ function Mouth({kind, open, cx}: {kind: FaceDef['mouth']; open: number; cx: numb
       return <path d={`M ${cx - 15} ${y + 3} q 5 -6 10 0 q 5 6 10 0 q 5 -6 10 0`} fill="none" {...s} />;
     case 'firm':
       return <path d={`M ${cx - 12} ${y + 2} L ${cx + 12} ${y + 1}`} fill="none" {...s} />;
+    case 'scream': {
+      // tall, downturned oval: a cry of terror (no teeth, so it can't read as a grin)
+      const h = 34 + Math.sin(t * 30) * 2;
+      return (
+        <g>
+          <path d={`M ${cx - 9} ${y - 4} Q ${cx} ${y - 9} ${cx + 9} ${y - 4} Q ${cx + 15} ${y + h * 0.55} ${cx + 8} ${y + h} Q ${cx} ${y + h + 3} ${cx - 8} ${y + h} Q ${cx - 15} ${y + h * 0.55} ${cx - 9} ${y - 4} Z`} fill="#5A1824" {...s} />
+          <ellipse cx={cx} cy={y + h - 6} rx={6} ry={4} fill="#C8505A" />
+        </g>
+      );
+    }
+    case 'softsmile':
+      return <path d={`M ${cx - 11} ${y + 1} Q ${cx} ${y + 9} ${cx + 11} ${y + 1}`} fill="none" {...s} />;
+    case 'tremble': {
+      const j = Math.sin(t * 38) * 1.6;
+      return <path d={`M ${cx - 15} ${y + 8} q 5 ${-7 + j} 10 -5 q 5 ${2 - j} 10 0 q 5 ${3 + j} 10 5`} fill="none" {...s} />;
+    }
+    case 'pressed':
+      return <path d={`M ${cx - 13} ${y + 3} q 7 -3 13 0 q 6 2 12 -2`} fill="none" {...s} />;
     default:
       return <path d={`M ${cx - 9} ${y + 2} Q ${cx} ${y + 6} ${cx + 9} ${y + 2}`} fill="none" {...s} />;
   }
 }
 
-function Eye({cx, cy, lid, pupil, look, iris, browAngle, browY, side}: {cx: number; cy: number; lid: number; pupil: number; look: number; iris: string; browAngle: number; browY: number; side: 1 | -1}) {
+function Eye({cx, cy, lid, pupil, look, lookY = 0, iris, browAngle, browY, side, style = 'open'}: {cx: number; cy: number; lid: number; pupil: number; look: number; lookY?: number; iris: string; browAngle: number; browY: number; side: 1 | -1; style?: FaceDef['eyes']}) {
+  const brow = (
+    <path
+      d={`M ${cx - 13} ${cy - 26 + browY} L ${cx + 13} ${cy - 26 + browY}`}
+      stroke={INK}
+      strokeWidth={6.5}
+      strokeLinecap="round"
+      transform={`rotate(${-side * browAngle} ${cx} ${cy - 26 + browY})`}
+    />
+  );
+  if (style === 'squeeze') {
+    // shut tight: a ">" / "<" chevron pointing at the nose
+    const d = side === -1 ? `M ${cx - 12} ${cy - 9} L ${cx + 9} ${cy + 1} L ${cx - 12} ${cy + 10}` : `M ${cx + 12} ${cy - 9} L ${cx - 9} ${cy + 1} L ${cx + 12} ${cy + 10}`;
+    return (
+      <g>
+        <path d={d} fill="none" stroke={INK} strokeWidth={OUT + 0.5} strokeLinecap="round" strokeLinejoin="round" />
+        {brow}
+      </g>
+    );
+  }
+  if (style === 'happy') {
+    // closed, upturned arcs: eyes shut in relief
+    return (
+      <g>
+        <path d={`M ${cx - 13} ${cy + 4} Q ${cx} ${cy - 10} ${cx + 13} ${cy + 4}`} fill="none" stroke={INK} strokeWidth={OUT + 0.5} strokeLinecap="round" />
+        {brow}
+      </g>
+    );
+  }
   const rx = 14;
   const ry = 18;
   const clipId = `eye-${cx.toFixed(1)}-${cy}`;
@@ -403,9 +490,9 @@ function Eye({cx, cy, lid, pupil, look, iris, browAngle, browY, side}: {cx: numb
       </defs>
       <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="#FFFFFF" />
       <g clipPath={`url(#${clipId})`}>
-        <circle cx={cx + look} cy={cy + 3} r={9.5 * Math.max(0.55, pupil)} fill={iris} />
-        <circle cx={cx + look} cy={cy + 3} r={5 * pupil} fill={INK} />
-        <circle cx={cx + look - 3} cy={cy - 1} r={2.6} fill="#FFFFFF" />
+        <circle cx={cx + look} cy={cy + 3 + lookY} r={9.5 * Math.max(0.55, pupil)} fill={iris} />
+        <circle cx={cx + look} cy={cy + 3 + lookY} r={5 * pupil} fill={INK} />
+        <circle cx={cx + look - 3} cy={cy - 1 + lookY} r={2.6} fill="#FFFFFF" />
       </g>
       {lid > 0.02 && (
         <path
@@ -417,13 +504,7 @@ function Eye({cx, cy, lid, pupil, look, iris, browAngle, browY, side}: {cx: numb
         />
       )}
       <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="none" stroke={INK} strokeWidth={OUT - 1} />
-      <path
-        d={`M ${cx - 13} ${cy - 26 + browY} L ${cx + 13} ${cy - 26 + browY}`}
-        stroke={INK}
-        strokeWidth={6.5}
-        strokeLinecap="round"
-        transform={`rotate(${side * browAngle} ${cx} ${cy - 26 + browY})`}
-      />
+      {brow}
     </g>
   );
 }
@@ -512,6 +593,8 @@ function PropItem({prop, hand, t}: {prop: CharacterSpec['prop']; hand: [number, 
 export const Pawn: React.FC<PawnProps> = ({
   spec,
   expression = 'neutral',
+  fromExpression,
+  morph = 1,
   pose = 'idle',
   facing = 'right',
   mouthOpen = 0,
@@ -522,11 +605,12 @@ export const Pawn: React.FC<PawnProps> = ({
   tears,
   anger,
   ghost,
+  bandage,
   size = 420,
 }) => {
   const g = spec.girth ?? 1;
   const hScale = spec.height ?? 1;
-  const face = FACES[expression];
+  const face = fromExpression && morph < 1 ? blendFace(FACES[fromExpression] ?? FACES.neutral, FACES[expression] ?? FACES.neutral, morph) : FACES[expression] ?? FACES.neutral;
   const outfit = spec.outfit;
   const outfitDark = spec.outfitDark ?? shade(outfit, -45);
   const trim = spec.trim ?? palette.gold;
@@ -545,7 +629,7 @@ export const Pawn: React.FC<PawnProps> = ({
   const legSwing = walk ? Math.sin(t * 9) * 22 : 0;
   const waveAnim = pose === 'wave' ? Math.sin(t * 10) * 25 : 0;
   const shrugLift = pose === 'shrug' ? -6 : 0;
-  const scared = expression === 'scared' ? Math.sin(t * 50) * 1.5 : 0;
+  const scared = (expression === 'scared' ? Math.sin(t * 50) * 1.5 : 0) + Math.sin(t * 47) * (face.shake ?? 0);
 
   const poseDef = POSES[pose];
   const fx = 6; // features shift toward facing direction
@@ -619,10 +703,19 @@ export const Pawn: React.FC<PawnProps> = ({
           <path d={bodyPath(g)} fill="none" stroke={INK} strokeWidth={OUT} />
           {pig && <PigEars g={g} t={t} />}
           <HairFront spec={spec} g={g} />
+          {bandage && (
+            <g stroke={INK} strokeLinejoin="round">
+              <path d={`M ${100 - 52 * g} 66 Q 100 44 ${100 + 52 * g} 62 L ${100 + 50 * g} 44 Q 100 26 ${100 - 48 * g} 46 Z`} fill="#F4F1EA" strokeWidth={4} />
+              <path d={`M ${100 - 40 * g} 58 Q 100 40 ${100 + 40 * g} 52`} fill="none" stroke="#C9C3B4" strokeWidth={3} />
+              <path d={`M ${100 + 46 * g} 50 l 22 -10 l -4 18 Z`} fill="#F4F1EA" strokeWidth={3.5} />
+              <ellipse cx={66} cy={120} rx={13} ry={9} fill="#E07A6A" opacity={0.55} stroke="none" />
+              <rect x={50} y={104} width={26} height={22} rx={3} fill="#F4F1EA" strokeWidth={3.5} transform="rotate(-10 63 115)" />
+            </g>
+          )}
           {/* face */}
           <g transform={`translate(${fx} 0)`}>
-            <Eye cx={78} cy={92} lid={lid} pupil={face.pupil} look={look} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browL} browY={face.browY} side={-1} />
-            <Eye cx={122} cy={92} lid={lid} pupil={face.pupil} look={look} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browR} browY={face.browY} side={1} />
+            <Eye cx={78} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browL} browY={face.browY} side={-1} style={face.eyes} />
+            <Eye cx={122} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browR} browY={face.browYR ?? face.browY} side={1} style={face.eyes} />
             {pig ? (
               <g stroke={INK} strokeWidth={OUT}>
                 <ellipse cx={100} cy={112} rx={22} ry={14} fill="#F08A9A" />
@@ -632,14 +725,14 @@ export const Pawn: React.FC<PawnProps> = ({
             ) : (
               <path d="M 104 104 q 7 6 0 11" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
             )}
-            {(expression === 'happy' || expression === 'smug') && (
+            {(expression === 'happy' || expression === 'smug' || face.blush) && (
               <g fill={palette.accent} opacity={0.35}>
                 <ellipse cx={64} cy={118} rx={9} ry={5} />
                 <ellipse cx={136} cy={118} rx={9} ry={5} />
               </g>
             )}
             <Beard spec={spec} g={g} />
-            <Mouth kind={face.mouth} open={mouthOpen} cx={100} />
+            <Mouth kind={face.mouth} open={mouthOpen} cx={100} t={t} />
             {spec.prop === 'cigar' && (
               <g>
                 <rect x={110} y={124} width={30} height={9} rx={3} fill="#7A4B2A" stroke={INK} strokeWidth={3.5} />

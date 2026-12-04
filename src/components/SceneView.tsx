@@ -22,9 +22,12 @@ export function mouthFor(words: Word[], t: number): number {
 
 const Character: React.FC<{p: Placement; spec: CharacterSpec; scene: ResolvedScene; t: number; idx: number}> = ({p, spec, scene, t, idx}) => {
   const {fps} = useVideoConfig();
+  const appearAt = scene.t[`char:${idx}`];
+  if (appearAt !== undefined && t < appearAt) return null;
   const local = t - scene.start;
   const enter = p.enter ?? 'none';
-  const s = enter === 'none' ? 1 : spring({frame: Math.round(local * fps) - idx * 3, fps, config: {damping: 12, stiffness: 170}});
+  const sinceIn = appearAt !== undefined ? t - appearAt : local;
+  const s = enter === 'none' ? 1 : spring({frame: Math.round(sinceIn * fps) - (appearAt !== undefined ? 0 : idx * 3), fps, config: {damping: 12, stiffness: 170}});
   let dx = 0;
   let dy = 0;
   let sc = 1;
@@ -32,13 +35,36 @@ const Character: React.FC<{p: Placement; spec: CharacterSpec; scene: ResolvedSce
   if (enter === 'slide-right') dx = interpolate(s, [0, 1], [900, 0]);
   if (enter === 'drop') dy = interpolate(s, [0, 1], [-1400, 0]);
   if (enter === 'pop') sc = s;
-  const reactAt = scene.t[`react:${idx}`];
-  const reacted = p.react && reactAt !== undefined && t >= reactAt;
-  const expression = reacted ? p.react!.expression : p.expression;
-  const pose = reacted && p.react!.pose ? p.react!.pose : p.pose;
+  // Expression timeline: base expression, then each react cue in time order. The face morphs
+  // from the previous expression over MORPH seconds so every change reads on screen.
+  const MORPH = 0.25;
+  const cues = (p.react ? (Array.isArray(p.react) ? p.react : [p.react]) : [])
+    .map((r, k) => ({r, at: scene.t[`react:${idx}:${k}`] ?? scene.t[`react:${idx}`]}))
+    .filter((c) => c.at !== undefined)
+    .sort((a, b) => a.at! - b.at!);
+  let expression = p.expression ?? 'neutral';
+  let prevExpression = expression;
+  let pose = p.pose;
+  let tears = p.tears;
+  let sweat = p.sweat;
+  let anger = p.anger;
+  let lastAt: number | undefined;
+  let lastPop = true;
+  for (const c of cues) {
+    if (t < c.at!) break;
+    prevExpression = expression;
+    expression = c.r.expression;
+    if (c.r.pose) pose = c.r.pose;
+    if (c.r.tears !== undefined) tears = c.r.tears;
+    if (c.r.sweat !== undefined) sweat = c.r.sweat;
+    if (c.r.anger !== undefined) anger = c.r.anger;
+    lastAt = c.at;
+    lastPop = c.r.pop !== false;
+  }
+  const morph = lastAt === undefined ? 1 : Math.min(1, (t - lastAt) / MORPH);
   // squash on reaction
-  const rs = reacted ? spring({frame: Math.round((t - reactAt!) * fps), fps, config: {damping: 7, stiffness: 400}}) : 1;
-  const squash = reacted ? interpolate(rs, [0, 1], [1.15, 1]) : 1;
+  const rs = lastAt !== undefined && lastPop ? spring({frame: Math.round((t - lastAt) * fps), fps, config: {damping: 7, stiffness: 400}}) : 1;
+  const squash = lastAt !== undefined && lastPop ? interpolate(rs, [0, 1], [1.12, 1]) : 1;
   const scale = (p.scale ?? 1) * sc;
   const size = PAWN_SIZE * scale * (spec.height ?? 1);
   const w = (200 / 300) * size;
@@ -49,15 +75,18 @@ const Character: React.FC<{p: Placement; spec: CharacterSpec; scene: ResolvedSce
         spec={{...spec, height: 1}}
         size={size}
         expression={expression}
+        fromExpression={prevExpression}
+        morph={morph}
         pose={pose}
         facing={p.facing}
         t={local}
         seed={idx * 13 + 5}
         walk={p.walk}
-        sweat={p.sweat}
-        tears={p.tears}
-        anger={p.anger}
+        sweat={sweat}
+        tears={tears}
+        anger={anger}
         ghost={p.ghost}
+        bandage={p.bandage}
         mouthOpen={p.talking ? mouthFor(scene.words, t) : 0}
       />
     </div>
@@ -157,6 +186,14 @@ export const SceneView: React.FC<{scene: ResolvedScene; cast: Record<string, Cha
       {scene.stamp && <HistoryStamp text={scene.stamp.text} sub={scene.stamp.sub} at={scene.t.stamp} x={scene.stamp.x} y={scene.stamp.y} />}
       {scene.punch && <Punch text={scene.punch.text} at={scene.t.punch} color={scene.punch.color} y={scene.punch.y} />}
       {scene.t.impact !== undefined && <ImpactFrame at={scene.t.impact} />}
+      {scene.t.whiteout !== undefined && t >= scene.t.whiteout && (
+        <AbsoluteFill
+          style={{
+            background: 'radial-gradient(circle at 50% 35%, #FFFFFF 0%, #FFF8E8 55%, #FFE2B0 100%)',
+            opacity: interpolate(t - scene.t.whiteout, [0, 0.08, 0.55, 1.9], [0, 1, 0.95, 0], {extrapolateRight: 'clamp'}),
+          }}
+        />
+      )}
     </AbsoluteFill>
   );
 };
