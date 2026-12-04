@@ -13,12 +13,11 @@
     "thirty",
     "finds",
     "commander",
+    "bookseller",
     "Stop",
     "rifle",
     "over",
-    "won't",
-    "books.",
-    "surrender\"."
+    "won't"
   ],
   "keywordsAlt": [
     "1974",
@@ -688,7 +687,7 @@
     },
     {
       "id": "traveler",
-      "narration": "1974. A young traveler walks into the jungle... and finds him.",
+      "narration": "Then, 1974. A young traveler walks into the jungle... and finds him.",
       "transition": "ink",
       "background": {
         "kind": "jungle"
@@ -828,7 +827,7 @@
     },
     {
       "id": "bookseller",
-      "narration": "So Japan finds the man who said \"never surrender\". Today... he sells books.",
+      "narration": "So Japan finds his old commander. He's now... a bookseller.",
       "transition": "whip",
       "background": {
         "kind": "interior",
@@ -868,7 +867,7 @@
           "pose": "hold",
           "react": {
             "expression": "happy",
-            "onWord": "books",
+            "onWord": "bookseller",
             "pose": "wave"
           }
         }
@@ -877,22 +876,22 @@
         {
           "kicker": "his old commander",
           "title": "Yoshimi Taniguchi",
-          "onWord": "man",
+          "onWord": "commander",
           "x": 90,
           "y": 300,
-          "hold": 1.8
+          "hold": 1.4
         }
       ],
       "punch": {
-        "text": "HE SELLS BOOKS",
-        "onWord": "books",
+        "text": "A BOOKSELLER",
+        "onWord": "bookseller",
         "y": 560,
         "color": "#2EC4B6"
       },
       "sfx": [
         {
           "sfx": "ding",
-          "onWord": "books",
+          "onWord": "bookseller",
           "gainDb": -8
         }
       ],
