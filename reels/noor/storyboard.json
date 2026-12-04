@@ -1,0 +1,1287 @@
+{
+ "id": "noor",
+ "title": "The fairy-tale writer the Nazis called highly dangerous (Noor Inayat Khan, 1943)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "Nazis",
+  "chained",
+  "dangerous.",
+  "Hitler",
+  "Gestapo",
+  "crushes",
+  "betrayed.",
+  "chains.",
+  "beat",
+  "nothing.",
+  "Dachau,"
+ ],
+ "keywordsAlt": [
+  "fairy",
+  "tales",
+  "Noor",
+  "Inayat",
+  "Khan.",
+  "Tipu",
+  "Sultan,",
+  "gentle.",
+  "Madeleine,",
+  "refuses.",
+  "last",
+  "Liberté.",
+  "heroes.",
+  "one."
+ ],
+ "score": [
+  {
+   "track": "fairytale",
+   "from": "hook",
+   "to": "hook",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "requiem",
+   "from": "hook2",
+   "to": "hook2",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "fairytale",
+   "from": "intro",
+   "to": "intro",
+   "gainDb": -21,
+   "startAt": 8,
+   "fadeIn": 0.5,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "spy-pulse",
+   "from": "war",
+   "to": "link",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "betrayed",
+   "to": "last",
+   "gainDb": -19,
+   "fadeIn": 0.8,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "fairytale-reprise",
+   "from": "end",
+   "to": "end",
+   "gainDb": -18,
+   "fadeIn": 0.6,
+   "fadeOut": 1.8
+  }
+ ],
+ "cast": {
+  "noor": {
+   "name": "Noor Inayat Khan",
+   "role": "SOE RADIO OPERATOR",
+   "skin": "#C98F64",
+   "outfit": "#5E7090",
+   "outfitDark": "#3E4F70",
+   "trim": "#F2B33D",
+   "eyeColor": "#2B2B33",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "height": 0.98
+  },
+  "trainer": {
+   "name": "SOE trainer",
+   "skin": "#F0C9A6",
+   "outfit": "#8A7A50",
+   "outfitDark": "#5E5236",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#6E6040",
+   "hair": "short",
+   "hairColor": "#8A6A4A",
+   "beard": "mustache",
+   "height": 1.08
+  },
+  "gestapo": {
+   "name": "Gestapo officer",
+   "skin": "#EBC4A0",
+   "outfit": "#3A3A44",
+   "outfitDark": "#24242C",
+   "trim": "#8A8A90",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#2A2A33",
+   "hair": "short",
+   "hairColor": "#4A3A2A",
+   "height": 1.1,
+   "girth": 1.05
+  },
+  "gestapo2": {
+   "name": "Gestapo officer",
+   "skin": "#F0CBA8",
+   "outfit": "#3A3A44",
+   "outfitDark": "#24242C",
+   "trim": "#8A8A90",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#2A2A33",
+   "hair": "short",
+   "hairColor": "#C9A86A",
+   "height": 1.02
+  },
+  "soldier": {
+   "name": "German soldier",
+   "skin": "#EBC4A0",
+   "outfit": "#5E6656",
+   "outfitDark": "#3E4438",
+   "trim": "#2A2A33",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#4A5044",
+   "height": 0.9
+  },
+  "agent": {
+   "name": "Resistance agent",
+   "skin": "#EFC7A0",
+   "outfit": "#7A6A58",
+   "outfitDark": "#54483A",
+   "trim": "#F1EEE6",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#3A3430",
+   "hair": "short",
+   "hairColor": "#3A2A20",
+   "height": 0.95
+  },
+  "traitor": {
+   "name": "The betrayer",
+   "skin": "#E0B894",
+   "outfit": "#4A2E3A",
+   "outfitDark": "#2E1C26",
+   "trim": "#F2B33D",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#2E1C26",
+   "height": 0.98
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "She wrote fairy tales for children.",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.25
+    },
+    {
+     "kind": "storybook",
+     "x": 560,
+     "y": 1060,
+     "scale": 0.75,
+     "onWord": "fairy",
+     "enter": "pop",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 250,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "children.",
+       "pose": "hold"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "at": 0.1,
+     "gainDb": -14
+    },
+    {
+     "sfx": "ding",
+     "onWord": "fairy",
+     "gainDb": -16
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "hook2",
+   "narration": "The Nazis chained her up as... highly dangerous.",
+   "transition": "cut",
+   "background": {
+    "kind": "cell",
+    "color": "dark"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     540,
+     1150
+    ],
+    "shakeOnWord": "chained"
+   },
+   "objects": [
+    {
+     "kind": "chains",
+     "x": 470,
+     "y": 1225,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.35,
+     "facing": "left",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "exhausted",
+       "onWord": "chained",
+       "pop": false
+      },
+      {
+       "expression": "determined",
+       "onWord": "dangerous."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "HIGHLY DANGEROUS",
+    "sub": "prisoner file, 1943",
+    "onWord": "dangerous.",
+    "x": 540,
+    "y": 400
+   },
+   "sfx": [
+    {
+     "sfx": "cell-door",
+     "at": 0.0,
+     "gainDb": -6
+    },
+    {
+     "sfx": "chain-clank",
+     "onWord": "chained",
+     "gainDb": -8
+    },
+    {
+     "sfx": "stamp",
+     "onWord": "dangerous.",
+     "gainDb": -3
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "intro",
+   "narration": "Noor Inayat Khan. A descendant of Tipu Sultan, raised never to hurt anyone.",
+   "transition": "ink",
+   "background": {
+    "kind": "paris"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1250
+    ]
+   },
+   "objects": [
+    {
+     "kind": "doves",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.3,
+     "onWord": "hurt",
+     "enter": "none"
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.4,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "Sultan,",
+       "pop": false
+      },
+      {
+       "expression": "tender",
+       "onWord": "hurt",
+       "pop": false
+      }
+     ],
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "writer of children's stories",
+     "title": "NOOR INAYAT KHAN",
+     "onWord": "Noor",
+     "x": 90,
+     "y": 300,
+     "hold": 3.0
+    },
+    {
+     "kicker": "her great-great-grandfather",
+     "title": "TIPU SULTAN",
+     "onWord": "Tipu",
+     "x": 150,
+     "y": 470,
+     "hold": 2.2
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "at": 0.0,
+     "gainDb": -12
+    },
+    {
+     "sfx": "tape-rip",
+     "onWord": "Noor",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "war",
+   "narration": "When Hitler took Paris, she trained as a British radio spy.",
+   "transition": "whip",
+   "background": {
+    "kind": "paris",
+    "color": "dusk"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.05
+   },
+   "crowds": [
+    {
+     "who": "soldier",
+     "x": 80,
+     "y": 1180,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 120,
+     "scale": 0.75,
+     "facing": "right",
+     "march": true,
+     "expression": "angry"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "radio",
+     "x": 780,
+     "y": 1300,
+     "scale": 0.75,
+     "onWord": "radio",
+     "enter": "pop",
+     "fireOnWord": "spy.",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 560,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "trained",
+       "pose": "hold"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "at": 0.0,
+     "gainDb": -12,
+     "dur": 2.5
+    },
+    {
+     "sfx": "morse",
+     "onWord": "spy.",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "gentle",
+   "narration": "Her trainers said she was too gentle.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#A8B4A0",
+    "ground": "#6E5A44"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "trainer",
+     "x": 760,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "gentle.",
+       "pose": "arms-crossed"
+      }
+     ],
+     "pose": "arms-crossed"
+    },
+    {
+     "who": "noor",
+     "x": 300,
+     "y": 1290,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "trainers",
+       "pop": false
+      },
+      {
+       "expression": "determined",
+       "onWord": "gentle."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "TOO GENTLE?",
+    "onWord": "gentle.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "pop",
+     "onWord": "gentle.",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "land",
+   "narration": "June 1943. She lands in occupied France.",
+   "transition": "ink",
+   "background": {
+    "kind": "night"
+   },
+   "camera": {
+    "move": "drift"
+   },
+   "objects": [
+    {
+     "kind": "plane",
+     "x": 200,
+     "y": 950,
+     "scale": 0.9,
+     "drift": 160,
+     "at": 0
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "lands",
+       "pose": "hold"
+      }
+     ],
+     "onWord": "lands",
+     "enter": "drop"
+    }
+   ],
+   "stamp": {
+    "text": "JUNE 1943",
+    "sub": "occupied france",
+    "onWord": "June",
+    "x": 540,
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "at": 0.0,
+     "gainDb": -10
+    },
+    {
+     "sfx": "stamp",
+     "onWord": "June",
+     "gainDb": -4
+    },
+    {
+     "sfx": "thud",
+     "onWord": "lands",
+     "gainDb": -10
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "codename",
+   "narration": "Code name: Madeleine, a girl from her own stories.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "storybook",
+     "x": 400,
+     "y": 1120,
+     "scale": 0.95,
+     "text": "Madeleine|and the|little|dragon",
+     "onWord": "girl",
+     "enter": "pop",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 860,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "stories.",
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "code name",
+     "title": "MADELEINE",
+     "onWord": "Madeleine,",
+     "x": 160,
+     "y": 360,
+     "hold": 3.0
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tape-rip",
+     "onWord": "Madeleine,",
+     "gainDb": -12
+    },
+    {
+     "sfx": "ding",
+     "onWord": "girl",
+     "gainDb": -16
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "crush",
+   "narration": "Within weeks, the Gestapo crushes her network.",
+   "transition": "whip",
+   "background": {
+    "kind": "paris",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ],
+    "shakeOnWord": "crushes"
+   },
+   "crowds": [
+    {
+     "who": "agent",
+     "x": 120,
+     "y": 1250,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 110,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "terrified"
+    }
+   ],
+   "characters": [
+    {
+     "who": "gestapo",
+     "x": 860,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "left",
+     "expression": "angry",
+     "onWord": "Gestapo",
+     "enter": "slide-right"
+    },
+    {
+     "who": "gestapo2",
+     "x": 700,
+     "y": 1290,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "smug",
+     "onWord": "crushes",
+     "enter": "slide-right"
+    },
+    {
+     "who": "noor",
+     "x": 560,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "Gestapo",
+       "sweat": true
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "cell-door",
+     "onWord": "crushes",
+     "gainDb": -8
+    },
+    {
+     "sfx": "heartbeat",
+     "onWord": "Gestapo",
+     "gainDb": -10,
+     "dur": 2.0
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "refuse",
+   "narration": "London says, come home. She refuses.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#4A4A66",
+    "ground": "#2E2A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "variant": "telegram",
+     "text": "LONDON:|COME HOME.",
+     "x": 760,
+     "y": 900,
+     "scale": 0.95,
+     "onWord": "London",
+     "enter": "pop"
+    },
+    {
+     "kind": "radio",
+     "x": 300,
+     "y": 1310,
+     "scale": 0.7,
+     "variant": "on",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "home.",
+       "pop": false
+      },
+      {
+       "expression": "determined",
+       "onWord": "refuses."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "morse",
+     "at": 0.0,
+     "gainDb": -14
+    },
+    {
+     "sfx": "thud",
+     "onWord": "refuses.",
+     "gainDb": -8
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "link",
+   "narration": "She is the last radio link in Paris.",
+   "transition": "cut",
+   "background": {
+    "kind": "paris",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "radio",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.85,
+     "variant": "on",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 300,
+     "y": 1290,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "Paris.",
+       "pop": false
+      }
+     ],
+     "sweat": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "the only one left",
+     "title": "LAST LINK TO LONDON",
+     "onWord": "last",
+     "x": 120,
+     "y": 380,
+     "hold": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "morse",
+     "onWord": "radio",
+     "gainDb": -12
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "betrayed",
+   "narration": "Days before her flight home... she is betrayed.",
+   "transition": "ink",
+   "background": {
+    "kind": "paris",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1000
+    ],
+    "shakeOnWord": "betrayed."
+   },
+   "characters": [
+    {
+     "who": "noor",
+     "x": 500,
+     "y": 1290,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "is"
+      },
+      {
+       "expression": "terrified",
+       "onWord": "betrayed.",
+       "sweat": true
+      }
+     ],
+     "pose": "hold"
+    },
+    {
+     "who": "traitor",
+     "x": 880,
+     "y": 1290,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "sly",
+     "onWord": "betrayed.",
+     "enter": "pop"
+    }
+   ],
+   "impactOnWord": "betrayed.",
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "onWord": "flight",
+     "gainDb": -12
+    },
+    {
+     "sfx": "impact-boom",
+     "onWord": "betrayed.",
+     "gainDb": -6
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "prison",
+   "narration": "Ten months in chains. They beat her.",
+   "transition": "cut",
+   "background": {
+    "kind": "cell",
+    "color": "dark"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ],
+    "shakeOnWord": "beat"
+   },
+   "objects": [
+    {
+     "kind": "chains",
+     "x": 470,
+     "y": 1225,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "pain",
+       "onWord": "beat",
+       "tears": true
+      }
+     ],
+     "bandage": true
+    },
+    {
+     "who": "gestapo",
+     "x": 830,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "left",
+     "expression": "angry",
+     "onWord": "beat",
+     "enter": "slide-right"
+    }
+   ],
+   "stamp": {
+    "text": "10 MONTHS",
+    "sub": "pforzheim prison",
+    "onWord": "Ten",
+    "x": 540,
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "chain-clank",
+     "onWord": "chains.",
+     "gainDb": -5
+    },
+    {
+     "sfx": "thud",
+     "onWord": "beat",
+     "gainDb": -5
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "nothing",
+   "narration": "She gives them nothing. Not even her real name.",
+   "transition": "cut",
+   "background": {
+    "kind": "cell",
+    "color": "dark"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "chains",
+     "x": 470,
+     "y": 1225,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "pain",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "nothing.",
+       "tears": false
+      }
+     ],
+     "bandage": true
+    },
+    {
+     "who": "gestapo",
+     "x": 830,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "name."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "NOTHING.",
+    "onWord": "nothing.",
+    "y": 500
+   },
+   "sfx": [
+    {
+     "sfx": "chain-clank",
+     "at": 0.1,
+     "gainDb": -10
+    },
+    {
+     "sfx": "stamp",
+     "onWord": "nothing.",
+     "gainDb": -6
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "dachau",
+   "narration": "Dachau, 1944.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "ground": "#2A2630"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "wire",
+     "x": 540,
+     "y": 1240,
+     "scale": 1.05
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "1944."
+      }
+     ],
+     "bandage": true
+    }
+   ],
+   "stamp": {
+    "text": "DACHAU",
+    "sub": "13 september 1944",
+    "onWord": "Dachau,",
+    "x": 540,
+    "y": 460
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "onWord": "Dachau,",
+     "gainDb": -6
+    },
+    {
+     "sfx": "heartbeat",
+     "onWord": "1944.",
+     "gainDb": -12,
+     "dur": 1.6
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "last",
+   "narration": "Her last word... Liberté.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#2A2630"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "wire",
+     "x": 540,
+     "y": 1240,
+     "scale": 1.05
+    },
+    {
+     "kind": "doves",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.5,
+     "onWord": "Liberté.",
+     "enter": "none",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "Liberté.",
+       "tears": true,
+       "pop": false
+      }
+     ],
+     "bandage": true
+    }
+   ],
+   "punch": {
+    "text": "LIBERTÉ",
+    "onWord": "Liberté.",
+    "y": 520,
+    "color": "#F2B33D"
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "onWord": "Liberté.",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "end",
+   "narration": "She wrote stories about heroes. Then she became one.",
+   "transition": "ink",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.25
+    },
+    {
+     "kind": "storybook",
+     "x": 560,
+     "y": 1060,
+     "scale": 0.75,
+     "text": "NOOR|1914-1944",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "noor",
+     "x": 250,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "became",
+       "pop": false
+      }
+     ],
+     "ghost": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "george cross, 1949",
+     "title": "NOOR INAYAT KHAN",
+     "onWord": "became",
+     "x": 120,
+     "y": 340,
+     "hold": 3.0
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "onWord": "one.",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

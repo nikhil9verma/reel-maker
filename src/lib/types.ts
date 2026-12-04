@@ -118,6 +118,8 @@ export interface Placement {
   anger?: boolean;
   /** Ghost: halo, translucent, floats. */
   ghost?: boolean;
+  /** Frozen in place: desaturated icy tint and a cap of snow (Rezang La). */
+  frozen?: boolean;
   /** Wounded: head bandage + cheek dressing. */
   bandage?: boolean;
   /** Appear on a word / at a time (with `enter`), otherwise from scene start. */
@@ -189,7 +191,9 @@ export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'gr
   | 'bicycle' | 'rocket' | 'church' | 'palm' | 'glowcloud' | 'moon' | 'lander' | 'newspaper' | 'planet'
   | 'plane' | 'leaflets' | 'bush' | 'books' | 'letter'
   | 'submarine' | 'destroyer' | 'depthcharge' | 'torpedo' | 'thermometer' | 'globe'
-  | 'mushroom' | 'train' | 'rubble' | 'ointment' | 'parachute';
+  | 'mushroom' | 'train' | 'rubble' | 'ointment' | 'parachute'
+  | 'radio' | 'storybook' | 'chains' | 'desk' | 'doves' | 'wire'
+  | 'trench' | 'boulder' | 'sheep' | 'burst' | 'flare';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {
@@ -220,7 +224,7 @@ export interface SceneObject {
   behind?: boolean;
 }
 
-export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel';
+export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel' | 'paris' | 'cell' | 'study' | 'snow';
 
 export interface Background {
   kind: BackgroundKind;

@@ -20,6 +20,18 @@ const UnionFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   </g>
 );
 
+const IndiaFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h / 3} fill="#F08A2C" />
+    <rect y={h / 3} width={w} height={h / 3} fill="#FFFFFF" />
+    <rect y={(2 * h) / 3} width={w} height={h / 3} fill="#2E8B3E" />
+    <circle cx={w / 2} cy={h / 2} r={h / 7.5} fill="none" stroke="#1F3A8A" strokeWidth={3} />
+    {Array.from({length: 12}, (_, i) => (
+      <line key={i} x1={w / 2} y1={h / 2} x2={w / 2 + Math.cos((i * Math.PI) / 6) * (h / 7.5)} y2={h / 2 + Math.sin((i * Math.PI) / 6) * (h / 7.5)} stroke="#1F3A8A" strokeWidth={1.5} />
+    ))}
+  </g>
+);
+
 const UsFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   <g>
     {Array.from({length: 7}, (_, i) => (
@@ -52,7 +64,7 @@ const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
             <path d={clip} />
           </clipPath>
         </defs>
-        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
+        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
         <path d={clip} fill="none" {...S} strokeWidth={5} />
       </g>
     </g>
@@ -878,7 +890,199 @@ const Parachute: React.FC<{tt: number}> = ({tt}) => {
   );
 };
 
+/** Suitcase wireless set (SOE "B2" style). Pulsing signal arcs while transmitting (from fire, or always for variant 'on'). Box 360 x 300. */
+const Radio: React.FC<{t: number; on: boolean; dead?: boolean}> = ({t, on, dead}) => (
+  <g>
+    <line x1={300} y1={120} x2={330} y2={-120} stroke={INK} strokeWidth={5} />
+    <circle cx={330} cy={-124} r={8} fill={dead ? '#5E667A' : palette.stampRed} stroke={INK} strokeWidth={3} />
+    {on && !dead &&
+      [0, 1, 2].map((i) => {
+        const k = ((t * 1.4 + i / 3) % 1);
+        return <path key={i} d={`M ${330 - 30 - k * 90} ${-124 - 20 - k * 60} A ${40 + k * 110} ${40 + k * 110} 0 0 1 ${330 + 30 + k * 90} ${-124 - 20 - k * 60}`} fill="none" stroke={palette.accentAlt} strokeWidth={8} opacity={1 - k} strokeLinecap="round" />;
+      })}
+    <rect x={10} y={110} width={340} height={180} rx={18} fill="#6B4A30" {...S} />
+    <rect x={30} y={80} width={300} height={60} rx={10} fill="#8A6040" {...S} />
+    <rect x={150} y={60} width={60} height={24} rx={8} fill="none" stroke={INK} strokeWidth={7} />
+    <rect x={40} y={150} width={280} height={120} rx={8} fill="#3A3E48" {...S} strokeWidth={5} />
+    {[0, 1, 2].map((i) => <circle key={i} cx={90 + i * 70} cy={190} r={20} fill="#C9C3B4" stroke={INK} strokeWidth={4} />)}
+    {[0, 1, 2].map((i) => <line key={i} x1={90 + i * 70} y1={190} x2={90 + i * 70 + 12 * Math.cos(t * (on ? 3 : 0) + i)} y2={190 - 12 * Math.sin(t * (on ? 3 : 0) + i)} stroke={INK} strokeWidth={4} />)}
+    <rect x={70} y={226} width={170} height={26} rx={6} fill="#22252E" stroke={INK} strokeWidth={3} />
+    <circle cx={280} cy={240} r={12} fill={dead ? '#5E667A' : on ? (Math.sin(t * 12) > 0 ? '#FF5B3A' : '#7A2A22') : '#7A2A22'} stroke={INK} strokeWidth={3} />
+    {/* morse key */}
+    <rect x={250} y={262} width={70} height={14} rx={4} fill="#C9A24C" stroke={INK} strokeWidth={3} />
+  </g>
+);
+
+/** Open storybook with a little drawn castle on one page and lines of text; sparkles drift up. Box 560 x 380. */
+const Storybook: React.FC<{t: number; text?: string; dim?: boolean}> = ({t, text, dim}) => (
+  <g>
+    {!dim && <ellipse cx={280} cy={170} rx={300} ry={190} fill="#FFE7A8" opacity={0.22 + 0.06 * Math.sin(t * 2)} />}
+    <path d="M 20 330 L 20 70 Q 150 30 280 80 Q 410 30 540 70 L 540 330 Q 410 290 280 340 Q 150 290 20 330 Z" fill="#7A2E2A" {...S} />
+    <path d="M 36 312 L 36 64 Q 160 30 280 74 L 280 324 Q 160 282 36 312 Z" fill="#FBF6EA" {...S} strokeWidth={5} />
+    <path d="M 524 312 L 524 64 Q 400 30 280 74 L 280 324 Q 400 282 524 312 Z" fill="#FBF6EA" {...S} strokeWidth={5} />
+    {/* castle + crescent on the left page */}
+    <g transform="translate(90 120)" fill="none" stroke={INK} strokeWidth={4} strokeLinejoin="round">
+      <path d="M 10 140 L 10 70 L 30 70 L 30 50 L 50 50 L 50 70 L 70 70 L 70 30 L 85 10 L 100 30 L 100 70 L 120 70 L 120 50 L 140 50 L 140 70 L 160 70 L 160 140 Z" fill="#E7D3A8" />
+      <path d="M 75 140 L 75 110 Q 85 96 95 110 L 95 140" />
+      <path d="M 150 0 A 18 18 0 1 0 168 22 A 14 14 0 1 1 150 0 Z" fill="#F2B33D" />
+    </g>
+    {/* text lines on the right page */}
+    {text ? (
+      <text x={402} y={130} fontFamily={'"Special Elite", "Courier New", monospace'} fontSize={26} fill={INK} textAnchor="middle">
+        {text.split('|').map((l, i) => <tspan key={i} x={402} dy={i ? 34 : 0}>{l}</tspan>)}
+      </text>
+    ) : (
+      Array.from({length: 6}, (_, i) => <line key={i} x1={310} y1={110 + i * 30} x2={500 - (i % 3) * 30} y2={110 + i * 30} stroke={INK} strokeWidth={4} opacity={0.45} strokeLinecap="round" />)
+    )}
+    {!dim &&
+      Array.from({length: 8}, (_, i) => {
+        const k = (t * 0.35 + i / 8) % 1;
+        const x = 120 + ((i * 71) % 320) + Math.sin(t * 2 + i) * 14;
+        return <path key={i} d="M 0 -12 L 3 -3 L 12 0 L 3 3 L 0 12 L -3 3 L -12 0 L -3 -3 Z" fill="#FFD95A" stroke={INK} strokeWidth={2} transform={`translate(${x} ${60 - k * 260}) scale(${0.6 + 0.6 * Math.sin(k * Math.PI)})`} opacity={1 - k} />;
+      })}
+  </g>
+);
+
+/** Heavy chain from a wall ring down to wrist shackles. Box 300 x 520 (shackles at the bottom). */
+const Chains: React.FC<{t: number}> = ({t}) => {
+  const sway = Math.sin(t * 1.2) * 6;
+  const links = 11;
+  return (
+    <g>
+      {Array.from({length: links}, (_, i) => {
+        const k = i / (links - 1);
+        const x = 0 + k * 200 + Math.sin(k * Math.PI) * sway;
+        const y = 300 + k * 170 + Math.sin(k * Math.PI) * (70 + sway);
+        return <ellipse key={i} cx={x} cy={y} rx={i % 2 ? 10 : 22} ry={i % 2 ? 22 : 12} fill="none" stroke="#9AA0AE" strokeWidth={11} />;
+      })}
+      <g transform="translate(220 470)">
+        <rect x={-60} y={-24} width={50} height={46} rx={10} fill="#8A90A0" {...S} strokeWidth={4} />
+        <rect x={10} y={-24} width={50} height={46} rx={10} fill="#8A90A0" {...S} strokeWidth={4} />
+        <path d="M -10 0 L 10 0" stroke="#9AA0AE" strokeWidth={10} />
+      </g>
+    </g>
+  );
+};
+
+/** Desk with an oil lamp and a stack of paper. Box 600 x 360. */
+const Desk: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <circle cx={470} cy={120} r={90} fill="#FFD98A" opacity={0.3 + 0.05 * Math.sin(t * 6)} />
+    <rect x={20} y={200} width={560} height={40} rx={6} fill="#8A5B3A" {...S} />
+    <rect x={50} y={240} width={40} height={120} fill="#6B4A30" {...S} />
+    <rect x={510} y={240} width={40} height={120} fill="#6B4A30" {...S} />
+    <rect x={130} y={180} width={140} height={22} fill="#FBF6EA" stroke={INK} strokeWidth={4} />
+    <rect x={140} y={168} width={140} height={14} fill="#F1EEE6" stroke={INK} strokeWidth={4} />
+    <rect x={445} y={170} width={50} height={32} rx={6} fill="#C9A24C" {...S} strokeWidth={4} />
+    <path d="M 450 170 Q 450 80 470 70 Q 490 80 490 170 Z" fill="#FFF1C2" opacity={0.75} stroke={INK} strokeWidth={4} />
+    <path d={`M 470 140 Q ${462 + Math.sin(t * 9) * 3} 118 470 104 Q ${478 + Math.sin(t * 7) * 3} 120 470 140 Z`} fill="#FF9A3A" />
+  </g>
+);
+
+/** Doves flying up and away. Box 600 x 900; birds start at the bottom. */
+const Doves: React.FC<{tt: number}> = ({tt}) => (
+  <g>
+    {Array.from({length: 5}, (_, i) => {
+      const k = Math.max(0, tt - i * 0.25);
+      const x = 300 + (i - 2) * 90 + Math.sin(k * 1.6 + i) * 30 + k * (i % 2 ? 30 : -24);
+      const y = 860 - k * 210 - i * 10;
+      const flap = Math.sin(k * 14 + i) * 18;
+      return (
+        <g key={i} transform={`translate(${x} ${y}) scale(${1 - i * 0.08})`} opacity={Math.max(0, 1 - k / 4.5)}>
+          <path d={`M 0 0 Q -30 ${-24 - flap} -60 ${-8 - flap} Q -30 -4 0 6 Q 30 -4 60 ${-8 - flap} Q 30 ${-24 - flap} 0 0 Z`} fill="#FBF6EA" {...S} strokeWidth={4} />
+          <ellipse cx={0} cy={6} rx={12} ry={16} fill="#FBF6EA" {...S} strokeWidth={4} />
+        </g>
+      );
+    })}
+  </g>
+);
+
+/** Barbed-wire fence on wooden posts. Box 1000 x 300. */
+const Wire: React.FC = () => (
+  <g>
+    {[60, 360, 660, 940].map((x) => <rect key={x} x={x - 12} y={20} width={24} height={280} fill="#4A3A2E" {...S} strokeWidth={4} />)}
+    {[70, 150, 230].map((y) => (
+      <g key={y}>
+        <path d={`M 0 ${y} Q 250 ${y + 14} 500 ${y} T 1000 ${y}`} fill="none" stroke="#2A2A33" strokeWidth={4} />
+        {Array.from({length: 16}, (_, i) => <path key={i} d={`M ${30 + i * 62} ${y - 9} l 10 18 M ${40 + i * 62} ${y - 9} l -10 18`} stroke="#2A2A33" strokeWidth={3} />)}
+      </g>
+    ))}
+  </g>
+);
+
+/** Sandbag trench parapet with snow on top. Draw in front of characters (behind: false). Box 640 x 240. */
+const Trench: React.FC = () => (
+  <g>
+    {[0, 1, 2].map((r) =>
+      Array.from({length: 7 - r}, (_, c) => (
+        <rect key={`${r}-${c}`} x={20 + r * 45 + c * 88} y={190 - r * 58} width={86} height={52} rx={22} fill={r % 2 ? '#8E7A58' : '#A08A64'} {...S} strokeWidth={4} />
+      )),
+    )}
+    <path d="M 100 84 Q 180 60 260 80 Q 340 62 420 80 Q 480 66 540 84 L 540 96 Q 320 84 100 96 Z" fill="#FFFFFF" stroke={INK} strokeWidth={3} />
+    <rect x={0} y={236} width={640} height={8} fill="#E6EAEE" />
+  </g>
+);
+
+/** Big rock with a snow cap. Box 320 x 260. */
+const Boulder: React.FC = () => (
+  <g>
+    <path d="M 20 250 L 40 120 L 110 50 L 210 40 L 290 110 L 305 250 Z" fill="#7A808C" {...S} />
+    <path d="M 110 50 L 140 120 L 220 140 L 290 110" fill="none" stroke={INK} strokeWidth={3} opacity={0.5} />
+    <path d="M 50 110 L 110 46 L 210 36 L 292 108 Q 230 90 190 100 Q 150 80 120 96 Q 80 90 50 110 Z" fill="#FFFFFF" stroke={INK} strokeWidth={4} />
+  </g>
+);
+
+/** Woolly sheep / yak-herd flock animal. Box 200 x 150. */
+const Sheep: React.FC<{t: number; idx: number}> = ({t, idx}) => (
+  <g transform={`translate(0 ${Math.abs(Math.sin(t * 3 + idx)) * -4})`}>
+    <rect x={50} y={95} width={14} height={45} fill="#3A3430" {...S} strokeWidth={3} />
+    <rect x={130} y={95} width={14} height={45} fill="#3A3430" {...S} strokeWidth={3} />
+    <ellipse cx={100} cy={80} rx={75} ry={45} fill="#F1EEE6" {...S} />
+    {[0, 1, 2, 3].map((i) => <circle key={i} cx={45 + i * 36} cy={45} r={20} fill="#F1EEE6" stroke={INK} strokeWidth={3} />)}
+    <ellipse cx={175} cy={70} rx={26} ry={20} fill="#3A3430" {...S} strokeWidth={4} />
+    <circle cx={182} cy={66} r={4} fill="#FFFFFF" />
+  </g>
+);
+
+/** Shell burst: flash, dirt and smoke from the fire time. Box 400 x 420. */
+const Burst: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  if (fire === undefined || t < fire) return null;
+  const k = t - fire;
+  const flash = Math.max(0, 1 - k * 3);
+  return (
+    <g>
+      {flash > 0 && <circle cx={200} cy={340} r={60 + k * 400} fill="#FFE08A" opacity={flash} />}
+      {Array.from({length: 7}, (_, i) => (
+        <circle key={i} cx={200 + Math.sin(i * 2.1) * (40 + k * 60)} cy={360 - k * (90 + i * 25) - i * 20} r={30 + i * 8 + k * 30} fill={i % 2 ? '#6A6460' : '#8A8480'} opacity={Math.max(0, 0.85 - k * 0.35)} stroke={INK} strokeWidth={3} />
+      ))}
+      {Array.from({length: 8}, (_, i) => (
+        <rect key={i} x={200 + Math.cos(i) * k * 300} y={360 - Math.sin(i * 0.7 + 1) * k * 380 + k * k * 300} width={14} height={10} fill="#4A3A2E" />
+      ))}
+    </g>
+  );
+};
+
+/** Signal flare drifting down, lighting the snow red. Box 300 x 600. */
+const Flare: React.FC<{tt: number}> = ({tt}) => (
+  <g>
+    <circle cx={150} cy={80 + tt * 40} r={150} fill="#FF6A3A" opacity={0.18 + 0.05 * Math.sin(tt * 20)} />
+    <circle cx={150} cy={80 + tt * 40} r={16} fill="#FFE0A0" stroke="#FF6A3A" strokeWidth={6} />
+    <path d={`M 150 ${60 + tt * 40} Q 140 ${20 + tt * 30} 160 ${-20 + tt * 20}`} stroke="#D9D6CC" strokeWidth={10} fill="none" opacity={0.6} />
+  </g>
+);
+
 const BOX: Record<SceneObject['kind'], [number, number]> = {
+  trench: [640, 244],
+  boulder: [320, 260],
+  sheep: [200, 150],
+  burst: [400, 420],
+  flare: [300, 600],
+  radio: [360, 300],
+  storybook: [560, 380],
+  chains: [300, 520],
+  desk: [600, 360],
+  doves: [600, 900],
+  wire: [1000, 300],
   mushroom: [700, 1000],
   train: [900, 320],
   rubble: [700, 300],
@@ -1046,6 +1250,39 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       break;
     case 'parachute':
       body = <Parachute tt={local} />;
+      break;
+    case 'radio':
+      body = <Radio t={t} on={o.variant === 'on' || (fire !== undefined && t >= fire)} dead={o.variant === 'dead'} />;
+      break;
+    case 'storybook':
+      body = <Storybook t={t} text={o.text} dim={o.variant === 'dim'} />;
+      break;
+    case 'chains':
+      body = <Chains t={t} />;
+      break;
+    case 'desk':
+      body = <Desk t={t} />;
+      break;
+    case 'doves':
+      body = <Doves tt={local} />;
+      break;
+    case 'wire':
+      body = <Wire />;
+      break;
+    case 'trench':
+      body = <Trench />;
+      break;
+    case 'boulder':
+      body = <Boulder />;
+      break;
+    case 'sheep':
+      body = <Sheep t={t} idx={idx} />;
+      break;
+    case 'burst':
+      body = <Burst t={t} fire={fire} />;
+      break;
+    case 'flare':
+      body = <Flare tt={local} />;
       break;
     case 'smoke':
       body = (
