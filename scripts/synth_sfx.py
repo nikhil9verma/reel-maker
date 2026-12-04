@@ -729,6 +729,200 @@ def phone_ring():
 
 SFX.update({'phone-ring': phone_ring})
 
+# ---- Seven-reel batch (2026-12-04): Christmas Truce, Koepcke, Apollo 13, Hachiko, Shackleton, Eratosthenes, Mansa Musa ----
+
+def bed_silent_night(reprise=False):
+    """'Silent Night' (Gruber, 1818, public domain) on music box over soft strings, 3/4, C major. Reprise = piano, slower."""
+    bpm = 84 if not reprise else 72
+    beat = 60 / bpm
+    G4, A4, B4, C5, D5, E5, F5, E4, D4, F4, C4 = 67, 69, 71, 72, 74, 76, 77, 64, 62, 65, 60
+    mel = [(G4, 1.5), (A4, .5), (G4, 1), (E4, 3), (G4, 1.5), (A4, .5), (G4, 1), (E4, 3), (D5, 2), (D5, 1), (B4, 3), (C5, 2), (C5, 1), (G4, 3),
+           (A4, 2), (A4, 1), (C5, 1.5), (B4, .5), (A4, 1), (G4, 1.5), (A4, .5), (G4, 1), (E4, 3), (A4, 2), (A4, 1), (C5, 1.5), (B4, .5), (A4, 1),
+           (G4, 1.5), (A4, .5), (G4, 1), (E4, 3), (D5, 2), (D5, 1), (F5, 1.5), (D5, .5), (B4, 1), (C5, 3), (E5, 3), (C5, 1.5), (G4, .5), (E4, 1),
+           (G4, 1.5), (F4, .5), (D4, 1), (C4, 6)]
+    bars_chords = ['C', 'C', 'C', 'C', 'G', 'G', 'C', 'C', 'F', 'F', 'C', 'C', 'F', 'F', 'C', 'C', 'G', 'G', 'C', 'C', 'C', 'G', 'C', 'C']
+    CH = {'C': [48, 55, 60, 64], 'G': [43, 55, 59, 62], 'F': [41, 53, 57, 60]}
+    total = sum(l for _, l in mel)
+    d = total * beat + 3
+    out = np.zeros(int(d * SR) + 3 * SR)
+    for b, c in enumerate(bars_chords):
+        at = b * 3 * beat
+        place(out, strings([NOTE(m) for m in CH[c][1:]], 3 * beat + 0.8, 900, 0.6, 0.8) * 0.05, at)
+        place(out, piano(NOTE(CH[c][0]), 3 * beat + 0.6, 0.4) * 0.3, at)
+    at = 0.0
+    for m, ln in mel:
+        if reprise:
+            place(out, piano(NOTE(m + 12), ln * beat + 1.2, 0.55) * 0.34, at)
+        else:
+            place(out, musicbox(NOTE(m + 12), ln * beat + 1.4) * 0.22, at)
+        at += ln * beat
+    return norm(reverb(out[: int(d * SR)], 1.1, 0.5), 0.8)
+
+def bed_wonder(bars=16, bpm=80):
+    """Curious, ancient: harp-like plucked arpeggios in D dorian with a soft flute line over a low drone."""
+    beat = 60 / bpm
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 3 * SR)
+    prog = [[50, 57, 62, 65, 69], [48, 55, 60, 64, 67], [47, 55, 59, 62, 67], [45, 52, 57, 60, 64]]
+    flute_line = [74, None, 76, 77, 76, None, 74, 72, 74, None, 69, 72, 74, None, None, None]
+    for b in range(bars):
+        ch = prog[(b // 2) % 4]
+        if b % 2 == 0:
+            place(out, strings([NOTE(ch[0] - 12)], 8 * beat + 0.8, 300, 1.2, 1.0) * 0.12, b * 4 * beat)
+        for k in range(8):
+            place(out, pluck(NOTE(ch[[0, 2, 3, 4, 3, 2, 1, 2][k]] + 12), 1.2) * 0.35, (b * 4 + k * 0.5) * beat)
+        m = flute_line[b % len(flute_line)]
+        if m is not None and b >= 2:
+            place(out, flute(NOTE(m), 3.6 * beat) * 0.12, b * 4 * beat)
+    return norm(reverb(out[: int(d * SR)], 0.9, 0.45), 0.8)
+
+def bed_desert(bars=16, bpm=92):
+    """Regal desert caravan: plucked oud-ish riff in D phrygian dominant, frame-drum pattern, low drone."""
+    beat = 60 / bpm
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 3 * SR)
+    riff = [62, 63, 66, 67, 69, 67, 66, 63]
+    for b in range(bars):
+        if b % 2 == 0:
+            place(out, strings([NOTE(38), NOTE(45)], 8 * beat + 0.8, 400, 1.0, 1.0) * 0.1, b * 4 * beat)
+        for k in range(8):
+            m = riff[(k + (b % 4) * 2) % 8] - (12 if b % 4 == 3 and k > 3 else 0)
+            place(out, pluck(NOTE(m), 0.7) * (0.42 if k % 2 == 0 else 0.3), (b * 4 + k * 0.5) * beat)
+        for k, g in [(0, 0.4), (1.5, 0.25), (2, 0.3), (3, 0.2), (3.5, 0.2)]:
+            place(out, drum_hit('taiko'), (b * 4 + k) * beat, g * 0.6)
+            place(out, drum_hit('tick'), (b * 4 + k + 0.25) * beat, 0.15)
+    return norm(reverb(out[: int(d * SR)], 0.7, 0.35), 0.8)
+
+def bed_space(bars=10, bpm=64):
+    """Weightless space: wide slow pads, a high twinkling arpeggio, a deep sub swell."""
+    beat = 60 / bpm
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 4 * SR)
+    prog = [[45, 52, 57, 64], [41, 48, 57, 64], [43, 50, 55, 62], [40, 47, 55, 62]]
+    for b in range(0, bars, 2):
+        ch = prog[(b // 2) % 4]
+        place(out, pad([NOTE(m) for m in ch], 8 * beat + 1.5, 1200) * 0.05, b * 4 * beat)
+        place(out, strings([NOTE(ch[0] - 12)], 8 * beat + 1.5, 200, 2, 2) * 0.12, b * 4 * beat)
+        for k in range(16):
+            place(out, musicbox(NOTE(ch[k % 4] + 24), 1.2) * 0.05, (b * 4 + k * 0.5) * beat)
+    return norm(reverb(out[: int(d * SR)], 1.3, 0.6), 0.8)
+
+def bed_tender(bars=16, bpm=66):
+    """Gentle piano lullaby in F major with soft strings (Hachiko)."""
+    beat = 60 / bpm
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 4 * SR)
+    prog = [[41, 53, 57, 60], [36, 52, 55, 60], [38, 50, 57, 62], [34, 50, 53, 58]]  # F C Dm Bb
+    mel = [72, 69, 70, 72, 74, 72, 69, None, 70, 69, 67, 65, 67, 69, 72, None]
+    for b in range(bars):
+        ch = prog[b % 4]
+        place(out, piano(NOTE(ch[0]), 4 * beat + 0.8, 0.45) * 0.35, b * 4 * beat)
+        for k in range(4):
+            place(out, piano(NOTE(ch[1 + k % 3]), 1.6, 0.3) * 0.18, (b * 4 + k) * beat)
+        if b % 2 == 0:
+            place(out, strings([NOTE(m) for m in ch[1:]], 8 * beat + 1.0, 900, 1.5, 1.5) * 0.045, b * 4 * beat)
+        if b >= 2:
+            for k in range(2):
+                m = mel[((b - 2) * 2 + k) % len(mel)]
+                if m is not None:
+                    place(out, piano(NOTE(m), 2.6, 0.6) * 0.3, (b * 4 + k * 2) * beat)
+    return norm(reverb(out[: int(d * SR)], 1.0, 0.5), 0.8)
+
+def bed_triumph(bars=8, bpm=76):
+    """Rising, hopeful strings with warm brass swells (homecoming endings)."""
+    beat = 60 / bpm
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 4 * SR)
+    prog = [[43, 55, 59, 62], [40, 52, 55, 59], [36, 52, 55, 60], [38, 50, 54, 57]]  # G Em C D
+    top = [71, 71, 72, 74]
+    for b in range(bars):
+        ch = prog[b % 4]
+        place(out, strings([NOTE(m) for m in ch], 4 * beat + 1.2, 1300 + b * 60, 0.9, 1.2) * 0.07, b * 4 * beat)
+        place(out, strings([NOTE(top[b % 4] + (12 if b >= 4 else 0))], 4 * beat + 1.2, 2000, 1.0, 1.2) * 0.05, b * 4 * beat)
+        place(out, drum_hit('taiko'), b * 4 * beat, 0.25)
+        if b >= 4:
+            place(out, brass([NOTE(ch[1]), NOTE(ch[2])], 4 * beat, 1600) * 0.1, b * 4 * beat)
+    return norm(reverb(out[: int(d * SR)], 1.1, 0.5), 0.85)
+
+MUSIC.update({'silent-night': bed_silent_night, 'silent-night-reprise': lambda: bed_silent_night(True), 'wonder': bed_wonder,
+              'desert': bed_desert, 'space': bed_space, 'tender': bed_tender, 'triumph': bed_triumph})
+
+def thunder():
+    """Close lightning strike: sharp crack, then a long rolling rumble."""
+    d = 4.0; tt = t(d)
+    crack = hp(noise(d), 1500) * np.exp(-tt * 18) * 0.9
+    roll = onepole_lp(noise(d), 160) * (np.exp(-tt * 0.9) * (0.7 + 0.3 * np.sin(2 * np.pi * 1.7 * tt) ** 2)) * 3.0
+    return norm(reverb(crack + roll, 0.8, 0.3), 0.9)
+
+def train_arrive():
+    """Steam train pulling in: slowing chuffs, brake hiss, one whistle."""
+    d = 4.5; out = np.zeros(int(d * SR))
+    at = 0.0; gap = 0.22
+    while at < 3.2:
+        place(out, bandish(noise(0.18), 300, 2500) * env(int(0.18 * SR), 0.005, 0.15, 3), at, 0.6)
+        at += gap; gap *= 1.07
+    tt = t(1.4)
+    place(out, hp(noise(1.4), 3000) * np.minimum(1, tt / 0.1) * np.exp(-tt * 1.5) * 0.5, 3.0)
+    tw = t(1.0)
+    wh = (np.sin(2 * np.pi * 740 * tw) + 0.6 * np.sin(2 * np.pi * 880 * tw) + 0.3 * np.sin(2 * np.pi * 1110 * tw)) * np.minimum(1, np.minimum(tw / 0.05, (1.0 - tw) / 0.2))
+    place(out, wh * 0.25, 0.2)
+    return norm(reverb(out, 0.5, 0.25), 0.85)
+
+def ice_crack():
+    """Ice crushing a wooden hull: sharp cracks over a deep groan."""
+    d = 2.6; out = np.zeros(int(d * SR))
+    for i, at in enumerate([0.0, 0.35, 0.5, 1.1, 1.6]):
+        n = int(0.25 * SR)
+        place(out, hp(noise(0.25), 800) * env(n, 0.001, 0.08, 6), at, 0.9 - i * 0.1)
+    tt = t(d)
+    groan = np.sin(2 * np.pi * (70 + 20 * np.sin(2 * np.pi * 0.7 * tt)) * tt) * np.minimum(1, tt / 0.3) * np.exp(-tt * 0.6) * 0.5
+    return norm(reverb(out + groan, 0.6, 0.3), 0.85)
+
+def coins():
+    """A shower of gold coins: many short metallic pings."""
+    d = 1.8; out = np.zeros(int(d * SR))
+    rng = np.random.default_rng(7)
+    for i in range(40):
+        f = rng.uniform(2800, 5200); dd = 0.25; tt = t(dd)
+        ping = (np.sin(2 * np.pi * f * tt) + 0.5 * np.sin(2 * np.pi * f * 1.48 * tt)) * np.exp(-tt * 22)
+        place(out, ping, rng.uniform(0, 1.3) ** 1.5, rng.uniform(0.2, 0.5))
+    return norm(reverb(out, 0.3, 0.2), 0.8)
+
+def quindar():
+    """Apollo radio: a 2525 Hz 'quindar' beep, a burst of static, and a short return beep."""
+    d = 1.4; out = np.zeros(int(d * SR))
+    tb = t(0.25)
+    place(out, np.sin(2 * np.pi * 2525 * tb) * np.minimum(1, np.minimum(tb / 0.005, (0.25 - tb) / 0.005)) * 0.5, 0.0)
+    place(out, bandish(noise(0.6), 800, 3000) * 0.25, 0.3)
+    tb2 = t(0.25)
+    place(out, np.sin(2 * np.pi * 2475 * tb2) * np.minimum(1, np.minimum(tb2 / 0.005, (0.25 - tb2) / 0.005)) * 0.5, 1.0)
+    return norm(out, 0.7)
+
+def rain():
+    """Steady jungle rain: soft hiss with random drop ticks."""
+    d = 6.0; tt = t(d)
+    x = bandish(noise(d), 400, 6000) * 0.25
+    rng = np.random.default_rng(3)
+    for i in range(160):
+        n = int(0.03 * SR)
+        place(x, hp(noise(0.03), 2000) * env(n, 0.001, 0.02, 6), rng.uniform(0, d - 0.05), rng.uniform(0.1, 0.4))
+    return norm(x * np.minimum(1, np.minimum(tt / 0.5, (d - tt) / 0.5)), 0.6)
+
+def birds():
+    """Jungle morning: a few chirps and a whistling call over insect buzz."""
+    d = 5.0; tt = t(d)
+    x = bandish(noise(d), 4000, 7000) * (0.06 + 0.03 * np.sin(2 * np.pi * 9 * tt))
+    rng = np.random.default_rng(11)
+    for i in range(14):
+        dd = 0.12; tc = t(dd)
+        f0 = rng.uniform(2200, 3800)
+        ch = np.sin(2 * np.pi * (f0 + 1800 * tc / dd) * tc) * np.sin(np.pi * tc / dd)
+        place(x, ch, rng.uniform(0, d - 0.2), rng.uniform(0.15, 0.35))
+    return norm(reverb(x, 0.6, 0.3), 0.6)
+
+SFX.update({'thunder': thunder, 'train-arrive': train_arrive, 'ice-crack': ice_crack, 'coins': coins, 'quindar': quindar, 'rain': rain, 'birds': birds})
+
+
 
 def write(path, x, stereo_width=0.25):
     st = stereo(np.asarray(x, dtype=np.float64), stereo_width, 11)

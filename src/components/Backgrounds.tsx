@@ -37,7 +37,7 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
     case 'subinterior':
       return <SubInterior t={t} calm={bg.color === 'calm'} />;
     case 'town':
-      return <Town t={t} mode={bg.color === 'ruins' ? 'ruins' : bg.color === 'night' ? 'night' : bg.color === 'rubble' ? 'rubble' : 'day'} />;
+      return <Town t={t} mode={bg.color === 'ruins' ? 'ruins' : bg.color === 'night' ? 'night' : bg.color === 'rubble' ? 'rubble' : bg.color === 'evening' ? 'evening' : 'day'} />;
     case 'office':
       return <Office t={t} cal={bg.color} />;
     case 'tunnel':
@@ -328,14 +328,14 @@ const House: React.FC<{x: number; w: number; h: number; wall: string; roof: stri
 };
 
 /** Hiroshima / Nagasaki street, 1945. day | ruins (red sky, burnt shells) | night (dark, glowing fires) | rubble (dusty daylight after the blast). */
-const Town: React.FC<{t: number; mode: 'day' | 'ruins' | 'night' | 'rubble'}> = ({t, mode}) => {
+const Town: React.FC<{t: number; mode: 'day' | 'ruins' | 'night' | 'rubble' | 'evening'}> = ({t, mode}) => {
   const horizon = 1300;
-  const sky = {day: 'linear-gradient(#9FD3EA, #E6F2EE 75%)', ruins: 'linear-gradient(#5A1E1A, #C8502C 60%, #F09A4A)', night: 'linear-gradient(#0E1230, #3A1E2A 70%, #7A2E22)', rubble: 'linear-gradient(#8C8478, #D9C7A8 75%)'}[mode];
-  const broken = mode !== 'day';
-  const wall = {day: '#C9A27A', ruins: '#4A3530', night: '#2A2030', rubble: '#8A7A66'}[mode];
-  const roof = {day: '#4A5568', ruins: '#2A2228', night: '#1A1622', rubble: '#5A5048'}[mode];
-  const ground = {day: '#B9A27E', ruins: '#5A3A2E', night: '#2A1E26', rubble: '#9A8A70'}[mode];
-  const far = {day: '#A9C4B8', ruins: '#7A2A22', night: '#241A2E', rubble: '#A89C88'}[mode];
+  const sky = {day: 'linear-gradient(#9FD3EA, #E6F2EE 75%)', ruins: 'linear-gradient(#5A1E1A, #C8502C 60%, #F09A4A)', night: 'linear-gradient(#0E1230, #3A1E2A 70%, #7A2E22)', rubble: 'linear-gradient(#8C8478, #D9C7A8 75%)', evening: 'linear-gradient(#262C5A, #8A4E78 55%, #F2A060 85%)'}[mode];
+  const broken = mode !== 'day' && mode !== 'evening';
+  const wall = {day: '#C9A27A', ruins: '#4A3530', night: '#2A2030', rubble: '#8A7A66', evening: '#8A6656'}[mode];
+  const roof = {day: '#4A5568', ruins: '#2A2228', night: '#1A1622', rubble: '#5A5048', evening: '#2C3046'}[mode];
+  const ground = {day: '#B9A27E', ruins: '#5A3A2E', night: '#2A1E26', rubble: '#9A8A70', evening: '#6E5E58'}[mode];
+  const far = {day: '#A9C4B8', ruins: '#7A2A22', night: '#241A2E', rubble: '#A89C88', evening: '#5A4A6E'}[mode];
   return (
     <AbsoluteFill style={{background: sky}}>
       <svg width={1080} height={1920} style={{position: 'absolute'}}>
@@ -350,7 +350,8 @@ const Town: React.FC<{t: number; mode: 'day' | 'ruins' | 'night' | 'rubble'}> = 
               </g>
             );
           })}
-        {mode === 'night' &&
+        {mode === 'evening' && <circle cx={760} cy={1080} r={120} fill="#FFD08A" opacity={0.8} />}
+        {(mode === 'night' || mode === 'evening') &&
           Array.from({length: 26}, (_, i) => <circle key={i} cx={(i * 263) % 1080} cy={(i * 137) % 700 + 120} r={2 + (i % 3)} fill="#FFE8C8" opacity={0.3 + 0.3 * Math.sin(t * 2 + i)} />)}
         {/* hills */}
         <path d={`M 0 ${horizon - 170} Q 220 ${horizon - 330} 470 ${horizon - 190} T 860 ${horizon - 230} T 1080 ${horizon - 160} L 1080 ${horizon} L 0 ${horizon} Z`} fill={far} opacity={0.85} />

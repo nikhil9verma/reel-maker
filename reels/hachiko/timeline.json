@@ -1,0 +1,2371 @@
+{
+  "id": "hachiko",
+  "fps": 30,
+  "duration": 55.9,
+  "words": [
+    {
+      "text": "Tokyo,",
+      "start": 0.146,
+      "end": 0.864
+    },
+    {
+      "text": "1924.",
+      "start": 1.009,
+      "end": 1.834
+    },
+    {
+      "text": "Every",
+      "start": 3.283,
+      "end": 3.661
+    },
+    {
+      "text": "evening,",
+      "start": 3.671,
+      "end": 4.02
+    },
+    {
+      "text": "a",
+      "start": 4.131,
+      "end": 4.318
+    },
+    {
+      "text": "dog",
+      "start": 4.328,
+      "end": 4.784
+    },
+    {
+      "text": "named",
+      "start": 4.794,
+      "end": 5.25
+    },
+    {
+      "text": "Hachiko",
+      "start": 5.26,
+      "end": 5.988
+    },
+    {
+      "text": "waits",
+      "start": 6.128,
+      "end": 6.584
+    },
+    {
+      "text": "at",
+      "start": 6.594,
+      "end": 6.817
+    },
+    {
+      "text": "Shibuya",
+      "start": 6.827,
+      "end": 7.662
+    },
+    {
+      "text": "Station.",
+      "start": 7.837,
+      "end": 7.992
+    },
+    {
+      "text": "When",
+      "start": 8.474,
+      "end": 8.775
+    },
+    {
+      "text": "the",
+      "start": 8.784,
+      "end": 8.93
+    },
+    {
+      "text": "train",
+      "start": 8.94,
+      "end": 9.299
+    },
+    {
+      "text": "pulls",
+      "start": 9.328,
+      "end": 9.707
+    },
+    {
+      "text": "in,",
+      "start": 9.717,
+      "end": 10.125
+    },
+    {
+      "text": "his",
+      "start": 10.125,
+      "end": 10.387
+    },
+    {
+      "text": "owner,",
+      "start": 10.436,
+      "end": 10.776
+    },
+    {
+      "text": "Professor",
+      "start": 10.864,
+      "end": 11.397
+    },
+    {
+      "text": "Ueno,",
+      "start": 11.407,
+      "end": 12.018
+    },
+    {
+      "text": "steps",
+      "start": 12.307,
+      "end": 12.909
+    },
+    {
+      "text": "off.",
+      "start": 13.083,
+      "end": 13.122
+    },
+    {
+      "text": "And",
+      "start": 13.62,
+      "end": 13.844
+    },
+    {
+      "text": "Hachiko",
+      "start": 13.853,
+      "end": 14.62
+    },
+    {
+      "text": "runs",
+      "start": 14.689,
+      "end": 15.295
+    },
+    {
+      "text": "to",
+      "start": 15.305,
+      "end": 15.47
+    },
+    {
+      "text": "him.",
+      "start": 15.616,
+      "end": 15.62
+    },
+    {
+      "text": "Then,",
+      "start": 16.166,
+      "end": 16.583
+    },
+    {
+      "text": "one",
+      "start": 16.661,
+      "end": 16.94
+    },
+    {
+      "text": "day",
+      "start": 16.95,
+      "end": 17.328
+    },
+    {
+      "text": "in",
+      "start": 17.338,
+      "end": 17.483
+    },
+    {
+      "text": "May",
+      "start": 17.493,
+      "end": 17.872
+    },
+    {
+      "text": "1925,",
+      "start": 17.882,
+      "end": 19.037
+    },
+    {
+      "text": "the",
+      "start": 19.264,
+      "end": 19.264
+    },
+    {
+      "text": "professor",
+      "start": 19.321,
+      "end": 20.088
+    },
+    {
+      "text": "doesn't",
+      "start": 20.098,
+      "end": 20.632
+    },
+    {
+      "text": "come",
+      "start": 20.642,
+      "end": 20.826
+    },
+    {
+      "text": "home.",
+      "start": 20.952,
+      "end": 20.968
+    },
+    {
+      "text": "He",
+      "start": 20.968,
+      "end": 21.16
+    },
+    {
+      "text": "died",
+      "start": 21.189,
+      "end": 21.956
+    },
+    {
+      "text": "at",
+      "start": 21.966,
+      "end": 22.17
+    },
+    {
+      "text": "work.",
+      "start": 22.277,
+      "end": 22.316
+    },
+    {
+      "text": "Hachiko",
+      "start": 22.644,
+      "end": 23.498
+    },
+    {
+      "text": "waits",
+      "start": 23.576,
+      "end": 24.265
+    },
+    {
+      "text": "anyway.",
+      "start": 24.275,
+      "end": 24.382
+    },
+    {
+      "text": "The",
+      "start": 24.95,
+      "end": 25.174
+    },
+    {
+      "text": "next",
+      "start": 25.183,
+      "end": 25.64
+    },
+    {
+      "text": "evening.",
+      "start": 25.65,
+      "end": 25.747
+    },
+    {
+      "text": "And",
+      "start": 25.917,
+      "end": 26.195
+    },
+    {
+      "text": "the",
+      "start": 26.215,
+      "end": 26.496
+    },
+    {
+      "text": "next.",
+      "start": 26.525,
+      "end": 26.729
+    },
+    {
+      "text": "Station",
+      "start": 27.172,
+      "end": 27.706
+    },
+    {
+      "text": "workers",
+      "start": 27.716,
+      "end": 28.172
+    },
+    {
+      "text": "chase",
+      "start": 28.182,
+      "end": 28.638
+    },
+    {
+      "text": "him",
+      "start": 28.648,
+      "end": 28.949
+    },
+    {
+      "text": "away.",
+      "start": 28.958,
+      "end": 28.997
+    },
+    {
+      "text": "He",
+      "start": 29.16,
+      "end": 29.471
+    },
+    {
+      "text": "comes",
+      "start": 29.471,
+      "end": 30.024
+    },
+    {
+      "text": "back.",
+      "start": 30.092,
+      "end": 30.131
+    },
+    {
+      "text": "Same",
+      "start": 30.645,
+      "end": 31.14
+    },
+    {
+      "text": "station.",
+      "start": 31.188,
+      "end": 31.45
+    },
+    {
+      "text": "Same",
+      "start": 31.814,
+      "end": 32.357
+    },
+    {
+      "text": "hour.",
+      "start": 32.357,
+      "end": 32.629
+    },
+    {
+      "text": "For",
+      "start": 32.79,
+      "end": 33.014
+    },
+    {
+      "text": "almost",
+      "start": 33.023,
+      "end": 33.528
+    },
+    {
+      "text": "ten",
+      "start": 33.645,
+      "end": 34.548
+    },
+    {
+      "text": "years.",
+      "start": 34.577,
+      "end": 34.819
+    },
+    {
+      "text": "A",
+      "start": 35.282,
+      "end": 35.388
+    },
+    {
+      "text": "newspaper",
+      "start": 35.437,
+      "end": 36.078
+    },
+    {
+      "text": "tells",
+      "start": 36.136,
+      "end": 36.515
+    },
+    {
+      "text": "his",
+      "start": 36.524,
+      "end": 36.825
+    },
+    {
+      "text": "story,",
+      "start": 36.835,
+      "end": 36.913
+    },
+    {
+      "text": "and",
+      "start": 37.01,
+      "end": 37.154
+    },
+    {
+      "text": "all",
+      "start": 37.242,
+      "end": 37.543
+    },
+    {
+      "text": "of",
+      "start": 37.552,
+      "end": 37.698
+    },
+    {
+      "text": "Japan",
+      "start": 37.708,
+      "end": 38.29
+    },
+    {
+      "text": "falls",
+      "start": 38.329,
+      "end": 38.785
+    },
+    {
+      "text": "in",
+      "start": 38.795,
+      "end": 38.941
+    },
+    {
+      "text": "love",
+      "start": 38.95,
+      "end": 39.251
+    },
+    {
+      "text": "with",
+      "start": 39.261,
+      "end": 39.378
+    },
+    {
+      "text": "him.",
+      "start": 39.45,
+      "end": 39.45
+    },
+    {
+      "text": "They",
+      "start": 39.598,
+      "end": 39.831
+    },
+    {
+      "text": "build",
+      "start": 39.831,
+      "end": 40.142
+    },
+    {
+      "text": "him",
+      "start": 40.142,
+      "end": 40.287
+    },
+    {
+      "text": "a",
+      "start": 40.297,
+      "end": 40.452
+    },
+    {
+      "text": "bronze",
+      "start": 40.452,
+      "end": 40.909
+    },
+    {
+      "text": "statue,",
+      "start": 40.918,
+      "end": 41.355
+    },
+    {
+      "text": "right",
+      "start": 41.507,
+      "end": 41.672
+    },
+    {
+      "text": "where",
+      "start": 41.74,
+      "end": 41.973
+    },
+    {
+      "text": "he",
+      "start": 41.973,
+      "end": 42.196
+    },
+    {
+      "text": "waits.",
+      "start": 42.206,
+      "end": 42.565
+    },
+    {
+      "text": "In",
+      "start": 43.14,
+      "end": 43.179
+    },
+    {
+      "text": "March",
+      "start": 43.373,
+      "end": 43.907
+    },
+    {
+      "text": "1935,",
+      "start": 43.917,
+      "end": 45.072
+    },
+    {
+      "text": "Hachiko",
+      "start": 45.249,
+      "end": 46.08
+    },
+    {
+      "text": "dies",
+      "start": 46.08,
+      "end": 46.39
+    },
+    {
+      "text": "near",
+      "start": 46.39,
+      "end": 46.701
+    },
+    {
+      "text": "the",
+      "start": 46.701,
+      "end": 46.924
+    },
+    {
+      "text": "station.",
+      "start": 46.934,
+      "end": 47.099
+    },
+    {
+      "text": "Still",
+      "start": 47.379,
+      "end": 47.708
+    },
+    {
+      "text": "waiting.",
+      "start": 47.767,
+      "end": 48.057
+    },
+    {
+      "text": "Today,",
+      "start": 48.824,
+      "end": 49.358
+    },
+    {
+      "text": "people",
+      "start": 49.441,
+      "end": 49.875
+    },
+    {
+      "text": "still",
+      "start": 49.884,
+      "end": 50.185
+    },
+    {
+      "text": "meet",
+      "start": 50.195,
+      "end": 50.651
+    },
+    {
+      "text": "at",
+      "start": 50.661,
+      "end": 50.962
+    },
+    {
+      "text": "that",
+      "start": 50.972,
+      "end": 51.195
+    },
+    {
+      "text": "spot...",
+      "start": 51.205,
+      "end": 51.37
+    },
+    {
+      "text": "the",
+      "start": 52.095,
+      "end": 52.318
+    },
+    {
+      "text": "statue",
+      "start": 52.328,
+      "end": 52.862
+    },
+    {
+      "text": "of",
+      "start": 52.872,
+      "end": 53.105
+    },
+    {
+      "text": "the",
+      "start": 53.105,
+      "end": 53.406
+    },
+    {
+      "text": "dog",
+      "start": 53.416,
+      "end": 53.532
+    },
+    {
+      "text": "who",
+      "start": 53.611,
+      "end": 53.922
+    },
+    {
+      "text": "never",
+      "start": 53.932,
+      "end": 54.233
+    },
+    {
+      "text": "stopped",
+      "start": 54.243,
+      "end": 54.728
+    },
+    {
+      "text": "waiting.",
+      "start": 54.786,
+      "end": 54.99
+    }
+  ],
+  "keywords": [
+    "1924.",
+    "Hachiko",
+    "runs",
+    "home.",
+    "died",
+    "anyway.",
+    "next.",
+    "back.",
+    "ten",
+    "years.",
+    "love",
+    "statue,",
+    "dies",
+    "waiting."
+  ],
+  "keywordsAlt": [
+    "Shibuya",
+    "Station.",
+    "Professor",
+    "Ueno,",
+    "evening.",
+    "newspaper",
+    "Japan",
+    "bronze",
+    "Today,"
+  ],
+  "cast": {
+    "hachi": {
+      "name": "Hachiko",
+      "role": "AKITA",
+      "skin": "#EBCFA6",
+      "outfit": "#C8323A",
+      "outfitDark": "#9A2A26",
+      "eyeColor": "#3A2A1A",
+      "headgear": "none",
+      "hair": "none",
+      "height": 0.82,
+      "girth": 1.05,
+      "animal": "dog"
+    },
+    "statue": {
+      "name": "Statue",
+      "skin": "#9A6E36",
+      "outfit": "none",
+      "trim": "none",
+      "eyeColor": "#5A3E1A",
+      "headgear": "none",
+      "hair": "none",
+      "height": 0.82,
+      "girth": 1.05,
+      "animal": "dog"
+    },
+    "ueno": {
+      "name": "Professor Ueno",
+      "role": "PROFESSOR, TOKYO IMPERIAL UNIVERSITY",
+      "skin": "#E8C29A",
+      "outfit": "#3A3E48",
+      "outfitDark": "#2A2C34",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "top-hat",
+      "headgearColor": "#2A2C34",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1.08
+    },
+    "worker": {
+      "name": "Station worker",
+      "skin": "#E2B898",
+      "outfit": "#2F4F8A",
+      "outfitDark": "#22385F",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#22385F",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "height": 1
+    },
+    "fan": {
+      "name": "Passer-by",
+      "skin": "#EAC29C",
+      "outfit": "#7A5A8A",
+      "outfitDark": "#5A3E6A",
+      "trim": "#F2C14E",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Tokyo, 1924. Every evening, a dog named Hachiko waits at Shibuya Station.",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          480,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "stationsign",
+          "x": 760,
+          "y": 1080,
+          "scale": 0.75
+        }
+      ],
+      "characters": [
+        {
+          "who": "hachi",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "hopeful",
+              "pop": false,
+              "onWord": "waits"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "TOKYO, 1924",
+          "title": "HACHIKO · AN AKITA",
+          "onWord": "Hachiko",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -22,
+          "at": 0
+        }
+      ],
+      "delivery": "light",
+      "start": 0,
+      "end": 8.354000000000001,
+      "words": [
+        {
+          "text": "Tokyo,",
+          "start": 0.146,
+          "end": 0.864
+        },
+        {
+          "text": "1924.",
+          "start": 1.009,
+          "end": 1.834
+        },
+        {
+          "text": "Every",
+          "start": 3.283,
+          "end": 3.661
+        },
+        {
+          "text": "evening,",
+          "start": 3.671,
+          "end": 4.02
+        },
+        {
+          "text": "a",
+          "start": 4.131,
+          "end": 4.318
+        },
+        {
+          "text": "dog",
+          "start": 4.328,
+          "end": 4.784
+        },
+        {
+          "text": "named",
+          "start": 4.794,
+          "end": 5.25
+        },
+        {
+          "text": "Hachiko",
+          "start": 5.26,
+          "end": 5.988
+        },
+        {
+          "text": "waits",
+          "start": 6.128,
+          "end": 6.584
+        },
+        {
+          "text": "at",
+          "start": 6.594,
+          "end": 6.817
+        },
+        {
+          "text": "Shibuya",
+          "start": 6.827,
+          "end": 7.662
+        },
+        {
+          "text": "Station.",
+          "start": 7.837,
+          "end": 7.992
+        }
+      ],
+      "t": {
+        "label:0": 5.26,
+        "react:0:0": 6.128
+      }
+    },
+    {
+      "id": "train",
+      "narration": "When the train pulls in, his owner, Professor Ueno, steps off.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "train",
+          "x": 1300,
+          "y": 1180,
+          "scale": 1,
+          "drift": -260
+        }
+      ],
+      "characters": [
+        {
+          "who": "ueno",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "left",
+          "expression": "happy",
+          "onWord": "steps",
+          "enter": "pop"
+        },
+        {
+          "who": "hachi",
+          "x": 260,
+          "y": 1300,
+          "scale": 1,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "happy",
+              "pop": true,
+              "onWord": "Ueno,"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HIS OWNER",
+          "title": "PROFESSOR UENO",
+          "onWord": "Professor",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "train-arrive",
+          "gainDb": -12,
+          "onWord": "train"
+        }
+      ],
+      "delivery": "light",
+      "start": 8.354000000000001,
+      "end": 13.5,
+      "words": [
+        {
+          "text": "When",
+          "start": 8.474,
+          "end": 8.775
+        },
+        {
+          "text": "the",
+          "start": 8.784,
+          "end": 8.93
+        },
+        {
+          "text": "train",
+          "start": 8.94,
+          "end": 9.299
+        },
+        {
+          "text": "pulls",
+          "start": 9.328,
+          "end": 9.707
+        },
+        {
+          "text": "in,",
+          "start": 9.717,
+          "end": 10.125
+        },
+        {
+          "text": "his",
+          "start": 10.125,
+          "end": 10.387
+        },
+        {
+          "text": "owner,",
+          "start": 10.436,
+          "end": 10.776
+        },
+        {
+          "text": "Professor",
+          "start": 10.864,
+          "end": 11.397
+        },
+        {
+          "text": "Ueno,",
+          "start": 11.407,
+          "end": 12.018
+        },
+        {
+          "text": "steps",
+          "start": 12.307,
+          "end": 12.909
+        },
+        {
+          "text": "off.",
+          "start": 13.083,
+          "end": 13.122
+        }
+      ],
+      "t": {
+        "label:0": 10.864,
+        "char:0": 12.307,
+        "react:1:0": 11.407
+      }
+    },
+    {
+      "id": "runs",
+      "narration": "And Hachiko runs to him.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "characters": [
+        {
+          "who": "ueno",
+          "x": 700,
+          "y": 1300,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "wave"
+        },
+        {
+          "who": "hachi",
+          "x": 300,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "happy",
+          "walk": true,
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "arms-up",
+              "onWord": "runs"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "boing-soft",
+          "gainDb": -16,
+          "onWord": "runs"
+        }
+      ],
+      "delivery": "light",
+      "start": 13.5,
+      "end": 16.046,
+      "words": [
+        {
+          "text": "And",
+          "start": 13.62,
+          "end": 13.844
+        },
+        {
+          "text": "Hachiko",
+          "start": 13.853,
+          "end": 14.62
+        },
+        {
+          "text": "runs",
+          "start": 14.689,
+          "end": 15.295
+        },
+        {
+          "text": "to",
+          "start": 15.305,
+          "end": 15.47
+        },
+        {
+          "text": "him.",
+          "start": 15.616,
+          "end": 15.62
+        }
+      ],
+      "t": {
+        "react:1:0": 14.689
+      }
+    },
+    {
+      "id": "nohome",
+      "narration": "Then, one day in May 1925, the professor doesn't come home.",
+      "transition": "ink",
+      "background": {
+        "kind": "town",
+        "color": "evening"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          480,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "stationsign",
+          "x": 760,
+          "y": 1080,
+          "scale": 0.75
+        }
+      ],
+      "characters": [
+        {
+          "who": "hachi",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "skeptical",
+              "pop": false,
+              "onWord": "doesn't"
+            },
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "home."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "21 MAY 1925",
+          "title": "",
+          "onWord": "May",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "train-arrive",
+          "gainDb": -18,
+          "onWord": "one"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "home."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 16.046,
+      "end": 20.848,
+      "words": [
+        {
+          "text": "Then,",
+          "start": 16.166,
+          "end": 16.583
+        },
+        {
+          "text": "one",
+          "start": 16.661,
+          "end": 16.94
+        },
+        {
+          "text": "day",
+          "start": 16.95,
+          "end": 17.328
+        },
+        {
+          "text": "in",
+          "start": 17.338,
+          "end": 17.483
+        },
+        {
+          "text": "May",
+          "start": 17.493,
+          "end": 17.872
+        },
+        {
+          "text": "1925,",
+          "start": 17.882,
+          "end": 19.037
+        },
+        {
+          "text": "the",
+          "start": 19.264,
+          "end": 19.264
+        },
+        {
+          "text": "professor",
+          "start": 19.321,
+          "end": 20.088
+        },
+        {
+          "text": "doesn't",
+          "start": 20.098,
+          "end": 20.632
+        },
+        {
+          "text": "come",
+          "start": 20.642,
+          "end": 20.826
+        },
+        {
+          "text": "home.",
+          "start": 20.952,
+          "end": 20.968
+        }
+      ],
+      "t": {
+        "label:0": 17.493,
+        "react:0:0": 20.098,
+        "react:0:1": 20.952
+      }
+    },
+    {
+      "id": "died",
+      "narration": "He died at work.",
+      "transition": "cut",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "grave",
+          "x": 540,
+          "y": 1250,
+          "scale": 1.2,
+          "text": "UENO|1871–1925"
+        }
+      ],
+      "characters": [
+        {
+          "who": "ueno",
+          "x": 800,
+          "y": 1200,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "tender",
+          "ghost": true,
+          "onWord": "work."
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -14,
+          "onWord": "died"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 20.848,
+      "end": 22.523999999999997,
+      "words": [
+        {
+          "text": "He",
+          "start": 20.968,
+          "end": 21.16
+        },
+        {
+          "text": "died",
+          "start": 21.189,
+          "end": 21.956
+        },
+        {
+          "text": "at",
+          "start": 21.966,
+          "end": 22.17
+        },
+        {
+          "text": "work.",
+          "start": 22.277,
+          "end": 22.316
+        }
+      ],
+      "t": {
+        "char:0": 22.277
+      }
+    },
+    {
+      "id": "anyway",
+      "narration": "Hachiko waits anyway.",
+      "transition": "ink",
+      "background": {
+        "kind": "town",
+        "color": "evening"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "characters": [
+        {
+          "who": "hachi",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.35,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "hopeful",
+              "pop": false,
+              "onWord": "anyway."
+            }
+          ]
+        }
+      ],
+      "delivery": "weighty",
+      "start": 22.523999999999997,
+      "end": 24.83,
+      "words": [
+        {
+          "text": "Hachiko",
+          "start": 22.644,
+          "end": 23.498
+        },
+        {
+          "text": "waits",
+          "start": 23.576,
+          "end": 24.265
+        },
+        {
+          "text": "anyway.",
+          "start": 24.275,
+          "end": 24.382
+        }
+      ],
+      "t": {
+        "react:0:0": 24.275
+      }
+    },
+    {
+      "id": "next1",
+      "narration": "The next evening.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "objects": [
+        {
+          "kind": "stationsign",
+          "x": 760,
+          "y": 1080,
+          "scale": 0.75
+        }
+      ],
+      "characters": [
+        {
+          "who": "hachi",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "hopeful"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "train-arrive",
+          "gainDb": -20,
+          "onWord": "next"
+        }
+      ],
+      "delivery": "normal",
+      "start": 24.83,
+      "end": 25.797,
+      "words": [
+        {
+          "text": "The",
+          "start": 24.95,
+          "end": 25.174
+        },
+        {
+          "text": "next",
+          "start": 25.183,
+          "end": 25.64
+        },
+        {
+          "text": "evening.",
+          "start": 25.65,
+          "end": 25.747
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "next2",
+      "narration": "And the next.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "evening"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "objects": [
+        {
+          "kind": "stationsign",
+          "x": 760,
+          "y": 1080,
+          "scale": 0.75
+        }
+      ],
+      "characters": [
+        {
+          "who": "hachi",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "next."
+            }
+          ]
+        }
+      ],
+      "delivery": "normal",
+      "start": 25.797,
+      "end": 27.052,
+      "words": [
+        {
+          "text": "And",
+          "start": 25.917,
+          "end": 26.195
+        },
+        {
+          "text": "the",
+          "start": 26.215,
+          "end": 26.496
+        },
+        {
+          "text": "next.",
+          "start": 26.525,
+          "end": 26.729
+        }
+      ],
+      "t": {
+        "react:0:0": 26.525
+      }
+    },
+    {
+      "id": "workers",
+      "narration": "Station workers chase him away. He comes back.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "characters": [
+        {
+          "who": "worker",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "left",
+          "expression": "angry",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "point",
+              "anger": true,
+              "onWord": "chase"
+            },
+            {
+              "expression": "skeptical",
+              "pop": false,
+              "onWord": "back."
+            }
+          ]
+        },
+        {
+          "who": "hachi",
+          "x": 300,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "scared",
+              "sweat": true,
+              "onWord": "away."
+            },
+            {
+              "expression": "determined",
+              "onWord": "comes"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -14,
+          "onWord": "chase"
+        },
+        {
+          "sfx": "footstep",
+          "gainDb": -16,
+          "onWord": "back."
+        }
+      ],
+      "delivery": "normal",
+      "start": 27.052,
+      "end": 30.525,
+      "words": [
+        {
+          "text": "Station",
+          "start": 27.172,
+          "end": 27.706
+        },
+        {
+          "text": "workers",
+          "start": 27.716,
+          "end": 28.172
+        },
+        {
+          "text": "chase",
+          "start": 28.182,
+          "end": 28.638
+        },
+        {
+          "text": "him",
+          "start": 28.648,
+          "end": 28.949
+        },
+        {
+          "text": "away.",
+          "start": 28.958,
+          "end": 28.997
+        },
+        {
+          "text": "He",
+          "start": 29.16,
+          "end": 29.471
+        },
+        {
+          "text": "comes",
+          "start": 29.471,
+          "end": 30.024
+        },
+        {
+          "text": "back.",
+          "start": 30.092,
+          "end": 30.131
+        }
+      ],
+      "t": {
+        "react:0:0": 28.182,
+        "react:0:1": 30.092,
+        "react:1:0": 28.958,
+        "react:1:1": 29.471
+      }
+    },
+    {
+      "id": "years",
+      "narration": "Same station. Same hour. For almost ten years.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "evening"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "calendar",
+          "x": 800,
+          "y": 1080,
+          "scale": 0.85,
+          "text": "1925|1935",
+          "onWord": "For",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "hachi",
+          "x": 340,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "exhausted",
+              "pop": false,
+              "onWord": "years."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "~10 YEARS",
+        "sub": "every evening",
+        "onWord": "years.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "blip",
+          "gainDb": -18,
+          "onWord": "station."
+        },
+        {
+          "sfx": "blip",
+          "gainDb": -18,
+          "onWord": "hour."
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "years."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 30.525,
+      "end": 35.162,
+      "words": [
+        {
+          "text": "Same",
+          "start": 30.645,
+          "end": 31.14
+        },
+        {
+          "text": "station.",
+          "start": 31.188,
+          "end": 31.45
+        },
+        {
+          "text": "Same",
+          "start": 31.814,
+          "end": 32.357
+        },
+        {
+          "text": "hour.",
+          "start": 32.357,
+          "end": 32.629
+        },
+        {
+          "text": "For",
+          "start": 32.79,
+          "end": 33.014
+        },
+        {
+          "text": "almost",
+          "start": 33.023,
+          "end": 33.528
+        },
+        {
+          "text": "ten",
+          "start": 33.645,
+          "end": 34.548
+        },
+        {
+          "text": "years.",
+          "start": 34.577,
+          "end": 34.819
+        }
+      ],
+      "t": {
+        "stamp": 34.577,
+        "react:0:0": 34.577,
+        "obj:0": 32.79
+      }
+    },
+    {
+      "id": "news",
+      "narration": "A newspaper tells his story, and all of Japan falls in love with him.",
+      "transition": "whip",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "newspaper",
+          "x": 540,
+          "y": 1150,
+          "scale": 1,
+          "variant": "header:1932",
+          "text": "THE DOG|WHO WAITS|FOR HIS|DEAD MASTER",
+          "onWord": "newspaper",
+          "enter": "drop"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "fan",
+          "x": 150,
+          "y": 1340,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 260,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "tender"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "newspaper"
+        },
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -16,
+          "onWord": "Japan"
+        }
+      ],
+      "delivery": "normal",
+      "start": 35.162,
+      "end": 39.478,
+      "words": [
+        {
+          "text": "A",
+          "start": 35.282,
+          "end": 35.388
+        },
+        {
+          "text": "newspaper",
+          "start": 35.437,
+          "end": 36.078
+        },
+        {
+          "text": "tells",
+          "start": 36.136,
+          "end": 36.515
+        },
+        {
+          "text": "his",
+          "start": 36.524,
+          "end": 36.825
+        },
+        {
+          "text": "story,",
+          "start": 36.835,
+          "end": 36.913
+        },
+        {
+          "text": "and",
+          "start": 37.01,
+          "end": 37.154
+        },
+        {
+          "text": "all",
+          "start": 37.242,
+          "end": 37.543
+        },
+        {
+          "text": "of",
+          "start": 37.552,
+          "end": 37.698
+        },
+        {
+          "text": "Japan",
+          "start": 37.708,
+          "end": 38.29
+        },
+        {
+          "text": "falls",
+          "start": 38.329,
+          "end": 38.785
+        },
+        {
+          "text": "in",
+          "start": 38.795,
+          "end": 38.941
+        },
+        {
+          "text": "love",
+          "start": 38.95,
+          "end": 39.251
+        },
+        {
+          "text": "with",
+          "start": 39.261,
+          "end": 39.378
+        },
+        {
+          "text": "him.",
+          "start": 39.45,
+          "end": 39.45
+        }
+      ],
+      "t": {
+        "obj:0": 35.437
+      }
+    },
+    {
+      "id": "statue",
+      "narration": "They build him a bronze statue, right where he waits.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "pedestal",
+          "x": 500,
+          "y": 1310,
+          "scale": 1,
+          "onWord": "bronze",
+          "enter": "rise"
+        }
+      ],
+      "characters": [
+        {
+          "who": "statue",
+          "x": 500,
+          "y": 1130,
+          "scale": 0.85,
+          "facing": "right",
+          "expression": "neutral",
+          "onWord": "statue,"
+        },
+        {
+          "who": "hachi",
+          "x": 850,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "statue,"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "APRIL 1934",
+          "title": "A STATUE FOR A DOG",
+          "onWord": "bronze",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "statue,"
+        }
+      ],
+      "delivery": "light",
+      "start": 39.478,
+      "end": 43.02,
+      "words": [
+        {
+          "text": "They",
+          "start": 39.598,
+          "end": 39.831
+        },
+        {
+          "text": "build",
+          "start": 39.831,
+          "end": 40.142
+        },
+        {
+          "text": "him",
+          "start": 40.142,
+          "end": 40.287
+        },
+        {
+          "text": "a",
+          "start": 40.297,
+          "end": 40.452
+        },
+        {
+          "text": "bronze",
+          "start": 40.452,
+          "end": 40.909
+        },
+        {
+          "text": "statue,",
+          "start": 40.918,
+          "end": 41.355
+        },
+        {
+          "text": "right",
+          "start": 41.507,
+          "end": 41.672
+        },
+        {
+          "text": "where",
+          "start": 41.74,
+          "end": 41.973
+        },
+        {
+          "text": "he",
+          "start": 41.973,
+          "end": 42.196
+        },
+        {
+          "text": "waits.",
+          "start": 42.206,
+          "end": 42.565
+        }
+      ],
+      "t": {
+        "label:0": 40.452,
+        "char:0": 40.918,
+        "react:1:0": 40.918,
+        "obj:0": 40.452
+      }
+    },
+    {
+      "id": "death",
+      "narration": "In March 1935, Hachiko dies near the station. Still waiting.",
+      "transition": "ink",
+      "background": {
+        "kind": "town",
+        "color": "evening"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "stationsign",
+          "x": 760,
+          "y": 1080,
+          "scale": 0.75
+        }
+      ],
+      "characters": [
+        {
+          "who": "hachi",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "dies"
+            },
+            {
+              "expression": "tender",
+              "pop": false,
+              "onWord": "waiting."
+            }
+          ]
+        },
+        {
+          "who": "ueno",
+          "x": 780,
+          "y": 1250,
+          "scale": 1,
+          "facing": "left",
+          "expression": "tender",
+          "ghost": true,
+          "onWord": "waiting."
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "8 MARCH 1935",
+          "title": "",
+          "onWord": "March",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "dies"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -18,
+          "onWord": "waiting."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 43.02,
+      "end": 48.704,
+      "words": [
+        {
+          "text": "In",
+          "start": 43.14,
+          "end": 43.179
+        },
+        {
+          "text": "March",
+          "start": 43.373,
+          "end": 43.907
+        },
+        {
+          "text": "1935,",
+          "start": 43.917,
+          "end": 45.072
+        },
+        {
+          "text": "Hachiko",
+          "start": 45.249,
+          "end": 46.08
+        },
+        {
+          "text": "dies",
+          "start": 46.08,
+          "end": 46.39
+        },
+        {
+          "text": "near",
+          "start": 46.39,
+          "end": 46.701
+        },
+        {
+          "text": "the",
+          "start": 46.701,
+          "end": 46.924
+        },
+        {
+          "text": "station.",
+          "start": 46.934,
+          "end": 47.099
+        },
+        {
+          "text": "Still",
+          "start": 47.379,
+          "end": 47.708
+        },
+        {
+          "text": "waiting.",
+          "start": 47.767,
+          "end": 48.057
+        }
+      ],
+      "t": {
+        "label:0": 43.373,
+        "react:0:0": 46.08,
+        "react:0:1": 47.767,
+        "char:1": 47.767
+      }
+    },
+    {
+      "id": "today",
+      "narration": "Today, people still meet at that spot...",
+      "transition": "ink",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "pedestal",
+          "x": 540,
+          "y": 1310,
+          "scale": 1
+        }
+      ],
+      "crowds": [
+        {
+          "who": "fan",
+          "x": 120,
+          "y": 1380,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 170,
+          "scale": 0.75,
+          "facing": "right",
+          "expression": "happy"
+        },
+        {
+          "who": "fan",
+          "x": 790,
+          "y": 1380,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 170,
+          "scale": 0.75,
+          "facing": "left",
+          "expression": "happy"
+        }
+      ],
+      "characters": [
+        {
+          "who": "statue",
+          "x": 540,
+          "y": 1130,
+          "scale": 0.85,
+          "facing": "right",
+          "expression": "neutral"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "SHIBUYA, TODAY",
+          "title": "HACHIKO EXIT",
+          "onWord": "Today,",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -16,
+          "onWord": "Today,"
+        }
+      ],
+      "delivery": "light",
+      "start": 48.704,
+      "end": 51.975,
+      "words": [
+        {
+          "text": "Today,",
+          "start": 48.824,
+          "end": 49.358
+        },
+        {
+          "text": "people",
+          "start": 49.441,
+          "end": 49.875
+        },
+        {
+          "text": "still",
+          "start": 49.884,
+          "end": 50.185
+        },
+        {
+          "text": "meet",
+          "start": 50.195,
+          "end": 50.651
+        },
+        {
+          "text": "at",
+          "start": 50.661,
+          "end": 50.962
+        },
+        {
+          "text": "that",
+          "start": 50.972,
+          "end": 51.195
+        },
+        {
+          "text": "spot...",
+          "start": 51.205,
+          "end": 51.37
+        }
+      ],
+      "t": {
+        "label:0": 48.824
+      }
+    },
+    {
+      "id": "end",
+      "narration": "the statue of the dog who never stopped waiting.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "evening"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "pedestal",
+          "x": 540,
+          "y": 1310,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "statue",
+          "x": 540,
+          "y": 1130,
+          "scale": 0.85,
+          "facing": "right",
+          "expression": "neutral"
+        }
+      ],
+      "punch": {
+        "text": "STILL WAITING",
+        "onWord": "waiting.",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -14,
+          "onWord": "waiting."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.975,
+      "end": 55.9,
+      "words": [
+        {
+          "text": "the",
+          "start": 52.095,
+          "end": 52.318
+        },
+        {
+          "text": "statue",
+          "start": 52.328,
+          "end": 52.862
+        },
+        {
+          "text": "of",
+          "start": 52.872,
+          "end": 53.105
+        },
+        {
+          "text": "the",
+          "start": 53.105,
+          "end": 53.406
+        },
+        {
+          "text": "dog",
+          "start": 53.416,
+          "end": 53.532
+        },
+        {
+          "text": "who",
+          "start": 53.611,
+          "end": 53.922
+        },
+        {
+          "text": "never",
+          "start": 53.932,
+          "end": 54.233
+        },
+        {
+          "text": "stopped",
+          "start": 54.243,
+          "end": 54.728
+        },
+        {
+          "text": "waiting.",
+          "start": 54.786,
+          "end": 54.99
+        }
+      ],
+      "t": {
+        "punch": 54.786
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "crowd-murmur",
+      "at": 0,
+      "gainDb": -22
+    },
+    {
+      "file": "train-arrive",
+      "at": 8.94,
+      "gainDb": -12
+    },
+    {
+      "file": "boing-soft",
+      "at": 14.689,
+      "gainDb": -16
+    },
+    {
+      "file": "train-arrive",
+      "at": 16.661,
+      "gainDb": -18
+    },
+    {
+      "file": "heartbeat",
+      "at": 20.952,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 21.189,
+      "gainDb": -14
+    },
+    {
+      "file": "train-arrive",
+      "at": 25.183,
+      "gainDb": -20
+    },
+    {
+      "file": "thud",
+      "at": 28.182,
+      "gainDb": -14
+    },
+    {
+      "file": "footstep",
+      "at": 30.092,
+      "gainDb": -16
+    },
+    {
+      "file": "blip",
+      "at": 31.188,
+      "gainDb": -18
+    },
+    {
+      "file": "blip",
+      "at": 32.357,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 34.577,
+      "gainDb": -10
+    },
+    {
+      "file": "thud",
+      "at": 35.437,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 37.708,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 40.918,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 46.08,
+      "gainDb": -12
+    },
+    {
+      "file": "ding",
+      "at": 47.767,
+      "gainDb": -18
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 48.824,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 54.786,
+      "gainDb": -14
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "fairytale",
+      "from": "hook",
+      "to": "runs",
+      "gainDb": -21,
+      "fadeIn": 0.4,
+      "fadeOut": 0.8,
+      "start": 0,
+      "end": 16.046
+    },
+    {
+      "track": "requiem",
+      "from": "nohome",
+      "to": "anyway",
+      "gainDb": -19,
+      "fadeIn": 0.5,
+      "fadeOut": 0.6,
+      "start": 16.046,
+      "end": 24.83
+    },
+    {
+      "track": "tender",
+      "from": "next1",
+      "to": "end",
+      "gainDb": -19,
+      "fadeIn": 0.6,
+      "fadeOut": 1.5,
+      "start": 24.83,
+      "end": 55.9
+    }
+  ],
+  "audio": "reels/hachiko/mix.wav",
+  "showSafeArea": false
+}

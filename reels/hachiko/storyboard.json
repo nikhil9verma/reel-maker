@@ -1,0 +1,965 @@
+{
+ "id": "hachiko",
+ "title": "The dog who waited ten years (Hachiko, Tokyo)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1924.",
+  "Hachiko",
+  "runs",
+  "home.",
+  "died",
+  "anyway.",
+  "next.",
+  "back.",
+  "ten",
+  "years.",
+  "love",
+  "statue,",
+  "dies",
+  "waiting."
+ ],
+ "keywordsAlt": [
+  "Shibuya",
+  "Station.",
+  "Professor",
+  "Ueno,",
+  "evening.",
+  "newspaper",
+  "Japan",
+  "bronze",
+  "Today,"
+ ],
+ "score": [
+  {
+   "track": "fairytale",
+   "from": "hook",
+   "to": "runs",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "requiem",
+   "from": "nohome",
+   "to": "anyway",
+   "gainDb": -19,
+   "fadeIn": 0.5,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tender",
+   "from": "next1",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.6,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "hachi": {
+   "name": "Hachiko",
+   "role": "AKITA",
+   "skin": "#EBCFA6",
+   "outfit": "#C8323A",
+   "outfitDark": "#9A2A26",
+   "eyeColor": "#3A2A1A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 0.82,
+   "girth": 1.05,
+   "animal": "dog"
+  },
+  "statue": {
+   "name": "Statue",
+   "skin": "#9A6E36",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#5A3E1A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 0.82,
+   "girth": 1.05,
+   "animal": "dog"
+  },
+  "ueno": {
+   "name": "Professor Ueno",
+   "role": "PROFESSOR, TOKYO IMPERIAL UNIVERSITY",
+   "skin": "#E8C29A",
+   "outfit": "#3A3E48",
+   "outfitDark": "#2A2C34",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#2A2C34",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.08
+  },
+  "worker": {
+   "name": "Station worker",
+   "skin": "#E2B898",
+   "outfit": "#2F4F8A",
+   "outfitDark": "#22385F",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#22385F",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "fan": {
+   "name": "Passer-by",
+   "skin": "#EAC29C",
+   "outfit": "#7A5A8A",
+   "outfitDark": "#5A3E6A",
+   "trim": "#F2C14E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Tokyo, 1924. Every evening, a dog named Hachiko waits at Shibuya Station.",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     480,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "stationsign",
+     "x": 760,
+     "y": 1080,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "hachi",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "hopeful",
+       "pop": false,
+       "onWord": "waits"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "TOKYO, 1924",
+     "title": "HACHIKO · AN AKITA",
+     "onWord": "Hachiko",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -22,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "train",
+   "narration": "When the train pulls in, his owner, Professor Ueno, steps off.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "train",
+     "x": 1300,
+     "y": 1180,
+     "scale": 1.0,
+     "drift": -260
+    }
+   ],
+   "characters": [
+    {
+     "who": "ueno",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "steps",
+     "enter": "pop"
+    },
+    {
+     "who": "hachi",
+     "x": 260,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "pop": true,
+       "onWord": "Ueno,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS OWNER",
+     "title": "PROFESSOR UENO",
+     "onWord": "Professor",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "train-arrive",
+     "gainDb": -12,
+     "onWord": "train"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "runs",
+   "narration": "And Hachiko runs to him.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "ueno",
+     "x": 700,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "left",
+     "expression": "happy",
+     "pose": "wave"
+    },
+    {
+     "who": "hachi",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "walk": true,
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "runs"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "boing-soft",
+     "gainDb": -16,
+     "onWord": "runs"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "nohome",
+   "narration": "Then, one day in May 1925, the professor doesn't come home.",
+   "transition": "ink",
+   "background": {
+    "kind": "town",
+    "color": "evening"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     480,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "stationsign",
+     "x": 760,
+     "y": 1080,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "hachi",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "doesn't"
+      },
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "home."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "21 MAY 1925",
+     "title": "",
+     "onWord": "May",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "train-arrive",
+     "gainDb": -18,
+     "onWord": "one"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "home."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "died",
+   "narration": "He died at work.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "grave",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.2,
+     "text": "UENO|1871–1925"
+    }
+   ],
+   "characters": [
+    {
+     "who": "ueno",
+     "x": 800,
+     "y": 1200,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "tender",
+     "ghost": true,
+     "onWord": "work."
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "died"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "anyway",
+   "narration": "Hachiko waits anyway.",
+   "transition": "ink",
+   "background": {
+    "kind": "town",
+    "color": "evening"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "characters": [
+    {
+     "who": "hachi",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "hopeful",
+       "pop": false,
+       "onWord": "anyway."
+      }
+     ]
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "next1",
+   "narration": "The next evening.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "drift"
+   },
+   "objects": [
+    {
+     "kind": "stationsign",
+     "x": 760,
+     "y": 1080,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "hachi",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "hopeful"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "train-arrive",
+     "gainDb": -20,
+     "onWord": "next"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "next2",
+   "narration": "And the next.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "evening"
+   },
+   "camera": {
+    "move": "drift"
+   },
+   "objects": [
+    {
+     "kind": "stationsign",
+     "x": 760,
+     "y": 1080,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "hachi",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "next."
+      }
+     ]
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "workers",
+   "narration": "Station workers chase him away. He comes back.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "characters": [
+    {
+     "who": "worker",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "anger": true,
+       "onWord": "chase"
+      },
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "back."
+      }
+     ]
+    },
+    {
+     "who": "hachi",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "scared",
+       "sweat": true,
+       "onWord": "away."
+      },
+      {
+       "expression": "determined",
+       "onWord": "comes"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "chase"
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -16,
+     "onWord": "back."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "years",
+   "narration": "Same station. Same hour. For almost ten years.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "evening"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "calendar",
+     "x": 800,
+     "y": 1080,
+     "scale": 0.85,
+     "text": "1925|1935",
+     "onWord": "For",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "hachi",
+     "x": 340,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "exhausted",
+       "pop": false,
+       "onWord": "years."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "~10 YEARS",
+    "sub": "every evening",
+    "onWord": "years.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -18,
+     "onWord": "station."
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -18,
+     "onWord": "hour."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "years."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "news",
+   "narration": "A newspaper tells his story, and all of Japan falls in love with him.",
+   "transition": "whip",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 540,
+     "y": 1150,
+     "scale": 1.0,
+     "variant": "header:1932",
+     "text": "THE DOG|WHO WAITS|FOR HIS|DEAD MASTER",
+     "onWord": "newspaper",
+     "enter": "drop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "fan",
+     "x": 150,
+     "y": 1340,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 260,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "tender"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "newspaper"
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "Japan"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "statue",
+   "narration": "They build him a bronze statue, right where he waits.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "pedestal",
+     "x": 500,
+     "y": 1310,
+     "scale": 1.0,
+     "onWord": "bronze",
+     "enter": "rise"
+    }
+   ],
+   "characters": [
+    {
+     "who": "statue",
+     "x": 500,
+     "y": 1130,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "neutral",
+     "onWord": "statue,"
+    },
+    {
+     "who": "hachi",
+     "x": 850,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "statue,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "APRIL 1934",
+     "title": "A STATUE FOR A DOG",
+     "onWord": "bronze",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "statue,"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "death",
+   "narration": "In March 1935, Hachiko dies near the station. Still waiting.",
+   "transition": "ink",
+   "background": {
+    "kind": "town",
+    "color": "evening"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "stationsign",
+     "x": 760,
+     "y": 1080,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "hachi",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "dies"
+      },
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "waiting."
+      }
+     ]
+    },
+    {
+     "who": "ueno",
+     "x": 780,
+     "y": 1250,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "tender",
+     "ghost": true,
+     "onWord": "waiting."
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "8 MARCH 1935",
+     "title": "",
+     "onWord": "March",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "dies"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "waiting."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "today",
+   "narration": "Today, people still meet at that spot...",
+   "transition": "ink",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "pedestal",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "fan",
+     "x": 120,
+     "y": 1380,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "fan",
+     "x": 790,
+     "y": 1380,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.75,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "statue",
+     "x": 540,
+     "y": 1130,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SHIBUYA, TODAY",
+     "title": "HACHIKO EXIT",
+     "onWord": "Today,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "Today,"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "end",
+   "narration": "the statue of the dog who never stopped waiting.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "evening"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "pedestal",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "statue",
+     "x": 540,
+     "y": 1130,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "neutral"
+    }
+   ],
+   "punch": {
+    "text": "STILL WAITING",
+    "onWord": "waiting.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "waiting."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

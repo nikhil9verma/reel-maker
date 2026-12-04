@@ -1,0 +1,1009 @@
+{
+ "id": "koepcke",
+ "title": "She fell two miles and walked out of the jungle (Juliane Koepcke, 1971)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1971.",
+  "storm.",
+  "Lightning",
+  "apart.",
+  "two",
+  "miles...",
+  "Alone.",
+  "broken.",
+  "gone.",
+  "water.",
+  "stream.",
+  "maggots.",
+  "hut.",
+  "Ninety-two",
+  "one",
+  "survived."
+ ],
+ "keywordsAlt": [
+  "Juliane",
+  "Koepcke",
+  "father",
+  "follows",
+  "ninth",
+  "loggers",
+  "remembered...",
+  "follow"
+ ],
+ "score": [
+  {
+   "track": "epic-tension",
+   "from": "hook",
+   "to": "fall",
+   "gainDb": -23,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "somber",
+   "from": "wake",
+   "to": "mother",
+   "gainDb": -20,
+   "fadeIn": 0.8,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "fairytale-reprise",
+   "from": "father",
+   "to": "father",
+   "gainDb": -21,
+   "fadeIn": 0.5,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "mountain",
+   "from": "stream",
+   "to": "hut",
+   "gainDb": -21,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "requiem",
+   "from": "ninetytwo",
+   "to": "one",
+   "gainDb": -19,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "triumph",
+   "from": "end",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.5,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "juliane": {
+   "name": "Juliane Koepcke",
+   "role": "AGE 17",
+   "skin": "#F2D2B2",
+   "outfit": "#E8B83A",
+   "outfitDark": "#B88A22",
+   "trim": "#FFFFFF",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#7A4E2A",
+   "height": 0.95
+  },
+  "young": {
+   "name": "Juliane",
+   "skin": "#F2D2B2",
+   "outfit": "#E8A0A0",
+   "outfitDark": "#B87070",
+   "trim": "#FFFFFF",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#7A4E2A",
+   "height": 0.85
+  },
+  "mother": {
+   "name": "Her mother",
+   "skin": "#F2D2B2",
+   "outfit": "#7A9AB8",
+   "outfitDark": "#5A7A98",
+   "trim": "#FFFFFF",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#8A6A4A",
+   "height": 1.0
+  },
+  "father": {
+   "name": "Her father",
+   "skin": "#EAC7A4",
+   "outfit": "#8A7A5A",
+   "outfitDark": "#6A5A3E",
+   "trim": "#5E5434",
+   "eyeColor": "#4A6A8A",
+   "headgear": "wide-hat",
+   "headgearColor": "#C9B48A",
+   "hair": "short",
+   "hairColor": "#6A4A2E",
+   "beard": "short",
+   "height": 1.08
+  },
+  "logger": {
+   "name": "Logger",
+   "skin": "#B9825A",
+   "outfit": "#3E6A8A",
+   "outfitDark": "#2E4E6A",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#E8DCC0",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "logger2": {
+   "name": "Logger",
+   "skin": "#A8724E",
+   "outfit": "#8A3A3A",
+   "outfitDark": "#5E2828",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "December 1971. A plane over the Amazon flies into a storm.",
+   "background": {
+    "kind": "night",
+    "ground": "#1F3A24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     800
+    ]
+   },
+   "objects": [
+    {
+     "kind": "stormclouds",
+     "x": 540,
+     "y": 720,
+     "fireOnWord": "storm."
+    },
+    {
+     "kind": "plane",
+     "x": -100,
+     "y": 900,
+     "scale": 1.3,
+     "drift": 150
+    },
+    {
+     "kind": "lightning",
+     "x": 820,
+     "y": 1100,
+     "scale": 0.6,
+     "fireOnWord": "storm."
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "24 DECEMBER 1971",
+     "title": "LANSA FLIGHT 508 · PERU",
+     "onWord": "December",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "rain",
+     "gainDb": -18,
+     "onWord": "storm."
+    },
+    {
+     "sfx": "thunder",
+     "gainDb": -14,
+     "onWord": "storm."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "strike",
+   "narration": "Lightning strikes. The plane breaks apart.",
+   "transition": "flash",
+   "background": {
+    "kind": "night",
+    "ground": "#1F3A24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     800
+    ],
+    "shakeOnWord": "apart."
+   },
+   "objects": [
+    {
+     "kind": "stormclouds",
+     "x": 540,
+     "y": 720,
+     "fireOnWord": "Lightning"
+    },
+    {
+     "kind": "plane",
+     "x": 540,
+     "y": 950,
+     "scale": 1.5
+    },
+    {
+     "kind": "lightning",
+     "x": 540,
+     "y": 1000,
+     "scale": 0.9,
+     "fireOnWord": "Lightning"
+    },
+    {
+     "kind": "burst",
+     "x": 600,
+     "y": 1020,
+     "scale": 1.1,
+     "fireOnWord": "plane"
+    },
+    {
+     "kind": "burst",
+     "x": 420,
+     "y": 980,
+     "scale": 0.8,
+     "fireOnWord": "apart."
+    },
+    {
+     "kind": "smoke",
+     "x": 600,
+     "y": 950,
+     "scale": 1.2,
+     "onWord": "breaks"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thunder",
+     "gainDb": -8,
+     "onWord": "Lightning"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "apart."
+    },
+    {
+     "sfx": "ship-explosion",
+     "gainDb": -14,
+     "onWord": "breaks"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "fall",
+   "narration": "Seventeen-year-old Juliane Koepcke falls two miles... still strapped to her seat.",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#7E8AA0",
+    "ground": "#2E5A30"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ],
+    "shakeOnWord": "falls"
+   },
+   "objects": [
+    {
+     "kind": "sunclouds",
+     "x": 540,
+     "y": 1900,
+     "scale": 1.0,
+     "drift": 0,
+     "fall": -60
+    },
+    {
+     "kind": "seat",
+     "x": 520,
+     "y": 1420,
+     "scale": 1.15
+    }
+   ],
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "sweat": true,
+       "onWord": "falls"
+      },
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "strapped"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "AGE 17",
+     "title": "JULIANE KOEPCKE",
+     "onWord": "Juliane",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "3 KM",
+    "sub": "two miles down",
+    "onWord": "two",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -10,
+     "onWord": "Seventeen-year-old"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -10,
+     "onWord": "falls"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "two"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "wake",
+   "narration": "She wakes up on the jungle floor. Alone.",
+   "transition": "ink",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "seat",
+     "x": 800,
+     "y": 1360,
+     "scale": 0.8
+    },
+    {
+     "kind": "bush",
+     "x": 200,
+     "y": 1360,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 480,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "scared",
+       "sweat": true,
+       "onWord": "Alone."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -16,
+     "onWord": "wakes"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "hurt",
+   "narration": "Collarbone broken. One shoe. No glasses.",
+   "transition": "cut",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "pain",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "One"
+      },
+      {
+       "expression": "scared",
+       "pop": false,
+       "onWord": "glasses."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "INJURED",
+     "title": "BROKEN COLLARBONE",
+     "onWord": "Collarbone",
+     "hold": 1.2,
+     "y": 330
+    },
+    {
+     "kicker": "ONLY",
+     "title": "ONE SHOE",
+     "onWord": "One",
+     "hold": 1.1,
+     "y": 330
+    },
+    {
+     "kicker": "HALF BLIND",
+     "title": "NO GLASSES",
+     "onWord": "No",
+     "hold": 1.6,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "broken."
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "shoe."
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "glasses."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "mother",
+   "narration": "Her mother is gone.",
+   "transition": "cut",
+   "background": {
+    "kind": "jungle",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "mother",
+     "x": 780,
+     "y": 1260,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "tender",
+     "ghost": true
+    },
+    {
+     "who": "juliane",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "sad",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "gone."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "mother"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "father",
+   "narration": "But her father once told her: if you're lost in the jungle, find water. Water leads to people.",
+   "transition": "ink",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "books",
+     "x": 820,
+     "y": 1300,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "father",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "find"
+      }
+     ]
+    },
+    {
+     "who": "young",
+     "x": 720,
+     "y": 1300,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "people."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HER FATHER · BIOLOGIST",
+     "title": "A LESSON",
+     "onWord": "father",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "FIND WATER",
+    "onWord": "water.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -16,
+     "onWord": "father"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -12,
+     "onWord": "water."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "stream",
+   "narration": "So she finds a stream. And she follows it.",
+   "transition": "ink",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1560,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "bandage": true,
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "stream."
+      },
+      {
+       "expression": "determined",
+       "onWord": "follows"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "water-splash",
+     "gainDb": -16,
+     "onWord": "stream."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "days",
+   "narration": "Day after day. Through rain, leeches, and a wound full of maggots.",
+   "transition": "cut",
+   "background": {
+    "kind": "jungle",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "calendar",
+     "x": 820,
+     "y": 1000,
+     "scale": 0.75,
+     "variant": "DAY",
+     "text": "1|8"
+    },
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1580,
+     "scale": 1.0,
+     "variant": "night"
+    }
+   ],
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "bandage": true,
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "leeches,"
+      },
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "maggots."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "rain",
+     "gainDb": -12,
+     "onWord": "Day"
+    },
+    {
+     "sfx": "thunder",
+     "gainDb": -18,
+     "onWord": "rain,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "hut",
+   "narration": "On the ninth day, she finds a hut. Then loggers find her.",
+   "transition": "cut",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.0,
+     "onWord": "hut.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "hut."
+      },
+      {
+       "expression": "relieved",
+       "tears": true,
+       "onWord": "loggers"
+      }
+     ]
+    },
+    {
+     "who": "logger",
+     "x": 660,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "shocked",
+     "onWord": "loggers",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "her."
+      }
+     ]
+    },
+    {
+     "who": "logger2",
+     "x": 880,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "shocked",
+     "onWord": "loggers"
+    }
+   ],
+   "stamp": {
+    "text": "DAY 9",
+    "sub": "a hut",
+    "onWord": "ninth",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "ninth"
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "loggers"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "ninetytwo",
+   "narration": "Ninety-two people were on that plane.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "plane",
+     "x": 540,
+     "y": 1150,
+     "scale": 1.4
+    }
+   ],
+   "stamp": {
+    "text": "92",
+    "sub": "on board",
+    "onWord": "Ninety-two",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "Ninety-two"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "one",
+   "narration": "Only one survived.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "sad",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "survived."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "1",
+    "sub": "survivor",
+    "onWord": "one",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "one"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "survived."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "Because she remembered... follow the water.",
+   "transition": "ink",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1560,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "juliane",
+     "x": 440,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "tender",
+     "walk": true,
+     "bandage": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "follow"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "FOLLOW THE WATER",
+    "onWord": "follow",
+    "y": 400
+   },
+   "sfx": [
+    {
+     "sfx": "water-splash",
+     "gainDb": -18,
+     "onWord": "water."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

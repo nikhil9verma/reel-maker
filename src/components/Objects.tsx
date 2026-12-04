@@ -2,6 +2,7 @@ import React from 'react';
 import {interpolate, random, spring, useVideoConfig} from 'remotion';
 import {fonts, INK, palette} from '../brand/theme';
 import type {SceneObject} from '../lib/types';
+import {BOX2, renderObject2} from './Objects2';
 
 /**
  * Drawn set pieces in the brand style (ink-navy outline, flat fill, one shadow tone).
@@ -56,6 +57,14 @@ const PakFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   </g>
 );
 
+const DeFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h / 3} fill="#1A1A1A" />
+    <rect y={h / 3} width={w} height={h / 3} fill="#FFFFFF" />
+    <rect y={(2 * h) / 3} width={w} height={h / 3} fill="#D7372B" />
+  </g>
+);
+
 const UssrFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   <g>
     <rect width={w} height={h} fill="#CC2A1E" />
@@ -82,7 +91,7 @@ const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
             <path d={clip} />
           </clipPath>
         </defs>
-        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : variant === 'navy' ? <NavyEnsign w={w} h={h + 10} /> : variant === 'pak' ? <PakFlag w={w} h={h + 10} /> : variant === 'ussr' ? <UssrFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
+        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : variant === 'navy' ? <NavyEnsign w={w} h={h + 10} /> : variant === 'pak' ? <PakFlag w={w} h={h + 10} /> : variant === 'ussr' ? <UssrFlag w={w} h={h + 10} /> : variant === 'de' ? <DeFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
         <path d={clip} fill="none" {...S} strokeWidth={5} />
       </g>
     </g>
@@ -1291,7 +1300,7 @@ const Flare: React.FC<{tt: number}> = ({tt}) => (
   </g>
 );
 
-const BOX: Record<SceneObject['kind'], [number, number]> = {
+const BOX: Partial<Record<SceneObject['kind'], [number, number]>> = {
   missileboat: [640, 270],
   missile: [360, 120],
   oiltanks: [900, 460],
@@ -1370,7 +1379,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
   dy += (o.fall ?? 0) * (t - sceneStart);
   if (o.bob) dy += Math.sin(t * 2.2 + idx) * 8;
   const rot = o.bob ? Math.sin(t * 1.7 + idx) * 1.5 : 0;
-  const [w, h] = BOX[o.kind];
+  const [w, h] = BOX[o.kind] ?? BOX2[o.kind] ?? [300, 300];
   const scale = (o.scale ?? 1) * sc;
   const flip = o.facing === 'left' ? `translate(${w} 0) scale(-1 1)` : '';
   const tt = t - sceneStart;
@@ -1543,6 +1552,9 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       break;
     case 'radar':
       body = <Radar t={t} />;
+      break;
+    default:
+      body = renderObject2(o, {t, tt, local, fire, idx});
       break;
     case 'smoke':
       body = (

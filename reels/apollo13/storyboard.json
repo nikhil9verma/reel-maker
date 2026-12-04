@@ -1,0 +1,1041 @@
+{
+ "id": "apollo13",
+ "title": "Three astronauts, a broken spaceship and duct tape (Apollo 13, 1970)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1970.",
+  "bang.",
+  "problem.\"",
+  "exploded.",
+  "over.",
+  "alive.",
+  "tiny",
+  "two",
+  "four.",
+  "cold.",
+  "poisonous.",
+  "square.",
+  "round.",
+  "tape.",
+  "works.",
+  "home."
+ ],
+ "keywordsAlt": [
+  "Apollo",
+  "13",
+  "\"Houston,",
+  "mission:",
+  "three",
+  "Earth,",
+  "Plastic",
+  "Cardboard.",
+  "sock.",
+  "parachutes"
+ ],
+ "score": [
+  {
+   "track": "space",
+   "from": "hook",
+   "to": "hook",
+   "gainDb": -20,
+   "fadeIn": 0.5,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "epic-tension",
+   "from": "houston",
+   "to": "mission",
+   "gainDb": -22,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "spy-pulse",
+   "from": "squeeze",
+   "to": "square",
+   "gainDb": -22,
+   "fadeIn": 0.5,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "battle",
+   "from": "engineers",
+   "to": "parts",
+   "gainDb": -22,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "works",
+   "to": "home",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "lovell": {
+   "name": "Jim Lovell",
+   "role": "COMMANDER",
+   "skin": "#F0CFAE",
+   "outfit": "#EDEBE4",
+   "outfitDark": "#BDB8AC",
+   "trim": "#2F4F8A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#8A6A4A",
+   "height": 1.05
+  },
+  "haise": {
+   "name": "Fred Haise",
+   "skin": "#EAC7A4",
+   "outfit": "#EDEBE4",
+   "outfitDark": "#BDB8AC",
+   "trim": "#2F4F8A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#4A3424",
+   "height": 1.0
+  },
+  "swigert": {
+   "name": "Jack Swigert",
+   "skin": "#F2D2B2",
+   "outfit": "#EDEBE4",
+   "outfitDark": "#BDB8AC",
+   "trim": "#2F4F8A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#C9A26A",
+   "height": 1.0
+  },
+  "engineer": {
+   "name": "Engineer",
+   "skin": "#EAC7A4",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#3A3E48",
+   "trim": "#2F4F8A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#2A2420",
+   "height": 1.0
+  },
+  "engineer2": {
+   "name": "Engineer",
+   "skin": "#F0CFAE",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#3A3E48",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#6A4A2E",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "April 1970. Apollo 13 is two hundred thousand miles from Earth.",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "globe",
+     "x": 860,
+     "y": 600,
+     "scale": 0.45
+    },
+    {
+     "kind": "capsule",
+     "x": 500,
+     "y": 1150,
+     "scale": 1.3,
+     "drift": -12
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "APRIL 1970",
+     "title": "APOLLO 13",
+     "onWord": "April",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "200,000",
+    "sub": "miles from Earth",
+    "onWord": "miles",
+    "y": 1480
+   },
+   "sfx": [
+    {
+     "sfx": "quindar",
+     "gainDb": -16,
+     "at": 0.2
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "miles"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "bang",
+   "narration": "Then... a bang.",
+   "transition": "cut",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1100
+    ],
+    "shakeOnWord": "bang."
+   },
+   "objects": [
+    {
+     "kind": "capsule",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.25,
+     "fireOnWord": "bang."
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "Then..."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -6,
+     "onWord": "bang."
+    },
+    {
+     "sfx": "ship-explosion",
+     "gainDb": -14,
+     "onWord": "bang."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "houston",
+   "narration": "\"Houston, we've had a problem.\"",
+   "transition": "cut",
+   "background": {
+    "kind": "subinterior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "lovell",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.4,
+     "facing": "right",
+     "expression": "scared",
+     "talking": true,
+     "sweat": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "problem.\""
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "JIM LOVELL · COMMANDER",
+     "title": "\"HOUSTON...\"",
+     "onWord": "\"Houston,",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "quindar",
+     "gainDb": -14,
+     "onWord": "\"Houston,"
+    },
+    {
+     "sfx": "radio-static",
+     "gainDb": -20,
+     "onWord": "problem.\""
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "tank",
+   "narration": "An oxygen tank has exploded. The ship is losing air and power.",
+   "transition": "whip",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "capsule",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.25,
+     "fireAt": 0
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "OXYGEN TANK 2",
+     "title": "EXPLODED",
+     "onWord": "oxygen",
+     "hold": 2.2,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "onWord": "losing"
+    },
+    {
+     "sfx": "klaxon",
+     "gainDb": -20,
+     "onWord": "air"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "over",
+   "narration": "The Moon landing is over.",
+   "transition": "cut",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "moon",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.0
+    }
+   ],
+   "stamp": {
+    "text": "CANCELLED",
+    "sub": "no landing",
+    "onWord": "over.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "over."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "mission",
+   "narration": "Now there's one mission: get home alive.",
+   "transition": "cut",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "globe",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.1
+    }
+   ],
+   "punch": {
+    "text": "GET HOME ALIVE",
+    "onWord": "home",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "mission:"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "alive."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "squeeze",
+   "narration": "The three astronauts squeeze into the tiny lunar module.",
+   "transition": "ink",
+   "background": {
+    "kind": "subinterior",
+    "color": "calm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "characters": [
+    {
+     "who": "haise",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true
+    },
+    {
+     "who": "lovell",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined"
+    },
+    {
+     "who": "swigert",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "exhausted",
+       "pop": false,
+       "onWord": "tiny"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "LUNAR MODULE \"AQUARIUS\"",
+     "title": "THE LIFEBOAT",
+     "onWord": "lunar",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "hull-creak",
+     "gainDb": -16,
+     "onWord": "squeeze"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "lifeboat",
+   "narration": "A lifeboat built for two men, for two days. Now it must keep three alive for four.",
+   "transition": "cut",
+   "background": {
+    "kind": "subinterior",
+    "color": "calm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "characters": [
+    {
+     "who": "haise",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "scared",
+       "sweat": true,
+       "onWord": "three"
+      }
+     ]
+    },
+    {
+     "who": "lovell",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "four."
+      }
+     ]
+    },
+    {
+     "who": "swigert",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "scared",
+       "sweat": true,
+       "onWord": "three"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BUILT FOR",
+     "title": "2 MEN · 2 DAYS",
+     "onWord": "two",
+     "hold": 2.0,
+     "y": 340
+    },
+    {
+     "kicker": "NOW",
+     "title": "3 MEN · 4 DAYS",
+     "onWord": "three",
+     "hold": 2.4,
+     "y": 340
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "two"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -14,
+     "onWord": "three"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "cold",
+   "narration": "It gets freezing cold.",
+   "transition": "cut",
+   "background": {
+    "kind": "subinterior",
+    "color": "calm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "thermometer",
+     "x": 860,
+     "y": 1240,
+     "scale": 0.8,
+     "text": "3"
+    }
+   ],
+   "characters": [
+    {
+     "who": "lovell",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": false,
+       "onWord": "cold."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -14,
+     "onWord": "freezing"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "poison",
+   "narration": "Then the air turns poisonous.",
+   "transition": "cut",
+   "background": {
+    "kind": "subinterior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "characters": [
+    {
+     "who": "swigert",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "poisonous."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "CARBON DIOXIDE",
+     "title": "RISING",
+     "onWord": "poisonous.",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "klaxon",
+     "gainDb": -14,
+     "onWord": "poisonous."
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "air"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "square",
+   "narration": "The spare filters are square. The holes are round.",
+   "transition": "cut",
+   "background": {
+    "kind": "subinterior",
+    "color": "calm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "co2filter",
+     "x": 540,
+     "y": 1150,
+     "scale": 1.2
+    }
+   ],
+   "characters": [
+    {
+     "who": "haise",
+     "x": 820,
+     "y": 1310,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pose": "shrug",
+       "onWord": "round."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "square."
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -16,
+     "onWord": "round."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "engineers",
+   "narration": "So on Earth, engineers use only what the crew has.",
+   "transition": "whip",
+   "background": {
+    "kind": "office",
+    "color": "APR|14"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "console",
+     "x": 540,
+     "y": 1840,
+     "scale": 1.1,
+     "behind": false
+    }
+   ],
+   "crowds": [
+    {
+     "who": "engineer2",
+     "x": 140,
+     "y": 1150,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 260,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "skeptical"
+    }
+   ],
+   "characters": [
+    {
+     "who": "engineer",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "only"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MISSION CONTROL",
+     "title": "HOUSTON",
+     "onWord": "Earth,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "onWord": "engineers"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "parts",
+   "narration": "Plastic bags. Cardboard. A sock. Duct tape.",
+   "transition": "cut",
+   "background": {
+    "kind": "office",
+    "color": "APR|14"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "co2filter",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.2,
+     "variant": "fixed",
+     "onWord": "Duct",
+     "enter": "pop"
+    },
+    {
+     "kind": "co2filter",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.2
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1",
+     "title": "PLASTIC BAGS",
+     "onWord": "Plastic",
+     "hold": 0.9,
+     "y": 360
+    },
+    {
+     "kicker": "2",
+     "title": "CARDBOARD",
+     "onWord": "Cardboard.",
+     "hold": 0.9,
+     "y": 360
+    },
+    {
+     "kicker": "3",
+     "title": "A SOCK",
+     "onWord": "sock.",
+     "hold": 0.9,
+     "y": 360
+    },
+    {
+     "kicker": "4",
+     "title": "DUCT TAPE",
+     "onWord": "Duct",
+     "hold": 1.4,
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tape-rip",
+     "gainDb": -14,
+     "onWord": "Plastic"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "Cardboard."
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "sock."
+    },
+    {
+     "sfx": "tape-rip",
+     "gainDb": -10,
+     "onWord": "Duct"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "works",
+   "narration": "It works.",
+   "transition": "cut",
+   "background": {
+    "kind": "office",
+    "color": "APR|14"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "crowds": [
+    {
+     "who": "engineer2",
+     "x": 140,
+     "y": 1150,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 260,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "engineer",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "works."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "IT WORKS",
+    "onWord": "works.",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -12,
+     "onWord": "works."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "chutes",
+   "narration": "Days later, three parachutes open over the Pacific.",
+   "transition": "ink",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "capsule",
+     "x": 540,
+     "y": 800,
+     "scale": 0.9,
+     "variant": "chutes",
+     "fall": 55
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "17 APRIL 1970",
+     "title": "SPLASHDOWN",
+     "onWord": "Pacific.",
+     "hold": 2.0,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "parachutes"
+    },
+    {
+     "sfx": "water-splash",
+     "gainDb": -12,
+     "onWord": "Pacific."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "home",
+   "narration": "All three came home.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 880,
+     "y": 1180,
+     "variant": "us",
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "haise",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "relieved",
+     "tears": true
+    },
+    {
+     "who": "lovell",
+     "x": 530,
+     "y": 1290,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "relieved",
+       "tears": true,
+       "onWord": "home."
+      }
+     ]
+    },
+    {
+     "who": "swigert",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "punch": {
+    "text": "ALL 3 HOME",
+    "onWord": "home.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "home."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

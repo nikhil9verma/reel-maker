@@ -1,0 +1,967 @@
+{
+ "id": "shackleton",
+ "title": "Every man came home (Shackleton's Endurance, 1915–16)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1915.",
+  "trapped",
+  "cracks,",
+  "sinks.",
+  "Twenty-eight",
+  "radio.",
+  "nobody",
+  "eight",
+  "hundred",
+  "miles,",
+  "Sixteen",
+  "storms.",
+  "four",
+  "well?",
+  "safe,",
+  "lost."
+ ],
+ "keywordsAlt": [
+  "Shackleton's",
+  "Endurance,",
+  "Shackleton",
+  "five",
+  "mountains",
+  "whaling",
+  "island."
+ ],
+ "score": [
+  {
+   "track": "mountain",
+   "from": "hook",
+   "to": "trapped",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "crush",
+   "to": "stranded",
+   "gainDb": -22,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "somber",
+   "from": "drag",
+   "to": "nobody",
+   "gainDb": -20,
+   "fadeIn": 0.5,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "battle",
+   "from": "boat",
+   "to": "storm",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "mountain-reprise",
+   "from": "mountains",
+   "to": "tries",
+   "gainDb": -21,
+   "fadeIn": 0.5,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tension-drone",
+   "from": "shouts",
+   "to": "shouts",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "answer",
+   "to": "end",
+   "gainDb": -18,
+   "fadeIn": 0.2,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "shackleton": {
+   "name": "Ernest Shackleton",
+   "role": "EXPEDITION LEADER",
+   "skin": "#EAC7A4",
+   "outfit": "#5A5248",
+   "outfitDark": "#3E3830",
+   "trim": "#C9A23A",
+   "eyeColor": "#4A5A6A",
+   "headgear": "ushanka",
+   "headgearColor": "#3E3830",
+   "hair": "short",
+   "hairColor": "#3A2A1E",
+   "beard": "stubble",
+   "height": 1.05
+  },
+  "crew": {
+   "name": "Crewman",
+   "skin": "#F0CFAE",
+   "outfit": "#7A5A3A",
+   "outfitDark": "#5A4028",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#8A7A5A",
+   "beard": "long",
+   "hair": "short",
+   "hairColor": "#8A5A3A",
+   "height": 1.0
+  },
+  "crew2": {
+   "name": "Crewman",
+   "skin": "#E8C29A",
+   "outfit": "#4A5A6A",
+   "outfitDark": "#34404C",
+   "trim": "#E8DCC0",
+   "eyeColor": "#2B2B33",
+   "headgear": "ushanka",
+   "headgearColor": "#5A5248",
+   "beard": "short",
+   "hair": "short",
+   "hairColor": "#2A2420",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "1915. Antarctica.",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "endurance",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    },
+    {
+     "kind": "ice",
+     "x": 540,
+     "y": 1440,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1915 · WEDDELL SEA",
+     "title": "ANTARCTICA",
+     "onWord": "1915.",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -14,
+     "at": 0
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "trapped",
+   "narration": "Ernest Shackleton's ship, the Endurance, is trapped in the ice.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "endurance",
+     "x": 700,
+     "y": 1300,
+     "scale": 0.8
+    },
+    {
+     "kind": "ice",
+     "x": 540,
+     "y": 1440,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "shackleton",
+     "x": 280,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "trapped"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE BOSS",
+     "title": "ERNEST SHACKLETON",
+     "onWord": "Ernest",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "hull-creak",
+     "gainDb": -14,
+     "onWord": "trapped"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "crush",
+   "narration": "For months, the ice squeezes her... until she cracks, and sinks.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ],
+    "shakeOnWord": "cracks,"
+   },
+   "objects": [
+    {
+     "kind": "endurance",
+     "x": 540,
+     "y": 1340,
+     "scale": 1.05,
+     "fireOnWord": "cracks,",
+     "sinkAfter": 0.9
+    },
+    {
+     "kind": "ice",
+     "x": 540,
+     "y": 1440,
+     "scale": 1.0,
+     "behind": false,
+     "fireOnWord": "squeezes"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ice-crack",
+     "gainDb": -10,
+     "onWord": "squeezes"
+    },
+    {
+     "sfx": "ice-crack",
+     "gainDb": -6,
+     "onWord": "cracks,"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "sinks."
+    },
+    {
+     "sfx": "water-splash",
+     "gainDb": -12,
+     "onWord": "sinks."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "stranded",
+   "narration": "Twenty-eight men. No ship. No radio. No one knows where they are.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "blizzard"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "crowds": [
+    {
+     "who": "crew2",
+     "x": 140,
+     "y": 1150,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 200,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "scared"
+    }
+   ],
+   "characters": [
+    {
+     "who": "crew",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "radio."
+      }
+     ]
+    },
+    {
+     "who": "shackleton",
+     "x": 720,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "knows"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "28 MEN",
+    "sub": "alone on the ice",
+    "onWord": "Twenty-eight",
+    "y": 540
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "Twenty-eight"
+    },
+    {
+     "sfx": "wind",
+     "gainDb": -12,
+     "onWord": "ship."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "drag",
+   "narration": "They drag their lifeboats across the ice, then row to a tiny island of rock.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "lifeboat",
+     "x": 600,
+     "y": 1330,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "crew",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "sweat": true
+    },
+    {
+     "who": "crew2",
+     "x": 870,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "row"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "onWord": "drag"
+    },
+    {
+     "sfx": "water-splash",
+     "gainDb": -16,
+     "onWord": "row"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "nobody",
+   "narration": "But nobody will ever search there.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "crew2",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "onWord": "search"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ELEPHANT ISLAND",
+     "title": "NO ONE WILL COME",
+     "onWord": "nobody",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -12,
+     "onWord": "nobody"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "search"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "boat",
+   "narration": "So Shackleton takes five men, and sails a small open boat eight hundred miles, across the wildest sea on Earth.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "map": {
+    "land": [
+     {
+      "d": "M 0 1500 Q 120 1300 260 1240 Q 360 1220 420 1300 Q 380 1420 300 1520 Q 200 1700 0 1760 Z",
+      "fill": "#EEF5FA",
+      "label": "ANTARCTICA",
+      "labelAt": [
+       170,
+       1600
+      ]
+     },
+     {
+      "d": "M 300 980 Q 330 960 360 975 Q 370 1000 340 1010 Q 310 1010 300 980 Z",
+      "fill": "#D9C7A8",
+      "label": "ELEPHANT IS.",
+      "labelAt": [
+       200,
+       940
+      ]
+     },
+     {
+      "d": "M 820 560 Q 880 530 960 560 Q 990 590 940 610 Q 870 620 820 560 Z",
+      "fill": "#D9C7A8",
+      "label": "SOUTH GEORGIA",
+      "labelAt": [
+       700,
+       500
+      ]
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        340,
+        990
+       ],
+       [
+        520,
+        850
+       ],
+       [
+        700,
+        700
+       ],
+       [
+        860,
+        590
+       ]
+      ],
+      "onWord": "sails",
+      "duration": 3.0
+     }
+    ],
+    "markers": [
+     {
+      "x": 340,
+      "y": 990,
+      "label": "22 WAIT",
+      "onWord": "five",
+      "color": "#D7372B"
+     },
+     {
+      "x": 880,
+      "y": 585,
+      "label": "HELP",
+      "onWord": "Earth.",
+      "color": "#2E7A4A"
+     }
+    ]
+   },
+   "objects": [
+    {
+     "kind": "lifeboat",
+     "x": 640,
+     "y": 880,
+     "scale": 0.45,
+     "variant": "storm",
+     "onWord": "boat",
+     "enter": "pop"
+    }
+   ],
+   "stamp": {
+    "text": "800 MILES",
+    "sub": "in an open boat",
+    "onWord": "hundred",
+    "y": 1660
+   },
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "sails"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "hundred"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "storm",
+   "narration": "Sixteen days of storms.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "storms."
+   },
+   "objects": [
+    {
+     "kind": "wave",
+     "x": 820,
+     "y": 1450,
+     "scale": 1.2
+    },
+    {
+     "kind": "lifeboat",
+     "x": 430,
+     "y": 1350,
+     "scale": 1.1,
+     "variant": "storm"
+    },
+    {
+     "kind": "wave",
+     "x": 200,
+     "y": 1520,
+     "scale": 0.9,
+     "behind": false
+    }
+   ],
+   "stamp": {
+    "text": "16 DAYS",
+    "sub": "of storms",
+    "onWord": "Sixteen",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -8,
+     "onWord": "Sixteen"
+    },
+    {
+     "sfx": "water-splash",
+     "gainDb": -10,
+     "onWord": "days"
+    },
+    {
+     "sfx": "thunder",
+     "gainDb": -12,
+     "onWord": "storms."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "mountains",
+   "narration": "Then they cross frozen mountains on foot, to a whaling station.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.0
+    },
+    {
+     "kind": "cabin",
+     "x": 880,
+     "y": 1310,
+     "scale": 0.7,
+     "onWord": "whaling",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "shackleton",
+     "x": 260,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "whaling"
+      }
+     ]
+    },
+    {
+     "who": "crew",
+     "x": 470,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "station."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "36 HOURS",
+     "title": "ACROSS SOUTH GEORGIA",
+     "onWord": "mountains",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -14,
+     "onWord": "cross"
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "foot,"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "station."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "tries",
+   "narration": "It takes four tries to get back to the island.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "ship",
+     "x": 200,
+     "y": 1300,
+     "scale": 0.8,
+     "drift": 40,
+     "bob": true
+    },
+    {
+     "kind": "ice",
+     "x": 540,
+     "y": 1460,
+     "scale": 0.7,
+     "behind": false
+    }
+   ],
+   "stamp": {
+    "text": "TRY #4",
+    "sub": "August 1916",
+    "onWord": "four",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "four"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "tries"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "shouts",
+   "narration": "Shackleton shouts: are you all well?",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "lifeboat",
+     "x": 540,
+     "y": 1480,
+     "scale": 1.5,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "shackleton",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "scared",
+     "talking": true,
+     "sweat": true,
+     "react": [
+      {
+       "expression": "hopeful",
+       "pop": false,
+       "onWord": "well?"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "shouts:"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "answer",
+   "narration": "And they answer: all safe, all well.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "crowds": [
+    {
+     "who": "crew2",
+     "x": 150,
+     "y": 1150,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 190,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "crew",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "tears": true,
+       "onWord": "safe,"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "ALL SAFE!",
+    "onWord": "safe,",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -10,
+     "onWord": "safe,"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "end",
+   "narration": "Not one man was lost.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "shackleton",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "relieved",
+       "tears": true,
+       "onWord": "lost."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "28 / 28",
+    "sub": "every man home",
+    "onWord": "lost.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "lost."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

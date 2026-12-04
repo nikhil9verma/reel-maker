@@ -50,7 +50,7 @@ export type Headgear =
 
 export type Hair = 'none' | 'short' | 'long' | 'bun' | 'curly';
 export type Beard = 'none' | 'stubble' | 'short' | 'long' | 'mustache' | 'braided';
-export type Prop = 'none' | 'spear' | 'sword' | 'scroll' | 'shield' | 'torch' | 'cigar' | 'map' | 'goblet' | 'rifle' | 'telescope';
+export type Prop = 'none' | 'spear' | 'sword' | 'scroll' | 'shield' | 'torch' | 'cigar' | 'map' | 'goblet' | 'rifle' | 'telescope' | 'orb';
 
 /** Reference sheet for one character. Keep these stable across a reel (and a series). */
 export interface CharacterSpec {
@@ -78,7 +78,7 @@ export interface CharacterSpec {
   /** 1 = standard. Wider for heavy characters. */
   girth?: number;
   /** Animal variant of the pawn silhouette (no costume, animal features). */
-  animal?: 'pig';
+  animal?: 'pig' | 'dog';
 }
 
 export interface ReactCue {
@@ -195,7 +195,10 @@ export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'gr
   | 'radio' | 'storybook' | 'chains' | 'desk' | 'doves' | 'wire'
   | 'trench' | 'boulder' | 'sheep' | 'burst' | 'flare'
   | 'missileboat' | 'missile' | 'oiltanks' | 'cargo'
-  | 'warnscreen' | 'console' | 'phone' | 'satellite' | 'sunclouds' | 'radar';
+  | 'warnscreen' | 'console' | 'phone' | 'satellite' | 'sunclouds' | 'radar'
+  | 'xmastree' | 'notes' | 'football' | 'gift' | 'lightning' | 'seat' | 'stream' | 'capsule' | 'co2filter'
+  | 'stationsign' | 'pedestal' | 'calendar' | 'endurance' | 'ice' | 'lifeboat' | 'wave' | 'mountains'
+  | 'well' | 'gnomon' | 'sun' | 'diagram' | 'pyramids' | 'camel' | 'goldpile' | 'chart' | 'tombs' | 'stormclouds';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {

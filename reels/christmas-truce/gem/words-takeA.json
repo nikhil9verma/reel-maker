@@ -1,0 +1,576 @@
+{
+ "words": [
+  {
+   "text": "Christmas",
+   "start": 0.24,
+   "end": 0.95
+  },
+  {
+   "text": "Eve,",
+   "start": 0.96,
+   "end": 1.75
+  },
+  {
+   "text": "1914.",
+   "start": 1.76,
+   "end": 2.64
+  },
+  {
+   "text": "Belgium.",
+   "start": 3.84,
+   "end": 4.6
+  },
+  {
+   "text": "The",
+   "start": 5.36,
+   "end": 5.51
+  },
+  {
+   "text": "trenches",
+   "start": 5.52,
+   "end": 6.31
+  },
+  {
+   "text": "are",
+   "start": 6.32,
+   "end": 6.53
+  },
+  {
+   "text": "frozen.",
+   "start": 6.56,
+   "end": 7.28
+  },
+  {
+   "text": "Between",
+   "start": 8.0,
+   "end": 8.47
+  },
+  {
+   "text": "the",
+   "start": 8.48,
+   "end": 8.63
+  },
+  {
+   "text": "British",
+   "start": 8.64,
+   "end": 9.19
+  },
+  {
+   "text": "and",
+   "start": 9.2,
+   "end": 9.35
+  },
+  {
+   "text": "German",
+   "start": 9.36,
+   "end": 9.92
+  },
+  {
+   "text": "lines",
+   "start": 9.92,
+   "end": 10.39
+  },
+  {
+   "text": "lies",
+   "start": 10.4,
+   "end": 10.96
+  },
+  {
+   "text": "no",
+   "start": 10.96,
+   "end": 11.27
+  },
+  {
+   "text": "man's",
+   "start": 11.28,
+   "end": 11.84
+  },
+  {
+   "text": "land.",
+   "start": 11.84,
+   "end": 12.63
+  },
+  {
+   "text": "Step",
+   "start": 12.64,
+   "end": 13.11
+  },
+  {
+   "text": "into",
+   "start": 13.12,
+   "end": 13.43
+  },
+  {
+   "text": "it,",
+   "start": 13.44,
+   "end": 13.48
+  },
+  {
+   "text": "and",
+   "start": 13.84,
+   "end": 14.07
+  },
+  {
+   "text": "you're",
+   "start": 14.08,
+   "end": 14.55
+  },
+  {
+   "text": "shot.",
+   "start": 14.56,
+   "end": 14.72
+  },
+  {
+   "text": "Then,",
+   "start": 15.76,
+   "end": 16.15
+  },
+  {
+   "text": "in",
+   "start": 16.16,
+   "end": 16.39
+  },
+  {
+   "text": "the",
+   "start": 16.4,
+   "end": 16.55
+  },
+  {
+   "text": "dark,",
+   "start": 16.56,
+   "end": 17.02
+  },
+  {
+   "text": "the",
+   "start": 17.44,
+   "end": 17.6
+  },
+  {
+   "text": "British",
+   "start": 17.6,
+   "end": 18.07
+  },
+  {
+   "text": "see",
+   "start": 18.08,
+   "end": 18.46
+  },
+  {
+   "text": "lights.",
+   "start": 18.48,
+   "end": 19.35
+  },
+  {
+   "text": "Candles.",
+   "start": 19.44,
+   "end": 20.33
+  },
+  {
+   "text": "Little",
+   "start": 20.56,
+   "end": 20.76
+  },
+  {
+   "text": "Christmas",
+   "start": 20.8,
+   "end": 21.42
+  },
+  {
+   "text": "trees,",
+   "start": 21.44,
+   "end": 21.94
+  },
+  {
+   "text": "glowing",
+   "start": 22.0,
+   "end": 22.55
+  },
+  {
+   "text": "along",
+   "start": 22.56,
+   "end": 22.79
+  },
+  {
+   "text": "the",
+   "start": 22.8,
+   "end": 22.87
+  },
+  {
+   "text": "German",
+   "start": 22.88,
+   "end": 23.35
+  },
+  {
+   "text": "trench.",
+   "start": 23.36,
+   "end": 23.84
+  },
+  {
+   "text": "A",
+   "start": 24.64,
+   "end": 24.87
+  },
+  {
+   "text": "song",
+   "start": 24.88,
+   "end": 25.49
+  },
+  {
+   "text": "drifts",
+   "start": 25.52,
+   "end": 26.15
+  },
+  {
+   "text": "across.",
+   "start": 26.16,
+   "end": 26.7
+  },
+  {
+   "text": "Silent",
+   "start": 27.68,
+   "end": 28.26
+  },
+  {
+   "text": "Night.",
+   "start": 28.4,
+   "end": 28.89
+  },
+  {
+   "text": "The",
+   "start": 30.0,
+   "end": 30.23
+  },
+  {
+   "text": "British",
+   "start": 30.24,
+   "end": 30.87
+  },
+  {
+   "text": "sing",
+   "start": 30.88,
+   "end": 31.44
+  },
+  {
+   "text": "back.",
+   "start": 31.52,
+   "end": 31.65
+  },
+  {
+   "text": "At",
+   "start": 32.64,
+   "end": 32.9
+  },
+  {
+   "text": "dawn,",
+   "start": 32.96,
+   "end": 33.54
+  },
+  {
+   "text": "a",
+   "start": 33.76,
+   "end": 34.0
+  },
+  {
+   "text": "German",
+   "start": 34.0,
+   "end": 34.47
+  },
+  {
+   "text": "soldier",
+   "start": 34.48,
+   "end": 34.95
+  },
+  {
+   "text": "climbs",
+   "start": 34.96,
+   "end": 35.66
+  },
+  {
+   "text": "out.",
+   "start": 35.68,
+   "end": 35.73
+  },
+  {
+   "text": "Unarmed.",
+   "start": 36.32,
+   "end": 37.2
+  },
+  {
+   "text": "Nobody",
+   "start": 38.32,
+   "end": 39.2
+  },
+  {
+   "text": "fires.",
+   "start": 39.2,
+   "end": 39.8
+  },
+  {
+   "text": "Soon,",
+   "start": 40.8,
+   "end": 41.27
+  },
+  {
+   "text": "hundreds",
+   "start": 41.28,
+   "end": 41.82
+  },
+  {
+   "text": "of",
+   "start": 41.84,
+   "end": 41.95
+  },
+  {
+   "text": "men",
+   "start": 42.0,
+   "end": 42.31
+  },
+  {
+   "text": "meet",
+   "start": 42.32,
+   "end": 42.63
+  },
+  {
+   "text": "in",
+   "start": 42.64,
+   "end": 42.71
+  },
+  {
+   "text": "the",
+   "start": 42.72,
+   "end": 42.87
+  },
+  {
+   "text": "middle.",
+   "start": 42.88,
+   "end": 43.52
+  },
+  {
+   "text": "They",
+   "start": 43.52,
+   "end": 43.75
+  },
+  {
+   "text": "shake",
+   "start": 43.76,
+   "end": 44.15
+  },
+  {
+   "text": "hands.",
+   "start": 44.16,
+   "end": 44.87
+  },
+  {
+   "text": "Swap",
+   "start": 44.88,
+   "end": 45.36
+  },
+  {
+   "text": "chocolate",
+   "start": 45.36,
+   "end": 45.91
+  },
+  {
+   "text": "and",
+   "start": 45.92,
+   "end": 46.07
+  },
+  {
+   "text": "cigarettes.",
+   "start": 46.08,
+   "end": 46.77
+  },
+  {
+   "text": "Bury",
+   "start": 47.28,
+   "end": 47.91
+  },
+  {
+   "text": "their",
+   "start": 47.92,
+   "end": 48.15
+  },
+  {
+   "text": "dead,",
+   "start": 48.16,
+   "end": 48.51
+  },
+  {
+   "text": "side",
+   "start": 48.8,
+   "end": 49.25
+  },
+  {
+   "text": "by",
+   "start": 49.28,
+   "end": 49.75
+  },
+  {
+   "text": "side.",
+   "start": 49.76,
+   "end": 50.63
+  },
+  {
+   "text": "Someone",
+   "start": 50.64,
+   "end": 51.03
+  },
+  {
+   "text": "even",
+   "start": 51.04,
+   "end": 51.25
+  },
+  {
+   "text": "kicks",
+   "start": 51.28,
+   "end": 51.59
+  },
+  {
+   "text": "a",
+   "start": 51.6,
+   "end": 51.64
+  },
+  {
+   "text": "football.",
+   "start": 51.76,
+   "end": 52.14
+  },
+  {
+   "text": "The",
+   "start": 53.92,
+   "end": 54.15
+  },
+  {
+   "text": "generals",
+   "start": 54.16,
+   "end": 54.87
+  },
+  {
+   "text": "were",
+   "start": 54.88,
+   "end": 55.07
+  },
+  {
+   "text": "furious.",
+   "start": 55.2,
+   "end": 56.06
+  },
+  {
+   "text": "It",
+   "start": 56.48,
+   "end": 56.71
+  },
+  {
+   "text": "was",
+   "start": 56.72,
+   "end": 56.95
+  },
+  {
+   "text": "never",
+   "start": 56.96,
+   "end": 57.27
+  },
+  {
+   "text": "allowed",
+   "start": 57.28,
+   "end": 57.84
+  },
+  {
+   "text": "to",
+   "start": 57.84,
+   "end": 58.15
+  },
+  {
+   "text": "happen",
+   "start": 58.16,
+   "end": 58.47
+  },
+  {
+   "text": "again.",
+   "start": 58.48,
+   "end": 58.66
+  },
+  {
+   "text": "The",
+   "start": 60.0,
+   "end": 60.23
+  },
+  {
+   "text": "war",
+   "start": 60.24,
+   "end": 60.71
+  },
+  {
+   "text": "went",
+   "start": 60.72,
+   "end": 61.27
+  },
+  {
+   "text": "on",
+   "start": 61.28,
+   "end": 61.42
+  },
+  {
+   "text": "for",
+   "start": 61.52,
+   "end": 61.59
+  },
+  {
+   "text": "four",
+   "start": 61.84,
+   "end": 62.39
+  },
+  {
+   "text": "more",
+   "start": 62.4,
+   "end": 63.03
+  },
+  {
+   "text": "years.",
+   "start": 63.04,
+   "end": 63.18
+  },
+  {
+   "text": "But",
+   "start": 64.32,
+   "end": 64.52
+  },
+  {
+   "text": "for",
+   "start": 64.56,
+   "end": 64.7
+  },
+  {
+   "text": "one",
+   "start": 64.8,
+   "end": 65.11
+  },
+  {
+   "text": "Christmas...",
+   "start": 65.12,
+   "end": 65.91
+  },
+  {
+   "text": "enemies",
+   "start": 67.04,
+   "end": 67.84
+  },
+  {
+   "text": "were",
+   "start": 68.48,
+   "end": 69.04
+  },
+  {
+   "text": "just",
+   "start": 69.04,
+   "end": 69.31
+  },
+  {
+   "text": "men.",
+   "start": 69.36,
+   "end": 69.89
+  }
+ ],
+ "heard": "Christmas Eve, 1914. Belgium. The trenches are frozen. Between the British and German lines lies no man's land. Step into it and you're shot. Then in the dark, the British see lights, candles, little Christmas trees glowing along the German trench. A song drifts across. Silent night. The British sing back. At dawn, a German soldier climbs out, unarmed. Nobody fires. Soon hundreds of men meet in the middle. They shake hands, swap chocolate and cigarettes, bury their dead side by side. Someone even kicks a football the generals were furious. It was never allowed to happen again. The war went on for four more years. But for one Christmas, enemies were just men.",
+ "missed": 0
+}

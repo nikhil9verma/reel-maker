@@ -314,6 +314,28 @@ function PigEars({g, t}: {g: number; t: number}) {
   );
 }
 
+function DogEars({g, t, color}: {g: number; t: number; color: string}) {
+  const f = Math.sin(t * 2.5) * 2;
+  return (
+    <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+      <path d={`M ${100 - 20 * g} 40 L ${100 - 44 * g} ${-6 + f} L ${100 - 50 * g} 66 Z`} fill={color} />
+      <path d={`M ${100 - 27 * g} 40 L ${100 - 42 * g} ${10 + f} L ${100 - 44 * g} 54 Z`} fill="#E8A88A" strokeWidth={0} />
+      <path d={`M ${100 + 20 * g} 40 L ${100 + 44 * g} ${-6 - f} L ${100 + 50 * g} 66 Z`} fill={color} />
+      <path d={`M ${100 + 27 * g} 40 L ${100 + 42 * g} ${10 - f} L ${100 + 44 * g} 54 Z`} fill="#E8A88A" strokeWidth={0} />
+    </g>
+  );
+}
+
+function DogTail({g, t, color}: {g: number; t: number; color: string}) {
+  const w = Math.sin(t * 7) * 5;
+  return (
+    <g>
+      <path d={`M ${100 - 56 * g} 200 c -30 -6 -44 ${-36 + w} -22 -58 c 18 -16 40 2 26 20`} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" />
+      <path d={`M ${100 - 56 * g} 200 c -30 -6 -44 ${-36 + w} -22 -58 c 18 -16 40 2 26 20`} fill="none" stroke={color} strokeWidth={18} strokeLinecap="round" />
+    </g>
+  );
+}
+
 function PigTail({g, t}: {g: number; t: number}) {
   const w = Math.sin(t * 8) * 4;
   return (
@@ -539,6 +561,14 @@ function PropItem({prop, hand, t}: {prop: CharacterSpec['prop']; hand: [number, 
         </g>
       );
     }
+    case 'orb':
+      return (
+        <g {...s}>
+          <circle cx={x + 6} cy={y - 26} r={26} fill={palette.gold} />
+          <path d={`M ${x - 6} ${y - 38} q 8 -6 16 -2`} fill="none" stroke="#FFF4C8" strokeWidth={5} />
+          <circle cx={x + 6} cy={y - 26} r={40 + Math.sin(t * 5) * 4} fill={palette.gold} opacity={0.2} strokeWidth={0} />
+        </g>
+      );
     case 'scroll':
       return (
         <g {...s}>
@@ -617,6 +647,8 @@ export const Pawn: React.FC<PawnProps> = ({
   const skin = spec.skin;
   const lidColor = shade(skin, -18);
   const pig = spec.animal === 'pig';
+  const dog = spec.animal === 'dog';
+  const beast = pig || dog;
 
   // Blink every ~3.4 s (seeded), lasting ~0.12 s.
   const period = 3.4 + (seed % 7) * 0.23;
@@ -634,7 +666,7 @@ export const Pawn: React.FC<PawnProps> = ({
   const poseDef = POSES[pose];
   const fx = 6; // features shift toward facing direction
   const look = (face.look ?? 0) + 2;
-  const sleeve = outfitDark;
+  const sleeve = dog ? skin : outfitDark;
   const capeColor = spec.capeColor ?? palette.stampRed;
   const frontHand = handPosition(pose, g, 1);
 
@@ -664,11 +696,12 @@ export const Pawn: React.FC<PawnProps> = ({
         {/* legs */}
         {[-1, 1].map((s) => (
           <g key={s} transform={`rotate(${s * legSwing} ${100 + s * 22} 262)`}>
-            <rect x={100 + s * 22 - 11} y={250} width={22} height={40} rx={10} fill={outfitDark} stroke={INK} strokeWidth={OUT} />
+            <rect x={100 + s * 22 - 11} y={250} width={22} height={40} rx={10} fill={dog ? skin : outfitDark} stroke={INK} strokeWidth={OUT} />
             <ellipse cx={100 + s * 22 + 8} cy={290} rx={17} ry={9} fill={INK} />
           </g>
         ))}
         {pig && <PigTail g={g} t={t} />}
+        {dog && <DogTail g={g} t={t} color={skin} />}
         <HairBack spec={spec} g={g} />
         {/* back arm */}
         <g transform={`translate(0 ${shrugLift})`}>
@@ -683,10 +716,11 @@ export const Pawn: React.FC<PawnProps> = ({
           </defs>
           <path d={bodyPath(g)} fill={skin} />
           <g clipPath={`url(#pawn-body-${g})`}>
-            {!pig && <rect x={0} y={150} width={200} height={140} fill={outfit} />}
+            {!beast && <rect x={0} y={150} width={200} height={140} fill={outfit} />}
+            {dog && <ellipse cx={100} cy={215} rx={36 * g} ry={58} fill={spec.trim === 'none' ? skin : '#FFF4E2'} />}
             {/* soft single shadow tone on the far side */}
             <path d={`M ${100 + 40 * g} 30 C ${100 + 70 * g} 80, ${100 + 70 * g} 240, ${100 + 30 * g} 280 L 200 280 L 200 30 Z`} fill={palette.shadow} opacity={0.5} />
-            {!pig && (
+            {!beast && (
               <>
                 <rect x={0} y={150} width={200} height={13} fill={outfitDark} />
                 <rect x={94} y={150} width={13} height={13} fill={trim} stroke={INK} strokeWidth={3} />
@@ -702,6 +736,9 @@ export const Pawn: React.FC<PawnProps> = ({
           </g>
           <path d={bodyPath(g)} fill="none" stroke={INK} strokeWidth={OUT} />
           {pig && <PigEars g={g} t={t} />}
+          {dog && <DogEars g={g} t={t} color={skin} />}
+          {dog && spec.outfit !== 'none' && <path d={`M ${100 - 56 * g} 150 Q 100 168 ${100 + 56 * g} 150`} fill="none" stroke={INK} strokeWidth={15} strokeLinecap="round" />}
+          {dog && spec.outfit !== 'none' && <path d={`M ${100 - 56 * g} 150 Q 100 168 ${100 + 56 * g} 150`} fill="none" stroke={outfit} strokeWidth={8} strokeLinecap="round" />}
           <HairFront spec={spec} g={g} />
           {bandage && (
             <g stroke={INK} strokeLinejoin="round">
@@ -716,7 +753,12 @@ export const Pawn: React.FC<PawnProps> = ({
           <g transform={`translate(${fx} 0)`}>
             <Eye cx={78} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browL} browY={face.browY} side={-1} style={face.eyes} />
             <Eye cx={122} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browR} browY={face.browYR ?? face.browY} side={1} style={face.eyes} />
-            {pig ? (
+            {dog ? (
+              <g stroke={INK} strokeWidth={OUT}>
+                <ellipse cx={100} cy={118} rx={30} ry={20} fill={spec.trim === 'none' ? shade(skin, 12) : '#FFF4E2'} />
+                <path d="M 90 106 Q 100 100 110 106 Q 110 116 100 118 Q 90 116 90 106 Z" fill={INK} />
+              </g>
+            ) : pig ? (
               <g stroke={INK} strokeWidth={OUT}>
                 <ellipse cx={100} cy={112} rx={22} ry={14} fill="#F08A9A" />
                 <ellipse cx={92} cy={112} rx={3.5} ry={5.5} fill={INK} strokeWidth={0} />

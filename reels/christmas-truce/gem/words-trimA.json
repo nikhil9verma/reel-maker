@@ -1,0 +1,572 @@
+[
+{
+"text": "Christmas",
+"start": 0.15,
+"end": 0.86
+},
+{
+"text": "Eve,",
+"start": 0.87,
+"end": 1.66
+},
+{
+"text": "1914.",
+"start": 1.67,
+"end": 2.55
+},
+{
+"text": "Belgium.",
+"start": 3.38,
+"end": 4.137
+},
+{
+"text": "The",
+"start": 4.674,
+"end": 4.824
+},
+{
+"text": "trenches",
+"start": 4.834,
+"end": 5.624
+},
+{
+"text": "are",
+"start": 5.634,
+"end": 5.844
+},
+{
+"text": "frozen.",
+"start": 5.874,
+"end": 6.594
+},
+{
+"text": "Between",
+"start": 7.029,
+"end": 7.499
+},
+{
+"text": "the",
+"start": 7.509,
+"end": 7.659
+},
+{
+"text": "British",
+"start": 7.669,
+"end": 8.219
+},
+{
+"text": "and",
+"start": 8.229,
+"end": 8.379
+},
+{
+"text": "German",
+"start": 8.389,
+"end": 8.949
+},
+{
+"text": "lines",
+"start": 8.949,
+"end": 9.419
+},
+{
+"text": "lies",
+"start": 9.429,
+"end": 9.989
+},
+{
+"text": "no",
+"start": 9.989,
+"end": 10.299
+},
+{
+"text": "man's",
+"start": 10.309,
+"end": 10.869
+},
+{
+"text": "land.",
+"start": 10.869,
+"end": 11.436
+},
+{
+"text": "Step",
+"start": 11.446,
+"end": 11.916
+},
+{
+"text": "into",
+"start": 11.926,
+"end": 12.236
+},
+{
+"text": "it,",
+"start": 12.246,
+"end": 12.286
+},
+{
+"text": "and",
+"start": 12.327,
+"end": 12.486
+},
+{
+"text": "you're",
+"start": 12.496,
+"end": 12.966
+},
+{
+"text": "shot.",
+"start": 12.976,
+"end": 13.136
+},
+{
+"text": "Then,",
+"start": 13.678,
+"end": 14.068
+},
+{
+"text": "in",
+"start": 14.078,
+"end": 14.308
+},
+{
+"text": "the",
+"start": 14.318,
+"end": 14.468
+},
+{
+"text": "dark,",
+"start": 14.478,
+"end": 14.938
+},
+{
+"text": "the",
+"start": 15.03,
+"end": 15.131
+},
+{
+"text": "British",
+"start": 15.131,
+"end": 15.601
+},
+{
+"text": "see",
+"start": 15.611,
+"end": 15.991
+},
+{
+"text": "lights.",
+"start": 16.011,
+"end": 16.823
+},
+{
+"text": "Candles.",
+"start": 16.913,
+"end": 17.803
+},
+{
+"text": "Little",
+"start": 18.033,
+"end": 18.233
+},
+{
+"text": "Christmas",
+"start": 18.273,
+"end": 18.893
+},
+{
+"text": "trees,",
+"start": 18.913,
+"end": 19.413
+},
+{
+"text": "glowing",
+"start": 19.473,
+"end": 20.023
+},
+{
+"text": "along",
+"start": 20.033,
+"end": 20.263
+},
+{
+"text": "the",
+"start": 20.273,
+"end": 20.343
+},
+{
+"text": "German",
+"start": 20.353,
+"end": 20.823
+},
+{
+"text": "trench.",
+"start": 20.833,
+"end": 21.313
+},
+{
+"text": "A",
+"start": 21.505,
+"end": 21.735
+},
+{
+"text": "song",
+"start": 21.745,
+"end": 22.355
+},
+{
+"text": "drifts",
+"start": 22.385,
+"end": 23.015
+},
+{
+"text": "across.",
+"start": 23.025,
+"end": 23.565
+},
+{
+"text": "Silent",
+"start": 23.954,
+"end": 24.534
+},
+{
+"text": "Night.",
+"start": 24.674,
+"end": 25.113
+},
+{
+"text": "The",
+"start": 25.453,
+"end": 25.683
+},
+{
+"text": "British",
+"start": 25.693,
+"end": 26.323
+},
+{
+"text": "sing",
+"start": 26.333,
+"end": 26.893
+},
+{
+"text": "back.",
+"start": 26.973,
+"end": 27.103
+},
+{
+"text": "At",
+"start": 27.457,
+"end": 27.717
+},
+{
+"text": "dawn,",
+"start": 27.777,
+"end": 28.357
+},
+{
+"text": "a",
+"start": 28.446,
+"end": 28.562
+},
+{
+"text": "German",
+"start": 28.562,
+"end": 29.032
+},
+{
+"text": "soldier",
+"start": 29.042,
+"end": 29.512
+},
+{
+"text": "climbs",
+"start": 29.522,
+"end": 30.222
+},
+{
+"text": "out.",
+"start": 30.242,
+"end": 30.292
+},
+{
+"text": "Unarmed.",
+"start": 30.369,
+"end": 31.244
+},
+{
+"text": "Nobody",
+"start": 31.488,
+"end": 32.368
+},
+{
+"text": "fires.",
+"start": 32.368,
+"end": 32.968
+},
+{
+"text": "Soon,",
+"start": 33.412,
+"end": 33.882
+},
+{
+"text": "hundreds",
+"start": 33.892,
+"end": 34.432
+},
+{
+"text": "of",
+"start": 34.452,
+"end": 34.562
+},
+{
+"text": "men",
+"start": 34.612,
+"end": 34.922
+},
+{
+"text": "meet",
+"start": 34.932,
+"end": 35.242
+},
+{
+"text": "in",
+"start": 35.252,
+"end": 35.322
+},
+{
+"text": "the",
+"start": 35.332,
+"end": 35.482
+},
+{
+"text": "middle.",
+"start": 35.492,
+"end": 35.961
+},
+{
+"text": "They",
+"start": 35.961,
+"end": 36.191
+},
+{
+"text": "shake",
+"start": 36.201,
+"end": 36.591
+},
+{
+"text": "hands.",
+"start": 36.601,
+"end": 37.202
+},
+{
+"text": "Swap",
+"start": 37.212,
+"end": 37.692
+},
+{
+"text": "chocolate",
+"start": 37.692,
+"end": 38.242
+},
+{
+"text": "and",
+"start": 38.252,
+"end": 38.402
+},
+{
+"text": "cigarettes.",
+"start": 38.412,
+"end": 39.102
+},
+{
+"text": "Bury",
+"start": 39.369,
+"end": 39.999
+},
+{
+"text": "their",
+"start": 40.009,
+"end": 40.239
+},
+{
+"text": "dead,",
+"start": 40.249,
+"end": 40.599
+},
+{
+"text": "side",
+"start": 40.745,
+"end": 41.195
+},
+{
+"text": "by",
+"start": 41.225,
+"end": 41.695
+},
+{
+"text": "side.",
+"start": 41.705,
+"end": 42.144
+},
+{
+"text": "Someone",
+"start": 42.154,
+"end": 42.544
+},
+{
+"text": "even",
+"start": 42.554,
+"end": 42.764
+},
+{
+"text": "kicks",
+"start": 42.794,
+"end": 43.104
+},
+{
+"text": "a",
+"start": 43.114,
+"end": 43.154
+},
+{
+"text": "football.",
+"start": 43.274,
+"end": 43.654
+},
+{
+"text": "The",
+"start": 44.563,
+"end": 44.793
+},
+{
+"text": "generals",
+"start": 44.803,
+"end": 45.513
+},
+{
+"text": "were",
+"start": 45.523,
+"end": 45.713
+},
+{
+"text": "furious.",
+"start": 45.843,
+"end": 46.703
+},
+{
+"text": "It",
+"start": 46.869,
+"end": 47.099
+},
+{
+"text": "was",
+"start": 47.109,
+"end": 47.339
+},
+{
+"text": "never",
+"start": 47.349,
+"end": 47.659
+},
+{
+"text": "allowed",
+"start": 47.669,
+"end": 48.229
+},
+{
+"text": "to",
+"start": 48.229,
+"end": 48.539
+},
+{
+"text": "happen",
+"start": 48.549,
+"end": 48.859
+},
+{
+"text": "again.",
+"start": 48.869,
+"end": 49.049
+},
+{
+"text": "The",
+"start": 49.597,
+"end": 49.827
+},
+{
+"text": "war",
+"start": 49.837,
+"end": 50.307
+},
+{
+"text": "went",
+"start": 50.317,
+"end": 50.867
+},
+{
+"text": "on",
+"start": 50.877,
+"end": 51.017
+},
+{
+"text": "for",
+"start": 51.117,
+"end": 51.187
+},
+{
+"text": "four",
+"start": 51.437,
+"end": 51.987
+},
+{
+"text": "more",
+"start": 51.997,
+"end": 52.627
+},
+{
+"text": "years.",
+"start": 52.637,
+"end": 52.777
+},
+{
+"text": "But",
+"start": 52.952,
+"end": 53.152
+},
+{
+"text": "for",
+"start": 53.192,
+"end": 53.332
+},
+{
+"text": "one",
+"start": 53.432,
+"end": 53.742
+},
+{
+"text": "Christmas...",
+"start": 53.752,
+"end": 54.542
+},
+{
+"text": "enemies",
+"start": 55.005,
+"end": 55.805
+},
+{
+"text": "were",
+"start": 55.886,
+"end": 56.246
+},
+{
+"text": "just",
+"start": 56.246,
+"end": 56.516
+},
+{
+"text": "men.",
+"start": 56.566,
+"end": 57.096
+}
+]

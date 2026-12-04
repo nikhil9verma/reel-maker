@@ -1,0 +1,592 @@
+[
+{
+"text": "Tokyo,",
+"start": 0.15,
+"end": 0.89
+},
+{
+"text": "1924.",
+"start": 1.039,
+"end": 1.889
+},
+{
+"text": "Every",
+"start": 3.381,
+"end": 3.771
+},
+{
+"text": "evening,",
+"start": 3.781,
+"end": 4.141
+},
+{
+"text": "a",
+"start": 4.255,
+"end": 4.448
+},
+{
+"text": "dog",
+"start": 4.458,
+"end": 4.928
+},
+{
+"text": "named",
+"start": 4.938,
+"end": 5.408
+},
+{
+"text": "Hachiko",
+"start": 5.418,
+"end": 6.168
+},
+{
+"text": "waits",
+"start": 6.312,
+"end": 6.782
+},
+{
+"text": "at",
+"start": 6.792,
+"end": 7.022
+},
+{
+"text": "Shibuya",
+"start": 7.032,
+"end": 7.892
+},
+{
+"text": "Station.",
+"start": 8.072,
+"end": 8.232
+},
+{
+"text": "When",
+"start": 8.728,
+"end": 9.038
+},
+{
+"text": "the",
+"start": 9.048,
+"end": 9.198
+},
+{
+"text": "train",
+"start": 9.208,
+"end": 9.578
+},
+{
+"text": "pulls",
+"start": 9.608,
+"end": 9.998
+},
+{
+"text": "in,",
+"start": 10.008,
+"end": 10.429
+},
+{
+"text": "his",
+"start": 10.429,
+"end": 10.699
+},
+{
+"text": "owner,",
+"start": 10.749,
+"end": 11.099
+},
+{
+"text": "Professor",
+"start": 11.19,
+"end": 11.739
+},
+{
+"text": "Ueno,",
+"start": 11.749,
+"end": 12.379
+},
+{
+"text": "steps",
+"start": 12.676,
+"end": 13.296
+},
+{
+"text": "off.",
+"start": 13.476,
+"end": 13.516
+},
+{
+"text": "And",
+"start": 14.029,
+"end": 14.259
+},
+{
+"text": "Hachiko",
+"start": 14.269,
+"end": 15.059
+},
+{
+"text": "runs",
+"start": 15.13,
+"end": 15.754
+},
+{
+"text": "to",
+"start": 15.764,
+"end": 15.934
+},
+{
+"text": "him.",
+"start": 16.084,
+"end": 16.089
+},
+{
+"text": "Then,",
+"start": 16.651,
+"end": 17.081
+},
+{
+"text": "one",
+"start": 17.161,
+"end": 17.448
+},
+{
+"text": "day",
+"start": 17.458,
+"end": 17.848
+},
+{
+"text": "in",
+"start": 17.858,
+"end": 18.008
+},
+{
+"text": "May",
+"start": 18.018,
+"end": 18.408
+},
+{
+"text": "1925,",
+"start": 18.418,
+"end": 19.608
+},
+{
+"text": "the",
+"start": 19.842,
+"end": 19.842
+},
+{
+"text": "professor",
+"start": 19.901,
+"end": 20.691
+},
+{
+"text": "doesn't",
+"start": 20.701,
+"end": 21.251
+},
+{
+"text": "come",
+"start": 21.261,
+"end": 21.451
+},
+{
+"text": "home.",
+"start": 21.581,
+"end": 21.597
+},
+{
+"text": "He",
+"start": 21.597,
+"end": 21.795
+},
+{
+"text": "died",
+"start": 21.825,
+"end": 22.615
+},
+{
+"text": "at",
+"start": 22.625,
+"end": 22.835
+},
+{
+"text": "work.",
+"start": 22.945,
+"end": 22.985
+},
+{
+"text": "Hachiko",
+"start": 23.323,
+"end": 24.203
+},
+{
+"text": "waits",
+"start": 24.283,
+"end": 24.993
+},
+{
+"text": "anyway.",
+"start": 25.003,
+"end": 25.113
+},
+{
+"text": "The",
+"start": 25.699,
+"end": 25.929
+},
+{
+"text": "next",
+"start": 25.939,
+"end": 26.409
+},
+{
+"text": "evening.",
+"start": 26.419,
+"end": 26.519
+},
+{
+"text": "And",
+"start": 26.694,
+"end": 26.981
+},
+{
+"text": "the",
+"start": 27.001,
+"end": 27.291
+},
+{
+"text": "next.",
+"start": 27.321,
+"end": 27.531
+},
+{
+"text": "Station",
+"start": 27.987,
+"end": 28.537
+},
+{
+"text": "workers",
+"start": 28.547,
+"end": 29.017
+},
+{
+"text": "chase",
+"start": 29.027,
+"end": 29.497
+},
+{
+"text": "him",
+"start": 29.507,
+"end": 29.817
+},
+{
+"text": "away.",
+"start": 29.827,
+"end": 29.867
+},
+{
+"text": "He",
+"start": 30.035,
+"end": 30.355
+},
+{
+"text": "comes",
+"start": 30.355,
+"end": 30.925
+},
+{
+"text": "back.",
+"start": 30.995,
+"end": 31.035
+},
+{
+"text": "Same",
+"start": 31.564,
+"end": 32.074
+},
+{
+"text": "station.",
+"start": 32.124,
+"end": 32.394
+},
+{
+"text": "Same",
+"start": 32.768,
+"end": 33.328
+},
+{
+"text": "hour.",
+"start": 33.328,
+"end": 33.608
+},
+{
+"text": "For",
+"start": 33.774,
+"end": 34.004
+},
+{
+"text": "almost",
+"start": 34.014,
+"end": 34.534
+},
+{
+"text": "ten",
+"start": 34.654,
+"end": 35.584
+},
+{
+"text": "years.",
+"start": 35.614,
+"end": 35.864
+},
+{
+"text": "A",
+"start": 36.34,
+"end": 36.45
+},
+{
+"text": "newspaper",
+"start": 36.5,
+"end": 37.16
+},
+{
+"text": "tells",
+"start": 37.22,
+"end": 37.61
+},
+{
+"text": "his",
+"start": 37.62,
+"end": 37.93
+},
+{
+"text": "story,",
+"start": 37.94,
+"end": 38.02
+},
+{
+"text": "and",
+"start": 38.12,
+"end": 38.269
+},
+{
+"text": "all",
+"start": 38.359,
+"end": 38.669
+},
+{
+"text": "of",
+"start": 38.679,
+"end": 38.829
+},
+{
+"text": "Japan",
+"start": 38.839,
+"end": 39.439
+},
+{
+"text": "falls",
+"start": 39.479,
+"end": 39.949
+},
+{
+"text": "in",
+"start": 39.959,
+"end": 40.109
+},
+{
+"text": "love",
+"start": 40.119,
+"end": 40.429
+},
+{
+"text": "with",
+"start": 40.439,
+"end": 40.559
+},
+{
+"text": "him.",
+"start": 40.634,
+"end": 40.634
+},
+{
+"text": "They",
+"start": 40.786,
+"end": 41.026
+},
+{
+"text": "build",
+"start": 41.026,
+"end": 41.346
+},
+{
+"text": "him",
+"start": 41.346,
+"end": 41.496
+},
+{
+"text": "a",
+"start": 41.506,
+"end": 41.666
+},
+{
+"text": "bronze",
+"start": 41.666,
+"end": 42.136
+},
+{
+"text": "statue,",
+"start": 42.146,
+"end": 42.596
+},
+{
+"text": "right",
+"start": 42.752,
+"end": 42.922
+},
+{
+"text": "where",
+"start": 42.992,
+"end": 43.232
+},
+{
+"text": "he",
+"start": 43.232,
+"end": 43.462
+},
+{
+"text": "waits.",
+"start": 43.472,
+"end": 43.842
+},
+{
+"text": "In",
+"start": 44.434,
+"end": 44.474
+},
+{
+"text": "March",
+"start": 44.674,
+"end": 45.224
+},
+{
+"text": "1935,",
+"start": 45.234,
+"end": 46.424
+},
+{
+"text": "Hachiko",
+"start": 46.606,
+"end": 47.462
+},
+{
+"text": "dies",
+"start": 47.462,
+"end": 47.782
+},
+{
+"text": "near",
+"start": 47.782,
+"end": 48.102
+},
+{
+"text": "the",
+"start": 48.102,
+"end": 48.332
+},
+{
+"text": "station.",
+"start": 48.342,
+"end": 48.512
+},
+{
+"text": "Still",
+"start": 48.8,
+"end": 49.139
+},
+{
+"text": "waiting.",
+"start": 49.2,
+"end": 49.499
+},
+{
+"text": "Today,",
+"start": 50.289,
+"end": 50.839
+},
+{
+"text": "people",
+"start": 50.924,
+"end": 51.371
+},
+{
+"text": "still",
+"start": 51.381,
+"end": 51.691
+},
+{
+"text": "meet",
+"start": 51.701,
+"end": 52.171
+},
+{
+"text": "at",
+"start": 52.181,
+"end": 52.491
+},
+{
+"text": "that",
+"start": 52.501,
+"end": 52.731
+},
+{
+"text": "spot...",
+"start": 52.741,
+"end": 52.911
+},
+{
+"text": "the",
+"start": 53.658,
+"end": 53.888
+},
+{
+"text": "statue",
+"start": 53.898,
+"end": 54.448
+},
+{
+"text": "of",
+"start": 54.458,
+"end": 54.698
+},
+{
+"text": "the",
+"start": 54.698,
+"end": 55.008
+},
+{
+"text": "dog",
+"start": 55.018,
+"end": 55.138
+},
+{
+"text": "who",
+"start": 55.219,
+"end": 55.54
+},
+{
+"text": "never",
+"start": 55.55,
+"end": 55.86
+},
+{
+"text": "stopped",
+"start": 55.87,
+"end": 56.37
+},
+{
+"text": "waiting.",
+"start": 56.43,
+"end": 56.64
+}
+]

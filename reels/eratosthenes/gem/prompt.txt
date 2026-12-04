@@ -1,0 +1,21 @@
+# AUDIO PROFILE: a grave, warm storyteller (deep, gravelly male voice)
+## THE SCENE: late at night, telling one true story to a single listener, close to the microphone. A 55-second film narration for a short animated history reel about Eratosthenes, who measured the size of the Earth around 240 BC using a stick and a shadow.
+
+### DIRECTOR'S NOTES
+Style: Intimate, gripping, emotional. A real performance, not an announcer and not an audiobook. Keep the story moving; every line connected to the next, one continuous breath of a story. Never whisper, never shout: the emotion lives in tone and timing while the loudness stays steady.
+Pace: A natural, engaged storytelling speed, never sluggish, never rushed. Gaps between sentences stay short. Opening only slightly brisk. Lean on the key moments with a lower, heavier tone and a slightly slower word or two.
+Arc: curious, mysterious opening in ancient Egypt -> intrigued, leaning in on the strange report -> wonder on "No shadow at all" -> a clever twist on "a stick still casts a shadow" -> the thrill of discovery on "the Earth must be round" -> focused and brisk through the measurement and maths -> held breath on the answer -> a goosebump reveal on "Forty thousand" -> warm, proud, final last line with a small pause before "a curious mind".
+Pronunciation: "Eratosthenes" = air-uh-TOSS-thuh-neez. "Syene" = sy-EE-nee. "stadia" = STAY-dee-uh. "240 BC" = two hundred forty B C.
+
+Read only the transcript below, exactly as written, without adding words.
+
+#### TRANSCRIPT
+Egypt, around 240 BC. Eratosthenes runs the greatest library in the world, in Alexandria.
+He hears something strange. Far to the south, in the town of Syene, at noon on the longest day, the sun shines straight down a well. No shadow at all.
+But in Alexandria, at that same moment, a stick still casts a shadow.
+If the Earth were flat, both would match. So the Earth must be round.
+He measures the shadow. About seven degrees. One fiftieth of a circle.
+Syene is five thousand stadia away. So the whole Earth is fifty times that.
+His answer works out to roughly forty thousand kilometres.
+The real answer? Forty thousand.
+No telescope. No satellite. Just a stick, a shadow... and a curious mind.

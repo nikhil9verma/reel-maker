@@ -1,0 +1,566 @@
+{
+ "words": [
+  {
+   "text": "December",
+   "start": 0.24,
+   "end": 0.99
+  },
+  {
+   "text": "1971.",
+   "start": 1.04,
+   "end": 2.2
+  },
+  {
+   "text": "A",
+   "start": 2.88,
+   "end": 3.1
+  },
+  {
+   "text": "plane",
+   "start": 3.12,
+   "end": 3.59
+  },
+  {
+   "text": "over",
+   "start": 3.6,
+   "end": 3.83
+  },
+  {
+   "text": "the",
+   "start": 3.84,
+   "end": 4.0
+  },
+  {
+   "text": "Amazon",
+   "start": 4.0,
+   "end": 4.71
+  },
+  {
+   "text": "flies",
+   "start": 4.72,
+   "end": 5.11
+  },
+  {
+   "text": "into",
+   "start": 5.12,
+   "end": 5.35
+  },
+  {
+   "text": "a",
+   "start": 5.36,
+   "end": 5.59
+  },
+  {
+   "text": "storm.",
+   "start": 5.6,
+   "end": 6.06
+  },
+  {
+   "text": "Lightning",
+   "start": 6.48,
+   "end": 7.27
+  },
+  {
+   "text": "strikes.",
+   "start": 7.28,
+   "end": 7.8
+  },
+  {
+   "text": "The",
+   "start": 8.24,
+   "end": 8.38
+  },
+  {
+   "text": "plane",
+   "start": 8.4,
+   "end": 8.82
+  },
+  {
+   "text": "breaks",
+   "start": 8.88,
+   "end": 9.37
+  },
+  {
+   "text": "apart.",
+   "start": 9.44,
+   "end": 9.77
+  },
+  {
+   "text": "Seventeen-year-old",
+   "start": 9.77,
+   "end": 11.492
+  },
+  {
+   "text": "Juliane",
+   "start": 11.642,
+   "end": 12.395
+  },
+  {
+   "text": "Koepcke",
+   "start": 12.461,
+   "end": 13.214
+  },
+  {
+   "text": "falls",
+   "start": 13.28,
+   "end": 13.84
+  },
+  {
+   "text": "two",
+   "start": 13.84,
+   "end": 14.31
+  },
+  {
+   "text": "miles...",
+   "start": 14.32,
+   "end": 14.89
+  },
+  {
+   "text": "still",
+   "start": 15.44,
+   "end": 15.75
+  },
+  {
+   "text": "strapped",
+   "start": 15.76,
+   "end": 16.21
+  },
+  {
+   "text": "to",
+   "start": 16.24,
+   "end": 16.39
+  },
+  {
+   "text": "her",
+   "start": 16.4,
+   "end": 16.63
+  },
+  {
+   "text": "seat.",
+   "start": 16.64,
+   "end": 16.81
+  },
+  {
+   "text": "She",
+   "start": 17.52,
+   "end": 17.76
+  },
+  {
+   "text": "wakes",
+   "start": 17.76,
+   "end": 18.15
+  },
+  {
+   "text": "up",
+   "start": 18.16,
+   "end": 18.31
+  },
+  {
+   "text": "on",
+   "start": 18.32,
+   "end": 18.39
+  },
+  {
+   "text": "the",
+   "start": 18.4,
+   "end": 18.47
+  },
+  {
+   "text": "jungle",
+   "start": 18.48,
+   "end": 18.95
+  },
+  {
+   "text": "floor.",
+   "start": 18.96,
+   "end": 19.24
+  },
+  {
+   "text": "Alone.",
+   "start": 19.92,
+   "end": 20.49
+  },
+  {
+   "text": "Collarbone",
+   "start": 21.2,
+   "end": 22.0
+  },
+  {
+   "text": "broken.",
+   "start": 22.0,
+   "end": 22.33
+  },
+  {
+   "text": "One",
+   "start": 22.8,
+   "end": 23.19
+  },
+  {
+   "text": "shoe.",
+   "start": 23.2,
+   "end": 23.51
+  },
+  {
+   "text": "No",
+   "start": 24.24,
+   "end": 24.71
+  },
+  {
+   "text": "glasses.",
+   "start": 24.72,
+   "end": 25.09
+  },
+  {
+   "text": "Her",
+   "start": 26.0,
+   "end": 26.47
+  },
+  {
+   "text": "mother",
+   "start": 26.48,
+   "end": 26.68
+  },
+  {
+   "text": "is",
+   "start": 27.36,
+   "end": 27.68
+  },
+  {
+   "text": "gone.",
+   "start": 27.68,
+   "end": 27.99
+  },
+  {
+   "text": "But",
+   "start": 29.28,
+   "end": 29.51
+  },
+  {
+   "text": "her",
+   "start": 29.52,
+   "end": 29.76
+  },
+  {
+   "text": "father",
+   "start": 29.76,
+   "end": 30.18
+  },
+  {
+   "text": "once",
+   "start": 30.24,
+   "end": 30.51
+  },
+  {
+   "text": "told",
+   "start": 30.56,
+   "end": 30.95
+  },
+  {
+   "text": "her:",
+   "start": 30.96,
+   "end": 31.0
+  },
+  {
+   "text": "if",
+   "start": 31.6,
+   "end": 31.83
+  },
+  {
+   "text": "you're",
+   "start": 31.84,
+   "end": 32.15
+  },
+  {
+   "text": "lost",
+   "start": 32.16,
+   "end": 32.47
+  },
+  {
+   "text": "in",
+   "start": 32.48,
+   "end": 32.55
+  },
+  {
+   "text": "the",
+   "start": 32.56,
+   "end": 32.71
+  },
+  {
+   "text": "jungle,",
+   "start": 32.72,
+   "end": 32.97
+  },
+  {
+   "text": "find",
+   "start": 33.76,
+   "end": 34.07
+  },
+  {
+   "text": "water.",
+   "start": 34.08,
+   "end": 34.6
+  },
+  {
+   "text": "Water",
+   "start": 35.04,
+   "end": 35.52
+  },
+  {
+   "text": "leads",
+   "start": 35.52,
+   "end": 36.31
+  },
+  {
+   "text": "to",
+   "start": 36.32,
+   "end": 36.58
+  },
+  {
+   "text": "people.",
+   "start": 36.64,
+   "end": 36.68
+  },
+  {
+   "text": "So",
+   "start": 37.6,
+   "end": 37.75
+  },
+  {
+   "text": "she",
+   "start": 37.76,
+   "end": 38.0
+  },
+  {
+   "text": "finds",
+   "start": 38.0,
+   "end": 38.31
+  },
+  {
+   "text": "a",
+   "start": 38.32,
+   "end": 38.46
+  },
+  {
+   "text": "stream.",
+   "start": 38.48,
+   "end": 38.86
+  },
+  {
+   "text": "And",
+   "start": 39.36,
+   "end": 39.52
+  },
+  {
+   "text": "she",
+   "start": 39.52,
+   "end": 39.74
+  },
+  {
+   "text": "follows",
+   "start": 39.76,
+   "end": 40.31
+  },
+  {
+   "text": "it.",
+   "start": 40.48,
+   "end": 40.52
+  },
+  {
+   "text": "Day",
+   "start": 41.12,
+   "end": 41.52
+  },
+  {
+   "text": "after",
+   "start": 41.68,
+   "end": 42.23
+  },
+  {
+   "text": "day.",
+   "start": 42.24,
+   "end": 42.46
+  },
+  {
+   "text": "Through",
+   "start": 43.04,
+   "end": 43.36
+  },
+  {
+   "text": "rain,",
+   "start": 43.36,
+   "end": 43.9
+  },
+  {
+   "text": "leeches,",
+   "start": 44.08,
+   "end": 44.87
+  },
+  {
+   "text": "and",
+   "start": 44.88,
+   "end": 45.03
+  },
+  {
+   "text": "a",
+   "start": 45.04,
+   "end": 45.2
+  },
+  {
+   "text": "wound",
+   "start": 45.2,
+   "end": 45.58
+  },
+  {
+   "text": "full",
+   "start": 45.6,
+   "end": 45.84
+  },
+  {
+   "text": "of",
+   "start": 45.84,
+   "end": 46.0
+  },
+  {
+   "text": "maggots.",
+   "start": 46.0,
+   "end": 46.64
+  },
+  {
+   "text": "On",
+   "start": 47.36,
+   "end": 47.59
+  },
+  {
+   "text": "the",
+   "start": 47.6,
+   "end": 47.75
+  },
+  {
+   "text": "ninth",
+   "start": 47.76,
+   "end": 48.23
+  },
+  {
+   "text": "day,",
+   "start": 48.24,
+   "end": 48.37
+  },
+  {
+   "text": "she",
+   "start": 48.72,
+   "end": 48.87
+  },
+  {
+   "text": "finds",
+   "start": 48.88,
+   "end": 49.2
+  },
+  {
+   "text": "a",
+   "start": 49.2,
+   "end": 49.36
+  },
+  {
+   "text": "hut.",
+   "start": 49.36,
+   "end": 49.59
+  },
+  {
+   "text": "Then",
+   "start": 50.24,
+   "end": 50.47
+  },
+  {
+   "text": "loggers",
+   "start": 50.48,
+   "end": 51.27
+  },
+  {
+   "text": "find",
+   "start": 51.28,
+   "end": 51.53
+  },
+  {
+   "text": "her.",
+   "start": 51.6,
+   "end": 51.64
+  },
+  {
+   "text": "Ninety-two",
+   "start": 52.8,
+   "end": 53.82
+  },
+  {
+   "text": "people",
+   "start": 54.08,
+   "end": 54.3
+  },
+  {
+   "text": "were",
+   "start": 54.32,
+   "end": 54.55
+  },
+  {
+   "text": "on",
+   "start": 54.56,
+   "end": 54.79
+  },
+  {
+   "text": "that",
+   "start": 54.8,
+   "end": 55.03
+  },
+  {
+   "text": "plane.",
+   "start": 55.04,
+   "end": 55.4
+  },
+  {
+   "text": "Only",
+   "start": 56.24,
+   "end": 56.79
+  },
+  {
+   "text": "one",
+   "start": 56.8,
+   "end": 57.03
+  },
+  {
+   "text": "survived.",
+   "start": 57.12,
+   "end": 57.97
+  },
+  {
+   "text": "Because",
+   "start": 58.96,
+   "end": 59.27
+  },
+  {
+   "text": "she",
+   "start": 59.28,
+   "end": 59.52
+  },
+  {
+   "text": "remembered...",
+   "start": 59.52,
+   "end": 60.05
+  },
+  {
+   "text": "follow",
+   "start": 61.04,
+   "end": 61.58
+  },
+  {
+   "text": "the",
+   "start": 61.76,
+   "end": 62.0
+  },
+  {
+   "text": "water.",
+   "start": 62.0,
+   "end": 62.34
+  }
+ ],
+ "heard": "December 1971. A plane over the Amazon flies into a storm. Lightning strikes. The plane breaks apart. 17-year-old Julian Kepke falls two miles, still strapped to her seat. She wakes up on the jungle floor, alone. Collarbone broken. One shoe. No glasses. Her mother is gone. But her father once told her, if you're lost in the jungle, find water. Water leads to people. So she finds a stream, and she follows it, day after day, through rain, leeches, and a wound full of maggots. On the ninth day, she finds a hut. Then loggers find her. 92 people were on that plane. Only one survived. Because she remembered, follow the water.",
+ "missed": 3
+}
