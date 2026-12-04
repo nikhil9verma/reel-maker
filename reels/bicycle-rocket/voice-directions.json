@@ -1,0 +1,74 @@
+{
+  "_about": "Per-scene acting directions for expressive TTS (Gemini). style = sustained delivery; <tags> inline vocal events ([...] for Gemini 3.1). Campfire-story mode: brisk clipped phrases; weighty lines lower and quieter, not slower; hush before reveals; lowest at the end.",
+  "persona": "A gripping storyteller telling an amazing true story at night. Brisk and alive, never an announcer. Tight pauses.",
+  "breakBefore": [
+    "poor",
+    "bishop",
+    "launch-eve"
+  ],
+  "scenes": {
+    "hook-bike": {
+      "style": "hushed and intriguing, leaning in, a smile breaking through on 'bicycle'"
+    },
+    "hook-church": {
+      "style": "playful disbelief, quick"
+    },
+    "poor": {
+      "style": "matter-of-fact, sombre, steady"
+    },
+    "dream": {
+      "style": "warm, a small wonder-filled lift on 'rockets'"
+    },
+    "laugh": {
+      "style": "mocking, a sneer, quick"
+    },
+    "thumba": {
+      "style": "energised, the plot moving, brisk"
+    },
+    "problem": {
+      "style": "sudden tension, quieter, suspenseful"
+    },
+    "bishop": {
+      "style": "gentle and serious, the room going quiet"
+    },
+    "children": {
+      "style": "soft and tender, an old priest speaking to his flock"
+    },
+    "amen": {
+      "style": "quiet build, then warm and moved on 'Amen'"
+    },
+    "lab": {
+      "style": "excited, building momentum"
+    },
+    "launch-eve": {
+      "style": "hushed suspense, then dread on 'everything goes wrong'"
+    },
+    "payload": {
+      "style": "urgent, fast, problem-solving energy"
+    },
+    "crane": {
+      "style": "urgent, then proud and strained on 'with their own arms'"
+    },
+    "count-0": {
+      "style": "tense, heavy"
+    },
+    "count-1": {
+      "style": "tense, heavier"
+    },
+    "count-2": {
+      "style": "holding breath"
+    },
+    "liftoff": {
+      "style": "explosive joy, shouted"
+    },
+    "glow": {
+      "style": "breathless wonder, then proud and slow on 'India has touched space'"
+    },
+    "moral": {
+      "style": "lowest and most intimate of the story, warm, a knowing smile on the last line"
+    },
+    "hook-kalam": {
+      "style": "drops low and quiet, full of awe, like sharing a secret"
+    }
+  }
+}

@@ -19,6 +19,7 @@ const AUTO_SFX = {
   route: 'scribble',
   marker: 'blip',
   react: 'boing-soft',
+  fire: 'cannon',
 };
 
 export function resolve(id, {showSafeArea = false} = {}) {
@@ -68,11 +69,15 @@ export function resolve(id, {showSafeArea = false} = {}) {
     (s.map?.routes ?? []).forEach((r, j) => (t[`route:${j}`] = when(r, 0.3 + j * 0.6)));
     (s.map?.markers ?? []).forEach((m, j) => (t[`marker:${j}`] = when(m, 0.2 + j * 0.4)));
     (s.characters ?? []).forEach((c, j) => c.react && (t[`react:${j}`] = when(c.react, (end - start) / 2)));
+    (s.objects ?? []).forEach((o, j) => {
+      if (o.onWord || o.at !== undefined) t[`obj:${j}`] = when(o);
+      if (o.fireOnWord || o.fireAt !== undefined) t[`fire:${j}`] = find(o.fireOnWord) ?? start + (o.fireAt ?? 0);
+    });
     if (s.impactOnWord) t.impact = find(s.impactOnWord);
     if (s.camera?.shakeOnWord || s.camera?.shakeAt !== undefined) t.shake = find(s.camera.shakeOnWord) ?? start + (s.camera.shakeAt ?? 0);
     if (t.impact !== undefined && t.shake === undefined) t.shake = t.impact;
 
-    for (const c of s.sfx ?? []) sfx.push({file: c.sfx, at: when(c, 0), gainDb: c.gainDb ?? 0});
+    for (const c of s.sfx ?? []) sfx.push({file: c.sfx, at: when(c, 0), gainDb: c.gainDb ?? 0, ...(c.dur ? {dur: c.dur} : {})});
     if (auto) {
       const tr = s.transition;
       if (i > 0 && tr && AUTO_SFX.transition[tr]) sfx.push({file: AUTO_SFX.transition[tr], at: Math.max(0, start - 0.05), gainDb: -4});
@@ -83,6 +88,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
         if (key.startsWith('label:')) sfx.push({file: AUTO_SFX.label, at: t[key], gainDb: -8});
         if (key.startsWith('route:')) sfx.push({file: AUTO_SFX.route, at: t[key], gainDb: -8});
         if (key.startsWith('marker:')) sfx.push({file: AUTO_SFX.marker, at: t[key], gainDb: -8});
+        if (key.startsWith('fire:') && ['cannon', 'ship'].includes((s.objects ?? [])[Number(key.slice(5))]?.kind)) sfx.push({file: AUTO_SFX.fire, at: t[key], gainDb: -5});
         if (key.startsWith('react:')) sfx.push({file: AUTO_SFX.react, at: t[key], gainDb: -9});
       });
     }
@@ -99,6 +105,13 @@ export function resolve(id, {showSafeArea = false} = {}) {
     return {...s, background, start, end, words: ws, t};
   });
 
+  const byId = Object.fromEntries(scenes.map((s) => [s.id, s]));
+  const score = (sb.score ?? []).map((c) => {
+    const a = byId[c.from];
+    const b = byId[c.to ?? c.from];
+    if (!a || !b) throw new Error(`[resolve] score cue ${c.track}: unknown scene ${c.from}/${c.to}`);
+    return {...c, start: Math.max(0, a.start + (c.shift ?? 0)), end: b.end + (c.endShift ?? 0)};
+  });
   const mix = path.join(publicDir(id), 'mix.wav');
   const timeline = {
     id,
@@ -111,8 +124,11 @@ export function resolve(id, {showSafeArea = false} = {}) {
     scenes,
     sfx: sfx.sort((a, b) => a.at - b.at),
     music: sb.music,
+    scoreLufs: sb.scoreLufs,
+    score,
     audio: fs.existsSync(mix) ? `reels/${id}/mix.wav` : undefined,
     showSafeArea,
+    ...(sb.watermark !== undefined ? {watermark: sb.watermark} : {}),
   };
   writeJson(path.join(dir, 'timeline.json'), timeline);
   return timeline;

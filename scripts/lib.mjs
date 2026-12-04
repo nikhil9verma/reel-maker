@@ -49,4 +49,4 @@ export function args(argv = process.argv.slice(2)) {
 }
 
 /** Redact anything that looks like a secret before it reaches a log. */
-export const redact = (s) => String(s).replace(/(sk[-_][A-Za-z0-9_-]{8,}|[a-f0-9]{40,})/g, '[redacted]');
+export const redact = (s) => String(s).replace(/(sk[-_][A-Za-z0-9_-]{8,}|AIza[A-Za-z0-9_-]{20,}|AQ\.[A-Za-z0-9_-]{20,}|[a-f0-9]{40,})/g, '[redacted]');

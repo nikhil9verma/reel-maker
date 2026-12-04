@@ -1,0 +1,852 @@
+[
+  {
+    "text": "A",
+    "start": 0,
+    "end": 0.093
+  },
+  {
+    "text": "farmer",
+    "start": 0.186,
+    "end": 0.499
+  },
+  {
+    "text": "shot",
+    "start": 0.546,
+    "end": 0.743
+  },
+  {
+    "text": "a",
+    "start": 0.778,
+    "end": 0.813
+  },
+  {
+    "text": "pig.",
+    "start": 0.859,
+    "end": 1.3
+  },
+  {
+    "text": "So",
+    "start": 1.474,
+    "end": 1.649
+  },
+  {
+    "text": "Britain",
+    "start": 1.707,
+    "end": 1.985
+  },
+  {
+    "text": "sent",
+    "start": 2.055,
+    "end": 2.276
+  },
+  {
+    "text": "warships.",
+    "start": 2.345,
+    "end": 3.576
+  },
+  {
+    "text": "1859.",
+    "start": 3.576,
+    "end": 4.714
+  },
+  {
+    "text": "One",
+    "start": 4.876,
+    "end": 5.109
+  },
+  {
+    "text": "tiny",
+    "start": 5.143,
+    "end": 5.41
+  },
+  {
+    "text": "island,",
+    "start": 5.48,
+    "end": 5.898
+  },
+  {
+    "text": "stuck",
+    "start": 6.002,
+    "end": 6.258
+  },
+  {
+    "text": "between",
+    "start": 6.316,
+    "end": 6.583
+  },
+  {
+    "text": "America",
+    "start": 6.629,
+    "end": 7.024
+  },
+  {
+    "text": "and",
+    "start": 7.082,
+    "end": 7.175
+  },
+  {
+    "text": "British",
+    "start": 7.233,
+    "end": 7.523
+  },
+  {
+    "text": "Canada.",
+    "start": 7.57,
+    "end": 8.057
+  },
+  {
+    "text": "Both",
+    "start": 8.243,
+    "end": 8.487
+  },
+  {
+    "text": "claim",
+    "start": 8.545,
+    "end": 8.789
+  },
+  {
+    "text": "it.",
+    "start": 8.847,
+    "end": 9.091
+  },
+  {
+    "text": "So",
+    "start": 9.346,
+    "end": 9.474
+  },
+  {
+    "text": "both",
+    "start": 9.532,
+    "end": 9.718
+  },
+  {
+    "text": "just...",
+    "start": 9.776,
+    "end": 10.17
+  },
+  {
+    "text": "live",
+    "start": 10.461,
+    "end": 10.658
+  },
+  {
+    "text": "there.",
+    "start": 10.693,
+    "end": 11.041
+  },
+  {
+    "text": "Then",
+    "start": 11.448,
+    "end": 11.633
+  },
+  {
+    "text": "American",
+    "start": 11.68,
+    "end": 12.063
+  },
+  {
+    "text": "farmer",
+    "start": 12.121,
+    "end": 12.4
+  },
+  {
+    "text": "Lyman",
+    "start": 12.458,
+    "end": 12.748
+  },
+  {
+    "text": "Cutlar",
+    "start": 12.818,
+    "end": 13.166
+  },
+  {
+    "text": "catches",
+    "start": 13.224,
+    "end": 13.537
+  },
+  {
+    "text": "a",
+    "start": 13.584,
+    "end": 13.607
+  },
+  {
+    "text": "pig",
+    "start": 13.665,
+    "end": 13.862
+  },
+  {
+    "text": "eating",
+    "start": 13.944,
+    "end": 14.222
+  },
+  {
+    "text": "his",
+    "start": 14.257,
+    "end": 14.35
+  },
+  {
+    "text": "potatoes.",
+    "start": 14.396,
+    "end": 15.557
+  },
+  {
+    "text": "Again.",
+    "start": 15.557,
+    "end": 16.254
+  },
+  {
+    "text": "So",
+    "start": 16.254,
+    "end": 16.405
+  },
+  {
+    "text": "he",
+    "start": 16.486,
+    "end": 16.533
+  },
+  {
+    "text": "shoots",
+    "start": 16.579,
+    "end": 16.869
+  },
+  {
+    "text": "it.",
+    "start": 16.927,
+    "end": 17.694
+  },
+  {
+    "text": "The",
+    "start": 17.694,
+    "end": 17.822
+  },
+  {
+    "text": "pig",
+    "start": 17.868,
+    "end": 18.066
+  },
+  {
+    "text": "belongs",
+    "start": 18.135,
+    "end": 18.472
+  },
+  {
+    "text": "to",
+    "start": 18.518,
+    "end": 18.576
+  },
+  {
+    "text": "a",
+    "start": 18.646,
+    "end": 18.669
+  },
+  {
+    "text": "British",
+    "start": 18.727,
+    "end": 19.029
+  },
+  {
+    "text": "company.",
+    "start": 19.076,
+    "end": 19.784
+  },
+  {
+    "text": "Cutlar",
+    "start": 19.783,
+    "end": 20.166
+  },
+  {
+    "text": "offers",
+    "start": 20.224,
+    "end": 20.503
+  },
+  {
+    "text": "ten",
+    "start": 20.549,
+    "end": 20.723
+  },
+  {
+    "text": "dollars.",
+    "start": 20.781,
+    "end": 21.199
+  },
+  {
+    "text": "They",
+    "start": 21.281,
+    "end": 21.443
+  },
+  {
+    "text": "want",
+    "start": 21.478,
+    "end": 21.652
+  },
+  {
+    "text": "a",
+    "start": 21.687,
+    "end": 21.71
+  },
+  {
+    "text": "hundred.",
+    "start": 21.768,
+    "end": 22.43
+  },
+  {
+    "text": "The",
+    "start": 22.43,
+    "end": 22.581
+  },
+  {
+    "text": "British",
+    "start": 22.639,
+    "end": 22.964
+  },
+  {
+    "text": "threaten",
+    "start": 23.034,
+    "end": 23.394
+  },
+  {
+    "text": "to",
+    "start": 23.452,
+    "end": 23.51
+  },
+  {
+    "text": "arrest",
+    "start": 23.579,
+    "end": 23.904
+  },
+  {
+    "text": "him.",
+    "start": 23.963,
+    "end": 24.613
+  },
+  {
+    "text": "So",
+    "start": 24.613,
+    "end": 24.787
+  },
+  {
+    "text": "the",
+    "start": 24.857,
+    "end": 24.926
+  },
+  {
+    "text": "Americans",
+    "start": 24.996,
+    "end": 25.577
+  },
+  {
+    "text": "call",
+    "start": 25.646,
+    "end": 25.855
+  },
+  {
+    "text": "in",
+    "start": 25.925,
+    "end": 25.983
+  },
+  {
+    "text": "the",
+    "start": 26.018,
+    "end": 26.087
+  },
+  {
+    "text": "army.",
+    "start": 26.169,
+    "end": 26.691
+  },
+  {
+    "text": "Captain",
+    "start": 27.051,
+    "end": 27.469
+  },
+  {
+    "text": "George",
+    "start": 27.55,
+    "end": 27.887
+  },
+  {
+    "text": "Pickett",
+    "start": 27.933,
+    "end": 28.293
+  },
+  {
+    "text": "lands",
+    "start": 28.398,
+    "end": 28.793
+  },
+  {
+    "text": "with",
+    "start": 28.839,
+    "end": 28.978
+  },
+  {
+    "text": "sixty-four",
+    "start": 29.025,
+    "end": 29.675
+  },
+  {
+    "text": "soldiers.",
+    "start": 29.756,
+    "end": 30.476
+  },
+  {
+    "text": "Britain",
+    "start": 31.045,
+    "end": 31.416
+  },
+  {
+    "text": "answers...",
+    "start": 31.498,
+    "end": 32.171
+  },
+  {
+    "text": "with",
+    "start": 32.531,
+    "end": 32.728
+  },
+  {
+    "text": "warships.",
+    "start": 32.775,
+    "end": 33.901
+  },
+  {
+    "text": "By",
+    "start": 33.901,
+    "end": 34.087
+  },
+  {
+    "text": "August:",
+    "start": 34.168,
+    "end": 34.656
+  },
+  {
+    "text": "461",
+    "start": 34.714,
+    "end": 35.561
+  },
+  {
+    "text": "Americans",
+    "start": 36.281,
+    "end": 36.896
+  },
+  {
+    "text": "and",
+    "start": 36.943,
+    "end": 37.047
+  },
+  {
+    "text": "fourteen",
+    "start": 37.117,
+    "end": 37.523
+  },
+  {
+    "text": "cannons,",
+    "start": 37.605,
+    "end": 38.208
+  },
+  {
+    "text": "dug",
+    "start": 38.336,
+    "end": 38.568
+  },
+  {
+    "text": "in.",
+    "start": 38.649,
+    "end": 39.381
+  },
+  {
+    "text": "Facing",
+    "start": 39.381,
+    "end": 39.857
+  },
+  {
+    "text": "British",
+    "start": 39.927,
+    "end": 40.263
+  },
+  {
+    "text": "warships",
+    "start": 40.333,
+    "end": 40.937
+  },
+  {
+    "text": "carrying",
+    "start": 41.134,
+    "end": 41.54
+  },
+  {
+    "text": "over",
+    "start": 41.61,
+    "end": 41.796
+  },
+  {
+    "text": "two",
+    "start": 41.866,
+    "end": 42.051
+  },
+  {
+    "text": "thousand",
+    "start": 42.133,
+    "end": 42.539
+  },
+  {
+    "text": "men.",
+    "start": 42.62,
+    "end": 43.061
+  },
+  {
+    "text": "One",
+    "start": 43.549,
+    "end": 43.804
+  },
+  {
+    "text": "wrong",
+    "start": 43.839,
+    "end": 44.071
+  },
+  {
+    "text": "shot...",
+    "start": 44.153,
+    "end": 44.71
+  },
+  {
+    "text": "and",
+    "start": 45.07,
+    "end": 45.232
+  },
+  {
+    "text": "two",
+    "start": 45.302,
+    "end": 45.488
+  },
+  {
+    "text": "nations",
+    "start": 45.569,
+    "end": 46.01
+  },
+  {
+    "text": "go",
+    "start": 46.092,
+    "end": 46.231
+  },
+  {
+    "text": "to",
+    "start": 46.312,
+    "end": 46.382
+  },
+  {
+    "text": "war.",
+    "start": 46.451,
+    "end": 47.462
+  },
+  {
+    "text": "Over",
+    "start": 47.462,
+    "end": 47.764
+  },
+  {
+    "text": "a",
+    "start": 47.822,
+    "end": 47.845
+  },
+  {
+    "text": "pig.",
+    "start": 47.903,
+    "end": 48.855
+  },
+  {
+    "text": "But",
+    "start": 48.855,
+    "end": 49.041
+  },
+  {
+    "text": "the",
+    "start": 49.064,
+    "end": 49.134
+  },
+  {
+    "text": "British",
+    "start": 49.18,
+    "end": 49.47
+  },
+  {
+    "text": "admiral",
+    "start": 49.54,
+    "end": 49.9
+  },
+  {
+    "text": "in",
+    "start": 49.946,
+    "end": 50.016
+  },
+  {
+    "text": "charge",
+    "start": 50.086,
+    "end": 50.515
+  },
+  {
+    "text": "says",
+    "start": 50.608,
+    "end": 50.852
+  },
+  {
+    "text": "no.",
+    "start": 50.922,
+    "end": 51.827
+  },
+  {
+    "text": "He",
+    "start": 51.827,
+    "end": 51.955
+  },
+  {
+    "text": "won't",
+    "start": 52.013,
+    "end": 52.222
+  },
+  {
+    "text": "drag",
+    "start": 52.268,
+    "end": 52.547
+  },
+  {
+    "text": "two",
+    "start": 52.593,
+    "end": 52.814
+  },
+  {
+    "text": "great",
+    "start": 52.884,
+    "end": 53.104
+  },
+  {
+    "text": "nations",
+    "start": 53.162,
+    "end": 53.534
+  },
+  {
+    "text": "into",
+    "start": 53.592,
+    "end": 53.766
+  },
+  {
+    "text": "a",
+    "start": 53.859,
+    "end": 53.882
+  },
+  {
+    "text": "war,",
+    "start": 53.94,
+    "end": 54.393
+  },
+  {
+    "text": "quote,",
+    "start": 54.59,
+    "end": 55.008
+  },
+  {
+    "text": "over",
+    "start": 55.147,
+    "end": 55.403
+  },
+  {
+    "text": "a",
+    "start": 55.438,
+    "end": 55.461
+  },
+  {
+    "text": "squabble",
+    "start": 55.519,
+    "end": 55.914
+  },
+  {
+    "text": "about",
+    "start": 55.937,
+    "end": 56.158
+  },
+  {
+    "text": "a",
+    "start": 56.204,
+    "end": 56.239
+  },
+  {
+    "text": "pig.",
+    "start": 56.297,
+    "end": 56.982
+  },
+  {
+    "text": "So",
+    "start": 56.982,
+    "end": 57.11
+  },
+  {
+    "text": "instead,",
+    "start": 57.168,
+    "end": 57.586
+  },
+  {
+    "text": "they",
+    "start": 57.621,
+    "end": 57.771
+  },
+  {
+    "text": "share",
+    "start": 57.818,
+    "end": 58.027
+  },
+  {
+    "text": "the",
+    "start": 58.062,
+    "end": 58.131
+  },
+  {
+    "text": "island.",
+    "start": 58.201,
+    "end": 58.665
+  },
+  {
+    "text": "For",
+    "start": 59.014,
+    "end": 59.141
+  },
+  {
+    "text": "twelve",
+    "start": 59.176,
+    "end": 59.478
+  },
+  {
+    "text": "years.",
+    "start": 59.513,
+    "end": 60.012
+  },
+  {
+    "text": "The",
+    "start": 60.361,
+    "end": 60.477
+  },
+  {
+    "text": "officers",
+    "start": 60.535,
+    "end": 60.918
+  },
+  {
+    "text": "even",
+    "start": 60.976,
+    "end": 61.185
+  },
+  {
+    "text": "shared",
+    "start": 61.243,
+    "end": 61.522
+  },
+  {
+    "text": "whisky",
+    "start": 61.58,
+    "end": 61.881
+  },
+  {
+    "text": "and",
+    "start": 61.916,
+    "end": 61.998
+  },
+  {
+    "text": "cigars.",
+    "start": 62.056,
+    "end": 63.159
+  },
+  {
+    "text": "In",
+    "start": 63.158,
+    "end": 63.321
+  },
+  {
+    "text": "1872,",
+    "start": 63.367,
+    "end": 64.226
+  },
+  {
+    "text": "the",
+    "start": 64.273,
+    "end": 64.354
+  },
+  {
+    "text": "German",
+    "start": 64.412,
+    "end": 64.725
+  },
+  {
+    "text": "Kaiser",
+    "start": 64.795,
+    "end": 65.178
+  },
+  {
+    "text": "settles",
+    "start": 65.236,
+    "end": 65.573
+  },
+  {
+    "text": "it.",
+    "start": 65.631,
+    "end": 65.91
+  },
+  {
+    "text": "America",
+    "start": 66.49,
+    "end": 66.92
+  },
+  {
+    "text": "gets",
+    "start": 66.978,
+    "end": 67.163
+  },
+  {
+    "text": "the",
+    "start": 67.198,
+    "end": 67.28
+  },
+  {
+    "text": "island.",
+    "start": 67.349,
+    "end": 67.988
+  },
+  {
+    "text": "Total",
+    "start": 67.988,
+    "end": 68.348
+  },
+  {
+    "text": "casualties",
+    "start": 68.418,
+    "end": 68.917
+  },
+  {
+    "text": "of",
+    "start": 68.963,
+    "end": 69.01
+  },
+  {
+    "text": "the",
+    "start": 69.056,
+    "end": 69.126
+  },
+  {
+    "text": "Pig",
+    "start": 69.172,
+    "end": 69.358
+  },
+  {
+    "text": "War?",
+    "start": 69.416,
+    "end": 70.171
+  },
+  {
+    "text": "One",
+    "start": 70.171,
+    "end": 70.473
+  },
+  {
+    "text": "pig.",
+    "start": 70.519,
+    "end": 71.1
+  }
+]

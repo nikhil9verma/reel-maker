@@ -3,6 +3,7 @@ import {AbsoluteFill, interpolate, random, spring, useVideoConfig} from 'remotio
 import {Pawn} from './Pawn';
 import {BackgroundLayer} from './Backgrounds';
 import {MapView} from './MapView';
+import {ObjectView} from './Objects';
 import {HistoryStamp, ImpactFrame, Punch, TapeLabel} from './Overlays';
 import type {CharacterSpec, Crowd, Placement, ResolvedScene, Word} from '../lib/types';
 
@@ -56,6 +57,7 @@ const Character: React.FC<{p: Placement; spec: CharacterSpec; scene: ResolvedSce
         sweat={p.sweat}
         tears={p.tears}
         anger={p.anger}
+        ghost={p.ghost}
         mouthOpen={p.talking ? mouthFor(scene.words, t) : 0}
       />
     </div>
@@ -137,17 +139,23 @@ export const SceneView: React.FC<{scene: ResolvedScene; cast: Record<string, Cha
       <AbsoluteFill style={{transform: cameraTransform(scene, t)}}>
         <BackgroundLayer bg={scene.background} t={t} />
         {scene.map && <MapView map={scene.map} times={scene.t} />}
+        {(scene.objects ?? []).map((o, i) =>
+          o.behind === false ? null : <ObjectView key={`o${i}`} o={o} t={t} sceneStart={scene.start} at={scene.t[`obj:${i}`]} fire={scene.t[`fire:${i}`]} idx={i} />,
+        )}
         {(scene.crowds ?? []).map((c, i) => cast[c.who] && <CrowdView key={i} c={c} spec={cast[c.who]} t={t} local={local} />)}
         {(scene.characters ?? [])
           .map((p, i) => ({p, i}))
           .sort((a, b) => a.p.y - b.p.y)
           .map(({p, i}) => (cast[p.who] ? <Character key={i} p={p} spec={cast[p.who]} scene={scene} t={t} idx={i} /> : null))}
+        {(scene.objects ?? []).map((o, i) =>
+          o.behind === false ? <ObjectView key={`of${i}`} o={o} t={t} sceneStart={scene.start} at={scene.t[`obj:${i}`]} fire={scene.t[`fire:${i}`]} idx={i} /> : null,
+        )}
       </AbsoluteFill>
       {(scene.labels ?? []).map((l, i) => (
         <TapeLabel key={i} kicker={l.kicker} title={l.title} at={scene.t[`label:${i}`]} hold={l.hold} x={l.x} y={l.y} tilt={l.tilt} />
       ))}
       {scene.stamp && <HistoryStamp text={scene.stamp.text} sub={scene.stamp.sub} at={scene.t.stamp} x={scene.stamp.x} y={scene.stamp.y} />}
-      {scene.punch && <Punch text={scene.punch.text} at={scene.t.punch} color={scene.punch.color} />}
+      {scene.punch && <Punch text={scene.punch.text} at={scene.t.punch} color={scene.punch.color} y={scene.punch.y} />}
       {scene.t.impact !== undefined && <ImpactFrame at={scene.t.impact} />}
     </AbsoluteFill>
   );

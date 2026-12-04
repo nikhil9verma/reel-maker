@@ -12,7 +12,9 @@ timeline.json ──► mix.py ──► mix.wav     (music ducked under voice, 
 ```
 
 The production brief and style analysis live in the project files (`reel-production-system.md`,
-`editing-style.md`). The brand rules are in [docs/BRAND.md](docs/BRAND.md).
+`editing-style.md`). The brand rules are in [docs/BRAND.md](docs/BRAND.md); the full animation style guide (art style,
+measured colors, characters, text, camera, transitions, composition) is [docs/STYLE-GUIDE.md](docs/STYLE-GUIDE.md).
+Read it before storyboarding a reel.
 
 ## Setup
 
@@ -48,7 +50,9 @@ See `reels/_test/storyboard.json` for a working example and `src/lib/types.ts` f
 - **No hand timing.** Each scene has its `narration`; scene boundaries come from the TTS word timestamps.
 - **Cues anchor to words**: `"onWord": "betrayed"` fires on the first matching word in that scene. `"at": 1.2` is seconds from scene start.
 - `[beat]` in narration inserts a deliberate silence (0.55 s; `[pause 0.8]` for a custom length). `pauseAfter` adds silence after a scene, e.g. before a reveal.
-- Long natural pauses are tightened to 0.34 s after sentences, 0.18 s after commas, 0.28 s elsewhere (`--max-gap` etc. to change).
+- Long natural pauses are tightened to 0.38 s after sentences, 0.22 s after commas, 0.28 s elsewhere (`--max-gap` etc. to change), and no natural pause is ever longer than 0.8 s (`--max-pause`).
+- `delivery` per scene: `light`, `normal`, `tense`, `action`, `weighty`, `punchline` (or explicit `{speed, stability, style, gapScale, gainDb}`). Weighty is lower and about 2 dB quieter with more pauses; action is run-on and 1 dB louder. Numbers come from the reference-reel analysis in editing-style.md section 13.
+- `scripts/analyze_reference.py <video> [--lang hi]` measures a reel's pace, pauses, pitch, loudness, music bed, SFX hits and cuts, and transcribes it. Use it on reference reels and as QA on our own renders.
 - Per scene: `background`, `camera` (push-in, pull-out, pan, rise, drift, shake on a word), `characters` (expression, pose, entrance, mid-scene `react`, lip-flap with `talking`), `crowds`, `labels` (tape labels), `stamp` (the signature date stamp), `punch` (big word), `map` (land shapes, self-drawing routes, markers), `impactOnWord`, `transition` (cut, ink, whip, flash), `sfx`.
 - Automatic SFX: transitions get whooshes, stamps get the stamp hit, punches pop, impacts boom, labels/routes/markers/reactions get small cues. Set `"autoSfx": false` to turn off.
 - `keywords` / `keywordsAlt` are highlighted in captions (accent orange / teal).
@@ -63,8 +67,50 @@ Mix chain: voice high-pass, presence EQ and light compression; music looped to l
 side-chain ducked about 8 dB under speech; SFX at cue times; limiter; two-pass loudnorm to
 −14 LUFS integrated, true peak ≤ −1 dBTP. The mixer prints the measured result.
 
+## Voice (chosen 2026-12-03)
+
+Default narration: **Gemini 3.1 Flash TTS, voice Algenib** (deep, gravelly), sped up 8% (nikhi: +20% was too fast; keep it a bit slow), with per-line acting directions from `reels/<id>/voice-directions.json`. Picked by nikhi from a blind-ish test against Gemini 3.8 (Indian storyteller), Kokoro and ElevenLabs George. `--provider elevenlabs|kokoro` still work. Free Gemini key: 10 TTS requests/day per model (a reel takes about 6). QA with `node scripts/critic.mjs <id> <audio-or-video>`.
+
 ## Status of external services (2026-12-03)
 
 - **ElevenLabs:** key works on the **free plan** (10,000 credits/month). TTS with timestamps and sound effects work. "Spuds Oxley - Grandpa" (`NOpBlnGInO9m6vDvFkFC`) is in the account, but ElevenLabs does not allow library voices over the API on the free plan, and the Music API needs a paid plan. Free-plan output is also non-commercial with attribution required. Until upgrading, `ELEVENLABS_VOICE_ID` can point at a premade voice (the test used George, `JBFqnCBsd6RMkjVDRZzb`).
 - **OpenAI images:** key works, but the account has no API credits (HTTP 429 `insufficient_quota`). Image scenes fall back to drawn backgrounds until credits are added.
 - **Pixabay:** blocks automated downloads (HTTP 403), so the library is in-house synthesised plus ElevenLabs SFX.
+
+## Scene objects (added for the Pig War reel)
+
+`objects` in a scene places drawn set pieces: `ship` (variant `uk`/`us`, `bob`, `drift`, `fireOnWord`), `cannon` (`fireOnWord` adds smoke and a cannon SFX),
+`potatoes`, `cabin`, `flag` (`us`/`uk`), `grave` (`text`, `|` for a new line), `bottle`, `coin` (`text`), `fence`, `island`, `smoke`.
+Each takes `x`, `y` (bottom centre), `scale`, `facing`, `enter` and an optional `onWord`/`at`; `behind: false` draws it in front of characters.
+Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide-hat` / `pickelhaube`, props `rifle` / `telescope`; punches take `y`.
+`node scripts/stills.mjs <props.json> <outdir> <frames>` renders half-res QA stills without a full render.
+
+## Added for the Thumba rocket reel (`bicycle-rocket`)
+
+- Objects: `bicycle` (variant `cargo` carries a rocket nose cone; wheels spin when it slides or drifts), `rocket` (sounding rocket on a launch rail; `fireOnWord`/`fireAt` = lift-off with flame and smoke), `church`, `palm`, `glowcloud` (spreading orange sodium cloud), `moon`, `lander` (`fireAt` = time of touchdown; hovers with a burn before it, dust after), `newspaper` (cartoon page, `text` = masthead), `planet` (Mars with an orbiting probe).
+- Backgrounds `space` and `lunar`; headgear `mitre`.
+- Storyboard `voiceSpeed`: multiplies every scene's TTS speed (George reads slowly; capped at 1.2).
+- Storyboard `scoreLufs`: each score cue is matched to this loudness before its `gainDb`, so cues from different sources sit at the same level (ElevenLabs cues can differ by 25+ dB).
+- Storyboard `autoSfx: false`: only the story SFX you place play (no automatic whooshes and pops), as the reference reels do. The automatic cannon sound now fires only for `cannon` and `ship` objects.
+- Punch words shrink with their length so long words stay on screen.
+
+## Added for the Onoda reel (`onoda`)
+
+- Background `jungle` (canopy, trunks, vines, light shafts; `"color": "night"` for a moonlit version).
+- Objects: `plane` (propeller plane, fly it across with `drift`), `leaflets` (paper sheets fluttering down from the top of a 900 × 1200 box; anchor it at the ground), `bush` (swaying jungle fern), `books` (bookshop shelf), `letter` (envelope with a family photo), and newspaper variant `order` (a telegram-style sheet headed "ORDERS"; `text` lines split by `|`).
+- Gemini retakes stop once a take is within `VOICE_MAX_BAD` (default 0.1) word mismatch, so a misheard name doesn't burn the 10-request daily quota.
+- `scripts/reshape.py voice-raw.wav words-raw.json edits.json out.wav out-words.json` re-performs single lines after TTS (WORLD vocoder): an F0 contour (`pitch: [1.1, 1.16, 0.9]`), `tempo` and `gainDb` per word span, with word times shifted to match. Use it when the TTS quota is gone or a line reads flat. Then run `tighten.py` on its output.
+- `scripts/smooth.py voice.wav words.json plan.json out.wav out-words.json` evens out pace (rubberband time-stretch to a target wpm per word span) and level across stitched TTS takes; run before tighten.py.
+
+## Onoda rev 4: one continuous ElevenLabs take (2026-12-04)
+
+- Narration is a single Eleven v4 take with inline acting tags (`reels/onoda/el/script-v4.txt`), voice "Obsidian" (deep, gravelly storyteller, ElevenLabs library voice `acrqYoDVmcpJemOxjC39`), made through the ElevenLabs connector. Signed download URLs (elevenlabsusercontent.com) are blocked here; download via `GET https://api.elevenlabs.io/v1/history/<historyItemId>/audio` with the API key instead.
+- `scripts/ride.py` evens out sentence-to-sentence loudness jumps (keeps ~45% of each line's deviation, ramps sit in the gaps) and trims silences from their middle with 25 ms crossfades. It never touches pitch or tempo, so the take keeps its studio quality. Word times come from `align.py`.
+
+## Added for the Arkhipov reel (`arkhipov`)
+
+- Backgrounds `underwater` (`"color": "deep"` darker) and `subinterior` (submarine compartment with a pulsing red emergency lamp; `"color": "calm"` = steady pale light).
+- Objects: `submarine` (`variant: "surfaced"`), `destroyer`, `depthcharge` (sinks, bursts at `fireOnWord`), `torpedo` (nuclear, pulses red from `fireOnWord`), `thermometer` (`text` = degrees), `globe` (red alarm glow from `fireOnWord`); newspaper variant `news` (header "NEWS · 2002").
+- In-house SFX: `sonar-ping`, `depth-charge`, `klaxon`, `hull-creak`.
+- `ride.py` reads the quiet (weighty) words from `RIDE_QUIET` (comma-separated). It trims silences, so add a deliberate beat (e.g. before a one-word reveal) afterwards by inserting silence and shifting words.json.
+- A new ElevenLabs account needs its API key in `.env` with **History** read permission: the connector generates the take, and the audio is downloaded via `/v1/history/<id>/audio`.

@@ -70,3 +70,7 @@ export const SAFE_BOX = {
 };
 /** Vertical band for captions: just below centre, above the bottom UI. */
 export const CAPTION_Y = 1330;
+
+/** Channel watermark on every reel (nikhi, 2026-12-03): small, semi-transparent, top-left inside the safe area,
+ * clear of the right-side buttons and the bottom caption/UI zone. Storyboard `watermark` overrides or disables it. */
+export const WATERMARK = {text: 'anime.history.reels', x: SAFE.left, y: SAFE.top + 12, size: 30, opacity: 0.6};

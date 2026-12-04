@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, CalculateMetadataFunction, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {SceneView} from '../components/SceneView';
 import {Subtitles} from '../components/Subtitles';
-import {PaperGrain, SafeAreaGuide} from '../components/Overlays';
+import {PaperGrain, SafeAreaGuide, Watermark} from '../components/Overlays';
 import {palette} from '../brand/theme';
 import type {Timeline} from '../lib/types';
 import {sampleTimeline} from '../lib/sampleTimeline';
@@ -60,6 +60,7 @@ export const Reel: React.FC<ReelProps> = ({timeline, muted}) => {
       {inTrans && kind === 'flash' && <AbsoluteFill style={{background: palette.white, opacity: 1 - ease}} />}
       <PaperGrain />
       <Subtitles words={timeline.words} keywords={timeline.keywords} keywordsAlt={timeline.keywordsAlt} />
+      {timeline.watermark !== false && <Watermark text={typeof timeline.watermark === 'string' ? timeline.watermark : undefined} />}
       {timeline.showSafeArea && <SafeAreaGuide />}
       {!muted && timeline.audio && <Audio src={staticFile(timeline.audio)} />}
     </AbsoluteFill>

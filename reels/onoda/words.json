@@ -1,0 +1,652 @@
+[
+ {
+  "text": "This",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "text": "soldier",
+  "start": 0.4,
+  "end": 0.95
+ },
+ {
+  "text": "is",
+  "start": 0.96,
+  "end": 1.19
+ },
+ {
+  "text": "still",
+  "start": 1.2,
+  "end": 1.51
+ },
+ {
+  "text": "fighting...",
+  "start": 1.52,
+  "end": 2.11
+ },
+ {
+  "text": "World",
+  "start": 2.555,
+  "end": 2.965
+ },
+ {
+  "text": "War",
+  "start": 3.035,
+  "end": 3.415
+ },
+ {
+  "text": "Two.",
+  "start": 3.415,
+  "end": 4.344
+ },
+ {
+  "text": "The",
+  "start": 4.442,
+  "end": 4.832
+ },
+ {
+  "text": "year...",
+  "start": 4.842,
+  "end": 5.062
+ },
+ {
+  "text": "is",
+  "start": 5.322,
+  "end": 5.51
+ },
+ {
+  "text": "1974.",
+  "start": 5.56,
+  "end": 6.48
+ },
+ {
+  "text": "1944.",
+  "start": 7.395,
+  "end": 8.395
+ },
+ {
+  "text": "Lieutenant",
+  "start": 8.91,
+  "end": 9.46
+ },
+ {
+  "text": "Hiroo",
+  "start": 9.46,
+  "end": 9.837
+ },
+ {
+  "text": "Onoda",
+  "start": 9.87,
+  "end": 10.58
+ },
+ {
+  "text": "lands",
+  "start": 10.59,
+  "end": 10.82
+ },
+ {
+  "text": "on",
+  "start": 10.83,
+  "end": 10.98
+ },
+ {
+  "text": "an",
+  "start": 10.99,
+  "end": 11.15
+ },
+ {
+  "text": "island",
+  "start": 11.15,
+  "end": 11.46
+ },
+ {
+  "text": "in",
+  "start": 11.47,
+  "end": 11.62
+ },
+ {
+  "text": "the",
+  "start": 11.63,
+  "end": 11.69
+ },
+ {
+  "text": "Philippines.",
+  "start": 11.71,
+  "end": 12.47
+ },
+ {
+  "text": "His",
+  "start": 12.72,
+  "end": 12.96
+ },
+ {
+  "text": "orders:",
+  "start": 12.96,
+  "end": 13.75
+ },
+ {
+  "text": "NEVER",
+  "start": 13.76,
+  "end": 14.15
+ },
+ {
+  "text": "surrender.",
+  "start": 14.16,
+  "end": 14.77
+ },
+ {
+  "text": "Never",
+  "start": 15.139,
+  "end": 15.449
+ },
+ {
+  "text": "die",
+  "start": 15.459,
+  "end": 15.849
+ },
+ {
+  "text": "by",
+  "start": 15.859,
+  "end": 16.009
+ },
+ {
+  "text": "your",
+  "start": 16.019,
+  "end": 16.249
+ },
+ {
+  "text": "own",
+  "start": 16.259,
+  "end": 16.499
+ },
+ {
+  "text": "hand.",
+  "start": 16.499,
+  "end": 16.829
+ },
+ {
+  "text": "A",
+  "start": 17.134,
+  "end": 17.364
+ },
+ {
+  "text": "year",
+  "start": 17.374,
+  "end": 17.604
+ },
+ {
+  "text": "later...",
+  "start": 17.614,
+  "end": 17.964
+ },
+ {
+  "text": "the",
+  "start": 18.249,
+  "end": 18.489
+ },
+ {
+  "text": "war",
+  "start": 18.489,
+  "end": 18.789
+ },
+ {
+  "text": "ends.",
+  "start": 18.809,
+  "end": 19.299
+ },
+ {
+  "text": "Planes",
+  "start": 19.486,
+  "end": 19.956
+ },
+ {
+  "text": "drop",
+  "start": 19.966,
+  "end": 20.246
+ },
+ {
+  "text": "leaflets:",
+  "start": 20.286,
+  "end": 20.946
+ },
+ {
+  "text": "the",
+  "start": 21.086,
+  "end": 21.236
+ },
+ {
+  "text": "war",
+  "start": 21.246,
+  "end": 21.556
+ },
+ {
+  "text": "is",
+  "start": 21.566,
+  "end": 21.796
+ },
+ {
+  "text": "over.",
+  "start": 21.806,
+  "end": 22.016
+ },
+ {
+  "text": "Onoda",
+  "start": 22.238,
+  "end": 22.911
+ },
+ {
+  "text": "calls",
+  "start": 22.921,
+  "end": 23.151
+ },
+ {
+  "text": "them",
+  "start": 23.161,
+  "end": 23.301
+ },
+ {
+  "text": "a",
+  "start": 23.321,
+  "end": 23.471
+ },
+ {
+  "text": "trick.",
+  "start": 23.481,
+  "end": 23.811
+ },
+ {
+  "text": "Letters",
+  "start": 24.052,
+  "end": 24.522
+ },
+ {
+  "text": "from",
+  "start": 24.532,
+  "end": 24.762
+ },
+ {
+  "text": "his",
+  "start": 24.772,
+  "end": 25.002
+ },
+ {
+  "text": "own",
+  "start": 25.012,
+  "end": 25.242
+ },
+ {
+  "text": "family...",
+  "start": 25.252,
+  "end": 25.762
+ },
+ {
+  "text": "a",
+  "start": 26.09,
+  "end": 26.32
+ },
+ {
+  "text": "trick.",
+  "start": 26.33,
+  "end": 26.77
+ },
+ {
+  "text": "His",
+  "start": 26.969,
+  "end": 27.279
+ },
+ {
+  "text": "men",
+  "start": 27.289,
+  "end": 27.679
+ },
+ {
+  "text": "die,",
+  "start": 27.689,
+  "end": 27.929
+ },
+ {
+  "text": "one",
+  "start": 28.329,
+  "end": 28.639
+ },
+ {
+  "text": "by",
+  "start": 28.649,
+  "end": 28.959
+ },
+ {
+  "text": "one.",
+  "start": 28.969,
+  "end": 29.109
+ },
+ {
+  "text": "And",
+  "start": 29.501,
+  "end": 29.651
+ },
+ {
+  "text": "his",
+  "start": 29.661,
+  "end": 29.901
+ },
+ {
+  "text": "war",
+  "start": 29.901,
+  "end": 30.351
+ },
+ {
+  "text": "kills",
+  "start": 30.381,
+  "end": 30.741
+ },
+ {
+  "text": "up",
+  "start": 30.781,
+  "end": 30.861
+ },
+ {
+  "text": "to",
+  "start": 30.941,
+  "end": 31.091
+ },
+ {
+  "text": "thirty",
+  "start": 31.101,
+  "end": 31.571
+ },
+ {
+  "text": "villagers.",
+  "start": 31.581,
+  "end": 32.311
+ },
+ {
+  "text": "1974.",
+  "start": 32.642,
+  "end": 33.662
+ },
+ {
+  "text": "A",
+  "start": 34.232,
+  "end": 34.462
+ },
+ {
+  "text": "young",
+  "start": 34.472,
+  "end": 34.702
+ },
+ {
+  "text": "traveler",
+  "start": 34.712,
+  "end": 35.342
+ },
+ {
+  "text": "finds",
+  "start": 35.352,
+  "end": 35.652
+ },
+ {
+  "text": "him.",
+  "start": 35.672,
+  "end": 35.782
+ },
+ {
+  "text": "But",
+  "start": 36.072,
+  "end": 36.222
+ },
+ {
+  "text": "Onoda",
+  "start": 36.232,
+  "end": 36.952
+ },
+ {
+  "text": "won't",
+  "start": 36.952,
+  "end": 37.182
+ },
+ {
+  "text": "come",
+  "start": 37.192,
+  "end": 37.342
+ },
+ {
+  "text": "out.",
+  "start": 37.352,
+  "end": 37.602
+ },
+ {
+  "text": "Only",
+  "start": 37.912,
+  "end": 38.222
+ },
+ {
+  "text": "his",
+  "start": 38.232,
+  "end": 38.462
+ },
+ {
+  "text": "commander",
+  "start": 38.472,
+  "end": 38.952
+ },
+ {
+  "text": "can",
+  "start": 38.952,
+  "end": 39.162
+ },
+ {
+  "text": "order",
+  "start": 39.192,
+  "end": 39.502
+ },
+ {
+  "text": "him",
+  "start": 39.512,
+  "end": 39.662
+ },
+ {
+  "text": "home.",
+  "start": 39.672,
+  "end": 39.972
+ },
+ {
+  "text": "So",
+  "start": 40.312,
+  "end": 40.462
+ },
+ {
+  "text": "Japan",
+  "start": 40.472,
+  "end": 41.022
+ },
+ {
+  "text": "finds",
+  "start": 41.032,
+  "end": 41.342
+ },
+ {
+  "text": "his",
+  "start": 41.352,
+  "end": 41.592
+ },
+ {
+  "text": "old",
+  "start": 41.592,
+  "end": 41.902
+ },
+ {
+  "text": "commander.",
+  "start": 41.912,
+  "end": 42.352
+ },
+ {
+  "text": "He's",
+  "start": 42.611,
+  "end": 43.081
+ },
+ {
+  "text": "now...",
+  "start": 43.091,
+  "end": 43.431
+ },
+ {
+  "text": "a",
+  "start": 43.571,
+  "end": 43.801
+ },
+ {
+  "text": "bookseller.",
+  "start": 43.811,
+  "end": 44.481
+ },
+ {
+  "text": "The",
+  "start": 44.75,
+  "end": 44.91
+ },
+ {
+  "text": "old",
+  "start": 44.91,
+  "end": 45.23
+ },
+ {
+  "text": "man",
+  "start": 45.23,
+  "end": 45.55
+ },
+ {
+  "text": "flies",
+  "start": 45.55,
+  "end": 46.02
+ },
+ {
+  "text": "in...",
+  "start": 46.03,
+  "end": 46.24
+ },
+ {
+  "text": "and",
+  "start": 46.35,
+  "end": 46.66
+ },
+ {
+  "text": "reads",
+  "start": 46.67,
+  "end": 47.05
+ },
+ {
+  "text": "the",
+  "start": 47.07,
+  "end": 47.23
+ },
+ {
+  "text": "order:",
+  "start": 47.23,
+  "end": 47.55
+ },
+ {
+  "text": "stop",
+  "start": 47.945,
+  "end": 48.375
+ },
+ {
+  "text": "fighting.",
+  "start": 48.425,
+  "end": 48.655
+ },
+ {
+  "text": "Onoda",
+  "start": 49.787,
+  "end": 50.507
+ },
+ {
+  "text": "lowers",
+  "start": 50.507,
+  "end": 50.857
+ },
+ {
+  "text": "his",
+  "start": 50.907,
+  "end": 50.987
+ },
+ {
+  "text": "rifle.",
+  "start": 51.067,
+  "end": 51.437
+ },
+ {
+  "text": "Days",
+  "start": 51.702,
+  "end": 52.082
+ },
+ {
+  "text": "later,",
+  "start": 52.102,
+  "end": 52.502
+ },
+ {
+  "text": "he",
+  "start": 52.662,
+  "end": 52.822
+ },
+ {
+  "text": "hands",
+  "start": 52.822,
+  "end": 53.212
+ },
+ {
+  "text": "over",
+  "start": 53.222,
+  "end": 53.442
+ },
+ {
+  "text": "his",
+  "start": 53.462,
+  "end": 53.692
+ },
+ {
+  "text": "sword.",
+  "start": 53.702,
+  "end": 54.544
+ },
+ {
+  "text": "After",
+  "start": 54.891,
+  "end": 55.281
+ },
+ {
+  "text": "twenty-nine",
+  "start": 55.291,
+  "end": 56.251
+ },
+ {
+  "text": "years...",
+  "start": 56.251,
+  "end": 56.591
+ },
+ {
+  "text": "his",
+  "start": 56.811,
+  "end": 57.041
+ },
+ {
+  "text": "war",
+  "start": 57.051,
+  "end": 57.491
+ },
+ {
+  "text": "is",
+  "start": 57.611,
+  "end": 57.921
+ },
+ {
+  "text": "finally",
+  "start": 57.931,
+  "end": 58.411
+ },
+ {
+  "text": "over.",
+  "start": 58.411,
+  "end": 58.771
+ }
+]

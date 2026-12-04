@@ -61,6 +61,7 @@ export interface PawnProps {
   sweat?: boolean;
   tears?: boolean;
   anger?: boolean;
+  ghost?: boolean;
   /** Pixel height of the character on screen (default 420). */
   size?: number;
 }
@@ -232,9 +233,57 @@ function Headgear({spec, g}: {spec: CharacterSpec; g: number}) {
           <rect x={100 - w * 1.1} y={36} width={w * 2.2} height={16} rx={8} fill={shade(c, 30)} />
         </g>
       );
+    case 'wide-hat':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <ellipse cx={100} cy={46} rx={w * 1.75} ry={13} fill={c} />
+          <path d={`M ${100 - w * 0.85} 46 C ${100 - w * 0.8} -6, ${100 + w * 0.8} -6, ${100 + w * 0.85} 46 Z`} fill={c} />
+          <path d={`M ${100 - w * 0.84} 36 L ${100 + w * 0.84} 36`} stroke={dark} strokeWidth={8} />
+        </g>
+      );
+    case 'pickelhaube':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M 94 8 L 100 -34 L 106 8 Z`} fill={palette.gold} />
+          <path d={`M ${100 - w * 1.05} 58 C ${100 - w * 1.05} 0, ${100 + w * 1.05} 0, ${100 + w * 1.05} 58 Z`} fill={c} />
+          <path d={`M ${100 - w * 0.4} 30 L 100 18 L ${100 + w * 0.4} 30 L 100 44 Z`} fill={palette.gold} strokeWidth={3} />
+          <path d={`M ${100 - w * 1.2} 58 L ${100 + w * 1.2} 58`} strokeWidth={OUT + 4} />
+        </g>
+      );
+    case 'mitre':
+      return (
+        <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+          <path d={`M ${100 - w * 0.75} 52 L ${100 - w * 0.7} 0 Q ${100 - w * 0.35} -40 100 -62 Q ${100 + w * 0.35} -40 ${100 + w * 0.7} 0 L ${100 + w * 0.75} 52 Z`} fill={c} />
+          <path d={`M 100 -40 V 30 M ${100 - w * 0.3} -8 H ${100 + w * 0.3}`} stroke={palette.gold} strokeWidth={8} />
+          <path d={`M ${100 - w * 0.75} 44 H ${100 + w * 0.75}`} stroke={palette.gold} strokeWidth={8} />
+        </g>
+      );
     default:
       return null;
   }
+}
+
+function PigEars({g, t}: {g: number; t: number}) {
+  const flop = Math.sin(t * 3) * 3;
+  return (
+    <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round" fill="#F08A9A">
+      <path d={`M ${100 - 22 * g} 44 L ${100 - 52 * g} ${4 + flop} L ${100 - 46 * g} 62 Z`} />
+      <path d={`M ${100 + 22 * g} 44 L ${100 + 52 * g} ${4 - flop} L ${100 + 46 * g} 62 Z`} />
+    </g>
+  );
+}
+
+function PigTail({g, t}: {g: number; t: number}) {
+  const w = Math.sin(t * 8) * 4;
+  return (
+    <path
+      d={`M ${100 - 60 * g} 220 c -18 -4 -30 ${-10 + w} -22 -22 c 8 -10 22 -2 14 8 c -6 8 -18 0 -14 -10`}
+      fill="none"
+      stroke={INK}
+      strokeWidth={9}
+      strokeLinecap="round"
+    />
+  );
 }
 
 function HairBack({spec, g}: {spec: CharacterSpec; g: number}) {
@@ -432,6 +481,22 @@ function PropItem({prop, hand, t}: {prop: CharacterSpec['prop']; hand: [number, 
           <path d={`M ${x} ${y - 30} q 14 -8 26 4 q 8 10 18 2`} fill="none" stroke={palette.stampRed} strokeWidth={3} strokeDasharray="5 4" />
         </g>
       );
+    case 'rifle':
+      return (
+        <g {...s}>
+          <path d={`M ${x - 30} ${y + 26} L ${x + 120} ${y - 24}`} strokeWidth={16} />
+          <path d={`M ${x - 30} ${y + 26} L ${x + 120} ${y - 24}`} strokeWidth={8} stroke="#5C5F6E" />
+          <path d={`M ${x - 52} ${y + 40} L ${x - 4} ${y + 16} L ${x + 4} ${y + 30} L ${x - 44} ${y + 58} Z`} fill="#8B5E34" />
+        </g>
+      );
+    case 'telescope':
+      return (
+        <g {...s}>
+          <path d={`M ${x - 6} ${y + 4} L ${x + 70} ${y - 40}`} strokeWidth={22} />
+          <path d={`M ${x - 6} ${y + 4} L ${x + 70} ${y - 40}`} strokeWidth={13} stroke={palette.gold} />
+          <path d={`M ${x + 30} ${y - 18} L ${x + 70} ${y - 40}`} strokeWidth={9} stroke="#8B5E34" />
+        </g>
+      );
     case 'goblet':
       return (
         <g {...s}>
@@ -456,6 +521,7 @@ export const Pawn: React.FC<PawnProps> = ({
   sweat,
   tears,
   anger,
+  ghost,
   size = 420,
 }) => {
   const g = spec.girth ?? 1;
@@ -466,6 +532,7 @@ export const Pawn: React.FC<PawnProps> = ({
   const trim = spec.trim ?? palette.gold;
   const skin = spec.skin;
   const lidColor = shade(skin, -18);
+  const pig = spec.animal === 'pig';
 
   // Blink every ~3.4 s (seeded), lasting ~0.12 s.
   const period = 3.4 + (seed % 7) * 0.23;
@@ -494,8 +561,9 @@ export const Pawn: React.FC<PawnProps> = ({
       width={200 * pxScale}
       height={330 * pxScale}
       viewBox="0 -30 200 330"
-      style={{overflow: 'visible', display: 'block', ['--lid' as string]: lidColor}}
+      style={{overflow: 'visible', display: 'block', ['--lid' as string]: lidColor, opacity: ghost ? 0.78 : 1, transform: ghost ? `translateY(${Math.sin(t * 2.2) * 14 - 30}px)` : undefined}}
     >
+      {ghost && <ellipse cx={100} cy={4} rx={46} ry={12} fill="none" stroke={palette.gold} strokeWidth={9} />}
       <g transform={`translate(${scared} ${bob}) ${facing === 'left' ? 'translate(200 0) scale(-1 1)' : ''}`}>
         {/* ground shadow */}
         <ellipse cx={100} cy={296 - bob} rx={60 * g} ry={8} fill={palette.shadow} />
@@ -516,6 +584,7 @@ export const Pawn: React.FC<PawnProps> = ({
             <ellipse cx={100 + s * 22 + 8} cy={290} rx={17} ry={9} fill={INK} />
           </g>
         ))}
+        {pig && <PigTail g={g} t={t} />}
         <HairBack spec={spec} g={g} />
         {/* back arm */}
         <g transform={`translate(0 ${shrugLift})`}>
@@ -530,20 +599,39 @@ export const Pawn: React.FC<PawnProps> = ({
           </defs>
           <path d={bodyPath(g)} fill={skin} />
           <g clipPath={`url(#pawn-body-${g})`}>
-            <rect x={0} y={150} width={200} height={140} fill={outfit} />
+            {!pig && <rect x={0} y={150} width={200} height={140} fill={outfit} />}
             {/* soft single shadow tone on the far side */}
             <path d={`M ${100 + 40 * g} 30 C ${100 + 70 * g} 80, ${100 + 70 * g} 240, ${100 + 30 * g} 280 L 200 280 L 200 30 Z`} fill={palette.shadow} opacity={0.5} />
-            <rect x={0} y={150} width={200} height={13} fill={outfitDark} />
-            <rect x={94} y={150} width={13} height={13} fill={trim} stroke={INK} strokeWidth={3} />
-            <path d={`M ${100 - 30 * g} 150 L 100 182 L ${100 + 30 * g} 150`} fill="none" stroke={trim} strokeWidth={5} />
+            {!pig && (
+              <>
+                <rect x={0} y={150} width={200} height={13} fill={outfitDark} />
+                <rect x={94} y={150} width={13} height={13} fill={trim} stroke={INK} strokeWidth={3} />
+                <path d={`M ${100 - 30 * g} 150 L 100 182 L ${100 + 30 * g} 150`} fill="none" stroke={trim} strokeWidth={5} />
+              </>
+            )}
+            {pig && (
+              <g fill="#E07A8C" opacity={0.55}>
+                <ellipse cx={70} cy={210} rx={16} ry={11} />
+                <ellipse cx={120} cy={236} rx={12} ry={8} />
+              </g>
+            )}
           </g>
           <path d={bodyPath(g)} fill="none" stroke={INK} strokeWidth={OUT} />
+          {pig && <PigEars g={g} t={t} />}
           <HairFront spec={spec} g={g} />
           {/* face */}
           <g transform={`translate(${fx} 0)`}>
             <Eye cx={78} cy={92} lid={lid} pupil={face.pupil} look={look} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browL} browY={face.browY} side={-1} />
             <Eye cx={122} cy={92} lid={lid} pupil={face.pupil} look={look} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browR} browY={face.browY} side={1} />
-            <path d="M 104 104 q 7 6 0 11" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
+            {pig ? (
+              <g stroke={INK} strokeWidth={OUT}>
+                <ellipse cx={100} cy={112} rx={22} ry={14} fill="#F08A9A" />
+                <ellipse cx={92} cy={112} rx={3.5} ry={5.5} fill={INK} strokeWidth={0} />
+                <ellipse cx={108} cy={112} rx={3.5} ry={5.5} fill={INK} strokeWidth={0} />
+              </g>
+            ) : (
+              <path d="M 104 104 q 7 6 0 11" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
+            )}
             {(expression === 'happy' || expression === 'smug') && (
               <g fill={palette.accent} opacity={0.35}>
                 <ellipse cx={64} cy={118} rx={9} ry={5} />

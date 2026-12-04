@@ -83,7 +83,7 @@ export const Subtitles: React.FC<SubtitleProps> = ({words, keywords = [], keywor
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'center',
-        gap: '0 30px',
+        gap: '0 40px',
         fontFamily: fonts.caption,
         fontSize: 104,
         lineHeight: 1.05,

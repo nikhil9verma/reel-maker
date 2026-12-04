@@ -3,7 +3,7 @@
  * One command from storyboard to finished reel:
  *   voice -> images -> resolve -> mix -> render video -> mux -> QA frames
  *
- * usage: node scripts/render.mjs <reelId> [--provider elevenlabs|espeak] [--skip-voice] [--skip-images]
+ * usage: node scripts/render.mjs <reelId> [--provider gemini|elevenlabs|kokoro|espeak] [--skip-voice] [--skip-images]
  *                                [--safe] (draw Instagram UI zones) [--frames 0-89] (partial render)
  */
 import fs from 'node:fs';
@@ -25,7 +25,7 @@ const BROWSER =
 const words = path.join(reelDir(id), 'words.json');
 if (!a['skip-voice'] || !fs.existsSync(words)) {
   step('voice');
-  sh('node', ['scripts/voice.mjs', id, '--provider', a.provider ?? 'elevenlabs']);
+  sh('node', ['scripts/voice.mjs', id, ...(a.provider ? ['--provider', a.provider] : [])]);
 }
 if (!a['skip-images']) {
   step('images');

@@ -5,6 +5,11 @@
  *   node scripts/voice.mjs --list                    # list voices, find "Spuds Oxley"
  *   node scripts/voice.mjs <reelId>                  # ElevenLabs (default)
  *   node scripts/voice.mjs <reelId> --provider espeak  # offline stand-in for pipeline tests only
+ *   node scripts/voice.mjs <reelId> --provider gemini [--model gemini-3.8-flash-tts] [--voice en-in-storyteller-7] [--tempo 1.1]
+ *   node scripts/voice.mjs <reelId> --provider kokoro [--voice am_michael] [--speed 1.05]   # local, open source
+ *   add --out-dir <dir> to write voice.wav + words.json there instead of the reel (voice tests)
+ * Gemini/Kokoro have no timestamps: scripts/align.py recovers word times; acting directions
+ * per scene come from reels/<id>/voice-directions.json (see scripts/tts_alt.mjs).
  *
  * ElevenLabs returns character-level timestamps, which become word timestamps.
  * Then scripts/tighten.py shortens long pauses (reels need tight pacing) and inserts
@@ -13,6 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
+import {pathToFileURL} from 'node:url';
 import {args, loadEnv, publicDir, readJson, redact, reelDir, ROOT, spoken, tokens, writeJson} from './lib.mjs';
 
 loadEnv();
@@ -57,18 +63,82 @@ function charsToWords(al) {
   return words.filter((w) => /[\p{L}\p{N}]/u.test(w.text));
 }
 
-async function elevenlabs(text, outMp3) {
-  const voice = await findVoice();
-  console.log(`[voice] ElevenLabs voice: ${voice.name} (${voice.voice_id})`);
+/**
+ * Delivery presets: the voice changes with the scene's weight.
+ * Tuned on nikhi's reference reels (editing-style.md section 13): the overall pace barely
+ * changes; what changes is phrasing (pause length), pitch (via stability/style) and loudness.
+ *  light     setup, jokes, quick facts (a little faster, brighter)
+ *  normal    default storytelling
+ *  tense     stakes rising (more intense, slightly longer breaths)
+ *  action    race against time, things happening fast (run-on, faster, +1 dB)
+ *  weighty   big moments: the fall, the death, troops called (lower, quieter -2 dB, more pauses, NOT much slower)
+ *  punchline the reveal after a beat (deadpan, room around it)
+ * gapScale multiplies the pause targets in tighten.py for that scene's words (pauses are capped at 0.8 s).
+ * gainDb shifts the voice level for that scene (applied in tighten.py).
+ */
+export const DELIVERY = {
+  light: {speed: 1.08, stability: 0.4, style: 0.3, gapScale: 0.9, gainDb: 0},
+  normal: {speed: 1.04, stability: 0.42, style: 0.35, gapScale: 1, gainDb: 0},
+  tense: {speed: 1.0, stability: 0.45, style: 0.45, gapScale: 1.2, gainDb: 0},
+  action: {speed: 1.08, stability: 0.35, style: 0.5, gapScale: 0.7, gainDb: 1},
+  weighty: {speed: 0.95, stability: 0.6, style: 0.4, gapScale: 1.5, gainDb: -2},
+  punchline: {speed: 0.95, stability: 0.5, style: 0.45, gapScale: 1.4, gainDb: -1},
+};
+export const deliveryOf = (scene) => {
+  const d = scene.delivery ?? 'normal';
+  return typeof d === 'string' ? {...DELIVERY.normal, ...(DELIVERY[d] ?? {})} : {...DELIVERY.normal, ...d};
+};
+
+async function ttsChunk(voiceId, text, d, prev, next) {
   const body = {
     text,
     model_id: process.env.ELEVENLABS_MODEL || 'eleven_multilingual_v2',
-    voice_settings: {stability: 0.42, similarity_boost: 0.82, style: 0.3, use_speaker_boost: true, speed: Number(process.env.ELEVENLABS_SPEED || 1.06)},
+    voice_settings: {stability: d.stability, similarity_boost: 0.82, style: d.style, use_speaker_boost: true, speed: d.speed},
+    ...(prev ? {previous_text: prev} : {}),
+    ...(next ? {next_text: next} : {}),
   };
-  const res = await el(`/v1/text-to-speech/${voice.voice_id}/with-timestamps?output_format=${process.env.ELEVENLABS_FORMAT || "mp3_44100_128"}`, {method: 'POST', body: JSON.stringify(body)});
+  const res = await el(`/v1/text-to-speech/${voiceId}/with-timestamps?output_format=${process.env.ELEVENLABS_FORMAT || 'mp3_44100_128'}`, {method: 'POST', body: JSON.stringify(body)});
   const j = await res.json();
-  fs.writeFileSync(outMp3, Buffer.from(j.audio_base64, 'base64'));
-  return charsToWords(j.alignment);
+  return {audio: Buffer.from(j.audio_base64, 'base64'), words: charsToWords(j.alignment)};
+}
+
+/** One TTS call per run of scenes with the same delivery; audio is joined and word times offset. */
+async function elevenlabs(scenes, outWav, tmp, speedScale = 1) {
+  const voice = await findVoice();
+  console.log(`[voice] ElevenLabs voice: ${voice.name} (${voice.voice_id})`);
+  const groups = [];
+  for (const s of scenes) {
+    const d = deliveryOf(s);
+    // storyboard voiceSpeed scales every preset (some voices read slowly); ElevenLabs caps speed at 1.2
+    d.speed = Math.min(1.2, +(d.speed * speedScale).toFixed(3));
+    const key = JSON.stringify(d);
+    const last = groups[groups.length - 1];
+    if (last && last.key === key) last.texts.push(spoken(s.narration));
+    else groups.push({key, d, texts: [spoken(s.narration)]});
+  }
+  fs.mkdirSync(tmp, {recursive: true});
+  const words = [];
+  const files = [];
+  let offset = 0;
+  for (let g = 0; g < groups.length; g++) {
+    const text = groups[g].texts.join(' ');
+    const prev = groups.slice(0, g).map((x) => x.texts.join(' ')).join(' ').slice(-300);
+    const next = groups.slice(g + 1).map((x) => x.texts.join(' ')).join(' ').slice(0, 300);
+    const {audio, words: ws} = await ttsChunk(voice.voice_id, text, groups[g].d, prev, next);
+    const mp3 = path.join(tmp, `g${g}.mp3`);
+    const wav = path.join(tmp, `g${g}.wav`);
+    fs.writeFileSync(mp3, audio);
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', mp3, '-ar', '44100', '-ac', '1', wav]);
+    const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav]).toString());
+    ws.forEach((w) => words.push({text: w.text, start: +(w.start + offset).toFixed(3), end: +(w.end + offset).toFixed(3)}));
+    files.push(wav);
+    offset += dur;
+    console.log(`[voice] group ${g + 1}/${groups.length} speed ${groups[g].d.speed}: "${text.slice(0, 50)}..."`);
+  }
+  const list = path.join(tmp, 'list.txt');
+  fs.writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c:a', 'pcm_s16le', outWav]);
+  return words;
 }
 
 /** Offline stand-in: espeak-ng word by word so timings are exact. Only for testing the pipeline. */
@@ -120,16 +190,38 @@ async function main() {
   const pub = publicDir(id);
   fs.mkdirSync(pub, {recursive: true});
   const text = sb.scenes.map((s) => spoken(s.narration)).join(' ');
-  const provider = a.provider ?? 'elevenlabs';
-  const raw = path.join(pub, provider === 'espeak' ? 'voice-raw.wav' : 'voice-raw.mp3');
-  const words = provider === 'espeak' ? espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak')) : await elevenlabs(text, raw);
-  const rawWords = path.join(reelDir(id), 'words-raw.json');
+  // default voice chosen by nikhi on 2026-12-03: Gemini 3.1 Flash TTS, Algenib; tempo +8% (nikhi found +20% too fast)
+  const provider = a.provider ?? process.env.VOICE_PROVIDER ?? 'gemini';
+  // --out-dir writes voice.wav / words.json somewhere else (voice tests), leaving the reel untouched
+  const outDir = a['out-dir'] ? path.resolve(a['out-dir']) : null;
+  if (outDir) fs.mkdirSync(outDir, {recursive: true});
+  const raw = path.join(outDir ?? pub, 'voice-raw.wav');
+  if (provider === 'gemini') a.model ??= 'gemini-3.1-flash-tts-preview';
+  const tmp = path.join(ROOT, '.cache', id, `tts-${provider}${a.model ? '-' + a.model : ''}`);
+  let words;
+  if (provider === 'espeak') words = espeak(text, raw, path.join(ROOT, '.cache', id, 'espeak'));
+  else if (provider === 'gemini') {
+    const {gemini} = await import('./tts_alt.mjs');
+    words = await gemini(id, sb.scenes, raw, tmp, {model: a.model ?? 'gemini-3.1-flash-tts-preview', voice: a.voice ?? 'Algenib', tempo: Number(a.tempo ?? process.env.VOICE_TEMPO ?? 1.08), reuse: !!a.reuse});
+  } else if (provider === 'kokoro') {
+    const {kokoro} = await import('./tts_alt.mjs');
+    words = await kokoro(id, sb.scenes, raw, tmp, {voice: a.voice, speed: Number(a.speed ?? 1)});
+  } else words = await elevenlabs(sb.scenes, raw, path.join(ROOT, '.cache', id, 'tts'), sb.voiceSpeed ?? 1);
+  const rawWords = path.join(outDir ?? reelDir(id), 'words-raw.json');
   writeJson(rawWords, words);
 
   // where to insert deliberate silence: after the last word of a [beat] or of a scene with pauseAfter
   const inserts = [];
+  const gapScale = [];
+  const gainDb = [];
   let k = 0;
   for (const s of sb.scenes) {
+    const d = deliveryOf(s);
+    const gs = d.gapScale ?? 1;
+    tokens(s.narration).forEach(() => {
+      gapScale.push(gs);
+      gainDb.push(d.gainDb ?? 0);
+    });
     const parts = s.narration.split(/\[(?:beat|pause\s*([\d.]+)?)\]/i);
     // parts alternates text, captured-duration, text...
     for (let p = 0; p < parts.length; p += 2) {
@@ -139,11 +231,16 @@ async function main() {
     if (s.pauseAfter) inserts.push({afterWord: k - 1, seconds: s.pauseAfter});
   }
   const cfg = path.join(ROOT, '.cache', id, 'tighten.json');
-  writeJson(cfg, {inserts, maxGap: Number(a['max-gap'] ?? 0.28), sentenceGap: Number(a['sentence-gap'] ?? 0.34), commaGap: Number(a['comma-gap'] ?? 0.18)});
-  execFileSync('python3', [path.join(ROOT, 'scripts', 'tighten.py'), raw, rawWords, cfg, path.join(pub, 'voice.wav'), path.join(reelDir(id), 'words.json')], {stdio: 'inherit'});
+  writeJson(cfg, {
+    inserts, gapScale, gainDb,
+    maxGap: Number(a['max-gap'] ?? 0.28), sentenceGap: Number(a['sentence-gap'] ?? 0.38), commaGap: Number(a['comma-gap'] ?? 0.22),
+    // no natural pause longer than this, even on weighty scenes (reference reels never exceed 0.8 s)
+    maxPause: Number(a['max-pause'] ?? 0.8),
+  });
+  execFileSync('python3', [path.join(ROOT, 'scripts', 'tighten.py'), raw, rawWords, cfg, path.join(outDir ?? pub, 'voice.wav'), path.join(outDir ?? reelDir(id), 'words.json')], {stdio: 'inherit'});
 }
 
-main().catch((e) => {
+if (import.meta.url === pathToFileURL(process.argv[1]).href) main().catch((e) => {
   console.error(redact(e.stack || e));
   process.exit(1);
 });

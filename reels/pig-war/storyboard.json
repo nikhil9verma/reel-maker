@@ -1,0 +1,1728 @@
+{
+  "id": "pig-war",
+  "title": "The Pig War (1859)",
+  "keywords": [
+    "pig",
+    "warships",
+    "Britain",
+    "British",
+    "shoots",
+    "shot",
+    "war",
+    "admiral",
+    "no",
+    "Kaiser",
+    "pig."
+  ],
+  "keywordsAlt": [
+    "America",
+    "Americans",
+    "twelve",
+    "share",
+    "whisky"
+  ],
+  "score": [
+    {
+      "track": "score-war-looms",
+      "from": "hook-shot",
+      "to": "hook-ships",
+      "gainDb": -17,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "track": "score-story-intro",
+      "from": "island-map",
+      "to": "ten-hundred",
+      "gainDb": -15,
+      "fadeIn": 0.6,
+      "fadeOut": 0.4
+    },
+    {
+      "track": "score-escalation",
+      "from": "arrest",
+      "to": "dug-in",
+      "gainDb": -13,
+      "fadeIn": 0.8,
+      "fadeOut": 0.8
+    },
+    {
+      "track": "score-war-looms",
+      "from": "two-thousand",
+      "to": "one-shot",
+      "gainDb": -10,
+      "fadeIn": 0.3,
+      "fadeOut": 0.12,
+      "endShift": -0.8
+    },
+    {
+      "track": "score-resolution",
+      "from": "squabble",
+      "to": "america-wins",
+      "gainDb": -15,
+      "fadeIn": 1.0,
+      "fadeOut": 1.2,
+      "shift": -0.8
+    }
+  ],
+  "cast": {
+    "cutlar": {
+      "name": "Lyman Cutlar",
+      "role": "AMERICAN FARMER",
+      "skin": "#E8B48F",
+      "outfit": "#4A6FA5",
+      "outfitDark": "#2F4E80",
+      "trim": "#C99A5B",
+      "eyeColor": "#5B8DEF",
+      "headgear": "wide-hat",
+      "headgearColor": "#D9B25C",
+      "hair": "short",
+      "hairColor": "#7A4E2D",
+      "beard": "stubble",
+      "prop": "rifle"
+    },
+    "pig": {
+      "name": "The Pig",
+      "role": "HUDSON'S BAY CO. PIG",
+      "skin": "#F7B2BD",
+      "outfit": "#F7B2BD",
+      "outfitDark": "#E58E9E",
+      "eyeColor": "#3A2A20",
+      "animal": "pig",
+      "height": 0.78,
+      "girth": 1.3
+    },
+    "griffin": {
+      "name": "Charles Griffin",
+      "role": "BRITISH SHEEP FARM MANAGER",
+      "skin": "#F6D2B4",
+      "outfit": "#C8323A",
+      "outfitDark": "#8F1F27",
+      "trim": "#F4E7C8",
+      "eyeColor": "#3E9C5A",
+      "headgear": "top-hat",
+      "headgearColor": "#2B2F45",
+      "hair": "short",
+      "hairColor": "#A0522D",
+      "beard": "mustache"
+    },
+    "pickett": {
+      "name": "George Pickett",
+      "role": "US ARMY CAPTAIN",
+      "skin": "#F6D2B4",
+      "outfit": "#2F4A8A",
+      "outfitDark": "#1F3366",
+      "trim": "#F2B33D",
+      "eyeColor": "#5B8DEF",
+      "headgear": "peaked-cap",
+      "headgearColor": "#2F4A8A",
+      "hair": "long",
+      "hairColor": "#8B5A2B",
+      "beard": "mustache",
+      "prop": "sword",
+      "height": 1.05
+    },
+    "pickett_party": {
+      "name": "George Pickett",
+      "skin": "#F6D2B4",
+      "outfit": "#2F4A8A",
+      "outfitDark": "#1F3366",
+      "trim": "#F2B33D",
+      "eyeColor": "#5B8DEF",
+      "headgear": "peaked-cap",
+      "headgearColor": "#2F4A8A",
+      "hair": "long",
+      "hairColor": "#8B5A2B",
+      "beard": "mustache",
+      "prop": "goblet",
+      "height": 1.05
+    },
+    "ukofficer_party": {
+      "name": "British officer",
+      "skin": "#F6D2B4",
+      "outfit": "#1F2A4D",
+      "outfitDark": "#141B33",
+      "trim": "#F2B33D",
+      "eyeColor": "#7A4E2D",
+      "headgear": "bicorne",
+      "headgearColor": "#1E2340",
+      "hair": "short",
+      "hairColor": "#4A3324",
+      "beard": "short",
+      "prop": "cigar"
+    },
+    "hornby": {
+      "name": "Geoffrey Hornby",
+      "role": "ROYAL NAVY CAPTAIN",
+      "skin": "#F6D2B4",
+      "outfit": "#1F2A4D",
+      "outfitDark": "#141B33",
+      "trim": "#F2B33D",
+      "eyeColor": "#7A4E2D",
+      "headgear": "bicorne",
+      "headgearColor": "#1E2340",
+      "hair": "short",
+      "hairColor": "#4A3324",
+      "beard": "short",
+      "prop": "telescope"
+    },
+    "baynes": {
+      "name": "Robert Baynes",
+      "role": "REAR ADMIRAL",
+      "skin": "#F2C9A8",
+      "outfit": "#1F2A4D",
+      "outfitDark": "#141B33",
+      "trim": "#F2B33D",
+      "eyeColor": "#5B8DEF",
+      "headgear": "bicorne",
+      "headgearColor": "#1E2340",
+      "hair": "short",
+      "hairColor": "#ECECEC",
+      "beard": "short",
+      "height": 1.12,
+      "girth": 1.15
+    },
+    "kaiser": {
+      "name": "Kaiser Wilhelm I",
+      "role": "GERMAN EMPEROR",
+      "skin": "#F6D2B4",
+      "outfit": "#2B3A5C",
+      "outfitDark": "#1B2640",
+      "trim": "#F2B33D",
+      "eyeColor": "#5B8DEF",
+      "headgear": "pickelhaube",
+      "headgearColor": "#1E2340",
+      "hair": "short",
+      "hairColor": "#EDEDED",
+      "beard": "short",
+      "prop": "scroll",
+      "cape": true,
+      "capeColor": "#8A93A6",
+      "height": 1.1
+    },
+    "us_soldier": {
+      "name": "US soldier",
+      "skin": "#E8B48F",
+      "outfit": "#2F4A8A",
+      "outfitDark": "#1F3366",
+      "trim": "#F2B33D",
+      "eyeColor": "#4A3324",
+      "headgear": "peaked-cap",
+      "headgearColor": "#2F4A8A",
+      "prop": "rifle",
+      "height": 0.9
+    },
+    "uk_marine": {
+      "name": "Royal Marine",
+      "skin": "#F6D2B4",
+      "outfit": "#C8323A",
+      "outfitDark": "#8F1F27",
+      "trim": "#F4E7C8",
+      "eyeColor": "#4A3324",
+      "headgear": "peaked-cap",
+      "headgearColor": "#1E2340",
+      "prop": "rifle",
+      "height": 0.9
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-shot",
+      "narration": "A farmer shot a pig.",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          600,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "potatoes",
+          "x": 740,
+          "y": 1310,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "cutlar",
+          "x": 300,
+          "y": 1280,
+          "scale": 1.26,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "hold",
+          "anger": true
+        },
+        {
+          "who": "pig",
+          "x": 760,
+          "y": 1250,
+          "scale": 1.2,
+          "facing": "left",
+          "expression": "happy",
+          "react": {
+            "expression": "shocked",
+            "onWord": "shot"
+          }
+        }
+      ],
+      "impactOnWord": "shot",
+      "punch": {
+        "text": "BANG!",
+        "onWord": "shot"
+      },
+      "sfx": [
+        {
+          "sfx": "pig-oink",
+          "at": 0.0,
+          "gainDb": -6
+        },
+        {
+          "sfx": "musket-shot",
+          "onWord": "shot",
+          "gainDb": -2
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "hook-ships",
+      "narration": "[beat] So Britain sent warships.",
+      "transition": "whip",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ship",
+          "x": 860,
+          "y": 1330,
+          "scale": 1.0,
+          "facing": "left",
+          "enter": "slide-right",
+          "bob": true,
+          "drift": -40
+        },
+        {
+          "kind": "ship",
+          "x": 340,
+          "y": 1180,
+          "scale": 0.62,
+          "facing": "left",
+          "enter": "slide-right",
+          "onWord": "sent",
+          "bob": true,
+          "drift": -18
+        },
+        {
+          "kind": "ship",
+          "x": 640,
+          "y": 1050,
+          "scale": 0.42,
+          "facing": "left",
+          "enter": "slide-right",
+          "onWord": "warships",
+          "bob": true,
+          "drift": -12
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "steam-whistle",
+          "onWord": "warships",
+          "gainDb": -6
+        },
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "Britain",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "island-map",
+      "narration": "1859. One tiny island, stuck between America and British Canada.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          575,
+          925
+        ]
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "us",
+          "x": 900,
+          "y": 1080,
+          "scale": 0.7,
+          "onWord": "America",
+          "enter": "rise"
+        },
+        {
+          "kind": "flag",
+          "variant": "uk",
+          "x": 230,
+          "y": 1060,
+          "scale": 0.7,
+          "onWord": "British",
+          "enter": "rise"
+        }
+      ],
+      "map": {
+        "land": [
+          {
+            "d": "M 60 330 C 200 300, 330 420, 400 560 C 460 700, 470 900, 430 1080 C 400 1200, 300 1260, 200 1220 C 100 1170, 60 1000, 60 800 Z",
+            "label": "British",
+            "labelAt": [
+              250,
+              760
+            ]
+          },
+          {
+            "d": "M 760 260 C 860 250, 1080 250, 1080 250 L 1080 1500 L 820 1500 C 760 1360, 740 1180, 700 1020 C 660 860, 700 620, 700 480 C 700 380, 720 280, 760 260 Z",
+            "label": "America",
+            "labelAt": [
+              880,
+              1240
+            ]
+          },
+          {
+            "d": "M 520 880 C 560 850, 620 860, 630 900 C 640 950, 600 990, 560 985 C 520 980, 500 920, 520 880 Z",
+            "fill": "#E2CFA1"
+          }
+        ],
+        "markers": [
+          {
+            "x": 575,
+            "y": 925,
+            "label": "San Juan",
+            "onWord": "island"
+          }
+        ]
+      },
+      "stamp": {
+        "text": "1859",
+        "sub": "san juan",
+        "onWord": "1859",
+        "x": 540,
+        "y": 470
+      },
+      "delivery": "light"
+    },
+    {
+      "id": "both-claim",
+      "narration": "Both claim it. So both just... live there.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "uk",
+          "x": 220,
+          "y": 1150,
+          "scale": 1.0,
+          "onWord": "Both",
+          "enter": "rise"
+        },
+        {
+          "kind": "flag",
+          "variant": "us",
+          "x": 860,
+          "y": 1150,
+          "scale": 1.0,
+          "onWord": "claim",
+          "enter": "rise"
+        },
+        {
+          "kind": "fence",
+          "x": 540,
+          "y": 1240,
+          "scale": 0.55
+        }
+      ],
+      "characters": [
+        {
+          "who": "griffin",
+          "x": 300,
+          "y": 1300,
+          "facing": "right",
+          "expression": "smug",
+          "pose": "arms-crossed",
+          "react": {
+            "expression": "sly",
+            "onWord": "live",
+            "pose": "shrug"
+          },
+          "scale": 1.2
+        },
+        {
+          "who": "cutlar",
+          "x": 780,
+          "y": 1300,
+          "facing": "left",
+          "expression": "smug",
+          "pose": "arms-crossed",
+          "react": {
+            "expression": "sly",
+            "onWord": "live",
+            "pose": "shrug"
+          },
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "comedic-slide",
+          "onWord": "live",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "light"
+    },
+    {
+      "id": "potatoes",
+      "narration": "Then American farmer Lyman Cutlar catches a pig eating his potatoes.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "objects": [
+        {
+          "kind": "cabin",
+          "x": 180,
+          "y": 1150,
+          "scale": 0.7
+        },
+        {
+          "kind": "potatoes",
+          "x": 700,
+          "y": 1320,
+          "scale": 0.95
+        }
+      ],
+      "characters": [
+        {
+          "who": "cutlar",
+          "x": 290,
+          "y": 1300,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "hold",
+          "enter": "slide-left",
+          "react": {
+            "expression": "shocked",
+            "onWord": "catches"
+          },
+          "scale": 1.2
+        },
+        {
+          "who": "pig",
+          "x": 740,
+          "y": 1260,
+          "facing": "left",
+          "expression": "happy",
+          "enter": "pop",
+          "talking": false,
+          "scale": 1.2
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "american farmer",
+          "title": "Lyman Cutlar",
+          "onWord": "Lyman",
+          "x": 90,
+          "y": 300,
+          "hold": 2.2
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "pig-oink",
+          "onWord": "pig",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "light"
+    },
+    {
+      "id": "again",
+      "narration": "Again.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.25,
+        "focus": [
+          480,
+          900
+        ]
+      },
+      "characters": [
+        {
+          "who": "cutlar",
+          "x": 480,
+          "y": 1560,
+          "scale": 1.5,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "hold",
+          "anger": true
+        }
+      ],
+      "punch": {
+        "text": "AGAIN?!",
+        "onWord": "Again",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "record-scratch",
+          "at": 0.0,
+          "gainDb": -8
+        }
+      ],
+      "delivery": "punchline"
+    },
+    {
+      "id": "shoots",
+      "narration": "So he shoots it.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.3,
+        "focus": [
+          560,
+          950
+        ]
+      },
+      "characters": [
+        {
+          "who": "pig",
+          "x": 560,
+          "y": 1360,
+          "scale": 1.5,
+          "facing": "left",
+          "expression": "happy",
+          "react": {
+            "expression": "scared",
+            "onWord": "shoots"
+          },
+          "sweat": true
+        }
+      ],
+      "objects": [
+        {
+          "kind": "potatoes",
+          "x": 560,
+          "y": 1420,
+          "scale": 1.1,
+          "behind": false
+        }
+      ],
+      "impactOnWord": "shoots",
+      "sfx": [
+        {
+          "sfx": "musket-shot",
+          "onWord": "shoots",
+          "gainDb": -1
+        }
+      ],
+      "pauseAfter": 0.25,
+      "delivery": "tense"
+    },
+    {
+      "id": "british-company",
+      "narration": "The pig belongs to a British company.",
+      "transition": "flash",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "characters": [
+        {
+          "who": "griffin",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.38,
+          "facing": "left",
+          "expression": "angry",
+          "pose": "point",
+          "enter": "slide-right",
+          "anger": true
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "the pig's owner",
+          "title": "Hudson's Bay Co.",
+          "onWord": "British",
+          "x": 90,
+          "y": 300,
+          "hold": 2.0
+        }
+      ],
+      "delivery": "normal"
+    },
+    {
+      "id": "ten-hundred",
+      "narration": "Cutlar offers ten dollars. They want a hundred.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "static"
+      },
+      "characters": [
+        {
+          "who": "cutlar",
+          "x": 280,
+          "y": 1300,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "shrug",
+          "scale": 1.2
+        },
+        {
+          "who": "griffin",
+          "x": 780,
+          "y": 1300,
+          "facing": "left",
+          "expression": "angry",
+          "pose": "arms-crossed",
+          "react": {
+            "expression": "smug",
+            "onWord": "hundred",
+            "pose": "point"
+          },
+          "scale": 1.2
+        }
+      ],
+      "objects": [
+        {
+          "kind": "coin",
+          "text": "$10",
+          "x": 280,
+          "y": 760,
+          "scale": 0.8,
+          "onWord": "ten"
+        },
+        {
+          "kind": "coin",
+          "text": "$100",
+          "x": 780,
+          "y": 800,
+          "scale": 1.4,
+          "onWord": "hundred"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "onWord": "ten",
+          "gainDb": -8
+        },
+        {
+          "sfx": "ding",
+          "onWord": "hundred",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "light"
+    },
+    {
+      "id": "arrest",
+      "narration": "The British threaten to arrest him.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          300,
+          1000
+        ]
+      },
+      "crowds": [
+        {
+          "who": "uk_marine",
+          "x": 560,
+          "y": 1180,
+          "rows": 2,
+          "cols": 4,
+          "spacingX": 120,
+          "spacingY": 70,
+          "scale": 0.616,
+          "facing": "left",
+          "march": false,
+          "expression": "angry"
+        }
+      ],
+      "characters": [
+        {
+          "who": "cutlar",
+          "x": 260,
+          "y": 1320,
+          "facing": "right",
+          "expression": "scared",
+          "pose": "arms-up",
+          "sweat": true,
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "cartoon-gulp",
+          "onWord": "arrest",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "call-army",
+      "narration": "[beat] So the Americans call in the army.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "pan-left"
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "us",
+          "x": 860,
+          "y": 1140,
+          "scale": 1.0,
+          "onWord": "Americans",
+          "enter": "rise"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "us_soldier",
+          "x": -260,
+          "y": 1170,
+          "rows": 3,
+          "cols": 5,
+          "spacingX": 130,
+          "spacingY": 70,
+          "scale": 0.616,
+          "facing": "right",
+          "march": true,
+          "expression": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "at": 0.0,
+          "gainDb": -8
+        },
+        {
+          "sfx": "bugle-call",
+          "onWord": "army",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "pickett",
+      "narration": "Captain George Pickett lands with sixty-four soldiers.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "crowds": [
+        {
+          "who": "us_soldier",
+          "x": 120,
+          "y": 1120,
+          "rows": 2,
+          "cols": 7,
+          "spacingX": 120,
+          "spacingY": 60,
+          "scale": 0.504,
+          "facing": "right",
+          "expression": "determined"
+        }
+      ],
+      "characters": [
+        {
+          "who": "pickett",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.32,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "point",
+          "enter": "drop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "us army captain",
+          "title": "George Pickett",
+          "onWord": "George",
+          "x": 90,
+          "y": 300,
+          "hold": 2.4
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "onWord": "Captain",
+          "gainDb": -4
+        },
+        {
+          "sfx": "soldiers-shout",
+          "onWord": "soldiers",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "warships",
+      "narration": "[beat] Britain answers... with warships.",
+      "transition": "whip",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "objects": [
+        {
+          "kind": "ship",
+          "x": 760,
+          "y": 1340,
+          "scale": 1.05,
+          "facing": "left",
+          "bob": true,
+          "enter": "slide-right",
+          "drift": -20,
+          "fireOnWord": "warships"
+        },
+        {
+          "kind": "ship",
+          "x": 300,
+          "y": 1150,
+          "scale": 0.55,
+          "facing": "left",
+          "bob": true,
+          "enter": "slide-right",
+          "onWord": "answers"
+        }
+      ],
+      "characters": [],
+      "labels": [
+        {
+          "kicker": "royal navy",
+          "title": "HMS Tribune",
+          "onWord": "answers",
+          "x": 90,
+          "y": 300,
+          "hold": 1.8
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "steam-whistle",
+          "at": 0.0,
+          "gainDb": -8
+        },
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "warships",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "dug-in",
+      "narration": "By August: 461 Americans and fourteen cannons, dug in.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#C9A66B"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "crowds": [
+        {
+          "who": "us_soldier",
+          "x": 110,
+          "y": 1080,
+          "rows": 3,
+          "cols": 8,
+          "spacingX": 110,
+          "spacingY": 55,
+          "scale": 0.448,
+          "facing": "left",
+          "expression": "determined"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "cannon",
+          "x": 220,
+          "y": 1360,
+          "scale": 0.8,
+          "facing": "left",
+          "onWord": "fourteen",
+          "behind": false
+        },
+        {
+          "kind": "cannon",
+          "x": 520,
+          "y": 1380,
+          "scale": 0.8,
+          "facing": "left",
+          "onWord": "cannons",
+          "behind": false
+        },
+        {
+          "kind": "cannon",
+          "x": 800,
+          "y": 1360,
+          "scale": 0.8,
+          "facing": "left",
+          "onWord": "dug",
+          "behind": false
+        }
+      ],
+      "stamp": {
+        "text": "461",
+        "sub": "august 1859",
+        "onWord": "461",
+        "x": 540,
+        "y": 560
+      },
+      "sfx": [
+        {
+          "sfx": "snare-roll",
+          "at": 0.0,
+          "gainDb": -8
+        },
+        {
+          "sfx": "thud",
+          "onWord": "fourteen",
+          "gainDb": -6
+        },
+        {
+          "sfx": "thud",
+          "onWord": "cannons",
+          "gainDb": -6
+        },
+        {
+          "sfx": "thud",
+          "onWord": "dug",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "two-thousand",
+      "narration": "Facing British warships carrying over two thousand men.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ship",
+          "x": 240,
+          "y": 1060,
+          "scale": 0.45,
+          "facing": "left",
+          "bob": true
+        },
+        {
+          "kind": "ship",
+          "x": 640,
+          "y": 1110,
+          "scale": 0.55,
+          "facing": "left",
+          "bob": true
+        },
+        {
+          "kind": "ship",
+          "x": 380,
+          "y": 1250,
+          "scale": 0.75,
+          "facing": "left",
+          "bob": true
+        },
+        {
+          "kind": "ship",
+          "x": 800,
+          "y": 1400,
+          "scale": 0.95,
+          "facing": "left",
+          "bob": true,
+          "onWord": "over",
+          "enter": "slide-right"
+        }
+      ],
+      "punch": {
+        "text": "2,000+",
+        "onWord": "thousand",
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "war-horn",
+          "onWord": "Facing",
+          "gainDb": -8
+        },
+        {
+          "sfx": "timpani-crescendo",
+          "onWord": "carrying",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "one-shot",
+      "narration": "One wrong shot... and two nations go to war.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A66B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          950
+        ]
+      },
+      "characters": [
+        {
+          "who": "us_soldier",
+          "x": 290,
+          "y": 1300,
+          "scale": 1.38,
+          "facing": "right",
+          "expression": "scared",
+          "pose": "hold",
+          "sweat": true
+        },
+        {
+          "who": "uk_marine",
+          "x": 790,
+          "y": 1300,
+          "scale": 1.38,
+          "facing": "left",
+          "expression": "scared",
+          "pose": "hold",
+          "sweat": true
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "at": 0.0,
+          "gainDb": -4,
+          "dur": 3.85
+        },
+        {
+          "sfx": "tension-drone",
+          "at": 0.0,
+          "gainDb": -10,
+          "dur": 3.85
+        },
+        {
+          "sfx": "riser",
+          "at": 0.0,
+          "gainDb": -12,
+          "dur": 3.85
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "over-a-pig",
+      "narration": "[pause 0.9] Over a pig.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#F7D8A8"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "characters": [
+        {
+          "who": "pig",
+          "x": 540,
+          "y": 1240,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "happy",
+          "ghost": true
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "pig-oink",
+          "onWord": "pig",
+          "gainDb": -4
+        },
+        {
+          "sfx": "record-scratch",
+          "at": 0.0,
+          "gainDb": -10
+        }
+      ],
+      "pauseAfter": 0.2,
+      "delivery": "punchline"
+    },
+    {
+      "id": "admiral",
+      "narration": "But the British admiral in charge says no.",
+      "transition": "whip",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          950
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ship",
+          "x": 620,
+          "y": 1020,
+          "scale": 0.75,
+          "facing": "left",
+          "bob": true
+        }
+      ],
+      "characters": [
+        {
+          "who": "baynes",
+          "x": 520,
+          "y": 1400,
+          "scale": 1.38,
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "no",
+            "pose": "arms-crossed"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "rear admiral",
+          "title": "Robert Baynes",
+          "onWord": "admiral",
+          "x": 90,
+          "y": 300,
+          "hold": 2.0
+        }
+      ],
+      "punch": {
+        "text": "NO.",
+        "onWord": "no",
+        "y": 480
+      },
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "no",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "squabble",
+      "narration": "He won't drag two great nations into a war, quote, over a squabble about a pig.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          420,
+          1000
+        ]
+      },
+      "characters": [
+        {
+          "who": "baynes",
+          "x": 420,
+          "y": 1320,
+          "scale": 1.38,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "facepalm",
+          "react": {
+            "expression": "sad",
+            "onWord": "squabble"
+          }
+        },
+        {
+          "who": "pig",
+          "x": 820,
+          "y": 1280,
+          "scale": 0.8,
+          "facing": "left",
+          "expression": "sly",
+          "ghost": true,
+          "enter": "pop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "admiral baynes, 1859",
+          "title": "“A squabble about a pig”",
+          "onWord": "squabble",
+          "x": 90,
+          "y": 300,
+          "hold": 2.6
+        }
+      ],
+      "delivery": "normal"
+    },
+    {
+      "id": "share",
+      "narration": "So instead, they share the island. For twelve years.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "us",
+          "x": 250,
+          "y": 1120,
+          "scale": 0.9
+        },
+        {
+          "kind": "flag",
+          "variant": "uk",
+          "x": 830,
+          "y": 1120,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "us_soldier",
+          "x": 340,
+          "y": 1300,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "hold",
+          "react": {
+            "expression": "happy",
+            "onWord": "share",
+            "pose": "wave"
+          },
+          "scale": 1.2
+        },
+        {
+          "who": "uk_marine",
+          "x": 740,
+          "y": 1300,
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "hold",
+          "react": {
+            "expression": "happy",
+            "onWord": "share",
+            "pose": "wave"
+          },
+          "scale": 1.2
+        }
+      ],
+      "stamp": {
+        "text": "12 YEARS",
+        "sub": "1860 – 1872",
+        "onWord": "twelve",
+        "x": 540,
+        "y": 560
+      },
+      "delivery": "light"
+    },
+    {
+      "id": "whisky",
+      "narration": "The officers even shared whisky and cigars.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "bottle",
+          "x": 540,
+          "y": 1230,
+          "scale": 1.1,
+          "onWord": "whisky"
+        }
+      ],
+      "characters": [
+        {
+          "who": "pickett_party",
+          "x": 300,
+          "y": 1310,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "hold",
+          "scale": 1.2
+        },
+        {
+          "who": "ukofficer_party",
+          "x": 780,
+          "y": 1310,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "wave",
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "glass-clink",
+          "onWord": "whisky",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "light"
+    },
+    {
+      "id": "kaiser",
+      "narration": "In 1872, the German Kaiser settles it.",
+      "transition": "whip",
+      "background": {
+        "kind": "interior",
+        "color": "#B98C6A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "characters": [
+        {
+          "who": "kaiser",
+          "x": 540,
+          "y": 1400,
+          "scale": 1.14,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "hold",
+          "enter": "drop"
+        }
+      ],
+      "stamp": {
+        "text": "1872",
+        "sub": "arbitration",
+        "onWord": "1872",
+        "x": 560,
+        "y": 540
+      },
+      "labels": [
+        {
+          "kicker": "german emperor",
+          "title": "Kaiser Wilhelm I",
+          "onWord": "Kaiser",
+          "x": 90,
+          "y": 300,
+          "hold": 2.0
+        }
+      ],
+      "delivery": "normal"
+    },
+    {
+      "id": "america-wins",
+      "narration": "America gets the island.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.25,
+        "focus": [
+          575,
+          925
+        ]
+      },
+      "map": {
+        "land": [
+          {
+            "d": "M 60 330 C 200 300, 330 420, 400 560 C 460 700, 470 900, 430 1080 C 400 1200, 300 1260, 200 1220 C 100 1170, 60 1000, 60 800 Z",
+            "label": "British",
+            "labelAt": [
+              250,
+              760
+            ]
+          },
+          {
+            "d": "M 760 260 C 860 250, 1080 250, 1080 250 L 1080 1500 L 820 1500 C 760 1360, 740 1180, 700 1020 C 660 860, 700 620, 700 480 C 700 380, 720 280, 760 260 Z",
+            "label": "America",
+            "labelAt": [
+              880,
+              1240
+            ]
+          },
+          {
+            "d": "M 520 880 C 560 850, 620 860, 630 900 C 640 950, 600 990, 560 985 C 520 980, 500 920, 520 880 Z",
+            "fill": "#9FB7E8"
+          }
+        ],
+        "markers": [
+          {
+            "x": 575,
+            "y": 925,
+            "label": "San Juan",
+            "onWord": "America"
+          }
+        ]
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "us",
+          "x": 600,
+          "y": 900,
+          "scale": 0.6,
+          "onWord": "gets",
+          "enter": "rise"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "onWord": "gets",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "normal"
+    },
+    {
+      "id": "casualties",
+      "narration": "Total casualties of the Pig War?",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "characters": [
+        {
+          "who": "us_soldier",
+          "x": 300,
+          "y": 1300,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "shrug",
+          "scale": 1.2
+        },
+        {
+          "who": "uk_marine",
+          "x": 780,
+          "y": 1300,
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "shrug",
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "riser",
+          "at": 0.0,
+          "gainDb": -10
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "one-pig",
+      "narration": "[pause 0.6] One pig.",
+      "transition": "flash",
+      "background": {
+        "kind": "sunset",
+        "ground": "#8DBF6A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "grave",
+          "text": "PIG|1859",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.2,
+          "enter": "drop",
+          "onWord": "One"
+        }
+      ],
+      "characters": [
+        {
+          "who": "pig",
+          "x": 540,
+          "y": 900,
+          "scale": 0.7,
+          "facing": "right",
+          "expression": "happy",
+          "ghost": true,
+          "enter": "pop"
+        }
+      ],
+      "stamp": {
+        "text": "1 PIG",
+        "sub": "total casualties",
+        "onWord": "pig",
+        "x": 540,
+        "y": 400
+      },
+      "sfx": [
+        {
+          "sfx": "sad-trombone",
+          "onWord": "pig",
+          "gainDb": -6
+        },
+        {
+          "sfx": "pig-oink",
+          "at": 1.6,
+          "gainDb": -8
+        }
+      ],
+      "pauseAfter": 1.8,
+      "delivery": "punchline"
+    }
+  ]
+}
