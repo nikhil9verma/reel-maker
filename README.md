@@ -101,3 +101,8 @@ Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide
 - Gemini retakes stop once a take is within `VOICE_MAX_BAD` (default 0.1) word mismatch, so a misheard name doesn't burn the 10-request daily quota.
 - `scripts/reshape.py voice-raw.wav words-raw.json edits.json out.wav out-words.json` re-performs single lines after TTS (WORLD vocoder): an F0 contour (`pitch: [1.1, 1.16, 0.9]`), `tempo` and `gainDb` per word span, with word times shifted to match. Use it when the TTS quota is gone or a line reads flat. Then run `tighten.py` on its output.
 - `scripts/smooth.py voice.wav words.json plan.json out.wav out-words.json` evens out pace (rubberband time-stretch to a target wpm per word span) and level across stitched TTS takes; run before tighten.py.
+
+## Onoda rev 4: one continuous ElevenLabs take (2026-12-04)
+
+- Narration is a single Eleven v4 take with inline acting tags (`reels/onoda/el/script-v4.txt`), voice "Obsidian" (deep, gravelly storyteller, ElevenLabs library voice `acrqYoDVmcpJemOxjC39`), made through the ElevenLabs connector. Signed download URLs (elevenlabsusercontent.com) are blocked here; download via `GET https://api.elevenlabs.io/v1/history/<historyItemId>/audio` with the API key instead.
+- `scripts/ride.py` evens out sentence-to-sentence loudness jumps (keeps ~45% of each line's deviation, ramps sit in the gaps) and trims silences from their middle with 25 ms crossfades. It never touches pitch or tempo, so the take keeps its studio quality. Word times come from `align.py`.

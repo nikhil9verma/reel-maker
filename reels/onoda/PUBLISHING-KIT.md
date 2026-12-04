@@ -2,7 +2,7 @@
 
 **File:** `onoda.mp4` (1080×1920, 30 fps, 59.8 s, watermark "anime.history.reels"). **Cover:** `cover.png` (Onoda, "STILL FIGHTING" and the 1974 stamp sit inside the 4:5 and 1:1 crops).
 
-**Before posting:** the voice is Google Gemini TTS (Algenib). Some music cues and SFX are ElevenLabs free-plan generations, which must credit ElevenLabs and are **not licensed for commercial use**. Keep the credit line in the caption.
+**Before posting:** the voice (ElevenLabs "Obsidian", Eleven v4) and some music cues and SFX are ElevenLabs free-plan generations, which must credit ElevenLabs and are **not licensed for commercial use**. Keep the credit line in the caption.
 
 ## Title (first line / on-screen)
 
@@ -21,20 +21,20 @@ Alternatives: "The only man who could end his war was selling books" · "29 year
 >
 > Loyalty, or madness? 👇
 >
-> Music & SFX: ElevenLabs.
+> Voice, music & SFX: ElevenLabs.
 
 **Short version**
 > 29 years. One order. A war that was already over. 🪖
 > Loyalty or madness? 👇
 >
-> Music & SFX: ElevenLabs.
+> Voice, music & SFX: ElevenLabs.
 
 **Story-first version**
 > Imagine your family sends you a letter: "Come home, the war is over." And you think it's a trap.
 > That was Hiroo Onoda, for 29 years. 🌴
 > What would it take to convince you? 👇
 >
-> Music & SFX: ElevenLabs.
+> Voice, music & SFX: ElevenLabs.
 
 ## Hashtags (use 8–10)
 
@@ -56,5 +56,5 @@ Keywords: Hiroo Onoda, Japanese holdout, World War 2, Lubang Island, soldier who
 
 ## Credits and sources
 
-- Narration: Google Gemini TTS, voice Algenib. Music: ElevenLabs sound generation (free plan, attribution, non-commercial) + in-house cues. SFX: ElevenLabs + in-house library. Art: original, drawn by the reel-maker pipeline.
+- Narration: ElevenLabs Eleven v4, voice Obsidian (free plan, attribution, non-commercial). Music: ElevenLabs sound generation (free plan, attribution, non-commercial) + in-house cues. SFX: ElevenLabs + in-house library. Art: original, drawn by the reel-maker pipeline.
 - Sources: Hiroo Onoda, *No Surrender: My Thirty-Year War* (1974); Wikipedia "Hiroo Onoda" (citing NYT, BBC, The Guardian, The Economist obituaries, 2014); Nippon.com (12 March 1974 return); HistoryNet on the civilian deaths.
