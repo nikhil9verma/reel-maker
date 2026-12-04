@@ -545,6 +545,90 @@ def bed_requiem(bars=10, bpm=60):
 
 MUSIC.update({'fairytale': bed_fairytale, 'fairytale-reprise': lambda: bed_fairytale(True), 'spy-pulse': bed_spy_pulse, 'requiem': bed_requiem})
 
+def wind():
+    """Howling high-altitude wind: band-passed noise with slowly sweeping whistle resonance."""
+    d = 6.0; tt = t(d); n = len(tt)
+    sweep = 500 + 350 * np.sin(2 * np.pi * 0.23 * tt) + 180 * np.sin(2 * np.pi * 0.61 * tt + 1)
+    body = onepole_lp(hp(noise(d), 120), 700) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.17 * tt) ** 2)
+    whistle = onepole_lp(hp(noise(d), sweep * 0.8), sweep * 1.2) * 0.9
+    a = np.minimum(1, np.minimum(tt / 1.2, (d - tt) / 1.5))
+    return norm(reverb(body + whistle, 0.8, 0.3) * a, 0.7)
+
+def gunfire():
+    """Distant rifle and machine-gun fire echoing off rock: sharp cracks with long slap-back."""
+    d = 2.6; out = np.zeros(int(d * SR))
+    shots = [0.0, 0.31, 0.42, 0.53, 0.64, 0.75, 1.1, 1.5, 1.62, 1.74]
+    for i, at in enumerate(shots):
+        n = int(0.4 * SR)
+        crack = bandish(noise(0.4), 300, 5000) * env(n, 0.0004, 0.05, 7)
+        boom = np.sin(2 * np.pi * (120 * np.exp(-t(0.4) * 20) + 50) * t(0.4)) * env(n, 0.001, 0.15, 5) * 0.6
+        g = 0.55 + 0.45 * rng.random()
+        place(out, (crack + boom) * g, at)
+        place(out, onepole_lp(crack, 1800) * g * 0.3, at + 0.23)
+    return norm(reverb(out, 0.9, 0.4), 0.85)
+
+def shell():
+    """Incoming shell: falling whistle, then a heavy crump."""
+    d = 2.6; tw = t(1.1)
+    f = 1400 * np.exp(-tw * 1.1)
+    whistle = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, tw / 0.6) * 0.25
+    out = np.zeros(int(d * SR)); place(out, whistle, 0.0)
+    place(out, impact_boom() * 1.0, 1.05)
+    return norm(out[: int(d * SR)], 0.88)
+
+SFX.update({'wind': wind, 'gunfire': gunfire, 'shell': shell})
+
+def flute(f, d, vib=5.2):
+    """Bamboo-flute-like tone: sine + a little 2nd/3rd harmonic, breath noise, delayed vibrato, glide-in."""
+    tt = t(d)
+    vibd = 0.008 * np.minimum(1, tt / 0.6)
+    ph = 2 * np.pi * np.cumsum(f * (1 + vibd * np.sin(2 * np.pi * vib * tt)) * (1 - 0.03 * np.exp(-tt * 18))) / SR
+    x = np.sin(ph) + 0.18 * np.sin(2 * ph) + 0.06 * np.sin(3 * ph)
+    breath = bandish(noise(d), f * 0.8, f * 3) * 0.12
+    a = np.minimum(1, np.minimum(tt / 0.12, np.maximum(0, d - tt) / 0.35))
+    return (x + breath) * a
+
+def bed_mountain(reprise=False):
+    """Lonely Himalayan air: low tanpura-like drone, bamboo flute in a Bhupali-like pentatonic (C D E G A).
+    The reprise adds warm strings under the flute: pride and grief together."""
+    bpm = 64; beat = 60 / bpm; bars = 14
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 4 * SR)
+    for b in range(0, bars, 2):  # drone: Sa-Pa, re-struck every 2 bars
+        for k, m in enumerate([36, 43, 48, 36]):
+            place(out, piano(NOTE(m), 4.0, 0.25) * 0.18, (b * 4 + k) * beat); place(out, strings([NOTE(m)], 2.2, 500, 0.3, 1.5) * 0.04, (b * 4 + k) * beat)
+    phr = [(72, 2), (74, 1), (76, 3), (None, 2), (79, 1), (76, 1), (74, 2), (72, 4), (None, 2),
+           (69, 2), (72, 1), (74, 1), (76, 4), (None, 2), (74, 1), (72, 1), (69, 2), (67, 4), (None, 4),
+           (72, 2), (76, 2), (79, 3), (81, 1), (79, 2), (76, 2), (74, 2), (72, 6)]
+    at = 2 * beat
+    for m, ln in phr:
+        if m is not None:
+            place(out, flute(NOTE(m), ln * beat + 0.25) * 0.16, at)
+        at += ln * beat
+        if at > d - 2:
+            break
+    if reprise:
+        prog = [[48, 55, 60, 64], [45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59]]
+        for b in range(0, bars, 2):
+            place(out, strings([NOTE(m) for m in prog[(b // 2) % 4]], 8 * beat + 1.5, 1100, 2.0, 2.0) * 0.06, b * 4 * beat)
+    return norm(reverb(out[: int(d * SR)], 1.3, 0.55), 0.8)
+
+def bed_battle(bars=12, bpm=104):
+    """War drums: taiko ostinato, low string stabs, rising high strings. For the attack and the last stand."""
+    beat = 60 / bpm; d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 3 * SR)
+    roots = [36, 36, 32, 34]  # C C Ab Bb
+    for b in range(bars):
+        r = roots[(b // 2) % 4]
+        for k, g in [(0, 1.0), (1.5, 0.6), (2, 0.8), (3, 0.5), (3.5, 0.7)]:
+            place(out, drum_hit('taiko'), (b * 4 + k) * beat, g * 0.55)
+        if b % 2 == 0:
+            place(out, strings([NOTE(r), NOTE(r + 7)], 8 * beat + 0.6, 450, 0.2, 0.6) * 0.12, b * 4 * beat)
+            place(out, strings([NOTE(r + 24 + (b // 2) % 3), NOTE(r + 31)], 8 * beat + 0.6, 1500 + 120 * b, 1.5, 0.6) * 0.04, b * 4 * beat)
+    return norm(reverb(out[: int(d * SR)], 0.7, 0.3), 0.85)
+
+MUSIC.update({'mountain': bed_mountain, 'mountain-reprise': lambda: bed_mountain(True), 'battle': bed_battle})
+
 def write(path, x, stereo_width=0.25):
     st = stereo(np.asarray(x, dtype=np.float64), stereo_width, 11)
     pcm = (np.clip(st, -1, 1) * 32767).astype('<i2').tobytes()

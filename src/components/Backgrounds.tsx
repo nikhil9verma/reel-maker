@@ -37,7 +37,7 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
     case 'town':
       return <Town t={t} mode={bg.color === 'ruins' ? 'ruins' : bg.color === 'night' ? 'night' : bg.color === 'rubble' ? 'rubble' : 'day'} />;
     case 'office':
-      return <Office t={t} />;
+      return <Office t={t} cal={bg.color} />;
     case 'tunnel':
       return <Tunnel t={t} />;
     case 'paris':
@@ -46,6 +46,8 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
       return <Cell t={t} dark={bg.color === 'dark'} />;
     case 'study':
       return <Study t={t} />;
+    case 'snow':
+      return <Snow t={t} mode={(bg.color as 'dawn' | 'night' | 'blizzard' | 'day') ?? 'day'} />;
     case 'sky':
     default:
       return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
@@ -390,7 +392,7 @@ const Town: React.FC<{t: number; mode: 'day' | 'ruins' | 'night' | 'rubble'}> = 
 };
 
 /** Mitsubishi design office in Nagasaki: plaster wall, a big window onto the hills, drafting board. */
-const Office: React.FC<{t: number}> = ({t}) => (
+const Office: React.FC<{t: number; cal?: string}> = ({t, cal}) => (
   <AbsoluteFill style={{background: '#D8C9A8'}}>
     <svg width={1080} height={1920} style={{position: 'absolute'}}>
       {/* wood panelling */}
@@ -408,8 +410,8 @@ const Office: React.FC<{t: number}> = ({t}) => (
       {/* calendar */}
       <rect x={860} y={420} width={150} height={190} fill="#FBF6EA" stroke={INK} strokeWidth={5} />
       <rect x={860} y={420} width={150} height={46} fill="#D7372B" stroke={INK} strokeWidth={5} />
-      <text x={935} y={560} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={84} fill={INK} textAnchor="middle">9</text>
-      <text x={935} y={456} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={30} fill="#FFFFFF" textAnchor="middle">AUG</text>
+      <text x={935} y={560} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={84} fill={INK} textAnchor="middle">{cal ? cal.split('|')[1] : '9'}</text>
+      <text x={935} y={456} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={30} fill="#FFFFFF" textAnchor="middle">{cal ? cal.split('|')[0] : 'AUG'}</text>
       {/* floor */}
       <rect x={0} y={1300} width={1080} height={620} fill="#6E4A32" stroke={INK} strokeWidth={6} />
       {Array.from({length: 8}, (_, i) => (
@@ -582,3 +584,44 @@ const Study: React.FC<{t: number}> = ({t}) => (
     </svg>
   </AbsoluteFill>
 );
+
+/** High Himalayan pass: jagged white peaks, a snowy ridge line, falling snow. dawn = cold pink light; night; blizzard = heavy snow, low contrast. */
+const Snow: React.FC<{t: number; mode: 'day' | 'dawn' | 'night' | 'blizzard'}> = ({t, mode}) => {
+  const horizon = 1300;
+  const sky = {day: 'linear-gradient(#7FA8C9, #D9E6EE 80%)', dawn: 'linear-gradient(#2A2E5A, #8A6A8E 55%, #F0B49A 85%)', night: 'linear-gradient(#070A1E, #1A2246 75%)', blizzard: 'linear-gradient(#9AA6B4, #D6DDE4 80%)'}[mode];
+  const far = {day: '#B8C8D8', dawn: '#7A6E92', night: '#2A3256', blizzard: '#B8C2CC'}[mode];
+  const mid = {day: '#E8EEF4', dawn: '#C9B6C8', night: '#46507A', blizzard: '#D8DEE4'}[mode];
+  const rock = {day: '#6E7A88', dawn: '#4A4560', night: '#1E2440', blizzard: '#8A94A0'}[mode];
+  const ground = {day: '#F2F6FA', dawn: '#D9CCD8', night: '#5A6488', blizzard: '#E6EAEE'}[mode];
+  const flakes = mode === 'blizzard' ? 90 : mode === 'night' ? 40 : 50;
+  const wind = mode === 'blizzard' ? 160 : 40;
+  return (
+    <AbsoluteFill style={{background: sky}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {mode === 'night' && Array.from({length: 30}, (_, i) => <circle key={i} cx={(i * 263) % 1080} cy={(i * 131) % 700 + 100} r={1.5 + (i % 3)} fill="#FFF3D8" opacity={0.3 + 0.3 * Math.sin(t * 2 + i)} />)}
+        {/* far range */}
+        <path d={`M 0 ${horizon - 380} L 120 ${horizon - 560} L 230 ${horizon - 420} L 380 ${horizon - 720} L 520 ${horizon - 470} L 660 ${horizon - 640} L 800 ${horizon - 430} L 930 ${horizon - 600} L 1080 ${horizon - 400} L 1080 ${horizon} L 0 ${horizon} Z`} fill={far} stroke={INK} strokeWidth={4} strokeLinejoin="round" opacity={0.9} />
+        {/* snow caps on far range */}
+        <path d={`M 330 ${horizon - 630} L 380 ${horizon - 720} L 430 ${horizon - 630} L 405 ${horizon - 650} L 380 ${horizon - 615} L 355 ${horizon - 650} Z M 620 ${horizon - 580} L 660 ${horizon - 640} L 700 ${horizon - 580} L 680 ${horizon - 595} L 660 ${horizon - 570} L 640 ${horizon - 595} Z`} fill="#FFFFFF" opacity={mode === 'night' ? 0.5 : 0.95} />
+        {/* mid ridge with rock bands */}
+        <path d={`M 0 ${horizon - 170} L 160 ${horizon - 300} L 300 ${horizon - 220} L 470 ${horizon - 340} L 640 ${horizon - 230} L 820 ${horizon - 320} L 1080 ${horizon - 200} L 1080 ${horizon} L 0 ${horizon} Z`} fill={mid} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        {[[150, -270], [470, -310], [820, -290]].map(([x, y], i) => (
+          <path key={i} d={`M ${x - 60} ${horizon + y + 60} L ${x} ${horizon + y} L ${x + 50} ${horizon + y + 50} L ${x + 10} ${horizon + y + 40} Z`} fill={rock} opacity={0.8} />
+        ))}
+        {/* foreground snowfield */}
+        <path d={`M 0 ${horizon - 30} Q 300 ${horizon - 80} 600 ${horizon - 40} T 1080 ${horizon - 50} L 1080 1920 L 0 1920 Z`} fill={ground} stroke={INK} strokeWidth={6} />
+        {Array.from({length: 12}, (_, i) => (
+          <path key={i} d={`M ${(i * 211) % 1080} ${horizon + 80 + ((i * 97) % 480)} q 30 -12 60 0`} fill="none" stroke={rock} strokeWidth={4} opacity={0.25} />
+        ))}
+        {/* falling snow */}
+        {Array.from({length: flakes}, (_, i) => {
+          const sp = 60 + (i % 5) * 25;
+          const y = ((i * 173 + t * sp) % 2000) - 40;
+          const x = ((i * 97 + t * wind * (0.6 + (i % 3) * 0.2) + Math.sin(t + i) * 20) % 1180) - 50;
+          return <circle key={i} cx={x} cy={y} r={2 + (i % 4)} fill="#FFFFFF" opacity={0.75} />;
+        })}
+      </svg>
+      {mode === 'blizzard' && <AbsoluteFill style={{background: 'rgba(235,240,245,0.25)'}} />}
+    </AbsoluteFill>
+  );
+};

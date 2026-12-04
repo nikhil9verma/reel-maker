@@ -1,0 +1,666 @@
+{
+ "words": [
+  {
+   "text": "Three",
+   "start": 0.32,
+   "end": 0.87
+  },
+  {
+   "text": "months",
+   "start": 0.88,
+   "end": 1.43
+  },
+  {
+   "text": "after",
+   "start": 1.44,
+   "end": 1.71
+  },
+  {
+   "text": "the",
+   "start": 1.76,
+   "end": 1.98
+  },
+  {
+   "text": "battle,",
+   "start": 2.0,
+   "end": 2.41
+  },
+  {
+   "text": "a",
+   "start": 2.8,
+   "end": 3.03
+  },
+  {
+   "text": "shepherd",
+   "start": 3.04,
+   "end": 3.64
+  },
+  {
+   "text": "climbed",
+   "start": 3.68,
+   "end": 4.2
+  },
+  {
+   "text": "the",
+   "start": 4.24,
+   "end": 4.4
+  },
+  {
+   "text": "pass.",
+   "start": 4.4,
+   "end": 4.8
+  },
+  {
+   "text": "And",
+   "start": 5.84,
+   "end": 6.07
+  },
+  {
+   "text": "found",
+   "start": 6.08,
+   "end": 6.63
+  },
+  {
+   "text": "them.",
+   "start": 6.64,
+   "end": 6.78
+  },
+  {
+   "text": "Still",
+   "start": 8.08,
+   "end": 8.55
+  },
+  {
+   "text": "holding",
+   "start": 8.56,
+   "end": 9.19
+  },
+  {
+   "text": "their",
+   "start": 9.2,
+   "end": 9.51
+  },
+  {
+   "text": "rifles.",
+   "start": 9.52,
+   "end": 10.15
+  },
+  {
+   "text": "November",
+   "start": 11.76,
+   "end": 12.55
+  },
+  {
+   "text": "1962.",
+   "start": 12.56,
+   "end": 13.47
+  },
+  {
+   "text": "Rezang",
+   "start": 13.47,
+   "end": 15.282
+  },
+  {
+   "text": "La,",
+   "start": 15.44,
+   "end": 16.33
+  },
+  {
+   "text": "sixteen",
+   "start": 16.33,
+   "end": 16.978
+  },
+  {
+   "text": "thousand",
+   "start": 17.035,
+   "end": 17.776
+  },
+  {
+   "text": "feet",
+   "start": 17.84,
+   "end": 18.23
+  },
+  {
+   "text": "up",
+   "start": 18.24,
+   "end": 18.34
+  },
+  {
+   "text": "in",
+   "start": 18.4,
+   "end": 18.55
+  },
+  {
+   "text": "Ladakh.",
+   "start": 18.56,
+   "end": 19.16
+  },
+  {
+   "text": "A",
+   "start": 19.16,
+   "end": 19.301
+  },
+  {
+   "text": "hundred",
+   "start": 19.313,
+   "end": 20.298
+  },
+  {
+   "text": "and",
+   "start": 20.384,
+   "end": 20.806
+  },
+  {
+   "text": "twenty",
+   "start": 20.842,
+   "end": 21.687
+  },
+  {
+   "text": "Indian",
+   "start": 21.76,
+   "end": 22.39
+  },
+  {
+   "text": "soldiers",
+   "start": 22.4,
+   "end": 23.08
+  },
+  {
+   "text": "guard",
+   "start": 23.12,
+   "end": 23.51
+  },
+  {
+   "text": "one",
+   "start": 23.52,
+   "end": 23.9
+  },
+  {
+   "text": "icy",
+   "start": 23.92,
+   "end": 24.43
+  },
+  {
+   "text": "pass.",
+   "start": 24.48,
+   "end": 25.0
+  },
+  {
+   "text": "No",
+   "start": 25.52,
+   "end": 25.76
+  },
+  {
+   "text": "artillery",
+   "start": 25.76,
+   "end": 26.63
+  },
+  {
+   "text": "can",
+   "start": 26.64,
+   "end": 26.86
+  },
+  {
+   "text": "reach",
+   "start": 26.88,
+   "end": 27.24
+  },
+  {
+   "text": "them.",
+   "start": 27.36,
+   "end": 27.4
+  },
+  {
+   "text": "At",
+   "start": 28.24,
+   "end": 28.48
+  },
+  {
+   "text": "dawn,",
+   "start": 28.56,
+   "end": 29.06
+  },
+  {
+   "text": "the",
+   "start": 29.76,
+   "end": 29.92
+  },
+  {
+   "text": "Chinese",
+   "start": 29.92,
+   "end": 30.79
+  },
+  {
+   "text": "attack.",
+   "start": 30.8,
+   "end": 31.16
+  },
+  {
+   "text": "Wave",
+   "start": 31.76,
+   "end": 32.47
+  },
+  {
+   "text": "after",
+   "start": 32.48,
+   "end": 32.79
+  },
+  {
+   "text": "wave.",
+   "start": 32.8,
+   "end": 33.37
+  },
+  {
+   "text": "Major",
+   "start": 33.92,
+   "end": 34.39
+  },
+  {
+   "text": "Shaitan",
+   "start": 34.4,
+   "end": 35.2
+  },
+  {
+   "text": "Singh",
+   "start": 35.2,
+   "end": 35.642
+  },
+  {
+   "text": "runs",
+   "start": 35.68,
+   "end": 35.91
+  },
+  {
+   "text": "from",
+   "start": 35.92,
+   "end": 36.15
+  },
+  {
+   "text": "trench",
+   "start": 36.16,
+   "end": 36.55
+  },
+  {
+   "text": "to",
+   "start": 36.56,
+   "end": 36.69
+  },
+  {
+   "text": "trench,",
+   "start": 36.72,
+   "end": 37.23
+  },
+  {
+   "text": "under",
+   "start": 37.28,
+   "end": 37.59
+  },
+  {
+   "text": "fire.",
+   "start": 37.6,
+   "end": 38.01
+  },
+  {
+   "text": "He's",
+   "start": 38.8,
+   "end": 39.27
+  },
+  {
+   "text": "hit.",
+   "start": 39.28,
+   "end": 39.44
+  },
+  {
+   "text": "His",
+   "start": 40.24,
+   "end": 40.55
+  },
+  {
+   "text": "men",
+   "start": 40.56,
+   "end": 40.87
+  },
+  {
+   "text": "try",
+   "start": 40.88,
+   "end": 41.04
+  },
+  {
+   "text": "to",
+   "start": 41.04,
+   "end": 41.14
+  },
+  {
+   "text": "carry",
+   "start": 41.2,
+   "end": 41.59
+  },
+  {
+   "text": "him",
+   "start": 41.6,
+   "end": 41.75
+  },
+  {
+   "text": "out.",
+   "start": 41.76,
+   "end": 42.15
+  },
+  {
+   "text": "He",
+   "start": 42.16,
+   "end": 42.29
+  },
+  {
+   "text": "orders",
+   "start": 42.32,
+   "end": 42.71
+  },
+  {
+   "text": "them:",
+   "start": 42.72,
+   "end": 43.11
+  },
+  {
+   "text": "leave",
+   "start": 43.12,
+   "end": 43.59
+  },
+  {
+   "text": "me.",
+   "start": 43.6,
+   "end": 44.0
+  },
+  {
+   "text": "Save",
+   "start": 44.0,
+   "end": 44.47
+  },
+  {
+   "text": "yourselves.",
+   "start": 44.48,
+   "end": 44.99
+  },
+  {
+   "text": "When",
+   "start": 46.08,
+   "end": 46.39
+  },
+  {
+   "text": "it",
+   "start": 46.4,
+   "end": 46.71
+  },
+  {
+   "text": "ends,",
+   "start": 46.72,
+   "end": 46.89
+  },
+  {
+   "text": "a",
+   "start": 46.89,
+   "end": 47.01
+  },
+  {
+   "text": "hundred",
+   "start": 47.02,
+   "end": 47.857
+  },
+  {
+   "text": "and",
+   "start": 47.93,
+   "end": 48.289
+  },
+  {
+   "text": "fourteen",
+   "start": 48.32,
+   "end": 49.277
+  },
+  {
+   "text": "of",
+   "start": 49.36,
+   "end": 49.59
+  },
+  {
+   "text": "them",
+   "start": 49.6,
+   "end": 49.78
+  },
+  {
+   "text": "are",
+   "start": 49.84,
+   "end": 50.15
+  },
+  {
+   "text": "dead.",
+   "start": 50.16,
+   "end": 50.3
+  },
+  {
+   "text": "The",
+   "start": 51.44,
+   "end": 51.66
+  },
+  {
+   "text": "few",
+   "start": 51.68,
+   "end": 52.0
+  },
+  {
+   "text": "survivors",
+   "start": 52.0,
+   "end": 52.71
+  },
+  {
+   "text": "tell",
+   "start": 52.72,
+   "end": 52.87
+  },
+  {
+   "text": "the",
+   "start": 52.88,
+   "end": 53.03
+  },
+  {
+   "text": "army",
+   "start": 53.04,
+   "end": 53.52
+  },
+  {
+   "text": "what",
+   "start": 53.52,
+   "end": 53.72
+  },
+  {
+   "text": "happened.",
+   "start": 53.76,
+   "end": 53.97
+  },
+  {
+   "text": "Nobody",
+   "start": 54.72,
+   "end": 55.43
+  },
+  {
+   "text": "believes",
+   "start": 55.44,
+   "end": 55.97
+  },
+  {
+   "text": "them.",
+   "start": 56.24,
+   "end": 56.28
+  },
+  {
+   "text": "Then...",
+   "start": 56.88,
+   "end": 57.27
+  },
+  {
+   "text": "the",
+   "start": 58.32,
+   "end": 58.54
+  },
+  {
+   "text": "shepherd.",
+   "start": 58.56,
+   "end": 59.16
+  },
+  {
+   "text": "The",
+   "start": 60.48,
+   "end": 60.63
+  },
+  {
+   "text": "snow",
+   "start": 60.64,
+   "end": 61.19
+  },
+  {
+   "text": "had",
+   "start": 61.2,
+   "end": 61.37
+  },
+  {
+   "text": "kept",
+   "start": 61.44,
+   "end": 62.0
+  },
+  {
+   "text": "everything.",
+   "start": 62.0,
+   "end": 62.41
+  },
+  {
+   "text": "Every",
+   "start": 63.2,
+   "end": 63.68
+  },
+  {
+   "text": "man",
+   "start": 63.68,
+   "end": 63.91
+  },
+  {
+   "text": "in",
+   "start": 63.92,
+   "end": 64.15
+  },
+  {
+   "text": "his",
+   "start": 64.16,
+   "end": 64.26
+  },
+  {
+   "text": "trench,",
+   "start": 64.32,
+   "end": 64.95
+  },
+  {
+   "text": "still",
+   "start": 64.96,
+   "end": 65.18
+  },
+  {
+   "text": "aiming",
+   "start": 65.2,
+   "end": 65.59
+  },
+  {
+   "text": "at",
+   "start": 65.6,
+   "end": 65.7
+  },
+  {
+   "text": "the",
+   "start": 65.76,
+   "end": 66.0
+  },
+  {
+   "text": "enemy.",
+   "start": 66.0,
+   "end": 66.25
+  },
+  {
+   "text": "The",
+   "start": 67.28,
+   "end": 67.51
+  },
+  {
+   "text": "Major,",
+   "start": 67.52,
+   "end": 68.0
+  },
+  {
+   "text": "still",
+   "start": 68.88,
+   "end": 69.19
+  },
+  {
+   "text": "behind",
+   "start": 69.2,
+   "end": 69.83
+  },
+  {
+   "text": "his",
+   "start": 69.84,
+   "end": 70.0
+  },
+  {
+   "text": "rock.",
+   "start": 70.0,
+   "end": 70.24
+  },
+  {
+   "text": "The",
+   "start": 71.76,
+   "end": 71.81
+  },
+  {
+   "text": "survivors",
+   "start": 71.92,
+   "end": 72.72
+  },
+  {
+   "text": "had",
+   "start": 72.72,
+   "end": 72.81
+  },
+  {
+   "text": "told",
+   "start": 72.88,
+   "end": 73.19
+  },
+  {
+   "text": "the",
+   "start": 73.2,
+   "end": 73.36
+  },
+  {
+   "text": "truth.",
+   "start": 73.36,
+   "end": 73.77
+  },
+  {
+   "text": "The",
+   "start": 74.4,
+   "end": 74.55
+  },
+  {
+   "text": "mountain",
+   "start": 74.56,
+   "end": 75.19
+  },
+  {
+   "text": "kept",
+   "start": 75.2,
+   "end": 75.6
+  },
+  {
+   "text": "it.",
+   "start": 75.76,
+   "end": 75.8
+  }
+ ],
+ "heard": "Three months after the battle, a shepherd climbed the pass and found them still holding their rifles. November 1962. Razang La, 16,000 feet up in Ladakh. 120 Indian soldiers guard one icy pass. No artillery can reach them. At dawn, the Chinese attack, wave after wave. Major Shaitan Sing runs from trench to trench, under fire. He's hit. His men try to carry him out. He orders them, leave me, save yourselves. When it ends, 114 of them are dead. The few survivors tell the army what happened. Nobody believes them. Then the shepherd. The snow had kept everything. Every man in his trench, still aiming at the enemy. The major still behind his rock. The survivors had told the truth. The mountain kept it. The frozen trenches were found by the centuries. They knell behind the same yards of sandbags, still fighting the fight of their lives long gone. The survivors had told the truth. The mountain kept it.",
+ "missed": 12
+}

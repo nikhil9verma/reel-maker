@@ -20,6 +20,18 @@ const UnionFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   </g>
 );
 
+const IndiaFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h / 3} fill="#F08A2C" />
+    <rect y={h / 3} width={w} height={h / 3} fill="#FFFFFF" />
+    <rect y={(2 * h) / 3} width={w} height={h / 3} fill="#2E8B3E" />
+    <circle cx={w / 2} cy={h / 2} r={h / 7.5} fill="none" stroke="#1F3A8A" strokeWidth={3} />
+    {Array.from({length: 12}, (_, i) => (
+      <line key={i} x1={w / 2} y1={h / 2} x2={w / 2 + Math.cos((i * Math.PI) / 6) * (h / 7.5)} y2={h / 2 + Math.sin((i * Math.PI) / 6) * (h / 7.5)} stroke="#1F3A8A" strokeWidth={1.5} />
+    ))}
+  </g>
+);
+
 const UsFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   <g>
     {Array.from({length: 7}, (_, i) => (
@@ -52,7 +64,7 @@ const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
             <path d={clip} />
           </clipPath>
         </defs>
-        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
+        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
         <path d={clip} fill="none" {...S} strokeWidth={5} />
       </g>
     </g>
@@ -998,7 +1010,73 @@ const Wire: React.FC = () => (
   </g>
 );
 
+/** Sandbag trench parapet with snow on top. Draw in front of characters (behind: false). Box 640 x 240. */
+const Trench: React.FC = () => (
+  <g>
+    {[0, 1, 2].map((r) =>
+      Array.from({length: 7 - r}, (_, c) => (
+        <rect key={`${r}-${c}`} x={20 + r * 45 + c * 88} y={190 - r * 58} width={86} height={52} rx={22} fill={r % 2 ? '#8E7A58' : '#A08A64'} {...S} strokeWidth={4} />
+      )),
+    )}
+    <path d="M 100 84 Q 180 60 260 80 Q 340 62 420 80 Q 480 66 540 84 L 540 96 Q 320 84 100 96 Z" fill="#FFFFFF" stroke={INK} strokeWidth={3} />
+    <rect x={0} y={236} width={640} height={8} fill="#E6EAEE" />
+  </g>
+);
+
+/** Big rock with a snow cap. Box 320 x 260. */
+const Boulder: React.FC = () => (
+  <g>
+    <path d="M 20 250 L 40 120 L 110 50 L 210 40 L 290 110 L 305 250 Z" fill="#7A808C" {...S} />
+    <path d="M 110 50 L 140 120 L 220 140 L 290 110" fill="none" stroke={INK} strokeWidth={3} opacity={0.5} />
+    <path d="M 50 110 L 110 46 L 210 36 L 292 108 Q 230 90 190 100 Q 150 80 120 96 Q 80 90 50 110 Z" fill="#FFFFFF" stroke={INK} strokeWidth={4} />
+  </g>
+);
+
+/** Woolly sheep / yak-herd flock animal. Box 200 x 150. */
+const Sheep: React.FC<{t: number; idx: number}> = ({t, idx}) => (
+  <g transform={`translate(0 ${Math.abs(Math.sin(t * 3 + idx)) * -4})`}>
+    <rect x={50} y={95} width={14} height={45} fill="#3A3430" {...S} strokeWidth={3} />
+    <rect x={130} y={95} width={14} height={45} fill="#3A3430" {...S} strokeWidth={3} />
+    <ellipse cx={100} cy={80} rx={75} ry={45} fill="#F1EEE6" {...S} />
+    {[0, 1, 2, 3].map((i) => <circle key={i} cx={45 + i * 36} cy={45} r={20} fill="#F1EEE6" stroke={INK} strokeWidth={3} />)}
+    <ellipse cx={175} cy={70} rx={26} ry={20} fill="#3A3430" {...S} strokeWidth={4} />
+    <circle cx={182} cy={66} r={4} fill="#FFFFFF" />
+  </g>
+);
+
+/** Shell burst: flash, dirt and smoke from the fire time. Box 400 x 420. */
+const Burst: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  if (fire === undefined || t < fire) return null;
+  const k = t - fire;
+  const flash = Math.max(0, 1 - k * 3);
+  return (
+    <g>
+      {flash > 0 && <circle cx={200} cy={340} r={60 + k * 400} fill="#FFE08A" opacity={flash} />}
+      {Array.from({length: 7}, (_, i) => (
+        <circle key={i} cx={200 + Math.sin(i * 2.1) * (40 + k * 60)} cy={360 - k * (90 + i * 25) - i * 20} r={30 + i * 8 + k * 30} fill={i % 2 ? '#6A6460' : '#8A8480'} opacity={Math.max(0, 0.85 - k * 0.35)} stroke={INK} strokeWidth={3} />
+      ))}
+      {Array.from({length: 8}, (_, i) => (
+        <rect key={i} x={200 + Math.cos(i) * k * 300} y={360 - Math.sin(i * 0.7 + 1) * k * 380 + k * k * 300} width={14} height={10} fill="#4A3A2E" />
+      ))}
+    </g>
+  );
+};
+
+/** Signal flare drifting down, lighting the snow red. Box 300 x 600. */
+const Flare: React.FC<{tt: number}> = ({tt}) => (
+  <g>
+    <circle cx={150} cy={80 + tt * 40} r={150} fill="#FF6A3A" opacity={0.18 + 0.05 * Math.sin(tt * 20)} />
+    <circle cx={150} cy={80 + tt * 40} r={16} fill="#FFE0A0" stroke="#FF6A3A" strokeWidth={6} />
+    <path d={`M 150 ${60 + tt * 40} Q 140 ${20 + tt * 30} 160 ${-20 + tt * 20}`} stroke="#D9D6CC" strokeWidth={10} fill="none" opacity={0.6} />
+  </g>
+);
+
 const BOX: Record<SceneObject['kind'], [number, number]> = {
+  trench: [640, 244],
+  boulder: [320, 260],
+  sheep: [200, 150],
+  burst: [400, 420],
+  flare: [300, 600],
   radio: [360, 300],
   storybook: [560, 380],
   chains: [300, 520],
@@ -1190,6 +1268,21 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       break;
     case 'wire':
       body = <Wire />;
+      break;
+    case 'trench':
+      body = <Trench />;
+      break;
+    case 'boulder':
+      body = <Boulder />;
+      break;
+    case 'sheep':
+      body = <Sheep t={t} idx={idx} />;
+      break;
+    case 'burst':
+      body = <Burst t={t} fire={fire} />;
+      break;
+    case 'flare':
+      body = <Flare tt={local} />;
       break;
     case 'smoke':
       body = (

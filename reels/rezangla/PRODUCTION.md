@@ -1,0 +1,9 @@
+# Rezang La (1962): production notes
+
+- **Story:** C Company, 13 Kumaon at Rezang La, 18 Nov 1962. Hook and ending are the Ladakhi shepherd who found the frozen soldiers in Feb 1963, which proved the disbelieved survivors right. 132 words, 57.8 s.
+- **Voice:** Gemini 3.1 Flash TTS, voice Algenib, one continuous take (take B of 3; A and C added lines that weren't in the script). Silences evened out by punctuation with `gemtrim.py`, one uniform tempo of 1.08, holds after "them." and "rifles." in the hook. No pitch or per-line processing.
+- **Music (in-house):** `mountain` (bamboo-flute air over a drone, pentatonic) for the hook; `somber` for the setup; new `battle` (war drums) for the attack; `requiem` from "leave me" to "Nobody believes them"; `mountain-reprise` (flute plus strings) for the reveal and the end.
+- **SFX (in-house, new):** wind, gunfire, shell whistle and crump. Plus heartbeat, impact, stamp, tape rip.
+- **New visuals:** snow background (day/dawn/night/blizzard), sandbag trench, boulder, sheep, shell burst, flare, frozen-character look (desaturated, snow caps), Indian flag variant, office calendar date per scene.
+- **Expressions:** shepherd skeptical → shocked → terrified (hook), shocked → grief (reveal); the Major determined → pain → determined → tender; soldiers determined → scared/terrified → grief with tears; survivor exhausted → hopeful → grief → relieved → determined; HQ officer neutral → skeptical with arms crossed.
+- **Review:** Gemini full-reel review round 1: hook 9, story 9, narration 9, pacing 9, depth 8, expressions 7. Fixed: the cheerful-looking soldier in the 16,000 ft scene (now exhausted → determined), the soft ending face (now relieved → determined), a shake on the 114 stamp (shown earlier, from "fourteen"), and an extra shell burst in the attack.

@@ -70,7 +70,13 @@ const Character: React.FC<{p: Placement; spec: CharacterSpec; scene: ResolvedSce
   const w = (200 / 300) * size;
   const h = (330 / 300) * size;
   return (
-    <div style={{position: 'absolute', left: p.x - w / 2 + dx, top: p.y - h * (326 / 330) + dy, transform: `scale(${1 / squash}, ${squash})`, transformOrigin: 'bottom center'}}>
+    <div style={{position: 'absolute', left: p.x - w / 2 + dx, top: p.y - h * (326 / 330) + dy, transform: `scale(${1 / squash}, ${squash})`, transformOrigin: 'bottom center', filter: p.frozen ? 'saturate(0.25) brightness(1.12) hue-rotate(-10deg)' : undefined}}>
+      {p.frozen && (
+        <svg width={w} height={h} viewBox="0 0 200 330" style={{position: 'absolute', left: 0, top: 0, overflow: 'visible', zIndex: 2}}>
+          <path d="M 40 40 Q 100 -14 160 40 Q 140 30 120 40 Q 100 26 80 40 Q 60 30 40 40 Z" fill="#F4F8FF" stroke="#1E2340" strokeWidth={4} />
+          <path d="M 30 150 q 10 -6 20 0 M 150 150 q 10 -6 20 0" stroke="#F4F8FF" strokeWidth={8} strokeLinecap="round" />
+        </svg>
+      )}
       <Pawn
         spec={{...spec, height: 1}}
         size={size}
