@@ -303,6 +303,56 @@ SFX = {
     'sonar-ping': sonar_ping, 'depth-charge': depth_charge, 'klaxon': klaxon, 'hull-creak': hull_creak,
 }
 
+
+def chain_clank():
+    """Iron chain: a few rattling metal hits (inharmonic partials) with a gritty noise edge."""
+    d = 1.1
+    out = np.zeros(int(d * SR))
+    for k, at in enumerate([0.0, 0.07, 0.16, 0.24, 0.38, 0.55]):
+        n = int(0.35 * SR); tt = np.arange(n) / SR
+        f0 = 900 + 260 * ((k * 7) % 5)
+        x = sum(np.sin(2 * np.pi * f0 * r * tt) * a for r, a in [(1, 1), (2.71, 0.6), (5.13, 0.35), (8.4, 0.2)])
+        x = x * env(n, 0.001, 0.12, 6) + bandish(rng.standard_normal(n), 2000, 9000) * env(n, 0.0005, 0.03, 6) * 1.2
+        place(out, x, at, 1.0 - k * 0.12)
+    return norm(reverb(out, 0.3, 0.25), 0.85)
+
+def morse():
+    """Morse key on a wireless set: short and long 720 Hz beeps."""
+    pattern = '.-.. .. -... . .-. - .'
+    unit = 0.06
+    seq = []
+    at = 0.0
+    for ch in pattern:
+        if ch == ' ':
+            at += unit * 3; continue
+        dur = unit if ch == '.' else unit * 3
+        seq.append((at, dur)); at += dur + unit
+    out = np.zeros(int((at + 0.2) * SR))
+    for a, dur in seq:
+        n = int(dur * SR); tt = np.arange(n) / SR
+        x = np.sin(2 * np.pi * 720 * tt) * np.minimum(1, np.minimum(tt / 0.004, (dur - tt) / 0.004))
+        place(out, x, a, 0.6)
+    return norm(bandish(out + 0.02 * rng.standard_normal(len(out)), 300, 3000), 0.7)
+
+def plane_drone():
+    """Small propeller plane passing at night (low buzzing drone with a doppler sweep)."""
+    d = 4.0; tt = t(d)
+    f = 92 * (1 + 0.06 * np.tanh((2.0 - tt) * 1.5))
+    x = tone(f, d, 'saw') * 0.6 + tone(f * 2.01, d, 'saw') * 0.3
+    x = onepole_lp(x, 900) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * tt) ** 2)
+    a = np.minimum(1, np.minimum(tt / 1.5, (d - tt) / 1.5))
+    return norm(x * a, 0.75)
+
+def cell_door():
+    """Heavy iron cell door slamming: low thud plus a long metallic ring."""
+    d = 2.2; n = int(d * SR); tt = np.arange(n) / SR
+    thud_ = np.sin(2 * np.pi * (70 * np.exp(-tt * 8) + 45) * tt) * env(n, 0.001, 0.35, 5)
+    ring = sum(np.sin(2 * np.pi * f * tt) * a for f, a in [(310, 0.5), (523, 0.35), (811, 0.25), (1290, 0.15)]) * env(n, 0.002, 1.2, 4)
+    clack = bandish(noise(d), 800, 6000) * env(n, 0.0005, 0.05, 6)
+    return norm(reverb(thud_ * 1.2 + ring * 0.5 + clack, 0.6, 0.35), 0.88)
+
+SFX.update({'chain-clank': chain_clank, 'morse': morse, 'plane-drone': plane_drone, 'cell-door': cell_door})
+
 # ---------------------------------------------------------------- music beds
 def drum_hit(kind):
     if kind == 'taiko':
@@ -393,6 +443,107 @@ def bed_somber(bars=12, bpm=70):
     return norm(reverb(out[: int(d * SR)], 0.9, 0.45), 0.8)
 
 MUSIC = {'epic-tension': bed_epic_tension, 'mischief': bed_mischief, 'somber': bed_somber}
+
+def piano(f, d=2.5, vel=1.0):
+    """Soft felt-piano tone: slightly inharmonic partials, fast attack, two-stage decay, hammer thump."""
+    n = int(d * SR); tt = np.arange(n) / SR
+    B = 0.0004
+    x = np.zeros(n)
+    for k in range(1, 9):
+        fk = f * k * np.sqrt(1 + B * k * k)
+        if fk > 9000:
+            break
+        a = (1 / k ** 1.3) * (0.7 if k % 2 == 0 else 1)
+        dec = np.exp(-tt * (1.2 + 0.5 * k) * (f / 440) ** 0.3) * 0.7 + np.exp(-tt * 0.35) * 0.3
+        x += np.sin(2 * np.pi * fk * tt + k) * a * dec
+    x *= np.minimum(1, tt / 0.004)
+    x = onepole_lp(x, 1200 + 2500 * vel)
+    x[-int(0.08 * SR):] *= np.linspace(1, 0, int(0.08 * SR))
+    return x * vel
+
+def musicbox(f, d=2.0):
+    """Music-box tine: bright bell partials, long ring."""
+    n = int(d * SR); tt = np.arange(n) / SR
+    x = sum(np.sin(2 * np.pi * f * r * tt) * a * np.exp(-tt * dk) for r, a, dk in [(1, 1, 1.6), (2.0, 0.25, 3), (3.01, 0.18, 4.5), (5.4, 0.12, 7)])
+    x *= np.minimum(1, tt / 0.002)
+    x[-int(0.05 * SR):] *= np.linspace(1, 0, int(0.05 * SR))
+    return x
+
+def strings(freqs, d, bright=1100, att=1.2, rel=1.5):
+    """Warm string section: many detuned saws per note, slow attack, vibrato, low-passed."""
+    tt = t(d)
+    x = np.zeros(len(tt))
+    for f in freqs:
+        for k, det in enumerate([-0.006, -0.002, 0.003, 0.007]):
+            vib = 1 + det + 0.003 * np.sin(2 * np.pi * (5.1 + k * 0.3) * tt + k)
+            x += tone(f * vib, d, 'saw') * 0.25
+    x = onepole_lp(onepole_lp(x, bright), bright * 1.6)
+    return x * np.minimum(1, np.minimum(tt / att, np.maximum(0, d - tt) / rel))
+
+def bed_fairytale(reprise=False):
+    """Waltz-time music box over soft strings (D minor; the reprise resolves to F major with piano)."""
+    bpm = 78 if not reprise else 70
+    beat = 60 / bpm
+    bars = 16
+    d = bars * 3 * beat
+    out = np.zeros(int(d * SR) + 3 * SR)
+    mel = [74, 77, 81, 79, 77, 76, 74, None, 72, 74, 76, 77, 76, 72, 74, None,
+           74, 77, 81, 82, 81, 79, 77, None, 79, 77, 76, 74, 73, 76, 74, None]
+    prog = [[50, 57, 62, 65], [46, 53, 58, 62], [41, 48, 53, 57], [45, 52, 57, 61]] if not reprise else \
+           [[50, 57, 62, 65], [46, 53, 58, 62], [41, 48, 53, 57], [48, 55, 60, 64]]
+    for b in range(bars):
+        chord = prog[(b // 2) % 4]
+        if reprise and b >= bars - 2:
+            chord = [41, 48, 53, 57]
+        if b % 2 == 0:
+            place(out, strings([NOTE(m) for m in chord[1:]], 6 * beat + 1.0, 900 if not reprise else 1300) * (0.05 if not reprise else 0.07), b * 3 * beat)
+        place(out, piano(NOTE(chord[0] - 12 if chord[0] > 45 else chord[0]), 3 * beat + 0.8, 0.5) * 0.35, b * 3 * beat)
+        for k in range(2):
+            m = mel[(b * 2 + k) % len(mel)]
+            if m is None:
+                continue
+            at = (b * 3 + k * 1.5) * beat
+            if reprise:
+                place(out, piano(NOTE(m), 2.4, 0.6) * 0.32, at)
+                place(out, musicbox(NOTE(m + 12), 1.6) * 0.06, at)
+            else:
+                place(out, musicbox(NOTE(m), 2.0) * 0.22, at)
+    return norm(reverb(out[: int(d * SR)], 1.0, 0.5), 0.8)
+
+def bed_spy_pulse(bars=16, bpm=96):
+    """Tense espionage pulse: low piano ostinato in eighths, ticking clock, a high held string note, sub swells."""
+    beat = 60 / bpm
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 3 * SR)
+    roots = [38, 38, 34, 36]  # D D Bb C
+    for b in range(bars):
+        r = roots[(b // 2) % 4]
+        if b % 2 == 0:
+            place(out, strings([NOTE(r + 24), NOTE(r + 31)], 8 * beat + 0.8, 1400, 0.8, 0.8) * 0.045, b * 4 * beat)
+            place(out, strings([NOTE(r)], 8 * beat + 0.8, 300, 1.5, 1.0) * 0.12, b * 4 * beat)
+        for k in range(8):
+            at = (b * 4 + k / 2) * beat
+            m = r + 12 + (7 if k in (3, 7) else 0)
+            place(out, piano(NOTE(m), 0.5, 0.45 if k % 2 == 0 else 0.3) * 0.5, at)
+            place(out, drum_hit('tick'), at, 0.35 if k % 2 == 0 else 0.18)
+    return norm(reverb(out[: int(d * SR)], 0.6, 0.35), 0.8)
+
+def bed_requiem(bars=10, bpm=60):
+    """Slow grieving strings with sparse low piano (D minor): prison and the end."""
+    beat = 60 / bpm
+    d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 4 * SR)
+    prog = [[38, 53, 57, 62], [34, 50, 53, 58], [31, 50, 55, 58], [33, 49, 52, 57]]  # Dm Bb Gm A
+    top = [69, 70, 67, 69]
+    for b in range(0, bars, 2):
+        chord = prog[(b // 2) % 4]
+        place(out, strings([NOTE(m) for m in chord], 8 * beat + 1.6, 1000, 2.0, 2.0) * 0.07, b * 4 * beat)
+        place(out, strings([NOTE(top[(b // 2) % 4])], 8 * beat + 1.6, 1800, 2.5, 2.0) * 0.06, b * 4 * beat + 1.0)
+        place(out, piano(NOTE(chord[0] + 12), 4.0, 0.4) * 0.45, b * 4 * beat)
+        place(out, piano(NOTE(chord[2] + 12), 3.0, 0.3) * 0.3, (b * 4 + 2.5) * beat)
+    return norm(reverb(out[: int(d * SR)], 1.2, 0.55), 0.8)
+
+MUSIC.update({'fairytale': bed_fairytale, 'fairytale-reprise': lambda: bed_fairytale(True), 'spy-pulse': bed_spy_pulse, 'requiem': bed_requiem})
 
 def write(path, x, stereo_width=0.25):
     st = stereo(np.asarray(x, dtype=np.float64), stereo_width, 11)

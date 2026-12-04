@@ -1,0 +1,607 @@
+[
+{
+"text": "She",
+"start": 0.139,
+"end": 0.5
+},
+{
+"text": "wrote",
+"start": 0.509,
+"end": 0.898
+},
+{
+"text": "fairy",
+"start": 0.954,
+"end": 1.463
+},
+{
+"text": "tales",
+"start": 1.472,
+"end": 2.056
+},
+{
+"text": "for",
+"start": 2.065,
+"end": 2.352
+},
+{
+"text": "children.",
+"start": 2.361,
+"end": 2.88
+},
+{
+"text": "The",
+"start": 3.109,
+"end": 3.322
+},
+{
+"text": "Nazis",
+"start": 3.331,
+"end": 4.072
+},
+{
+"text": "chained",
+"start": 4.072,
+"end": 4.73
+},
+{
+"text": "her",
+"start": 4.739,
+"end": 4.924
+},
+{
+"text": "up",
+"start": 5.035,
+"end": 5.081
+},
+{
+"text": "as...",
+"start": 5.234,
+"end": 5.631
+},
+{
+"text": "highly",
+"start": 5.641,
+"end": 6.067
+},
+{
+"text": "dangerous.",
+"start": 6.156,
+"end": 6.883
+},
+{
+"text": "Noor",
+"start": 6.883,
+"end": 7.66
+},
+{
+"text": "Inayat",
+"start": 7.794,
+"end": 8.674
+},
+{
+"text": "Khan.",
+"start": 8.683,
+"end": 9.128
+},
+{
+"text": "A",
+"start": 9.519,
+"end": 9.741
+},
+{
+"text": "descendant",
+"start": 9.741,
+"end": 10.324
+},
+{
+"text": "of",
+"start": 10.333,
+"end": 10.519
+},
+{
+"text": "Tipu",
+"start": 10.556,
+"end": 11.139
+},
+{
+"text": "Sultan,",
+"start": 11.148,
+"end": 11.731
+},
+{
+"text": "raised",
+"start": 12.032,
+"end": 12.838
+},
+{
+"text": "never",
+"start": 12.847,
+"end": 13.06
+},
+{
+"text": "to",
+"start": 13.069,
+"end": 13.356
+},
+{
+"text": "hurt",
+"start": 13.366,
+"end": 13.845
+},
+{
+"text": "anyone.",
+"start": 13.845,
+"end": 14.29
+},
+{
+"text": "When",
+"start": 14.669,
+"end": 14.965
+},
+{
+"text": "Hitler",
+"start": 14.965,
+"end": 15.474
+},
+{
+"text": "took",
+"start": 15.483,
+"end": 15.65
+},
+{
+"text": "Paris,",
+"start": 15.706,
+"end": 16.15
+},
+{
+"text": "she",
+"start": 16.444,
+"end": 16.647
+},
+{
+"text": "trained",
+"start": 16.666,
+"end": 17.082
+},
+{
+"text": "as",
+"start": 17.11,
+"end": 17.249
+},
+{
+"text": "a",
+"start": 17.258,
+"end": 17.332
+},
+{
+"text": "British",
+"start": 17.332,
+"end": 18.008
+},
+{
+"text": "radio",
+"start": 18.067,
+"end": 18.55
+},
+{
+"text": "spy.",
+"start": 18.592,
+"end": 18.897
+},
+{
+"text": "Her",
+"start": 19.138,
+"end": 19.351
+},
+{
+"text": "trainers",
+"start": 19.351,
+"end": 19.905
+},
+{
+"text": "said",
+"start": 19.953,
+"end": 20.166
+},
+{
+"text": "she",
+"start": 20.175,
+"end": 20.388
+},
+{
+"text": "was",
+"start": 20.397,
+"end": 20.684
+},
+{
+"text": "too",
+"start": 20.694,
+"end": 20.981
+},
+{
+"text": "gentle.",
+"start": 20.99,
+"end": 21.286
+},
+{
+"text": "June",
+"start": 21.664,
+"end": 22.099
+},
+{
+"text": "1943.",
+"start": 22.108,
+"end": 22.951
+},
+{
+"text": "She",
+"start": 23.912,
+"end": 24.125
+},
+{
+"text": "lands",
+"start": 24.134,
+"end": 24.569
+},
+{
+"text": "in",
+"start": 24.579,
+"end": 24.755
+},
+{
+"text": "occupied",
+"start": 24.801,
+"end": 25.495
+},
+{
+"text": "France.",
+"start": 25.542,
+"end": 26.069
+},
+{
+"text": "Code",
+"start": 26.256,
+"end": 26.691
+},
+{
+"text": "name:",
+"start": 26.7,
+"end": 27.015
+},
+{
+"text": "Madeleine,",
+"start": 27.015,
+"end": 27.903
+},
+{
+"text": "a",
+"start": 27.955,
+"end": 28.094
+},
+{
+"text": "girl",
+"start": 28.103,
+"end": 28.501
+},
+{
+"text": "from",
+"start": 28.547,
+"end": 28.825
+},
+{
+"text": "her",
+"start": 28.844,
+"end": 29.066
+},
+{
+"text": "own",
+"start": 29.066,
+"end": 29.399
+},
+{
+"text": "stories.",
+"start": 29.436,
+"end": 29.982
+},
+{
+"text": "Within",
+"start": 30.162,
+"end": 30.616
+},
+{
+"text": "weeks,",
+"start": 30.681,
+"end": 31.153
+},
+{
+"text": "the",
+"start": 31.25,
+"end": 31.25
+},
+{
+"text": "Gestapo",
+"start": 31.319,
+"end": 32.032
+},
+{
+"text": "crushes",
+"start": 32.282,
+"end": 32.792
+},
+{
+"text": "her",
+"start": 32.801,
+"end": 32.949
+},
+{
+"text": "network.",
+"start": 32.949,
+"end": 33.421
+},
+{
+"text": "London",
+"start": 33.667,
+"end": 34.176
+},
+{
+"text": "says,",
+"start": 34.185,
+"end": 34.593
+},
+{
+"text": "come",
+"start": 34.704,
+"end": 35.065
+},
+{
+"text": "home.",
+"start": 35.074,
+"end": 35.361
+},
+{
+"text": "She",
+"start": 35.629,
+"end": 35.925
+},
+{
+"text": "refuses.",
+"start": 35.925,
+"end": 36.712
+},
+{
+"text": "She",
+"start": 37.007,
+"end": 37.146
+},
+{
+"text": "is",
+"start": 37.156,
+"end": 37.443
+},
+{
+"text": "the",
+"start": 37.452,
+"end": 37.674
+},
+{
+"text": "last",
+"start": 37.674,
+"end": 37.943
+},
+{
+"text": "radio",
+"start": 37.97,
+"end": 38.554
+},
+{
+"text": "link",
+"start": 38.563,
+"end": 38.998
+},
+{
+"text": "in",
+"start": 39.007,
+"end": 39.22
+},
+{
+"text": "Paris.",
+"start": 39.23,
+"end": 39.646
+},
+{
+"text": "Days",
+"start": 39.819,
+"end": 40.463
+},
+{
+"text": "before",
+"start": 40.463,
+"end": 40.676
+},
+{
+"text": "her",
+"start": 40.685,
+"end": 40.898
+},
+{
+"text": "flight",
+"start": 40.907,
+"end": 41.472
+},
+{
+"text": "home...",
+"start": 41.5,
+"end": 41.639
+},
+{
+"text": "she",
+"start": 42.044,
+"end": 42.256
+},
+{
+"text": "is",
+"start": 42.266,
+"end": 42.479
+},
+{
+"text": "betrayed.",
+"start": 42.562,
+"end": 43.229
+},
+{
+"text": "Ten",
+"start": 43.505,
+"end": 43.94
+},
+{
+"text": "months",
+"start": 43.949,
+"end": 44.468
+},
+{
+"text": "in",
+"start": 44.542,
+"end": 44.764
+},
+{
+"text": "chains.",
+"start": 44.764,
+"end": 45.375
+},
+{
+"text": "They",
+"start": 45.614,
+"end": 45.799
+},
+{
+"text": "beat",
+"start": 45.836,
+"end": 46.305
+},
+{
+"text": "her.",
+"start": 46.342,
+"end": 46.388
+},
+{
+"text": "She",
+"start": 46.581,
+"end": 46.776
+},
+{
+"text": "gives",
+"start": 46.804,
+"end": 47.235
+},
+{
+"text": "them",
+"start": 47.43,
+"end": 47.476
+},
+{
+"text": "nothing.",
+"start": 47.578,
+"end": 47.856
+},
+{
+"text": "Not",
+"start": 48.184,
+"end": 48.555
+},
+{
+"text": "even",
+"start": 48.555,
+"end": 48.851
+},
+{
+"text": "her",
+"start": 48.851,
+"end": 49.147
+},
+{
+"text": "real",
+"start": 49.147,
+"end": 49.555
+},
+{
+"text": "name.",
+"start": 49.592,
+"end": 49.721
+},
+{
+"text": "Dachau,",
+"start": 49.721,
+"end": 50.634
+},
+{
+"text": "1944.",
+"start": 50.825,
+"end": 51.575
+},
+{
+"text": "Her",
+"start": 52.24,
+"end": 52.61
+},
+{
+"text": "last",
+"start": 52.61,
+"end": 52.869
+},
+{
+"text": "word...",
+"start": 52.906,
+"end": 53.305
+},
+{
+"text": "Libert\u00e9.",
+"start": 53.305,
+"end": 54.844
+},
+{
+"text": "She",
+"start": 54.98,
+"end": 55.276
+},
+{
+"text": "wrote",
+"start": 55.276,
+"end": 55.711
+},
+{
+"text": "stories",
+"start": 55.72,
+"end": 56.248
+},
+{
+"text": "about",
+"start": 56.313,
+"end": 56.6
+},
+{
+"text": "heroes.",
+"start": 56.609,
+"end": 57.165
+},
+{
+"text": "Then",
+"start": 57.378,
+"end": 57.665
+},
+{
+"text": "she",
+"start": 57.674,
+"end": 57.887
+},
+{
+"text": "became",
+"start": 57.896,
+"end": 58.322
+},
+{
+"text": "one.",
+"start": 58.341,
+"end": 58.6
+}
+]

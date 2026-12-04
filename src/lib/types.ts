@@ -189,7 +189,8 @@ export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'gr
   | 'bicycle' | 'rocket' | 'church' | 'palm' | 'glowcloud' | 'moon' | 'lander' | 'newspaper' | 'planet'
   | 'plane' | 'leaflets' | 'bush' | 'books' | 'letter'
   | 'submarine' | 'destroyer' | 'depthcharge' | 'torpedo' | 'thermometer' | 'globe'
-  | 'mushroom' | 'train' | 'rubble' | 'ointment' | 'parachute';
+  | 'mushroom' | 'train' | 'rubble' | 'ointment' | 'parachute'
+  | 'radio' | 'storybook' | 'chains' | 'desk' | 'doves' | 'wire';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {
@@ -220,7 +221,7 @@ export interface SceneObject {
   behind?: boolean;
 }
 
-export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel';
+export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel' | 'paris' | 'cell' | 'study';
 
 export interface Background {
   kind: BackgroundKind;

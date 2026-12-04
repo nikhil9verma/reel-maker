@@ -40,6 +40,12 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
       return <Office t={t} />;
     case 'tunnel':
       return <Tunnel t={t} />;
+    case 'paris':
+      return <Paris t={t} mode={bg.color === 'night' ? 'night' : bg.color === 'dusk' ? 'dusk' : 'day'} />;
+    case 'cell':
+      return <Cell t={t} dark={bg.color === 'dark'} />;
+    case 'study':
+      return <Study t={t} />;
     case 'sky':
     default:
       return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
@@ -426,6 +432,152 @@ const Tunnel: React.FC<{t: number}> = ({t}) => (
       <rect x={0} y={1300} width={1080} height={620} fill="#3A3028" stroke={INK} strokeWidth={6} />
       {Array.from({length: 10}, (_, i) => (
         <ellipse key={i} cx={(i * 197) % 1080} cy={1360 + ((i * 83) % 500)} rx={30 + (i % 3) * 14} ry={12} fill="#2A2420" />
+      ))}
+    </svg>
+  </AbsoluteFill>
+);
+
+/** Paris rooftops with the Eiffel Tower: zinc roofs, chimney pots, dormer windows. night = blackout, occupied city. */
+const Paris: React.FC<{t: number; mode: 'day' | 'night' | 'dusk'}> = ({t, mode}) => {
+  const horizon = 1300;
+  const sky = {day: 'linear-gradient(#A9D2E6, #F1EBDD 78%)', dusk: 'linear-gradient(#3A3560, #C46A5A 65%, #F2B27A)', night: 'linear-gradient(#0B0F26, #1D2450 70%, #33305A)'}[mode];
+  const roof = {day: '#6F7C8E', dusk: '#3E3A58', night: '#1A1D33'}[mode];
+  const wall = {day: '#E6D3AE', dusk: '#8A6A6A', night: '#2B2A40'}[mode];
+  const tower = {day: '#8A6E52', dusk: '#4A3A5A', night: '#2A2E52'}[mode];
+  const ground = {day: '#A8998A', dusk: '#4A4058', night: '#1C1A2C'}[mode];
+  const lit = mode === 'night' ? '#F6C76A' : mode === 'dusk' ? '#F8D58A' : '#9FC3D8';
+  const bld = [
+    {x: -60, w: 200, h: 420},
+    {x: 640, w: 230, h: 400},
+    {x: 850, w: 260, h: 450},
+  ];
+  return (
+    <AbsoluteFill style={{background: sky}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {mode !== 'day' && Array.from({length: 30}, (_, i) => <circle key={i} cx={(i * 263) % 1080} cy={(i * 131) % 760 + 100} r={1.5 + (i % 3)} fill="#FFF3D8" opacity={(mode === 'night' ? 0.35 : 0.15) + 0.25 * Math.sin(t * 2 + i)} />)}
+        {mode === 'night' && <circle cx={820} cy={330} r={70} fill="#F4EFD8" opacity={0.9} />}
+        {mode === 'night' && <circle cx={846} cy={312} r={62} fill="#0F1430" />}
+        {mode === 'day' && <circle cx={830} cy={380} r={90} fill="#FFF1C2" />}
+        {/* searchlights over the occupied city */}
+        {mode === 'night' && [0, 1].map((i) => {
+          const a = Math.sin(t * 0.5 + i * 2.2) * 22 + (i ? 18 : -18);
+          return <polygon key={i} points="0,0 -60,-1100 60,-1100" fill="#DDE6FF" opacity={0.08} transform={`translate(${i ? 900 : 160} ${horizon - 120}) rotate(${a})`} />;
+        })}
+        {/* far skyline */}
+        <path d={`M 0 ${horizon - 140} L 60 ${horizon - 190} L 120 ${horizon - 160} L 200 ${horizon - 220} L 300 ${horizon - 170} L 380 ${horizon - 210} L 520 ${horizon - 180} L 640 ${horizon - 230} L 760 ${horizon - 190} L 880 ${horizon - 220} L 1000 ${horizon - 170} L 1080 ${horizon - 200} L 1080 ${horizon} L 0 ${horizon} Z`} fill={roof} opacity={0.55} />
+        {/* Eiffel Tower */}
+        <g transform={`translate(380 ${horizon - 10}) scale(1.4)`} fill={tower} stroke={INK} strokeWidth={5} strokeLinejoin="round">
+          <path d="M -120 0 Q -60 -170 -30 -380 L -12 -640 L 0 -720 L 12 -640 L 30 -380 Q 60 -170 120 0 L 80 0 Q 40 -90 0 -95 Q -40 -90 -80 0 Z" />
+          <rect x={-62} y={-200} width={124} height={22} />
+          <rect x={-38} y={-400} width={76} height={18} />
+          <path d="M -30 -380 L 30 -200 M 30 -380 L -30 -200 M -14 -620 L 14 -420 M 14 -620 L -14 -420" fill="none" strokeWidth={3} opacity={0.7} />
+          {mode === 'night' && <circle cx={0} cy={-724} r={6} fill="#D7372B" opacity={0.6 + 0.4 * Math.sin(t * 4)} stroke="none" />}
+        </g>
+        {/* Haussmann buildings with mansard roofs */}
+        {bld.map((b, i) => (
+          <g key={i} transform={`translate(${b.x} ${horizon + 40 - b.h})`}>
+            <rect x={0} y={90} width={b.w} height={b.h - 90} fill={wall} stroke={INK} strokeWidth={6} />
+            <path d={`M -10 92 L 20 0 L ${b.w - 20} 0 L ${b.w + 10} 92 Z`} fill={roof} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+            <rect x={b.w * 0.25} y={-40} width={26} height={44} fill={roof} stroke={INK} strokeWidth={4} />
+            <rect x={b.w * 0.6} y={-30} width={22} height={34} fill={roof} stroke={INK} strokeWidth={4} />
+            {[0, 1].map((r) =>
+              [0, 1, 2].map((c) => {
+                const on = mode === 'day' ? true : (i * 3 + r * 5 + c * 7) % 4 === 0;
+                return <rect key={`${r}${c}`} x={22 + c * ((b.w - 60) / 3)} y={130 + r * 110} width={(b.w - 100) / 3} height={70} fill={on ? lit : '#0E1024'} opacity={on && mode !== 'day' ? 0.85 + 0.1 * Math.sin(t * 3 + i + c) : 1} stroke={INK} strokeWidth={4} />;
+              }),
+            )}
+            <rect x={10} y={300} width={b.w - 20} height={10} fill={INK} opacity={0.6} />
+          </g>
+        ))}
+        {/* cobbled street */}
+        <rect x={0} y={horizon} width={1080} height={620} fill={ground} stroke={INK} strokeWidth={6} />
+        {Array.from({length: 40}, (_, i) => (
+          <ellipse key={i} cx={(i * 137) % 1080} cy={horizon + 60 + ((i * 89) % 540)} rx={26} ry={10} fill="none" stroke={INK} strokeWidth={3} opacity={0.18} />
+        ))}
+        {/* street lamp */}
+        <g transform="translate(980 0)">
+          <rect x={-8} y={horizon - 420} width={16} height={430} fill="#2A2A3A" stroke={INK} strokeWidth={4} />
+          <path d={`M -34 ${horizon - 470} L 34 ${horizon - 470} L 22 ${horizon - 420} L -22 ${horizon - 420} Z`} fill={mode === 'day' ? '#E8E2C8' : '#FFD98A'} stroke={INK} strokeWidth={4} />
+          {mode !== 'day' && <circle cx={0} cy={horizon - 445} r={110} fill="#FFD98A" opacity={0.12} />}
+        </g>
+      </svg>
+      {mode === 'night' && <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 100%, rgba(10,12,30,0) 30%, rgba(5,6,18,0.55) 100%)'}} />}
+    </AbsoluteFill>
+  );
+};
+
+/** Prison cell: stone blocks, a high barred window with a shaft of light, a chain ring in the wall. */
+const Cell: React.FC<{t: number; dark?: boolean}> = ({t, dark}) => {
+  const stone = dark ? '#2E2C36' : '#5A5664';
+  const stone2 = dark ? '#26242E' : '#4C4856';
+  return (
+    <AbsoluteFill style={{background: stone}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {Array.from({length: 14}, (_, r) =>
+          Array.from({length: 6}, (_, c) => (
+            <rect key={`${r}-${c}`} x={c * 200 - (r % 2) * 100} y={r * 95} width={196} height={91} rx={8} fill={(r + c) % 3 === 0 ? stone2 : stone} stroke={INK} strokeWidth={3} opacity={0.9} />
+          )),
+        )}
+        {/* window */}
+        <rect x={600} y={330} width={260} height={220} fill={dark ? '#1A2450' : '#BFD8EA'} stroke={INK} strokeWidth={10} />
+        {[0, 1, 2, 3].map((i) => (
+          <rect key={i} x={630 + i * 60} y={330} width={14} height={220} fill="#2A2A33" stroke={INK} strokeWidth={3} />
+        ))}
+        <rect x={600} y={430} width={260} height={12} fill="#2A2A33" stroke={INK} strokeWidth={3} />
+        {/* light shaft */}
+        <polygon points="600,550 860,550 640,1600 160,1600" fill={dark ? '#7A8AD0' : '#FFF1C8'} opacity={(dark ? 0.08 : 0.16) + 0.02 * Math.sin(t * 1.5)} />
+        {/* dust in the light */}
+        {Array.from({length: 14}, (_, i) => (
+          <circle key={i} cx={420 + ((i * 97 + t * 8) % 300)} cy={700 + ((i * 151 + t * 14) % 800)} r={3} fill="#FFF6DC" opacity={dark ? 0.15 : 0.35} />
+        ))}
+        {/* wall ring */}
+        <circle cx={250} cy={1010} r={28} fill="none" stroke="#3A3A44" strokeWidth={12} />
+        <rect x={236} y={960} width={28} height={30} fill="#3A3A44" stroke={INK} strokeWidth={3} />
+        {/* floor */}
+        <rect x={0} y={1300} width={1080} height={620} fill={dark ? '#1E1C24' : '#3A3640'} stroke={INK} strokeWidth={6} />
+        {Array.from({length: 7}, (_, i) => (
+          <line key={i} x1={i * 180} y1={1300} x2={i * 180 - 140} y2={1920} stroke={INK} strokeWidth={3} opacity={0.3} />
+        ))}
+        {/* straw */}
+        {Array.from({length: 16}, (_, i) => (
+          <line key={i} x1={700 + (i * 23) % 260} y1={1330 + (i * 17) % 40} x2={740 + (i * 31) % 260} y2={1320 + (i * 13) % 40} stroke="#B89A52" strokeWidth={4} opacity={0.7} />
+        ))}
+      </svg>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 55%, transparent 35%, rgba(5,5,15,0.6) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+/** Warm writing room at night: desk lamp glow, bookshelf, window with a crescent moon. */
+const Study: React.FC<{t: number}> = ({t}) => (
+  <AbsoluteFill style={{background: '#7A5A48'}}>
+    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+      {/* wallpaper stripes */}
+      {Array.from({length: 12}, (_, i) => (
+        <rect key={i} x={i * 90} y={0} width={45} height={1300} fill="#6E5040" opacity={0.6} />
+      ))}
+      {/* window */}
+      <rect x={110} y={330} width={340} height={440} rx={170} fill="#1E2552" stroke={INK} strokeWidth={10} />
+      <circle cx={330} cy={470} r={46} fill="#F4EFD8" />
+      <circle cx={350} cy={456} r={42} fill="#1E2552" />
+      {Array.from({length: 7}, (_, i) => <circle key={i} cx={150 + (i * 47) % 260} cy={560 + (i * 61) % 160} r={3} fill="#FFF3D8" opacity={0.5 + 0.4 * Math.sin(t * 2 + i)} />)}
+      <path d="M 280 330 L 280 770 M 110 560 L 450 560" stroke={INK} strokeWidth={8} />
+      {/* bookshelf */}
+      <rect x={640} y={260} width={330} height={760} fill="#5A3A28" stroke={INK} strokeWidth={8} />
+      {[0, 1, 2, 3].map((r) => (
+        <g key={r}>
+          <rect x={640} y={420 + r * 180} width={330} height={16} fill="#3E2818" stroke={INK} strokeWidth={4} />
+          {Array.from({length: 8}, (_, c) => (
+            <rect key={c} x={660 + c * 37} y={290 + r * 180 + ((c * 7) % 20)} width={30} height={128 - ((c * 7) % 20)} fill={['#C8323A', '#3D6FD8', '#E7A93A', '#3E9C5A', '#7B45C2', '#F1EEE6'][(c + r) % 6]} stroke={INK} strokeWidth={3} />
+          ))}
+        </g>
+      ))}
+      {/* lamp glow */}
+      <circle cx={540} cy={1050} r={520} fill="#FFD98A" opacity={0.16 + 0.015 * Math.sin(t * 5)} />
+      {/* floor */}
+      <rect x={0} y={1300} width={1080} height={620} fill="#4A3024" stroke={INK} strokeWidth={6} />
+      {Array.from({length: 8}, (_, i) => (
+        <line key={i} x1={0} y1={1340 + i * 75} x2={1080} y2={1340 + i * 75} stroke={INK} strokeWidth={3} opacity={0.25} />
       ))}
     </svg>
   </AbsoluteFill>

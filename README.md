@@ -126,3 +126,11 @@ Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide
 - Scene `whiteoutOnWord`: atomic-flash white-out (burns to white, holds, fades over ~1.9 s).
 - Backgrounds: `town` (1940s Japanese street; `color`: `ruins`, `night`, `rubble`), `office`, `tunnel`. Objects: `mushroom` (grows over 2.6 s; `variant: "far"`), `train` (`variant: "night"`), `rubble`, `ointment`, `parachute`; objects take `fall` (px/s).
 - Keep faces above the caption line (`CAPTION_Y` 1330): put feet around y 1290 so expressions stay readable.
+
+## Added for the Noor Inayat Khan reel (`noor`): Gemini voice in one take, no ElevenLabs
+
+- `scripts/gemini_take.mjs <prompt.txt> <out.wav>`: one continuous Gemini TTS take of the whole script from a director's prompt (default model gemini-3.1-flash-tts-preview, voice Algenib).
+- `scripts/gemtrim.py in.wav words.json out.wav out-words.json`: shortens a take's pauses by punctuation (cuts from the middle of each silence, so breaths stay) and evens sentence loudness. No pitch or tempo change. `--hold word=secs` forces a beat. Gemini 3.1 leaves ~0.9 s gaps whatever the prompt says, so this is needed.
+- `scripts/compare_takes.mjs a.mp3 b.mp3 ...` (Gemini compares takes), `scripts/review_video.mjs <mp4>` (full-reel review), `scripts/cover.mjs <id>` (renders `reels/<id>/cover-props.json` to `out/<id>/cover.png`).
+- Backgrounds `paris` (`color`: `dusk`, `night`), `cell` (`dark`), `study`. Objects `radio` (`variant: on|dead`, or transmits from `fireOnWord`), `storybook` (`text` with `|` line breaks, `variant: dim`), `chains`, `desk`, `doves`, `wire`.
+- In-house music `fairytale`, `fairytale-reprise`, `spy-pulse`, `requiem` and SFX `chain-clank`, `morse`, `plane-drone`, `cell-door` (all code-generated, no ElevenLabs). Lyria via the Gemini key is not on the free tier.
