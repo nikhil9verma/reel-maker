@@ -70,6 +70,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
     (s.labels ?? []).forEach((l, j) => (t[`label:${j}`] = when(l)));
     if (s.stamp) t.stamp = when(s.stamp);
     if (s.punch) t.punch = when(s.punch);
+    if (s.endCard) t.endcard = when(s.endCard);
     if (s.whiteoutOnWord) t.whiteout = find(s.whiteoutOnWord);
     (s.map?.routes ?? []).forEach((r, j) => (t[`route:${j}`] = when(r, 0.3 + j * 0.6)));
     (s.map?.markers ?? []).forEach((m, j) => (t[`marker:${j}`] = when(m, 0.2 + j * 0.4)));

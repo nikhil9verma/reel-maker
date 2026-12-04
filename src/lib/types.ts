@@ -193,7 +193,8 @@ export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'gr
   | 'submarine' | 'destroyer' | 'depthcharge' | 'torpedo' | 'thermometer' | 'globe'
   | 'mushroom' | 'train' | 'rubble' | 'ointment' | 'parachute'
   | 'radio' | 'storybook' | 'chains' | 'desk' | 'doves' | 'wire'
-  | 'trench' | 'boulder' | 'sheep' | 'burst' | 'flare';
+  | 'trench' | 'boulder' | 'sheep' | 'burst' | 'flare'
+  | 'missileboat' | 'missile' | 'oiltanks' | 'cargo';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {
@@ -222,6 +223,8 @@ export interface SceneObject {
   fireAt?: number;
   /** Draw behind characters (default true). */
   behind?: boolean;
+  /** Seconds after fire when a hit ship starts to sink (destroyer, cargo). Omit = never sinks. */
+  sinkAfter?: number;
 }
 
 export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel' | 'paris' | 'cell' | 'study' | 'snow';
@@ -284,6 +287,8 @@ export interface Scene {
   delivery?: 'light' | 'normal' | 'tense' | 'action' | 'weighty' | 'punchline' | {speed?: number; stability?: number; style?: number; gapScale?: number; gainDb?: number};
   /** Hold silence (seconds) after this scene's narration, e.g. before a reveal. */
   pauseAfter?: number;
+  /** Closing title card that stays to the end of the reel (e.g. "Happy Navy Day"). */
+  endCard?: {title: string; sub?: string; onWord?: string; at?: number; flag?: string};
   notes?: string;
 }
 

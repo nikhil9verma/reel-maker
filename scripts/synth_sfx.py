@@ -629,6 +629,91 @@ def bed_battle(bars=12, bpm=104):
 
 MUSIC.update({'mountain': bed_mountain, 'mountain-reprise': lambda: bed_mountain(True), 'battle': bed_battle})
 
+# --- Navy Day reel (Operation Trident): missile launch, ship explosion, radio static, sea, naval fanfare ---
+def missile_launch():
+    """Styx launch: booster bang, then a roaring rocket burn that rushes away (falling pitch, fading)."""
+    d = 3.0; tt = t(d); n = len(tt)
+    bang = impact_boom()[: int(0.8 * SR)] * 0.7
+    fc = 2500 * np.exp(-tt * 0.9) + 400
+    roar = onepole_lp(hp(noise(d), 80), fc) * np.minimum(1, tt / 0.05) * np.exp(-tt * 0.9)
+    hiss = bandish(noise(d), 2500, 8000) * np.exp(-tt * 2.2) * 0.35
+    out = roar + hiss; place(out, bang, 0.0)
+    return norm(reverb(out, 0.9, 0.3), 0.88)
+
+def ship_explosion():
+    """Big ship explosion at sea: deep blast, crackling debris, rolling rumble."""
+    d = 4.0; tt = t(d); n = len(tt)
+    blast = np.sin(2 * np.pi * (70 * np.exp(-tt * 6) + 32) * tt) * env(n, 0.002, 1.4, 3) * 1.2
+    body = onepole_lp(noise(d), 900 * np.exp(-tt * 1.2) + 120) * env(n, 0.002, 2.2, 3) * 1.4
+    crack = np.zeros(n)
+    for i in range(24):
+        at = 0.05 + rng.random() * 1.8
+        place(crack, bandish(noise(0.06), 1500, 7000) * env(int(0.06 * SR), 0.0005, 0.03, 6) * (0.2 + 0.3 * rng.random()), at)
+    return norm(reverb(blast + body + crack, 1.0, 0.4), 0.9)
+
+def radio_static():
+    """Ship radio: crackling band-limited static with squelch bursts."""
+    d = 3.0; tt = t(d); n = len(tt)
+    st = bandish(noise(d), 600, 3500) * (0.35 + 0.65 * (np.sin(2 * np.pi * 3.1 * tt) > 0.6))
+    pops = np.zeros(n)
+    for i in range(30):
+        place(pops, bandish(noise(0.01), 1000, 6000) * 0.8, rng.random() * d)
+    return norm(st * 0.6 + pops, 0.6)
+
+def sea_night():
+    """Open sea at night: low swell wash plus a distant diesel engine hum."""
+    d = 6.0; tt = t(d)
+    swell = onepole_lp(hp(noise(d), 60), 500) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.25 * tt) ** 2)
+    engine = (tone(46, d, 'saw') * 0.5 + tone(92, d, 'saw') * 0.25) * (0.8 + 0.2 * np.sin(2 * np.pi * 7 * tt))
+    a = np.minimum(1, np.minimum(tt / 1.0, (d - tt) / 1.0))
+    return norm((swell + onepole_lp(engine, 300) * 0.35) * a, 0.6)
+
+SFX.update({'missile-launch': missile_launch, 'ship-explosion': ship_explosion, 'radio-static': radio_static, 'sea-night': sea_night})
+
+def brass(freqs, d, bright=1800, att=0.06):
+    """Synth brass: detuned saws through an opening low-pass, for fanfares."""
+    tt = t(d)
+    x = sum(tone(f * (1 + 0.003 * k), d, 'saw') + tone(f * (1 - 0.003 * k), d, 'saw') for k, f in enumerate(freqs))
+    fc = 300 + bright * np.minimum(1, tt / 0.12)
+    a = np.minimum(1, np.minimum(tt / att, np.maximum(0, d - tt) / 0.25))
+    return onepole_lp(x, fc) * a / max(1, len(freqs))
+
+def bed_stealth(bars=12, bpm=88):
+    """Night approach at sea: low pulsing ostinato, ticking, sustained dark strings. Suspense, not danger yet."""
+    beat = 60 / bpm; d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 3 * SR)
+    roots = [38, 38, 34, 36]  # D D Bb C
+    for b in range(bars):
+        r = roots[(b // 2) % 4]
+        for k in range(8):
+            place(out, pluck(NOTE(r + (12 if k % 4 == 3 else 0)), 0.5) * 0.22, (b * 4 + k * 0.5) * beat)
+            place(out, drum_hit('tick'), (b * 4 + k * 0.5 + 0.25) * beat, 0.5)
+        if b % 2 == 0:
+            place(out, strings([NOTE(r + 12), NOTE(r + 19)], 8 * beat + 0.6, 700, 1.0, 0.8) * 0.06, b * 4 * beat)
+    return norm(reverb(out[: int(d * SR)], 0.8, 0.35), 0.85)
+
+def bed_naval_fanfare(bars=10, bpm=92):
+    """Proud naval fanfare in D major: brass calls over snare rolls and warm strings, for the Navy Day ending."""
+    beat = 60 / bpm; d = bars * 4 * beat
+    out = np.zeros(int(d * SR) + 3 * SR)
+    prog = [[50, 57, 62, 66], [55, 59, 62, 67], [47, 54, 59, 62], [57, 61, 64, 69]]  # D G Bm A
+    for b in range(bars):
+        ch = prog[b % 4]
+        place(out, strings([NOTE(m) for m in ch], 4 * beat + 0.5, 1300, 0.4, 0.8) * 0.07, b * 4 * beat)
+        place(out, drum_hit('taiko'), b * 4 * beat, 0.35)
+        for k in range(8):
+            place(out, drum_hit('snare'), (b * 4 + 2 + k * 0.25) * beat, 0.15 + 0.03 * k if b % 2 else 0.12)
+    call = [(62, 0.5), (62, 0.5), (66, 1), (69, 2), (None, 0), (71, 1), (69, 1), (66, 2), (67, 1), (66, 1), (64, 2), (62, 4),
+            (69, 1), (69, 1), (74, 2), (71, 1), (69, 1), (66, 2), (67, 1), (69, 1), (71, 1), (73, 1), (74, 6)]
+    at = 0.0
+    for m, ln in call:
+        if m is not None and ln > 0:
+            place(out, brass([NOTE(m), NOTE(m - 12)], ln * beat + 0.1, 2200) * 0.22, at)
+        at += ln * beat
+    return norm(reverb(out[: int(d * SR)], 1.1, 0.45), 0.85)
+
+MUSIC.update({'stealth': bed_stealth, 'naval-fanfare': bed_naval_fanfare})
+
 def write(path, x, stereo_width=0.25):
     st = stereo(np.asarray(x, dtype=np.float64), stereo_width, 11)
     pcm = (np.clip(st, -1, 1) * 32767).astype('<i2').tobytes()

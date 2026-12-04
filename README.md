@@ -134,3 +134,11 @@ Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide
 - `scripts/compare_takes.mjs a.mp3 b.mp3 ...` (Gemini compares takes), `scripts/review_video.mjs <mp4>` (full-reel review), `scripts/cover.mjs <id>` (renders `reels/<id>/cover-props.json` to `out/<id>/cover.png`).
 - Backgrounds `paris` (`color`: `dusk`, `night`), `cell` (`dark`), `study`. Objects `radio` (`variant: on|dead`, or transmits from `fireOnWord`), `storybook` (`text` with `|` line breaks, `variant: dim`), `chains`, `desk`, `doves`, `wire`.
 - In-house music `fairytale`, `fairytale-reprise`, `spy-pulse`, `requiem` and SFX `chain-clank`, `morse`, `plane-drone`, `cell-door` (all code-generated, no ElevenLabs). Lyria via the Gemini key is not on the free tier.
+
+## Added for the Navy Day reel (`navyday`, Operation Trident 1971)
+
+- Background `sea` with `color: "night"` (moonlit sea) or `"fire"` (burning harbour glow on the horizon).
+- Objects: `missileboat` (Osa-class boat with four missile containers and the 1971 Indian naval ensign; `fireOnWord` launches a missile; `text` = pennant number), `missile` (Styx with flame and smoke trail; move it with `drift`), `oiltanks` (explode and burn one after another from `fireOnWord`), `cargo` (ammunition ship that blows apart on `fireOnWord`). `destroyer` now burns from `fireOnWord`, sinks below the waterline `sinkAfter` seconds later, takes hull `text` and `variant: "india"`. Flag variants `navy` (1950–2001 Indian naval ensign) and `pak`.
+- Scene `endCard: {title, sub, onWord}`: a closing title card that stays to the end of the reel (`|` splits lines), used for "HAPPY NAVY DAY".
+- In-house music `stealth`, `naval-fanfare`; SFX `missile-launch`, `ship-explosion`, `radio-static`, `sea-night`.
+- `scripts/review_video.mjs` reads the story summary from `REVIEW_STORY`.

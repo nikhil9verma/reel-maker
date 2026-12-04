@@ -47,6 +47,15 @@ const UsFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   </g>
 );
 
+const PakFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h} fill="#1F6B3A" />
+    <rect width={w * 0.25} height={h} fill="#FFFFFF" />
+    <circle cx={w * 0.62} cy={h / 2} r={h * 0.3} fill="#FFFFFF" />
+    <circle cx={w * 0.67} cy={h * 0.45} r={h * 0.26} fill="#1F6B3A" />
+  </g>
+);
+
 /** Waving flag on a pole. Box 220 x 300. */
 const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
   const w = 170;
@@ -64,7 +73,7 @@ const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
             <path d={clip} />
           </clipPath>
         </defs>
-        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
+        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : variant === 'navy' ? <NavyEnsign w={w} h={h + 10} /> : variant === 'pak' ? <PakFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
         <path d={clip} fill="none" {...S} strokeWidth={5} />
       </g>
     </g>
@@ -657,8 +666,20 @@ const Submarine: React.FC<{t: number; surfaced?: boolean}> = ({t, surfaced}) => 
 );
 
 /** 1960s US destroyer in profile, bow to the right, hull number 508. Box 760 x 340. */
-const Destroyer: React.FC<{t: number}> = ({t}) => (
+const Destroyer: React.FC<{t: number; fire?: number; text?: string; variant?: string; sinkAfter?: number; idx: number}> = ({t, fire, text, variant, sinkAfter, idx}) => {
+  const k = fire !== undefined ? t - fire : -1;
+  const sk = sinkAfter !== undefined && k > sinkAfter ? Math.min(1, (k - sinkAfter) / 3.2) : 0;
+  const ease = sk * sk * (3 - 2 * sk);
+  const hull = variant === 'india' ? '#8C95A3' : '#7C8494';
+  return (
   <g>
+    <defs>
+      <clipPath id={`dclip${idx}`}>
+        <rect x={-200} y={-700} width={1200} height={1032} />
+      </clipPath>
+    </defs>
+    <g clipPath={`url(#dclip${idx})`}>
+    <g transform={`translate(0 ${ease * 340}) rotate(${ease * 9} 380 330)`}>
     {Array.from({length: 4}, (_, i) => {
       const k = (t * 0.4 + i / 4) % 1;
       return <circle key={i} cx={360 - k * 120} cy={70 - k * 120} r={18 + k * 34} fill="#9AA1AE" opacity={0.6 * (1 - k)} />;
@@ -681,12 +702,18 @@ const Destroyer: React.FC<{t: number}> = ({t}) => (
     <rect x={120} y={222} width={70} height={30} rx={8} fill="#7C8494" {...S} strokeWidth={4} />
     <path d="M 130 232 L 60 222" {...S} strokeWidth={9} />
     {/* hull */}
-    <path d="M 10 250 L 750 240 L 700 330 L 50 330 Z" fill="#7C8494" {...S} />
+    <path d="M 10 250 L 750 240 L 700 330 L 50 330 Z" fill={hull} {...S} />
     <path d="M 40 300 L 720 292 L 700 330 L 50 330 Z" fill="#5A6170" />
-    <text x={640} y={292} fontFamily={fonts.title} fontSize={40} fill="#FFFFFF" stroke={INK} strokeWidth={2} textAnchor="middle">508</text>
+    {text && <text x={640} y={292} fontFamily={fonts.title} fontSize={40} fill="#FFFFFF" stroke={INK} strokeWidth={2} textAnchor="middle">{text}</text>}
     <path d="M 10 250 L 750 240 L 700 330 L 50 330 Z" fill="none" {...S} />
+  {k > 0 && <Flames x={380} y={250} w={220} h={Math.min(1, k * 2) * 150} t={t} seed={idx} />}
+    {k > 0.4 && <SmokeColumn x={380} y={200} t={t} k0={0.1} big />}
+    </g>
+    </g>
+    {k >= 0 && k < 0.5 && <circle cx={380} cy={250} r={60 + k * 500} fill="#FFE08A" opacity={1 - k * 2} />}
   </g>
-);
+  );
+};
 
 /** Depth charge sinking from the top of its box, bursting into a shock ring + bubbles. Box 400 x 900. burst = seconds after appearing (default 0.9). */
 const DepthCharge: React.FC<{tt: number; burst: number}> = ({tt, burst}) => {
@@ -1044,6 +1071,190 @@ const Sheep: React.FC<{t: number; idx: number}> = ({t, idx}) => (
   </g>
 );
 
+
+/** Indian naval ensign as flown in 1971 (1950–2001): white field, red St George's cross, tricolour in the canton. */
+const NavyEnsign: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h} fill="#FFFFFF" />
+    <rect x={w / 2 - h * 0.09} width={h * 0.18} height={h} fill="#C8323A" />
+    <rect y={h / 2 - h * 0.09} width={w} height={h * 0.18} fill="#C8323A" />
+    <IndiaFlag w={w / 2 - h * 0.09} h={h / 2 - h * 0.09} />
+  </g>
+);
+
+/** Flames licking up from a base line, flickering. */
+const Flames: React.FC<{x: number; y: number; w: number; h: number; t: number; seed?: number}> = ({x, y, w, h, t, seed = 0}) => {
+  const n = Math.max(3, Math.round(w / 40));
+  const tongue = (k: number, scale: number, col: string) =>
+    Array.from({length: n}, (_, i) => {
+      const cx = x - w / 2 + ((i + 0.5) * w) / n;
+      const hh = h * scale * (0.6 + 0.4 * Math.abs(Math.sin(t * 9 + i * 1.7 + seed + k)));
+      const ww = (w / n) * 0.9 * scale;
+      return <path key={`${k}${i}`} d={`M ${cx - ww} ${y} Q ${cx - ww * 0.6} ${y - hh * 0.5} ${cx + Math.sin(t * 7 + i) * 8} ${y - hh} Q ${cx + ww * 0.6} ${y - hh * 0.5} ${cx + ww} ${y} Z`} fill={col} />;
+    });
+  return (
+    <g>
+      <ellipse cx={x} cy={y - h * 0.3} rx={w * 0.8} ry={h * 0.7} fill="#FF7A2A" opacity={0.18 + 0.06 * Math.sin(t * 13 + seed)} />
+      {tongue(0, 1, '#E8452A')}
+      {tongue(1, 0.7, '#FF9A2E')}
+      {tongue(2, 0.4, '#FFE08A')}
+    </g>
+  );
+};
+
+/** Column of black smoke rising from a point. */
+const SmokeColumn: React.FC<{x: number; y: number; t: number; k0: number; big?: boolean}> = ({x, y, t, k0, big}) => (
+  <g>
+    {Array.from({length: 7}, (_, i) => {
+      const k = (t * 0.35 + i / 7 + k0) % 1;
+      const r = (big ? 40 : 24) + k * (big ? 110 : 60);
+      return <circle key={i} cx={x - k * (big ? 160 : 80) + Math.sin(i * 2 + t) * 10} cy={y - k * (big ? 520 : 260)} r={r} fill={i % 2 ? '#2A2628' : '#3B3638'} opacity={0.75 * (1 - k)} />;
+    })}
+  </g>
+);
+
+/** Styx anti-ship missile with swept wings, flame and smoke trail. Box 360 x 120, nose to the right. */
+const MissileShape: React.FC<{t: number}> = ({t}) => (
+  <g>
+    {Array.from({length: 6}, (_, i) => (
+      <circle key={i} cx={-40 - i * 55} cy={62 + Math.sin(t * 6 + i) * 4} r={16 + i * 7} fill="#D9D6CC" opacity={0.55 - i * 0.08} />
+    ))}
+    <path d={`M 40 62 L ${-20 - 30 * Math.abs(Math.sin(t * 30))} 50 L ${-50 - 20 * Math.abs(Math.sin(t * 23))} 62 L ${-20 - 30 * Math.abs(Math.sin(t * 27))} 74 Z`} fill="#FF9A2E" />
+    <path d="M 40 62 L 0 56 L -14 62 L 0 68 Z" fill="#FFE08A" />
+    <path d="M 40 44 L 270 44 Q 340 50 352 62 Q 340 74 270 80 L 40 80 Z" fill="#8F9A8A" {...S} strokeWidth={5} />
+    <path d="M 120 44 L 170 6 L 200 6 L 190 44 Z" fill="#6F7A6A" {...S} strokeWidth={4} />
+    <path d="M 120 80 L 170 116 L 200 116 L 190 80 Z" fill="#6F7A6A" {...S} strokeWidth={4} />
+    <path d="M 40 44 L 20 16 L 64 16 L 80 44 Z" fill="#6F7A6A" {...S} strokeWidth={4} />
+    <rect x={240} y={44} width={14} height={36} fill={palette.stampRed} />
+  </g>
+);
+
+/** Osa-class missile boat: low hull, four missile containers, Indian naval ensign. Box 640 x 270, bow to the right. fire = a missile leaves the forward container. */
+const MissileBoat: React.FC<{t: number; fire?: number; text?: string; idx: number}> = ({t, fire, text, idx}) => {
+  const k = fire !== undefined && t >= fire ? t - fire : -1;
+  const ang = -14;
+  return (
+    <g>
+      {/* wake */}
+      <path d={`M 0 230 Q -60 222 -140 236`} stroke="#FFFFFF" strokeWidth={8} fill="none" opacity={0.5 + 0.2 * Math.sin(t * 8 + idx)} strokeLinecap="round" />
+      {/* mast + radar */}
+      <rect x={330} y={40} width={10} height={110} fill="#6E7685" {...S} strokeWidth={4} />
+      <rect x={302} y={44} width={66} height={12} rx={6} fill="#6E7685" {...S} strokeWidth={4} transform={`rotate(${Math.sin(t * 3 + idx) * 10} 335 50)`} />
+      {/* ensign */}
+      <g transform="translate(40 92)">
+        <rect x={0} y={0} width={5} height={90} fill="#5A4A3A" />
+        <g transform={`translate(-66 2) skewY(${Math.sin(t * 6 + idx) * 4})`}>
+          <NavyEnsign w={66} h={42} />
+          <rect width={66} height={42} fill="none" {...S} strokeWidth={3} />
+        </g>
+      </g>
+      {/* bridge */}
+      <path d="M 280 180 L 290 130 L 400 130 L 420 180 Z" fill="#A7AFBC" {...S} />
+      {[300, 335, 370].map((x) => <rect key={x} x={x} y={142} width={22} height={14} fill="#2B2F3A" />)}
+      {/* missile containers (aft pair and fore pair, angled up toward the bow) */}
+      {[[90, 178], [430, 176]].map(([x, y], i) => (
+        <g key={i} transform={`translate(${x} ${y}) rotate(${ang})`}>
+          <rect x={0} y={-46} width={170} height={44} rx={8} fill="#8C95A3" {...S} strokeWidth={5} />
+          <circle cx={170} cy={-24} r={18} fill={i === 1 && k >= 0 ? '#2B2F3A' : '#7C8494'} {...S} strokeWidth={4} />
+        </g>
+      ))}
+      {/* hull */}
+      <path d="M 14 182 L 560 178 Q 610 180 636 168 L 600 236 L 40 238 Z" fill="#7C8494" {...S} />
+      <path d="M 30 214 L 610 210 L 600 236 L 40 238 Z" fill="#5A6170" />
+      {text && <text x={520} y={208} fontFamily={fonts.title} fontSize={30} fill="#FFFFFF" stroke={INK} strokeWidth={2} textAnchor="middle">{text}</text>}
+      <path d="M 14 182 L 560 178 Q 610 180 636 168 L 600 236 L 40 238 Z" fill="none" {...S} />
+      {/* launch: missile leaves the fore container, blast and smoke cloud */}
+      {k >= 0 && k < 2.5 && (
+        <g>
+          {Array.from({length: 6}, (_, i) => (
+            <circle key={i} cx={600 + Math.cos(i) * 40 - k * 30} cy={130 + Math.sin(i * 1.7) * 30 - k * 20} r={(30 + i * 8) * Math.min(1, k * 4 + 0.3)} fill="#E8E4DA" opacity={Math.max(0, 0.85 - k * 0.35)} stroke={INK} strokeWidth={2} />
+          ))}
+          {k < 0.2 && <circle cx={610} cy={130} r={90} fill="#FFE08A" opacity={1 - k * 5} />}
+          {k < 1.2 && (
+            <g transform={`translate(${560 + k * 900} ${120 - k * 260}) rotate(${ang - 8}) scale(0.62)`}>
+              <MissileShape t={t} />
+            </g>
+          )}
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Row of harbour oil tanks. Box 900 x 460. fire = the tanks explode and burn, one after another. */
+const OilTanks: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const tanks = [[140, 150, 170], [350, 190, 220], [580, 160, 190], [780, 130, 150]];
+  return (
+    <g>
+      {tanks.map(([x, w, h], i) => {
+        const k = fire !== undefined ? t - fire - i * 0.25 : -1;
+        return (
+          <g key={i}>
+            {k > 0.3 && <SmokeColumn x={x} y={440 - h} t={t} k0={i * 0.2} big />}
+            <rect x={x - w / 2} y={440 - h} width={w} height={h} fill={k > 0.4 ? '#4A3A34' : '#D9D4C8'} {...S} />
+            <ellipse cx={x} cy={440 - h} rx={w / 2} ry={18} fill={k > 0.4 ? '#3A2E2A' : '#EDE8DC'} {...S} strokeWidth={5} />
+            {[0.3, 0.6].map((f) => <line key={f} x1={x - w / 2} y1={440 - h + h * f} x2={x + w / 2} y2={440 - h + h * f} stroke={INK} strokeWidth={3} opacity={0.4} />)}
+            <path d={`M ${x - w / 2 + 14} ${440 - h + 10} L ${x + w / 2 - 14} 440`} stroke={INK} strokeWidth={3} opacity={0.3} />
+            {k > 0 && k < 0.35 && <circle cx={x} cy={440 - h} r={60 + k * 600} fill="#FFE08A" opacity={1 - k / 0.35} />}
+            {k > 0.1 && <Flames x={x} y={440 - h + 6} w={w * 1.1} h={Math.min(1, k * 2) * (140 + h * 0.4)} t={t} seed={i * 3} />}
+          </g>
+        );
+      })}
+      <rect x={0} y={436} width={900} height={14} fill="#3A3E48" {...S} strokeWidth={4} />
+    </g>
+  );
+};
+
+/** Merchant ship loaded with ammunition crates. Box 760 x 340, bow to the right. fire = it blows apart. */
+const Cargo: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined ? t - fire : -1;
+  const gone = k > 0.25;
+  return (
+    <g>
+      {!gone && (
+        <g>
+          <path d="M 70 250 L 90 150 L 210 150 L 220 250 Z" fill="#E8E2D2" {...S} />
+          <rect x={130} y={90} width={40} height={60} fill="#2B2F3A" {...S} strokeWidth={4} />
+          {[100, 140, 180].map((x) => <rect key={x} x={x} y={170} width={20} height={14} fill="#2B2F3A" />)}
+          {[300, 480].map((x) => (
+            <g key={x}>
+              <rect x={x - 5} y={80} width={10} height={170} fill="#8A6A3A" {...S} strokeWidth={4} />
+              <path d={`M ${x} 90 L ${x + 120} 160`} {...S} strokeWidth={6} />
+            </g>
+          ))}
+          {[260, 330, 400, 470, 540, 610].map((x, i) => (
+            <g key={x}>
+              <rect x={x} y={i % 2 ? 200 : 210} width={60} height={i % 2 ? 50 : 40} fill="#6B6A44" {...S} strokeWidth={4} />
+              <rect x={x + 8} y={(i % 2 ? 200 : 210) + 8} width={44} height={8} fill={palette.stampRed} />
+            </g>
+          ))}
+          <path d="M 20 250 L 740 246 L 690 330 L 60 330 Z" fill="#3A2E2E" {...S} />
+          <path d="M 40 290 L 714 286 L 690 330 L 60 330 Z" fill="#7A2A22" />
+          <path d="M 20 250 L 740 246 L 690 330 L 60 330 Z" fill="none" {...S} />
+        </g>
+      )}
+      {gone && (
+        <g>
+          <path d="M 60 270 L 330 262 L 300 330 L 80 330 Z" fill="#2A2224" {...S} transform={`rotate(${Math.min(14, k * 6)} 200 330)`} />
+          <path d="M 420 262 L 720 256 L 680 330 L 440 330 Z" fill="#2A2224" {...S} transform={`rotate(${-Math.min(16, k * 7)} 560 330)`} />
+          <Flames x={210} y={272} w={260} h={170} t={t} seed={1} />
+          <Flames x={560} y={266} w={260} h={190} t={t} seed={4} />
+          <SmokeColumn x={380} y={240} t={t} k0={0} big />
+        </g>
+      )}
+      {k >= 0 && k < 1.4 && (
+        <g opacity={1 - k / 1.4}>
+          <circle cx={380} cy={220} r={80 + k * 520} fill="#FFE08A" />
+          <circle cx={380} cy={220} r={50 + k * 340} fill="#FF9A2E" />
+          {Array.from({length: 12}, (_, i) => (
+            <rect key={i} x={380 + Math.cos(i * 0.52) * k * 520} y={220 - Math.sin(i * 0.52 + 0.3) * k * 420 + k * k * 260} width={22} height={16} fill="#3A2E2E" transform={`rotate(${i * 40 + k * 300} ${380 + Math.cos(i * 0.52) * k * 520} ${220 - Math.sin(i * 0.52 + 0.3) * k * 420})`} />
+          ))}
+        </g>
+      )}
+    </g>
+  );
+};
+
 /** Shell burst: flash, dirt and smoke from the fire time. Box 400 x 420. */
 const Burst: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   if (fire === undefined || t < fire) return null;
@@ -1072,6 +1283,10 @@ const Flare: React.FC<{tt: number}> = ({tt}) => (
 );
 
 const BOX: Record<SceneObject['kind'], [number, number]> = {
+  missileboat: [640, 270],
+  missile: [360, 120],
+  oiltanks: [900, 460],
+  cargo: [760, 340],
   trench: [640, 244],
   boulder: [320, 260],
   sheep: [200, 150],
@@ -1222,7 +1437,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       body = <Submarine t={t} surfaced={o.variant === 'surfaced'} />;
       break;
     case 'destroyer':
-      body = <Destroyer t={t} />;
+      body = <Destroyer t={t} fire={fire} text={o.text} variant={o.variant} sinkAfter={o.sinkAfter} idx={idx + Math.round(sceneStart * 10) * 100} />;
       break;
     case 'depthcharge':
       body = <DepthCharge tt={local} burst={fire !== undefined ? Math.max(0.3, fire - appear) : 0.9} />;
@@ -1283,6 +1498,18 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       break;
     case 'flare':
       body = <Flare tt={local} />;
+      break;
+    case 'missileboat':
+      body = <MissileBoat t={t} fire={fire} text={o.text} idx={idx} />;
+      break;
+    case 'missile':
+      body = <MissileShape t={t} />;
+      break;
+    case 'oiltanks':
+      body = <OilTanks t={t} fire={fire} />;
+      break;
+    case 'cargo':
+      body = <Cargo t={t} fire={fire} />;
       break;
     case 'smoke':
       body = (

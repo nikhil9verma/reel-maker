@@ -1,0 +1,646 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "start": 0.24,
+   "end": 0.47
+  },
+  {
+   "text": "destroyer's",
+   "start": 0.48,
+   "end": 1.51
+  },
+  {
+   "text": "radio",
+   "start": 1.52,
+   "end": 2.24
+  },
+  {
+   "text": "screamed:",
+   "start": 2.24,
+   "end": 3.1
+  },
+  {
+   "text": "\"Enemy",
+   "start": 3.36,
+   "end": 3.91
+  },
+  {
+   "text": "aircraft!",
+   "start": 3.92,
+   "end": 4.57
+  },
+  {
+   "text": "Boiler",
+   "start": 4.8,
+   "end": 5.35
+  },
+  {
+   "text": "hit!",
+   "start": 5.36,
+   "end": 5.56
+  },
+  {
+   "text": "Ship",
+   "start": 5.84,
+   "end": 6.23
+  },
+  {
+   "text": "stopped!\"",
+   "start": 6.24,
+   "end": 6.65
+  },
+  {
+   "text": "But",
+   "start": 7.84,
+   "end": 8.07
+  },
+  {
+   "text": "there",
+   "start": 8.08,
+   "end": 8.39
+  },
+  {
+   "text": "were",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "text": "no",
+   "start": 8.72,
+   "end": 8.96
+  },
+  {
+   "text": "aircraft.",
+   "start": 8.96,
+   "end": 9.86
+  },
+  {
+   "text": "December",
+   "start": 11.28,
+   "end": 12.0
+  },
+  {
+   "text": "1971.",
+   "start": 12.0,
+   "end": 13.28
+  },
+  {
+   "text": "India",
+   "start": 13.84,
+   "end": 14.34
+  },
+  {
+   "text": "and",
+   "start": 14.4,
+   "end": 14.53
+  },
+  {
+   "text": "Pakistan",
+   "start": 14.56,
+   "end": 15.27
+  },
+  {
+   "text": "are",
+   "start": 15.28,
+   "end": 15.51
+  },
+  {
+   "text": "at",
+   "start": 15.52,
+   "end": 15.83
+  },
+  {
+   "text": "war.",
+   "start": 15.84,
+   "end": 16.26
+  },
+  {
+   "text": "Karachi.",
+   "start": 17.12,
+   "end": 18.03
+  },
+  {
+   "text": "Pakistan's",
+   "start": 18.4,
+   "end": 19.15
+  },
+  {
+   "text": "biggest",
+   "start": 19.2,
+   "end": 19.53
+  },
+  {
+   "text": "port,",
+   "start": 19.6,
+   "end": 20.0
+  },
+  {
+   "text": "and",
+   "start": 20.0,
+   "end": 20.23
+  },
+  {
+   "text": "home",
+   "start": 20.24,
+   "end": 20.55
+  },
+  {
+   "text": "of",
+   "start": 20.56,
+   "end": 20.79
+  },
+  {
+   "text": "its",
+   "start": 20.8,
+   "end": 21.03
+  },
+  {
+   "text": "navy.",
+   "start": 21.04,
+   "end": 21.51
+  },
+  {
+   "text": "India",
+   "start": 22.96,
+   "end": 23.43
+  },
+  {
+   "text": "sends",
+   "start": 23.44,
+   "end": 23.84
+  },
+  {
+   "text": "three",
+   "start": 23.92,
+   "end": 24.23
+  },
+  {
+   "text": "tiny",
+   "start": 24.24,
+   "end": 24.87
+  },
+  {
+   "text": "missile",
+   "start": 24.88,
+   "end": 25.38
+  },
+  {
+   "text": "boats.",
+   "start": 25.44,
+   "end": 26.23
+  },
+  {
+   "text": "Built",
+   "start": 26.24,
+   "end": 26.57
+  },
+  {
+   "text": "to",
+   "start": 26.64,
+   "end": 26.79
+  },
+  {
+   "text": "guard",
+   "start": 26.8,
+   "end": 27.08
+  },
+  {
+   "text": "coasts,",
+   "start": 27.12,
+   "end": 27.92
+  },
+  {
+   "text": "not",
+   "start": 27.92,
+   "end": 28.06
+  },
+  {
+   "text": "to",
+   "start": 28.08,
+   "end": 28.22
+  },
+  {
+   "text": "cross",
+   "start": 28.24,
+   "end": 28.63
+  },
+  {
+   "text": "a",
+   "start": 28.64,
+   "end": 28.79
+  },
+  {
+   "text": "sea.",
+   "start": 28.8,
+   "end": 29.59
+  },
+  {
+   "text": "So",
+   "start": 29.6,
+   "end": 29.84
+  },
+  {
+   "text": "bigger",
+   "start": 29.84,
+   "end": 30.23
+  },
+  {
+   "text": "warships",
+   "start": 30.24,
+   "end": 30.93
+  },
+  {
+   "text": "escort",
+   "start": 30.96,
+   "end": 31.64
+  },
+  {
+   "text": "them.",
+   "start": 31.84,
+   "end": 31.89
+  },
+  {
+   "text": "Commander",
+   "start": 32.8,
+   "end": 33.36
+  },
+  {
+   "text": "Babru",
+   "start": 33.36,
+   "end": 33.97
+  },
+  {
+   "text": "Bhan",
+   "start": 33.97,
+   "end": 34.375
+  },
+  {
+   "text": "Yadav",
+   "start": 34.41,
+   "end": 34.916
+  },
+  {
+   "text": "leads",
+   "start": 34.96,
+   "end": 35.27
+  },
+  {
+   "text": "them",
+   "start": 35.28,
+   "end": 35.43
+  },
+  {
+   "text": "in.",
+   "start": 35.52,
+   "end": 35.61
+  },
+  {
+   "text": "In",
+   "start": 36.72,
+   "end": 36.95
+  },
+  {
+   "text": "the",
+   "start": 36.96,
+   "end": 37.27
+  },
+  {
+   "text": "dark.",
+   "start": 37.28,
+   "end": 37.66
+  },
+  {
+   "text": "Ten",
+   "start": 37.66,
+   "end": 38.198
+  },
+  {
+   "text": "forty-five",
+   "start": 38.245,
+   "end": 39.86
+  },
+  {
+   "text": "p.m.",
+   "start": 40.0,
+   "end": 40.87
+  },
+  {
+   "text": "Nirghat",
+   "start": 40.87,
+   "end": 41.689
+  },
+  {
+   "text": "fires.",
+   "start": 41.76,
+   "end": 42.18
+  },
+  {
+   "text": "A",
+   "start": 42.8,
+   "end": 43.04
+  },
+  {
+   "text": "missile",
+   "start": 43.04,
+   "end": 43.52
+  },
+  {
+   "text": "skims",
+   "start": 43.52,
+   "end": 44.07
+  },
+  {
+   "text": "the",
+   "start": 44.08,
+   "end": 44.23
+  },
+  {
+   "text": "waves.",
+   "start": 44.24,
+   "end": 44.79
+  },
+  {
+   "text": "The",
+   "start": 45.2,
+   "end": 45.36
+  },
+  {
+   "text": "destroyer",
+   "start": 45.36,
+   "end": 45.91
+  },
+  {
+   "text": "Khaibar",
+   "start": 45.91,
+   "end": 46.508
+  },
+  {
+   "text": "thinks",
+   "start": 46.56,
+   "end": 46.79
+  },
+  {
+   "text": "it's",
+   "start": 46.8,
+   "end": 46.9
+  },
+  {
+   "text": "a",
+   "start": 46.96,
+   "end": 47.11
+  },
+  {
+   "text": "plane.",
+   "start": 47.12,
+   "end": 47.43
+  },
+  {
+   "text": "Two",
+   "start": 48.08,
+   "end": 48.47
+  },
+  {
+   "text": "hits.",
+   "start": 48.48,
+   "end": 48.89
+  },
+  {
+   "text": "It",
+   "start": 49.52,
+   "end": 49.75
+  },
+  {
+   "text": "sinks.",
+   "start": 49.76,
+   "end": 50.37
+  },
+  {
+   "text": "Nipat",
+   "start": 50.37,
+   "end": 52.017
+  },
+  {
+   "text": "hits",
+   "start": 52.16,
+   "end": 52.37
+  },
+  {
+   "text": "an",
+   "start": 52.4,
+   "end": 52.47
+  },
+  {
+   "text": "ammunition",
+   "start": 52.48,
+   "end": 53.11
+  },
+  {
+   "text": "ship.",
+   "start": 53.12,
+   "end": 53.39
+  },
+  {
+   "text": "It",
+   "start": 53.84,
+   "end": 53.92
+  },
+  {
+   "text": "blows",
+   "start": 54.0,
+   "end": 54.49
+  },
+  {
+   "text": "apart.",
+   "start": 54.56,
+   "end": 54.94
+  },
+  {
+   "text": "Veer",
+   "start": 54.94,
+   "end": 56.062
+  },
+  {
+   "text": "sinks",
+   "start": 56.16,
+   "end": 56.47
+  },
+  {
+   "text": "a",
+   "start": 56.48,
+   "end": 56.55
+  },
+  {
+   "text": "minesweeper.",
+   "start": 56.56,
+   "end": 57.22
+  },
+  {
+   "text": "Then,",
+   "start": 58.64,
+   "end": 59.02
+  },
+  {
+   "text": "Karachi's",
+   "start": 59.28,
+   "end": 60.16
+  },
+  {
+   "text": "oil",
+   "start": 60.32,
+   "end": 60.71
+  },
+  {
+   "text": "tanks.",
+   "start": 60.72,
+   "end": 61.07
+  },
+  {
+   "text": "The",
+   "start": 62.0,
+   "end": 62.15
+  },
+  {
+   "text": "harbour",
+   "start": 62.15,
+   "end": 62.822
+  },
+  {
+   "text": "is",
+   "start": 62.88,
+   "end": 63.11
+  },
+  {
+   "text": "on",
+   "start": 63.12,
+   "end": 63.43
+  },
+  {
+   "text": "fire.",
+   "start": 63.44,
+   "end": 63.48
+  },
+  {
+   "text": "In",
+   "start": 65.2,
+   "end": 65.43
+  },
+  {
+   "text": "ninety",
+   "start": 65.44,
+   "end": 66.08
+  },
+  {
+   "text": "minutes...",
+   "start": 66.08,
+   "end": 67.01
+  },
+  {
+   "text": "not",
+   "start": 67.04,
+   "end": 67.36
+  },
+  {
+   "text": "one",
+   "start": 67.36,
+   "end": 67.83
+  },
+  {
+   "text": "Indian",
+   "start": 67.84,
+   "end": 68.47
+  },
+  {
+   "text": "sailor",
+   "start": 68.48,
+   "end": 69.19
+  },
+  {
+   "text": "is",
+   "start": 69.2,
+   "end": 69.42
+  },
+  {
+   "text": "lost.",
+   "start": 69.52,
+   "end": 69.83
+  },
+  {
+   "text": "That",
+   "start": 71.12,
+   "end": 71.39
+  },
+  {
+   "text": "night",
+   "start": 71.44,
+   "end": 71.77
+  },
+  {
+   "text": "is",
+   "start": 71.84,
+   "end": 72.15
+  },
+  {
+   "text": "why,",
+   "start": 72.16,
+   "end": 72.77
+  },
+  {
+   "text": "every",
+   "start": 72.8,
+   "end": 73.23
+  },
+  {
+   "text": "fourth",
+   "start": 73.28,
+   "end": 73.74
+  },
+  {
+   "text": "of",
+   "start": 73.76,
+   "end": 73.88
+  },
+  {
+   "text": "December,",
+   "start": 73.92,
+   "end": 74.45
+  },
+  {
+   "text": "India",
+   "start": 74.88,
+   "end": 75.36
+  },
+  {
+   "text": "celebrates",
+   "start": 75.36,
+   "end": 76.08
+  },
+  {
+   "text": "Navy",
+   "start": 76.08,
+   "end": 76.67
+  },
+  {
+   "text": "Day.",
+   "start": 76.72,
+   "end": 76.77
+  },
+  {
+   "text": "Happy",
+   "start": 78.24,
+   "end": 78.72
+  },
+  {
+   "text": "Navy",
+   "start": 78.72,
+   "end": 79.19
+  },
+  {
+   "text": "Day.",
+   "start": 79.2,
+   "end": 79.24
+  }
+ ],
+ "heard": "The destroyer's radio screamed. Enemy aircraft! Boiler hit! Ship stopped! But there were no aircraft. December 1971. India and Pakistan are at war. Karachi, Pakistan's biggest port and home of its navy. India sends three tiny missile boats built to guard coasts, not to cross a sea, so bigger warships escort them. Commander Babru Bon Yadov leads them in in the dark. 10:45 p.m., Norgat fires. A missile skims the waves. The destroyer Kyber thinks it's a plane. Two hits. It sinks. Nipot hits an ammunition ship. It blows apart. View sinks a minesweeper. Then Karachi's oil tanks. The harbor is on fire. In 90 minutes, not one Indian sailor is lost. That night is why, every fourth of December, India celebrates Navy Day. Happy Navy Day.",
+ "missed": 9
+}

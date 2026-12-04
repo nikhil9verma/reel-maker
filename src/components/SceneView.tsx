@@ -1,3 +1,4 @@
+import {EndCard} from './Overlays';
 import React from 'react';
 import {AbsoluteFill, interpolate, random, spring, useVideoConfig} from 'remotion';
 import {Pawn} from './Pawn';
@@ -191,6 +192,7 @@ export const SceneView: React.FC<{scene: ResolvedScene; cast: Record<string, Cha
       ))}
       {scene.stamp && <HistoryStamp text={scene.stamp.text} sub={scene.stamp.sub} at={scene.t.stamp} x={scene.stamp.x} y={scene.stamp.y} />}
       {scene.punch && <Punch text={scene.punch.text} at={scene.t.punch} color={scene.punch.color} y={scene.punch.y} />}
+      {scene.endCard && scene.t.endcard !== undefined && <EndCard title={scene.endCard.title} sub={scene.endCard.sub} at={scene.t.endcard} />}
       {scene.t.impact !== undefined && <ImpactFrame at={scene.t.impact} />}
       {scene.t.whiteout !== undefined && t >= scene.t.whiteout && (
         <AbsoluteFill

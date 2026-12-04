@@ -176,3 +176,34 @@ export const Watermark: React.FC<{text?: string}> = ({text = WATERMARK.text}) =>
     </div>
   </AbsoluteFill>
 );
+
+/** Closing title card (e.g. "Happy Navy Day"): springs in and stays to the end, gold title on an ink banner. */
+export const EndCard: React.FC<{title: string; sub?: string; at: number}> = ({title, sub, at}) => {
+  const {frame, fps, t} = useT();
+  if (t < at) return null;
+  const local = frame - Math.round(at * fps);
+  const s = spring({frame: local, fps, config: {damping: 10, stiffness: 180}});
+  const glow = 0.5 + 0.5 * Math.sin(t * 3);
+  return (
+    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-start', paddingTop: 300}}>
+      <div style={{transform: `scale(${interpolate(s, [0, 1], [0.4, 1])}) rotate(${interpolate(s, [0, 1], [-10, -3])}deg)`, opacity: Math.min(1, local / 4), textAlign: 'center'}}>
+        <div
+          style={{
+            background: palette.ink,
+            borderRadius: 26,
+            padding: '26px 54px 34px',
+            boxShadow: `0 0 ${40 + glow * 30}px rgba(242,179,61,${0.35 + glow * 0.25}), 0 14px 0 rgba(0,0,0,0.35)`,
+            border: `6px solid ${palette.gold}`,
+          }}
+        >
+          {sub && <div style={{fontFamily: fonts.typewriter, fontSize: 40, letterSpacing: 8, color: palette.paper, marginBottom: 6}}>{sub.toUpperCase()}</div>}
+          {title.split('|').map((line, i) => (
+            <div key={i} style={{fontFamily: fonts.title, fontSize: 150, lineHeight: 1.02, color: palette.gold, WebkitTextStroke: `6px ${palette.ink}`, paintOrder: 'stroke fill', textShadow: '0 8px 0 #000'}}>
+              {line.toUpperCase()}
+            </div>
+          ))}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};

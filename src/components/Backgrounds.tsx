@@ -19,6 +19,8 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
     case 'interior':
       return <Interior bg={bg} />;
     case 'sea':
+      if (bg.color === 'night' || bg.color === 'fire')
+        return <Landscape sky={bg.color === 'fire' ? '#8A3A2A' : '#24305A'} skyTop={palette.night} ground={bg.ground ?? '#173450'} t={t} sea night fire={bg.color === 'fire'} sun="#F4EFD8" />;
       return <Landscape sky={palette.sky} ground={bg.ground ?? palette.sea} t={t} sea sun="#FFF1C2" />;
     case 'sunset':
       return <Landscape sky={palette.skyWarm} skyTop="#E9866B" ground={bg.ground ?? palette.sand} t={t} sun="#FFE08A" />;
@@ -80,7 +82,7 @@ const Interior: React.FC<{bg: Background}> = ({bg}) => (
   </AbsoluteFill>
 );
 
-const Landscape: React.FC<{sky: string; skyTop?: string; ground: string; t: number; sea?: boolean; night?: boolean; sun: string}> = ({sky, skyTop, ground, t, sea, night, sun}) => {
+const Landscape: React.FC<{sky: string; skyTop?: string; ground: string; t: number; sea?: boolean; night?: boolean; fire?: boolean; sun: string}> = ({sky, skyTop, ground, t, sea, night, fire, sun}) => {
   const horizon = 1250;
   const top = skyTop ?? sky;
   return (
@@ -90,7 +92,8 @@ const Landscape: React.FC<{sky: string; skyTop?: string; ground: string; t: numb
           Array.from({length: 40}, (_, i) => (
             <circle key={i} cx={(i * 263) % 1080} cy={(i * 137) % 900 + 120} r={2 + (i % 3)} fill="#FFF7D6" opacity={0.5 + 0.5 * Math.sin(t * 2 + i)} />
           ))}
-        <circle cx={760} cy={520} r={night ? 90 : 120} fill={sun} opacity={0.95} />
+        {!fire && <circle cx={760} cy={520} r={night ? 90 : 120} fill={sun} opacity={night && sea ? 0.55 : 0.95} />}
+        {fire && <ellipse cx={540} cy={1230} rx={760} ry={300} fill="#FF7A2A" opacity={0.35 + 0.08 * Math.sin(t * 7)} />}
         {!night &&
           [0, 1, 2].map((i) => {
             const x = ((i * 410 + t * 18) % 1500) - 250;
@@ -115,7 +118,7 @@ const Landscape: React.FC<{sky: string; skyTop?: string; ground: string; t: numb
                   return `M ${x0} ${horizon + 60 + row * 80} q 22 -16 45 0 q 22 16 45 0`;
                 }).join(' ')}
                 fill="none"
-                stroke={palette.seaDark}
+                stroke={night ? (fire ? '#C8643A' : '#3E6A92') : palette.seaDark}
                 strokeWidth={6}
                 strokeLinecap="round"
                 opacity={0.6}

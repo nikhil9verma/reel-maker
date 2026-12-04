@@ -1,0 +1,2944 @@
+{
+  "id": "navyday",
+  "fps": 30,
+  "duration": 59.56666666666667,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.145,
+      "end": 0.355
+    },
+    {
+      "text": "destroyer's",
+      "start": 0.364,
+      "end": 1.155
+    },
+    {
+      "text": "radio",
+      "start": 1.164,
+      "end": 1.736
+    },
+    {
+      "text": "screamed:",
+      "start": 1.745,
+      "end": 2.536
+    },
+    {
+      "text": "\"Enemy",
+      "start": 2.545,
+      "end": 2.936
+    },
+    {
+      "text": "aircraft!",
+      "start": 2.982,
+      "end": 3.682
+    },
+    {
+      "text": "Boiler",
+      "start": 3.709,
+      "end": 4.209
+    },
+    {
+      "text": "hit!",
+      "start": 4.218,
+      "end": 4.645
+    },
+    {
+      "text": "Ship",
+      "start": 4.655,
+      "end": 5.082
+    },
+    {
+      "text": "stopped!\"",
+      "start": 5.091,
+      "end": 5.555
+    },
+    {
+      "text": "But",
+      "start": 5.743,
+      "end": 5.897
+    },
+    {
+      "text": "there",
+      "start": 5.952,
+      "end": 6.161
+    },
+    {
+      "text": "were",
+      "start": 6.17,
+      "end": 6.379
+    },
+    {
+      "text": "no",
+      "start": 6.388,
+      "end": 6.67
+    },
+    {
+      "text": "aircraft.",
+      "start": 6.679,
+      "end": 7.443
+    },
+    {
+      "text": "December",
+      "start": 7.811,
+      "end": 8.465
+    },
+    {
+      "text": "1971.",
+      "start": 8.465,
+      "end": 9.793
+    },
+    {
+      "text": "India",
+      "start": 10.258,
+      "end": 10.758
+    },
+    {
+      "text": "and",
+      "start": 10.767,
+      "end": 10.949
+    },
+    {
+      "text": "Pakistan",
+      "start": 10.985,
+      "end": 11.695
+    },
+    {
+      "text": "are",
+      "start": 11.713,
+      "end": 11.931
+    },
+    {
+      "text": "at",
+      "start": 11.931,
+      "end": 12.358
+    },
+    {
+      "text": "war.",
+      "start": 12.367,
+      "end": 12.558
+    },
+    {
+      "text": "Karachi.",
+      "start": 12.692,
+      "end": 13.432
+    },
+    {
+      "text": "Pakistan's",
+      "start": 13.761,
+      "end": 14.552
+    },
+    {
+      "text": "biggest",
+      "start": 14.561,
+      "end": 14.906
+    },
+    {
+      "text": "port,",
+      "start": 14.925,
+      "end": 15.352
+    },
+    {
+      "text": "and",
+      "start": 15.361,
+      "end": 15.57
+    },
+    {
+      "text": "home",
+      "start": 15.579,
+      "end": 15.861
+    },
+    {
+      "text": "of",
+      "start": 15.87,
+      "end": 16.079
+    },
+    {
+      "text": "its",
+      "start": 16.088,
+      "end": 16.306
+    },
+    {
+      "text": "navy.",
+      "start": 16.306,
+      "end": 16.679
+    },
+    {
+      "text": "India",
+      "start": 16.871,
+      "end": 17.444
+    },
+    {
+      "text": "sends",
+      "start": 17.453,
+      "end": 17.953
+    },
+    {
+      "text": "three",
+      "start": 17.962,
+      "end": 18.316
+    },
+    {
+      "text": "tiny",
+      "start": 18.398,
+      "end": 18.971
+    },
+    {
+      "text": "missile",
+      "start": 18.98,
+      "end": 19.48
+    },
+    {
+      "text": "boats.",
+      "start": 19.489,
+      "end": 19.816
+    },
+    {
+      "text": "Built",
+      "start": 19.954,
+      "end": 20.294
+    },
+    {
+      "text": "to",
+      "start": 20.294,
+      "end": 20.366
+    },
+    {
+      "text": "guard",
+      "start": 20.366,
+      "end": 20.612
+    },
+    {
+      "text": "coasts,",
+      "start": 20.657,
+      "end": 21.303
+    },
+    {
+      "text": "not",
+      "start": 21.312,
+      "end": 21.521
+    },
+    {
+      "text": "to",
+      "start": 21.53,
+      "end": 21.666
+    },
+    {
+      "text": "cross",
+      "start": 21.675,
+      "end": 21.966
+    },
+    {
+      "text": "a",
+      "start": 21.966,
+      "end": 22.248
+    },
+    {
+      "text": "sea.",
+      "start": 22.257,
+      "end": 22.656
+    },
+    {
+      "text": "So",
+      "start": 22.675,
+      "end": 22.884
+    },
+    {
+      "text": "bigger",
+      "start": 22.893,
+      "end": 23.329
+    },
+    {
+      "text": "warships",
+      "start": 23.329,
+      "end": 23.856
+    },
+    {
+      "text": "escort",
+      "start": 23.911,
+      "end": 24.493
+    },
+    {
+      "text": "them.",
+      "start": 24.574,
+      "end": 24.574
+    },
+    {
+      "text": "Commander",
+      "start": 24.574,
+      "end": 25.028
+    },
+    {
+      "text": "Babru",
+      "start": 25.037,
+      "end": 25.692
+    },
+    {
+      "text": "Bhan",
+      "start": 25.692,
+      "end": 26.078
+    },
+    {
+      "text": "Yadav",
+      "start": 26.112,
+      "end": 26.595
+    },
+    {
+      "text": "leads",
+      "start": 26.637,
+      "end": 26.992
+    },
+    {
+      "text": "them",
+      "start": 27.001,
+      "end": 27.219
+    },
+    {
+      "text": "in.",
+      "start": 27.219,
+      "end": 27.265
+    },
+    {
+      "text": "In",
+      "start": 27.409,
+      "end": 27.618
+    },
+    {
+      "text": "the",
+      "start": 27.627,
+      "end": 27.909
+    },
+    {
+      "text": "dark.",
+      "start": 27.918,
+      "end": 28.227
+    },
+    {
+      "text": "Ten",
+      "start": 28.227,
+      "end": 28.365
+    },
+    {
+      "text": "forty-five",
+      "start": 28.365,
+      "end": 29.293
+    },
+    {
+      "text": "p.m.",
+      "start": 29.466,
+      "end": 29.885
+    },
+    {
+      "text": "Nirghat",
+      "start": 29.885,
+      "end": 30.83
+    },
+    {
+      "text": "fires.",
+      "start": 30.942,
+      "end": 31.296
+    },
+    {
+      "text": "A",
+      "start": 31.575,
+      "end": 31.785
+    },
+    {
+      "text": "missile",
+      "start": 31.794,
+      "end": 32.221
+    },
+    {
+      "text": "skims",
+      "start": 32.23,
+      "end": 32.712
+    },
+    {
+      "text": "the",
+      "start": 32.739,
+      "end": 32.875
+    },
+    {
+      "text": "waves.",
+      "start": 32.885,
+      "end": 33.303
+    },
+    {
+      "text": "The",
+      "start": 33.605,
+      "end": 33.705
+    },
+    {
+      "text": "destroyer",
+      "start": 33.75,
+      "end": 34.25
+    },
+    {
+      "text": "Khaibar",
+      "start": 34.25,
+      "end": 34.861
+    },
+    {
+      "text": "thinks",
+      "start": 34.914,
+      "end": 35.059
+    },
+    {
+      "text": "it's",
+      "start": 35.059,
+      "end": 35.214
+    },
+    {
+      "text": "a",
+      "start": 35.277,
+      "end": 35.414
+    },
+    {
+      "text": "plane.",
+      "start": 35.423,
+      "end": 35.777
+    },
+    {
+      "text": "Two",
+      "start": 35.924,
+      "end": 36.278
+    },
+    {
+      "text": "hits.",
+      "start": 36.287,
+      "end": 36.669
+    },
+    {
+      "text": "It",
+      "start": 36.823,
+      "end": 37.105
+    },
+    {
+      "text": "sinks.",
+      "start": 37.114,
+      "end": 37.605
+    },
+    {
+      "text": "Nipat",
+      "start": 37.605,
+      "end": 38.293
+    },
+    {
+      "text": "hits",
+      "start": 38.498,
+      "end": 38.707
+    },
+    {
+      "text": "an",
+      "start": 38.716,
+      "end": 38.853
+    },
+    {
+      "text": "ammunition",
+      "start": 38.862,
+      "end": 39.507
+    },
+    {
+      "text": "ship.",
+      "start": 39.516,
+      "end": 39.771
+    },
+    {
+      "text": "It",
+      "start": 39.992,
+      "end": 40.101
+    },
+    {
+      "text": "blows",
+      "start": 40.21,
+      "end": 40.719
+    },
+    {
+      "text": "apart.",
+      "start": 40.792,
+      "end": 41.101
+    },
+    {
+      "text": "Veer",
+      "start": 41.101,
+      "end": 41.76
+    },
+    {
+      "text": "sinks",
+      "start": 41.898,
+      "end": 42.189
+    },
+    {
+      "text": "a",
+      "start": 42.189,
+      "end": 42.325
+    },
+    {
+      "text": "minesweeper.",
+      "start": 42.335,
+      "end": 43.016
+    },
+    {
+      "text": "Then,",
+      "start": 43.242,
+      "end": 43.642
+    },
+    {
+      "text": "Karachi's",
+      "start": 43.722,
+      "end": 44.421
+    },
+    {
+      "text": "oil",
+      "start": 44.566,
+      "end": 44.921
+    },
+    {
+      "text": "tanks.",
+      "start": 44.93,
+      "end": 45.23
+    },
+    {
+      "text": "The",
+      "start": 45.409,
+      "end": 45.627
+    },
+    {
+      "text": "harbour",
+      "start": 45.627,
+      "end": 46.163
+    },
+    {
+      "text": "is",
+      "start": 46.209,
+      "end": 46.418
+    },
+    {
+      "text": "on",
+      "start": 46.427,
+      "end": 46.709
+    },
+    {
+      "text": "fire.",
+      "start": 46.718,
+      "end": 47
+    },
+    {
+      "text": "In",
+      "start": 47.153,
+      "end": 47.491
+    },
+    {
+      "text": "ninety",
+      "start": 47.5,
+      "end": 48.009
+    },
+    {
+      "text": "minutes...",
+      "start": 48.009,
+      "end": 48.382
+    },
+    {
+      "text": "not",
+      "start": 48.876,
+      "end": 49.376
+    },
+    {
+      "text": "one",
+      "start": 49.385,
+      "end": 49.667
+    },
+    {
+      "text": "Indian",
+      "start": 49.676,
+      "end": 50.258
+    },
+    {
+      "text": "sailor",
+      "start": 50.258,
+      "end": 50.895
+    },
+    {
+      "text": "is",
+      "start": 50.913,
+      "end": 51.195
+    },
+    {
+      "text": "lost.",
+      "start": 51.204,
+      "end": 51.458
+    },
+    {
+      "text": "That",
+      "start": 51.645,
+      "end": 51.926
+    },
+    {
+      "text": "night",
+      "start": 51.935,
+      "end": 52.335
+    },
+    {
+      "text": "is",
+      "start": 52.372,
+      "end": 52.663
+    },
+    {
+      "text": "why,",
+      "start": 52.663,
+      "end": 53.081
+    },
+    {
+      "text": "every",
+      "start": 53.172,
+      "end": 53.535
+    },
+    {
+      "text": "fourth",
+      "start": 53.535,
+      "end": 53.963
+    },
+    {
+      "text": "of",
+      "start": 53.972,
+      "end": 54.117
+    },
+    {
+      "text": "December,",
+      "start": 54.117,
+      "end": 54.554
+    },
+    {
+      "text": "India",
+      "start": 54.647,
+      "end": 55.11
+    },
+    {
+      "text": "celebrates",
+      "start": 55.119,
+      "end": 55.837
+    },
+    {
+      "text": "Navy",
+      "start": 55.846,
+      "end": 56.419
+    },
+    {
+      "text": "Day.",
+      "start": 56.428,
+      "end": 56.619
+    },
+    {
+      "text": "Happy",
+      "start": 56.855,
+      "end": 57.365
+    },
+    {
+      "text": "Navy",
+      "start": 57.365,
+      "end": 57.692
+    },
+    {
+      "text": "Day.",
+      "start": 57.801,
+      "end": 58.065
+    }
+  ],
+  "keywords": [
+    "aircraft!",
+    "aircraft.",
+    "war.",
+    "Karachi.",
+    "tiny",
+    "dark.",
+    "fires.",
+    "Two",
+    "hits.",
+    "blows",
+    "fire.",
+    "lost.",
+    "Navy",
+    "Day."
+  ],
+  "keywordsAlt": [
+    "no",
+    "Yadav",
+    "Nirghat",
+    "Khaibar",
+    "plane.",
+    "Nipat",
+    "Veer",
+    "ninety",
+    "not",
+    "one",
+    "fourth",
+    "Happy"
+  ],
+  "cast": {
+    "pak": {
+      "name": "Radio officer",
+      "role": "PNS KHAIBAR",
+      "skin": "#C9946A",
+      "outfit": "#E4DFD0",
+      "outfitDark": "#B8B2A0",
+      "trim": "#1F6B3A",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#F1EEE6",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1.02
+    },
+    "yadav": {
+      "name": "Cdr Babru Bhan Yadav",
+      "role": "25TH MISSILE BOAT SQUADRON",
+      "skin": "#BE865E",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#F1EEE6",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1.1,
+      "prop": "telescope"
+    },
+    "sailor": {
+      "name": "Sailor",
+      "skin": "#B98058",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#22397A",
+      "eyeColor": "#2B2B33",
+      "headgear": "round-helmet",
+      "headgearColor": "#22397A",
+      "height": 0.95
+    },
+    "sailor2": {
+      "name": "Sailor",
+      "skin": "#C69068",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#22397A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "curly",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.98
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "The destroyer's radio screamed: \"Enemy aircraft! Boiler hit! Ship stopped!\"",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ],
+        "shakeOnWord": "Boiler"
+      },
+      "objects": [
+        {
+          "kind": "radio",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.1,
+          "variant": "on"
+        }
+      ],
+      "characters": [
+        {
+          "who": "pak",
+          "x": 380,
+          "y": 1290,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "terrified",
+          "react": [
+            {
+              "expression": "pain",
+              "onWord": "Boiler",
+              "pose": "arms-up",
+              "sweat": true
+            },
+            {
+              "expression": "terrified",
+              "onWord": "stopped!",
+              "sweat": true
+            }
+          ],
+          "sweat": true,
+          "talking": false
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "4 DEC 1971 · 10:45 PM",
+          "title": "PNS KHAIBAR",
+          "onWord": "radio",
+          "hold": 2.2,
+          "y": 360
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "radio-static",
+          "at": 0,
+          "gainDb": -16
+        },
+        {
+          "sfx": "klaxon",
+          "onWord": "Enemy",
+          "gainDb": -18
+        },
+        {
+          "sfx": "ship-explosion",
+          "onWord": "Boiler",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "action",
+      "start": 0,
+      "end": 5.623,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.145,
+          "end": 0.355
+        },
+        {
+          "text": "destroyer's",
+          "start": 0.364,
+          "end": 1.155
+        },
+        {
+          "text": "radio",
+          "start": 1.164,
+          "end": 1.736
+        },
+        {
+          "text": "screamed:",
+          "start": 1.745,
+          "end": 2.536
+        },
+        {
+          "text": "\"Enemy",
+          "start": 2.545,
+          "end": 2.936
+        },
+        {
+          "text": "aircraft!",
+          "start": 2.982,
+          "end": 3.682
+        },
+        {
+          "text": "Boiler",
+          "start": 3.709,
+          "end": 4.209
+        },
+        {
+          "text": "hit!",
+          "start": 4.218,
+          "end": 4.645
+        },
+        {
+          "text": "Ship",
+          "start": 4.655,
+          "end": 5.082
+        },
+        {
+          "text": "stopped!\"",
+          "start": 5.091,
+          "end": 5.555
+        }
+      ],
+      "t": {
+        "label:0": 1.164,
+        "react:0:0": 3.709,
+        "react:0:1": 5.091,
+        "shake": 3.709
+      }
+    },
+    {
+      "id": "hook2",
+      "narration": "But there were no aircraft.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "rise",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "destroyer",
+          "x": 680,
+          "y": 1320,
+          "scale": 0.95,
+          "facing": "right",
+          "fireAt": 0
+        }
+      ],
+      "characters": [
+        {
+          "who": "pak",
+          "x": 210,
+          "y": 1290,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "shocked",
+          "react": [
+            {
+              "expression": "skeptical",
+              "onWord": "no",
+              "pop": false
+            },
+            {
+              "expression": "scared",
+              "onWord": "aircraft."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "onWord": "no",
+          "gainDb": -10
+        },
+        {
+          "sfx": "sea-night",
+          "at": 0,
+          "gainDb": -18
+        }
+      ],
+      "delivery": "weighty",
+      "start": 5.623,
+      "end": 7.691,
+      "words": [
+        {
+          "text": "But",
+          "start": 5.743,
+          "end": 5.897
+        },
+        {
+          "text": "there",
+          "start": 5.952,
+          "end": 6.161
+        },
+        {
+          "text": "were",
+          "start": 6.17,
+          "end": 6.379
+        },
+        {
+          "text": "no",
+          "start": 6.388,
+          "end": 6.67
+        },
+        {
+          "text": "aircraft.",
+          "start": 6.679,
+          "end": 7.443
+        }
+      ],
+      "t": {
+        "react:0:0": 6.388,
+        "react:0:1": 6.679,
+        "fire:0": 5.623
+      }
+    },
+    {
+      "id": "war",
+      "narration": "December 1971. India and Pakistan are at war.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "india",
+          "x": 260,
+          "y": 1180,
+          "scale": 1.2,
+          "onWord": "India",
+          "enter": "pop"
+        },
+        {
+          "kind": "flag",
+          "variant": "pak",
+          "x": 860,
+          "y": 1180,
+          "scale": 1.2,
+          "facing": "left",
+          "onWord": "Pakistan",
+          "enter": "pop"
+        }
+      ],
+      "stamp": {
+        "text": "1971",
+        "sub": "3 December · war",
+        "onWord": "1971.",
+        "y": 600
+      },
+      "impactOnWord": "war.",
+      "sfx": [
+        {
+          "sfx": "impact-boom",
+          "onWord": "war.",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "normal",
+      "start": 7.691,
+      "end": 12.572000000000001,
+      "words": [
+        {
+          "text": "December",
+          "start": 7.811,
+          "end": 8.465
+        },
+        {
+          "text": "1971.",
+          "start": 8.465,
+          "end": 9.793
+        },
+        {
+          "text": "India",
+          "start": 10.258,
+          "end": 10.758
+        },
+        {
+          "text": "and",
+          "start": 10.767,
+          "end": 10.949
+        },
+        {
+          "text": "Pakistan",
+          "start": 10.985,
+          "end": 11.695
+        },
+        {
+          "text": "are",
+          "start": 11.713,
+          "end": 11.931
+        },
+        {
+          "text": "at",
+          "start": 11.931,
+          "end": 12.358
+        },
+        {
+          "text": "war.",
+          "start": 12.367,
+          "end": 12.558
+        }
+      ],
+      "t": {
+        "stamp": 8.465,
+        "obj:0": 10.258,
+        "obj:1": 10.985,
+        "impact": 12.367,
+        "shake": 12.367
+      }
+    },
+    {
+      "id": "karachi",
+      "narration": "Karachi. Pakistan's biggest port, and home of its navy.",
+      "transition": "cut",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          440,
+          760
+        ]
+      },
+      "map": {
+        "land": [
+          {
+            "d": "M 0 300 L 420 300 Q 380 520 440 700 Q 520 760 480 860 Q 580 980 640 1040 Q 700 1200 640 1500 L 0 1500 Z",
+            "fill": "#E2CFA1"
+          }
+        ],
+        "markers": [
+          {
+            "x": 440,
+            "y": 720,
+            "label": "KARACHI",
+            "onWord": "Karachi.",
+            "color": "#D7372B"
+          }
+        ]
+      },
+      "labels": [
+        {
+          "kicker": "PAKISTAN'S NAVY",
+          "title": "HOME PORT",
+          "onWord": "home",
+          "hold": 2,
+          "x": 640,
+          "y": 860
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "Karachi.",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "normal",
+      "start": 12.572000000000001,
+      "end": 16.750999999999998,
+      "words": [
+        {
+          "text": "Karachi.",
+          "start": 12.692,
+          "end": 13.432
+        },
+        {
+          "text": "Pakistan's",
+          "start": 13.761,
+          "end": 14.552
+        },
+        {
+          "text": "biggest",
+          "start": 14.561,
+          "end": 14.906
+        },
+        {
+          "text": "port,",
+          "start": 14.925,
+          "end": 15.352
+        },
+        {
+          "text": "and",
+          "start": 15.361,
+          "end": 15.57
+        },
+        {
+          "text": "home",
+          "start": 15.579,
+          "end": 15.861
+        },
+        {
+          "text": "of",
+          "start": 15.87,
+          "end": 16.079
+        },
+        {
+          "text": "its",
+          "start": 16.088,
+          "end": 16.306
+        },
+        {
+          "text": "navy.",
+          "start": 16.306,
+          "end": 16.679
+        }
+      ],
+      "t": {
+        "label:0": 15.579,
+        "marker:0": 12.692
+      }
+    },
+    {
+      "id": "boats",
+      "narration": "India sends three tiny missile boats.",
+      "transition": "whip",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 330,
+          "y": 1350,
+          "scale": 0.62,
+          "bob": true,
+          "text": "K86",
+          "onWord": "three",
+          "enter": "slide-left"
+        },
+        {
+          "kind": "missileboat",
+          "x": 620,
+          "y": 1420,
+          "scale": 0.7,
+          "bob": true,
+          "text": "K89",
+          "onWord": "tiny",
+          "enter": "slide-left"
+        },
+        {
+          "kind": "missileboat",
+          "x": 860,
+          "y": 1340,
+          "scale": 0.6,
+          "bob": true,
+          "text": "K82",
+          "onWord": "missile",
+          "enter": "slide-left"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sailor",
+          "x": 210,
+          "y": 1290,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "sly",
+              "onWord": "missile",
+              "pop": false
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "OSA-CLASS",
+          "title": "NIPAT · NIRGHAT · VEER",
+          "onWord": "missile",
+          "hold": 2.4,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "onWord": "three",
+          "gainDb": -14
+        },
+        {
+          "sfx": "pop",
+          "onWord": "tiny",
+          "gainDb": -12
+        }
+      ],
+      "delivery": "light",
+      "start": 16.750999999999998,
+      "end": 19.834,
+      "words": [
+        {
+          "text": "India",
+          "start": 16.871,
+          "end": 17.444
+        },
+        {
+          "text": "sends",
+          "start": 17.453,
+          "end": 17.953
+        },
+        {
+          "text": "three",
+          "start": 17.962,
+          "end": 18.316
+        },
+        {
+          "text": "tiny",
+          "start": 18.398,
+          "end": 18.971
+        },
+        {
+          "text": "missile",
+          "start": 18.98,
+          "end": 19.48
+        },
+        {
+          "text": "boats.",
+          "start": 19.489,
+          "end": 19.816
+        }
+      ],
+      "t": {
+        "label:0": 18.98,
+        "react:0:0": 18.98,
+        "obj:0": 17.962,
+        "obj:1": 18.398,
+        "obj:2": 18.98
+      }
+    },
+    {
+      "id": "tiny",
+      "narration": "Built to guard coasts, not to cross a sea.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.25
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 540,
+          "y": 1420,
+          "scale": 0.42,
+          "bob": true,
+          "text": "K89"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sailor2",
+          "x": 820,
+          "y": 1290,
+          "scale": 1.15,
+          "facing": "left",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "scared",
+              "onWord": "sea.",
+              "sweat": true
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "water-splash",
+          "onWord": "sea.",
+          "gainDb": -14
+        }
+      ],
+      "delivery": "normal",
+      "start": 19.834,
+      "end": 22.555,
+      "words": [
+        {
+          "text": "Built",
+          "start": 19.954,
+          "end": 20.294
+        },
+        {
+          "text": "to",
+          "start": 20.294,
+          "end": 20.366
+        },
+        {
+          "text": "guard",
+          "start": 20.366,
+          "end": 20.612
+        },
+        {
+          "text": "coasts,",
+          "start": 20.657,
+          "end": 21.303
+        },
+        {
+          "text": "not",
+          "start": 21.312,
+          "end": 21.521
+        },
+        {
+          "text": "to",
+          "start": 21.53,
+          "end": 21.666
+        },
+        {
+          "text": "cross",
+          "start": 21.675,
+          "end": 21.966
+        },
+        {
+          "text": "a",
+          "start": 21.966,
+          "end": 22.248
+        },
+        {
+          "text": "sea.",
+          "start": 22.257,
+          "end": 22.656
+        }
+      ],
+      "t": {
+        "react:0:0": 22.257
+      }
+    },
+    {
+      "id": "escort",
+      "narration": "So bigger warships escort them.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "objects": [
+        {
+          "kind": "destroyer",
+          "x": 540,
+          "y": 1300,
+          "scale": 1,
+          "variant": "india",
+          "text": "P79",
+          "drift": 30,
+          "onWord": "warships",
+          "enter": "slide-left",
+          "bob": true
+        },
+        {
+          "kind": "missileboat",
+          "x": 380,
+          "y": 1480,
+          "scale": 0.5,
+          "bob": true,
+          "drift": 30,
+          "text": "K89"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sailor2",
+          "x": 880,
+          "y": 1290,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "relieved",
+              "onWord": "escort",
+              "pop": false
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "onWord": "warships",
+          "gainDb": -14
+        }
+      ],
+      "delivery": "light",
+      "start": 22.555,
+      "end": 24.454,
+      "words": [
+        {
+          "text": "So",
+          "start": 22.675,
+          "end": 22.884
+        },
+        {
+          "text": "bigger",
+          "start": 22.893,
+          "end": 23.329
+        },
+        {
+          "text": "warships",
+          "start": 23.329,
+          "end": 23.856
+        },
+        {
+          "text": "escort",
+          "start": 23.911,
+          "end": 24.493
+        },
+        {
+          "text": "them.",
+          "start": 24.574,
+          "end": 24.574
+        }
+      ],
+      "t": {
+        "react:0:0": 23.911,
+        "obj:0": 23.329
+      }
+    },
+    {
+      "id": "yadav",
+      "narration": "Commander Babru Bhan Yadav leads them in.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#2F6F96"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          480,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 800,
+          "y": 1440,
+          "scale": 0.55,
+          "bob": true,
+          "text": "K89"
+        }
+      ],
+      "characters": [
+        {
+          "who": "yadav",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "hold"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "COMMANDER",
+          "title": "BABRU BHAN YADAV",
+          "onWord": "Babru",
+          "hold": 2.4,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tape-rip",
+          "onWord": "Babru",
+          "gainDb": -14
+        }
+      ],
+      "delivery": "normal",
+      "start": 24.454,
+      "end": 27.288999999999998,
+      "words": [
+        {
+          "text": "Commander",
+          "start": 24.574,
+          "end": 25.028
+        },
+        {
+          "text": "Babru",
+          "start": 25.037,
+          "end": 25.692
+        },
+        {
+          "text": "Bhan",
+          "start": 25.692,
+          "end": 26.078
+        },
+        {
+          "text": "Yadav",
+          "start": 26.112,
+          "end": 26.595
+        },
+        {
+          "text": "leads",
+          "start": 26.637,
+          "end": 26.992
+        },
+        {
+          "text": "them",
+          "start": 27.001,
+          "end": 27.219
+        },
+        {
+          "text": "in.",
+          "start": 27.219,
+          "end": 27.265
+        }
+      ],
+      "t": {
+        "label:0": 25.037
+      }
+    },
+    {
+      "id": "dark",
+      "narration": "In the dark.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 300,
+          "y": 1400,
+          "scale": 0.5,
+          "bob": true,
+          "drift": 40
+        },
+        {
+          "kind": "missileboat",
+          "x": 620,
+          "y": 1460,
+          "scale": 0.55,
+          "bob": true,
+          "drift": 40
+        },
+        {
+          "kind": "missileboat",
+          "x": 880,
+          "y": 1390,
+          "scale": 0.48,
+          "bob": true,
+          "drift": 40
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "sea-night",
+          "at": 0,
+          "gainDb": -14
+        }
+      ],
+      "delivery": "weighty",
+      "start": 27.288999999999998,
+      "end": 28.107,
+      "words": [
+        {
+          "text": "In",
+          "start": 27.409,
+          "end": 27.618
+        },
+        {
+          "text": "the",
+          "start": 27.627,
+          "end": 27.909
+        },
+        {
+          "text": "dark.",
+          "start": 27.918,
+          "end": 28.227
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "fire",
+      "narration": "Ten forty-five p.m. Nirghat fires.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          560,
+          1250
+        ],
+        "shakeOnWord": "fires."
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 480,
+          "y": 1440,
+          "scale": 1.15,
+          "bob": true,
+          "text": "K89",
+          "fireOnWord": "fires."
+        }
+      ],
+      "characters": [
+        {
+          "who": "yadav",
+          "x": 230,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "angry",
+              "onWord": "fires.",
+              "pose": "point"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "10:45",
+        "sub": "p.m.",
+        "onWord": "Ten",
+        "x": 560,
+        "y": 600
+      },
+      "sfx": [
+        {
+          "sfx": "missile-launch",
+          "onWord": "fires.",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense",
+      "start": 28.107,
+      "end": 31.455,
+      "words": [
+        {
+          "text": "Ten",
+          "start": 28.227,
+          "end": 28.365
+        },
+        {
+          "text": "forty-five",
+          "start": 28.365,
+          "end": 29.293
+        },
+        {
+          "text": "p.m.",
+          "start": 29.466,
+          "end": 29.885
+        },
+        {
+          "text": "Nirghat",
+          "start": 29.885,
+          "end": 30.83
+        },
+        {
+          "text": "fires.",
+          "start": 30.942,
+          "end": 31.296
+        }
+      ],
+      "t": {
+        "stamp": 28.227,
+        "react:0:0": 30.942,
+        "fire:0": 30.942,
+        "shake": 30.942
+      }
+    },
+    {
+      "id": "skim",
+      "narration": "A missile skims the waves.",
+      "transition": "whip",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "missile",
+          "x": 120,
+          "y": 1290,
+          "scale": 1.6,
+          "drift": 330
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "whoosh-fast",
+          "onWord": "skims",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "action",
+      "labels": [
+        {
+          "kicker": "STYX MISSILE",
+          "title": "FLIES JUST ABOVE THE SEA",
+          "onWord": "skims",
+          "hold": 1.8,
+          "y": 420
+        }
+      ],
+      "start": 31.455,
+      "end": 33.485,
+      "words": [
+        {
+          "text": "A",
+          "start": 31.575,
+          "end": 31.785
+        },
+        {
+          "text": "missile",
+          "start": 31.794,
+          "end": 32.221
+        },
+        {
+          "text": "skims",
+          "start": 32.23,
+          "end": 32.712
+        },
+        {
+          "text": "the",
+          "start": 32.739,
+          "end": 32.875
+        },
+        {
+          "text": "waves.",
+          "start": 32.885,
+          "end": 33.303
+        }
+      ],
+      "t": {
+        "label:0": 32.23
+      }
+    },
+    {
+      "id": "khaibar",
+      "narration": "The destroyer Khaibar thinks it's a plane.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "destroyer",
+          "x": 680,
+          "y": 1330,
+          "scale": 0.95
+        },
+        {
+          "kind": "missile",
+          "x": -120,
+          "y": 1300,
+          "scale": 0.7,
+          "drift": 220,
+          "onWord": "thinks"
+        }
+      ],
+      "characters": [
+        {
+          "who": "pak",
+          "x": 200,
+          "y": 1290,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "scared",
+              "onWord": "thinks",
+              "pose": "point",
+              "sweat": true
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "PAKISTAN NAVY",
+          "title": "PNS KHAIBAR",
+          "onWord": "Khaibar",
+          "hold": 1,
+          "y": 420
+        },
+        {
+          "kicker": "NOT A PLANE",
+          "title": "A SEA-SKIMMING MISSILE",
+          "onWord": "plane.",
+          "hold": 1.4,
+          "y": 560
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "plane-drone",
+          "onWord": "plane.",
+          "gainDb": -16
+        },
+        {
+          "sfx": "whoosh-fast",
+          "onWord": "thinks",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "tense",
+      "start": 33.485,
+      "end": 35.804,
+      "words": [
+        {
+          "text": "The",
+          "start": 33.605,
+          "end": 33.705
+        },
+        {
+          "text": "destroyer",
+          "start": 33.75,
+          "end": 34.25
+        },
+        {
+          "text": "Khaibar",
+          "start": 34.25,
+          "end": 34.861
+        },
+        {
+          "text": "thinks",
+          "start": 34.914,
+          "end": 35.059
+        },
+        {
+          "text": "it's",
+          "start": 35.059,
+          "end": 35.214
+        },
+        {
+          "text": "a",
+          "start": 35.277,
+          "end": 35.414
+        },
+        {
+          "text": "plane.",
+          "start": 35.423,
+          "end": 35.777
+        }
+      ],
+      "t": {
+        "label:0": 34.25,
+        "label:1": 35.423,
+        "react:0:0": 34.914,
+        "obj:1": 34.914
+      }
+    },
+    {
+      "id": "hits",
+      "narration": "Two hits. It sinks.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "static",
+        "shakeOnWord": "Two"
+      },
+      "objects": [
+        {
+          "kind": "destroyer",
+          "x": 540,
+          "y": 1330,
+          "scale": 1.05,
+          "fireOnWord": "Two",
+          "sinkAfter": 0.9
+        },
+        {
+          "kind": "burst",
+          "x": 620,
+          "y": 1260,
+          "scale": 1,
+          "fireOnWord": "hits."
+        }
+      ],
+      "punch": {
+        "text": "2 HITS",
+        "onWord": "Two",
+        "y": 650
+      },
+      "sfx": [
+        {
+          "sfx": "ship-explosion",
+          "onWord": "Two",
+          "gainDb": -4
+        },
+        {
+          "sfx": "ship-explosion",
+          "onWord": "hits.",
+          "gainDb": -7
+        },
+        {
+          "sfx": "water-splash",
+          "onWord": "sinks.",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "action",
+      "start": 35.804,
+      "end": 37.485,
+      "words": [
+        {
+          "text": "Two",
+          "start": 35.924,
+          "end": 36.278
+        },
+        {
+          "text": "hits.",
+          "start": 36.287,
+          "end": 36.669
+        },
+        {
+          "text": "It",
+          "start": 36.823,
+          "end": 37.105
+        },
+        {
+          "text": "sinks.",
+          "start": 37.114,
+          "end": 37.605
+        }
+      ],
+      "t": {
+        "punch": 35.924,
+        "fire:0": 35.924,
+        "fire:1": 36.287,
+        "shake": 35.924
+      }
+    },
+    {
+      "id": "nipat",
+      "narration": "Nipat hits an ammunition ship. It blows apart.",
+      "transition": "whip",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "static",
+        "shakeOnWord": "blows"
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 250,
+          "y": 1520,
+          "scale": 0.6,
+          "bob": true,
+          "text": "K86",
+          "fireOnWord": "Nipat"
+        },
+        {
+          "kind": "cargo",
+          "x": 640,
+          "y": 1340,
+          "scale": 0.95,
+          "fireOnWord": "blows"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "INS NIPAT",
+          "title": "AMMO SHIP",
+          "onWord": "ammunition",
+          "hold": 1.6,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "missile-launch",
+          "onWord": "Nipat",
+          "gainDb": -10
+        },
+        {
+          "sfx": "ship-explosion",
+          "onWord": "blows",
+          "gainDb": -2
+        }
+      ],
+      "impactOnWord": "blows",
+      "delivery": "action",
+      "start": 37.485,
+      "end": 40.981,
+      "words": [
+        {
+          "text": "Nipat",
+          "start": 37.605,
+          "end": 38.293
+        },
+        {
+          "text": "hits",
+          "start": 38.498,
+          "end": 38.707
+        },
+        {
+          "text": "an",
+          "start": 38.716,
+          "end": 38.853
+        },
+        {
+          "text": "ammunition",
+          "start": 38.862,
+          "end": 39.507
+        },
+        {
+          "text": "ship.",
+          "start": 39.516,
+          "end": 39.771
+        },
+        {
+          "text": "It",
+          "start": 39.992,
+          "end": 40.101
+        },
+        {
+          "text": "blows",
+          "start": 40.21,
+          "end": 40.719
+        },
+        {
+          "text": "apart.",
+          "start": 40.792,
+          "end": 41.101
+        }
+      ],
+      "t": {
+        "label:0": 38.862,
+        "fire:0": 37.605,
+        "fire:1": 40.21,
+        "impact": 40.21,
+        "shake": 40.21
+      }
+    },
+    {
+      "id": "veer",
+      "narration": "Veer sinks a minesweeper.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 260,
+          "y": 1520,
+          "scale": 0.6,
+          "bob": true,
+          "text": "K82",
+          "at": 0,
+          "fireAt": 0.05
+        },
+        {
+          "kind": "destroyer",
+          "x": 700,
+          "y": 1320,
+          "scale": 0.62,
+          "fireOnWord": "minesweeper.",
+          "sinkAfter": 0.4
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "INS VEER",
+          "title": "PNS MUHAFIZ",
+          "onWord": "sinks",
+          "hold": 1.6,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "missile-launch",
+          "at": 0,
+          "gainDb": -10
+        },
+        {
+          "sfx": "ship-explosion",
+          "onWord": "minesweeper.",
+          "gainDb": -5
+        }
+      ],
+      "delivery": "action",
+      "start": 40.981,
+      "end": 43.122,
+      "words": [
+        {
+          "text": "Veer",
+          "start": 41.101,
+          "end": 41.76
+        },
+        {
+          "text": "sinks",
+          "start": 41.898,
+          "end": 42.189
+        },
+        {
+          "text": "a",
+          "start": 42.189,
+          "end": 42.325
+        },
+        {
+          "text": "minesweeper.",
+          "start": 42.335,
+          "end": 43.016
+        }
+      ],
+      "t": {
+        "label:0": 41.898,
+        "obj:0": 40.981,
+        "fire:0": 41.031,
+        "fire:1": 42.335
+      }
+    },
+    {
+      "id": "tanks",
+      "narration": "Then, Karachi's oil tanks. The harbour is on fire.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "fire"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "shakeOnWord": "tanks."
+      },
+      "objects": [
+        {
+          "kind": "missile",
+          "x": -100,
+          "y": 900,
+          "scale": 0.7,
+          "drift": 420
+        },
+        {
+          "kind": "oiltanks",
+          "x": 540,
+          "y": 1180,
+          "scale": 1.05,
+          "fireOnWord": "tanks."
+        }
+      ],
+      "characters": [
+        {
+          "who": "sailor",
+          "x": 150,
+          "y": 1290,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "fire."
+            }
+          ]
+        },
+        {
+          "who": "sailor2",
+          "x": 930,
+          "y": 1290,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "fire.",
+              "pop": false
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ship-explosion",
+          "onWord": "tanks.",
+          "gainDb": -3
+        },
+        {
+          "sfx": "wind",
+          "onWord": "harbour",
+          "gainDb": -18
+        },
+        {
+          "sfx": "impact-boom",
+          "onWord": "tanks.",
+          "gainDb": -6
+        },
+        {
+          "sfx": "ship-explosion",
+          "onWord": "harbour",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "tense",
+      "impactOnWord": "tanks.",
+      "start": 43.122,
+      "end": 47.033,
+      "words": [
+        {
+          "text": "Then,",
+          "start": 43.242,
+          "end": 43.642
+        },
+        {
+          "text": "Karachi's",
+          "start": 43.722,
+          "end": 44.421
+        },
+        {
+          "text": "oil",
+          "start": 44.566,
+          "end": 44.921
+        },
+        {
+          "text": "tanks.",
+          "start": 44.93,
+          "end": 45.23
+        },
+        {
+          "text": "The",
+          "start": 45.409,
+          "end": 45.627
+        },
+        {
+          "text": "harbour",
+          "start": 45.627,
+          "end": 46.163
+        },
+        {
+          "text": "is",
+          "start": 46.209,
+          "end": 46.418
+        },
+        {
+          "text": "on",
+          "start": 46.427,
+          "end": 46.709
+        },
+        {
+          "text": "fire.",
+          "start": 46.718,
+          "end": 47
+        }
+      ],
+      "t": {
+        "react:0:0": 46.718,
+        "react:1:0": 46.718,
+        "fire:1": 44.93,
+        "impact": 44.93,
+        "shake": 44.93
+      }
+    },
+    {
+      "id": "lost",
+      "narration": "In ninety minutes... not one Indian sailor is lost.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#2F6F96"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "missileboat",
+          "x": 540,
+          "y": 1470,
+          "scale": 0.75,
+          "bob": true,
+          "text": "K89"
+        }
+      ],
+      "characters": [
+        {
+          "who": "yadav",
+          "x": 320,
+          "y": 1290,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "lost."
+            }
+          ]
+        },
+        {
+          "who": "sailor",
+          "x": 560,
+          "y": 1290,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "lost."
+            }
+          ]
+        },
+        {
+          "who": "sailor2",
+          "x": 780,
+          "y": 1290,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "lost.",
+              "tears": true
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "0",
+        "sub": "Indian sailors lost",
+        "onWord": "lost.",
+        "x": 540,
+        "y": 560
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "onWord": "not",
+          "gainDb": -14
+        }
+      ],
+      "delivery": "weighty",
+      "start": 47.033,
+      "end": 51.525000000000006,
+      "words": [
+        {
+          "text": "In",
+          "start": 47.153,
+          "end": 47.491
+        },
+        {
+          "text": "ninety",
+          "start": 47.5,
+          "end": 48.009
+        },
+        {
+          "text": "minutes...",
+          "start": 48.009,
+          "end": 48.382
+        },
+        {
+          "text": "not",
+          "start": 48.876,
+          "end": 49.376
+        },
+        {
+          "text": "one",
+          "start": 49.385,
+          "end": 49.667
+        },
+        {
+          "text": "Indian",
+          "start": 49.676,
+          "end": 50.258
+        },
+        {
+          "text": "sailor",
+          "start": 50.258,
+          "end": 50.895
+        },
+        {
+          "text": "is",
+          "start": 50.913,
+          "end": 51.195
+        },
+        {
+          "text": "lost.",
+          "start": 51.204,
+          "end": 51.458
+        }
+      ],
+      "t": {
+        "stamp": 51.204,
+        "react:0:0": 51.204,
+        "react:1:0": 51.204,
+        "react:2:0": 51.204
+      }
+    },
+    {
+      "id": "navyday",
+      "narration": "That night is why, every fourth of December, India celebrates Navy Day.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "rise",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "navy",
+          "x": 200,
+          "y": 1200,
+          "scale": 1.2
+        },
+        {
+          "kind": "destroyer",
+          "x": 600,
+          "y": 1230,
+          "scale": 0.7,
+          "variant": "india",
+          "bob": true
+        },
+        {
+          "kind": "missileboat",
+          "x": 800,
+          "y": 1460,
+          "scale": 0.5,
+          "bob": true,
+          "text": "K89"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sailor",
+          "x": 420,
+          "y": 1290,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "tender",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "celebrates",
+              "pose": "arms-up"
+            }
+          ]
+        },
+        {
+          "who": "sailor2",
+          "x": 700,
+          "y": 1290,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "tender",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "celebrates",
+              "pose": "wave"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "EVERY YEAR",
+          "title": "4 DECEMBER",
+          "onWord": "fourth",
+          "hold": 2.4,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "onWord": "celebrates",
+          "gainDb": -16
+        }
+      ],
+      "delivery": "normal",
+      "start": 51.525000000000006,
+      "end": 56.735,
+      "words": [
+        {
+          "text": "That",
+          "start": 51.645,
+          "end": 51.926
+        },
+        {
+          "text": "night",
+          "start": 51.935,
+          "end": 52.335
+        },
+        {
+          "text": "is",
+          "start": 52.372,
+          "end": 52.663
+        },
+        {
+          "text": "why,",
+          "start": 52.663,
+          "end": 53.081
+        },
+        {
+          "text": "every",
+          "start": 53.172,
+          "end": 53.535
+        },
+        {
+          "text": "fourth",
+          "start": 53.535,
+          "end": 53.963
+        },
+        {
+          "text": "of",
+          "start": 53.972,
+          "end": 54.117
+        },
+        {
+          "text": "December,",
+          "start": 54.117,
+          "end": 54.554
+        },
+        {
+          "text": "India",
+          "start": 54.647,
+          "end": 55.11
+        },
+        {
+          "text": "celebrates",
+          "start": 55.119,
+          "end": 55.837
+        },
+        {
+          "text": "Navy",
+          "start": 55.846,
+          "end": 56.419
+        },
+        {
+          "text": "Day.",
+          "start": 56.428,
+          "end": 56.619
+        }
+      ],
+      "t": {
+        "label:0": 53.535,
+        "react:0:0": 55.119,
+        "react:1:0": 55.119
+      }
+    },
+    {
+      "id": "end",
+      "narration": "Happy Navy Day.",
+      "transition": "flash",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.05
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "variant": "navy",
+          "x": 150,
+          "y": 1180,
+          "scale": 1.1
+        },
+        {
+          "kind": "flag",
+          "variant": "india",
+          "x": 930,
+          "y": 1180,
+          "scale": 1.1,
+          "facing": "left"
+        }
+      ],
+      "characters": [
+        {
+          "who": "yadav",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "relieved",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "Happy",
+              "pose": "wave"
+            }
+          ]
+        },
+        {
+          "who": "sailor",
+          "x": 320,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "arms-up"
+        },
+        {
+          "who": "sailor2",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "wave"
+        }
+      ],
+      "endCard": {
+        "title": "Happy|Navy Day",
+        "sub": "4 December · Indian Navy",
+        "onWord": "Happy"
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "Happy",
+          "gainDb": -10
+        }
+      ],
+      "pauseAfter": 1.5,
+      "delivery": "punchline",
+      "start": 56.735,
+      "end": 59.56666666666667,
+      "words": [
+        {
+          "text": "Happy",
+          "start": 56.855,
+          "end": 57.365
+        },
+        {
+          "text": "Navy",
+          "start": 57.365,
+          "end": 57.692
+        },
+        {
+          "text": "Day.",
+          "start": 57.801,
+          "end": 58.065
+        }
+      ],
+      "t": {
+        "endcard": 56.855,
+        "react:0:0": 56.855
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "radio-static",
+      "at": 0,
+      "gainDb": -16
+    },
+    {
+      "file": "klaxon",
+      "at": 2.545,
+      "gainDb": -18
+    },
+    {
+      "file": "ship-explosion",
+      "at": 3.709,
+      "gainDb": -10
+    },
+    {
+      "file": "sea-night",
+      "at": 5.623,
+      "gainDb": -18
+    },
+    {
+      "file": "heartbeat",
+      "at": 6.388,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 12.367,
+      "gainDb": -8
+    },
+    {
+      "file": "stamp",
+      "at": 12.692,
+      "gainDb": -10
+    },
+    {
+      "file": "whoosh",
+      "at": 17.962,
+      "gainDb": -14
+    },
+    {
+      "file": "pop",
+      "at": 18.398,
+      "gainDb": -12
+    },
+    {
+      "file": "water-splash",
+      "at": 22.257,
+      "gainDb": -14
+    },
+    {
+      "file": "whoosh",
+      "at": 23.329,
+      "gainDb": -14
+    },
+    {
+      "file": "tape-rip",
+      "at": 25.037,
+      "gainDb": -14
+    },
+    {
+      "file": "sea-night",
+      "at": 27.288999999999998,
+      "gainDb": -14
+    },
+    {
+      "file": "missile-launch",
+      "at": 30.942,
+      "gainDb": -6
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 32.23,
+      "gainDb": -10
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 34.914,
+      "gainDb": -10
+    },
+    {
+      "file": "plane-drone",
+      "at": 35.423,
+      "gainDb": -16
+    },
+    {
+      "file": "ship-explosion",
+      "at": 35.924,
+      "gainDb": -4
+    },
+    {
+      "file": "ship-explosion",
+      "at": 36.287,
+      "gainDb": -7
+    },
+    {
+      "file": "water-splash",
+      "at": 37.114,
+      "gainDb": -10
+    },
+    {
+      "file": "missile-launch",
+      "at": 37.605,
+      "gainDb": -10
+    },
+    {
+      "file": "ship-explosion",
+      "at": 40.21,
+      "gainDb": -2
+    },
+    {
+      "file": "missile-launch",
+      "at": 40.981,
+      "gainDb": -10
+    },
+    {
+      "file": "ship-explosion",
+      "at": 42.335,
+      "gainDb": -5
+    },
+    {
+      "file": "ship-explosion",
+      "at": 44.93,
+      "gainDb": -3
+    },
+    {
+      "file": "impact-boom",
+      "at": 44.93,
+      "gainDb": -6
+    },
+    {
+      "file": "wind",
+      "at": 45.627,
+      "gainDb": -18
+    },
+    {
+      "file": "ship-explosion",
+      "at": 45.627,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 48.876,
+      "gainDb": -14
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 55.119,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 56.855,
+      "gainDb": -10
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "epic-tension",
+      "from": "hook",
+      "to": "hook2",
+      "gainDb": -24,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5,
+      "start": 0,
+      "end": 7.691
+    },
+    {
+      "track": "stealth",
+      "from": "war",
+      "to": "dark",
+      "gainDb": -21,
+      "fadeIn": 0.5,
+      "fadeOut": 0.5,
+      "start": 7.691,
+      "end": 28.107
+    },
+    {
+      "track": "battle",
+      "from": "fire",
+      "to": "tanks",
+      "gainDb": -19,
+      "fadeIn": 0.2,
+      "fadeOut": 0.8,
+      "start": 28.107,
+      "end": 47.033
+    },
+    {
+      "track": "naval-fanfare",
+      "from": "lost",
+      "to": "end",
+      "gainDb": -18,
+      "fadeIn": 1,
+      "fadeOut": 1.5,
+      "start": 47.033,
+      "end": 59.56666666666667
+    }
+  ],
+  "audio": "reels/navyday/mix.wav",
+  "showSafeArea": false
+}
