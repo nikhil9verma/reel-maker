@@ -1,0 +1,2665 @@
+{
+  "id": "onoda",
+  "fps": 30,
+  "duration": 59.8,
+  "words": [
+    {
+      "text": "This",
+      "start": 0,
+      "end": 0.279
+    },
+    {
+      "text": "soldier",
+      "start": 0.276,
+      "end": 0.682
+    },
+    {
+      "text": "is",
+      "start": 0.913,
+      "end": 1.12
+    },
+    {
+      "text": "still",
+      "start": 1.117,
+      "end": 1.396
+    },
+    {
+      "text": "fighting",
+      "start": 1.393,
+      "end": 1.871
+    },
+    {
+      "text": "World",
+      "start": 1.958,
+      "end": 2.283
+    },
+    {
+      "text": "War",
+      "start": 2.282,
+      "end": 2.608
+    },
+    {
+      "text": "Two.",
+      "start": 2.596,
+      "end": 3.611
+    },
+    {
+      "text": "The",
+      "start": 3.937,
+      "end": 4.393
+    },
+    {
+      "text": "year...",
+      "start": 4.389,
+      "end": 4.43
+    },
+    {
+      "text": "is",
+      "start": 4.642,
+      "end": 5.031
+    },
+    {
+      "text": "1974.",
+      "start": 5.027,
+      "end": 5.856
+    },
+    {
+      "text": "1944.",
+      "start": 6.394,
+      "end": 7.254
+    },
+    {
+      "text": "Lieutenant",
+      "start": 7.541,
+      "end": 8.072
+    },
+    {
+      "text": "Hiroo",
+      "start": 8.06,
+      "end": 8.424
+    },
+    {
+      "text": "Onoda",
+      "start": 8.444,
+      "end": 9.052
+    },
+    {
+      "text": "lands",
+      "start": 9.049,
+      "end": 9.271
+    },
+    {
+      "text": "on",
+      "start": 9.269,
+      "end": 9.414
+    },
+    {
+      "text": "an",
+      "start": 9.411,
+      "end": 9.489
+    },
+    {
+      "text": "island",
+      "start": 9.477,
+      "end": 9.776
+    },
+    {
+      "text": "in",
+      "start": 9.774,
+      "end": 9.841
+    },
+    {
+      "text": "the",
+      "start": 9.839,
+      "end": 9.877
+    },
+    {
+      "text": "Philippines.",
+      "start": 9.904,
+      "end": 10.464
+    },
+    {
+      "text": "His",
+      "start": 10.882,
+      "end": 11.214
+    },
+    {
+      "text": "orders:",
+      "start": 11.212,
+      "end": 11.886
+    },
+    {
+      "text": "never",
+      "start": 11.885,
+      "end": 12.217
+    },
+    {
+      "text": "surrender.",
+      "start": 12.216,
+      "end": 12.74
+    },
+    {
+      "text": "Never",
+      "start": 13.148,
+      "end": 13.479
+    },
+    {
+      "text": "die",
+      "start": 13.478,
+      "end": 13.81
+    },
+    {
+      "text": "by",
+      "start": 13.809,
+      "end": 14.055
+    },
+    {
+      "text": "your",
+      "start": 14.053,
+      "end": 14.214
+    },
+    {
+      "text": "own",
+      "start": 14.213,
+      "end": 14.459
+    },
+    {
+      "text": "hand.",
+      "start": 14.457,
+      "end": 14.768
+    },
+    {
+      "text": "A",
+      "start": 15.176,
+      "end": 15.446
+    },
+    {
+      "text": "year",
+      "start": 15.446,
+      "end": 15.728
+    },
+    {
+      "text": "later...",
+      "start": 15.716,
+      "end": 16.033
+    },
+    {
+      "text": "the",
+      "start": 16.441,
+      "end": 16.723
+    },
+    {
+      "text": "war",
+      "start": 16.711,
+      "end": 17.17
+    },
+    {
+      "text": "ends.",
+      "start": 17.17,
+      "end": 17.616
+    },
+    {
+      "text": "Planes",
+      "start": 18.004,
+      "end": 18.494
+    },
+    {
+      "text": "drop",
+      "start": 18.492,
+      "end": 18.815
+    },
+    {
+      "text": "leaflets:",
+      "start": 18.814,
+      "end": 19.262
+    },
+    {
+      "text": "the",
+      "start": 19.51,
+      "end": 19.552
+    },
+    {
+      "text": "war",
+      "start": 19.665,
+      "end": 19.988
+    },
+    {
+      "text": "is",
+      "start": 19.986,
+      "end": 20.226
+    },
+    {
+      "text": "over.",
+      "start": 20.224,
+      "end": 20.401
+    },
+    {
+      "text": "Onoda",
+      "start": 20.389,
+      "end": 21.684
+    },
+    {
+      "text": "calls",
+      "start": 21.784,
+      "end": 22.024
+    },
+    {
+      "text": "them",
+      "start": 22.022,
+      "end": 22.126
+    },
+    {
+      "text": "a",
+      "start": 22.177,
+      "end": 22.333
+    },
+    {
+      "text": "trick.",
+      "start": 22.332,
+      "end": 22.54
+    },
+    {
+      "text": "Letters",
+      "start": 22.948,
+      "end": 23.489
+    },
+    {
+      "text": "from",
+      "start": 23.477,
+      "end": 23.737
+    },
+    {
+      "text": "his",
+      "start": 23.736,
+      "end": 23.905
+    },
+    {
+      "text": "own",
+      "start": 23.904,
+      "end": 24.164
+    },
+    {
+      "text": "family...",
+      "start": 24.163,
+      "end": 24.671
+    },
+    {
+      "text": "a",
+      "start": 25.079,
+      "end": 25.326
+    },
+    {
+      "text": "trick.",
+      "start": 25.364,
+      "end": 25.822
+    },
+    {
+      "text": "His",
+      "start": 26.23,
+      "end": 26.604
+    },
+    {
+      "text": "men",
+      "start": 26.604,
+      "end": 27.073
+    },
+    {
+      "text": "die,",
+      "start": 27.073,
+      "end": 27.422
+    },
+    {
+      "text": "one",
+      "start": 27.67,
+      "end": 28.055
+    },
+    {
+      "text": "by",
+      "start": 28.043,
+      "end": 28.561
+    },
+    {
+      "text": "one.",
+      "start": 28.705,
+      "end": 28.753
+    },
+    {
+      "text": "And",
+      "start": 29.161,
+      "end": 29.447
+    },
+    {
+      "text": "his",
+      "start": 29.435,
+      "end": 29.721
+    },
+    {
+      "text": "war",
+      "start": 29.709,
+      "end": 30.174
+    },
+    {
+      "text": "kills",
+      "start": 30.174,
+      "end": 30.639
+    },
+    {
+      "text": "up",
+      "start": 30.639,
+      "end": 30.77
+    },
+    {
+      "text": "to",
+      "start": 30.818,
+      "end": 30.997
+    },
+    {
+      "text": "thirty",
+      "start": 30.997,
+      "end": 31.462
+    },
+    {
+      "text": "villagers.",
+      "start": 31.461,
+      "end": 32.093
+    },
+    {
+      "text": "1974.",
+      "start": 32.618,
+      "end": 33.442
+    },
+    {
+      "text": "A",
+      "start": 33.599,
+      "end": 33.803
+    },
+    {
+      "text": "young",
+      "start": 33.8,
+      "end": 34.004
+    },
+    {
+      "text": "traveler",
+      "start": 34.001,
+      "end": 34.471
+    },
+    {
+      "text": "finds",
+      "start": 34.556,
+      "end": 34.866
+    },
+    {
+      "text": "him.",
+      "start": 34.899,
+      "end": 34.943
+    },
+    {
+      "text": "But",
+      "start": 35.351,
+      "end": 35.402
+    },
+    {
+      "text": "Onoda",
+      "start": 35.39,
+      "end": 36.188
+    },
+    {
+      "text": "won't",
+      "start": 36.245,
+      "end": 36.653
+    },
+    {
+      "text": "come",
+      "start": 36.641,
+      "end": 36.832
+    },
+    {
+      "text": "out.",
+      "start": 36.833,
+      "end": 36.948
+    },
+    {
+      "text": "Only",
+      "start": 37.356,
+      "end": 37.649
+    },
+    {
+      "text": "his",
+      "start": 37.65,
+      "end": 37.943
+    },
+    {
+      "text": "commander",
+      "start": 37.944,
+      "end": 38.454
+    },
+    {
+      "text": "can",
+      "start": 38.442,
+      "end": 38.633
+    },
+    {
+      "text": "order",
+      "start": 38.634,
+      "end": 39.131
+    },
+    {
+      "text": "him",
+      "start": 39.132,
+      "end": 39.425
+    },
+    {
+      "text": "home.",
+      "start": 39.426,
+      "end": 39.477
+    },
+    {
+      "text": "So",
+      "start": 39.885,
+      "end": 40.163
+    },
+    {
+      "text": "Japan",
+      "start": 40.151,
+      "end": 40.697
+    },
+    {
+      "text": "finds",
+      "start": 40.697,
+      "end": 40.975
+    },
+    {
+      "text": "his",
+      "start": 40.963,
+      "end": 41.15
+    },
+    {
+      "text": "old",
+      "start": 41.138,
+      "end": 41.404
+    },
+    {
+      "text": "commander.",
+      "start": 41.404,
+      "end": 41.776
+    },
+    {
+      "text": "He's",
+      "start": 42.204,
+      "end": 42.896
+    },
+    {
+      "text": "now...",
+      "start": 42.897,
+      "end": 43.048
+    },
+    {
+      "text": "a",
+      "start": 43.464,
+      "end": 43.526
+    },
+    {
+      "text": "bookseller.",
+      "start": 43.814,
+      "end": 44.686
+    },
+    {
+      "text": "The",
+      "start": 45.094,
+      "end": 45.368
+    },
+    {
+      "text": "old",
+      "start": 45.368,
+      "end": 45.653
+    },
+    {
+      "text": "man",
+      "start": 45.641,
+      "end": 45.915
+    },
+    {
+      "text": "flies",
+      "start": 45.915,
+      "end": 46.569
+    },
+    {
+      "text": "in...",
+      "start": 46.569,
+      "end": 46.617
+    },
+    {
+      "text": "and",
+      "start": 47.025,
+      "end": 47.394
+    },
+    {
+      "text": "reads",
+      "start": 47.394,
+      "end": 47.775
+    },
+    {
+      "text": "the",
+      "start": 47.763,
+      "end": 47.941
+    },
+    {
+      "text": "order:",
+      "start": 47.941,
+      "end": 48.215
+    },
+    {
+      "text": "stop",
+      "start": 48.463,
+      "end": 49.058
+    },
+    {
+      "text": "fighting.",
+      "start": 49.308,
+      "end": 49.748
+    },
+    {
+      "text": "Onoda",
+      "start": 49.738,
+      "end": 50.814
+    },
+    {
+      "text": "lowers",
+      "start": 50.895,
+      "end": 51.155
+    },
+    {
+      "text": "his",
+      "start": 51.152,
+      "end": 51.278
+    },
+    {
+      "text": "rifle.",
+      "start": 51.275,
+      "end": 51.527
+    },
+    {
+      "text": "Days",
+      "start": 51.935,
+      "end": 52.405
+    },
+    {
+      "text": "later,",
+      "start": 52.403,
+      "end": 52.703
+    },
+    {
+      "text": "he",
+      "start": 52.951,
+      "end": 53.181
+    },
+    {
+      "text": "hands",
+      "start": 53.179,
+      "end": 53.739
+    },
+    {
+      "text": "over",
+      "start": 53.727,
+      "end": 54.037
+    },
+    {
+      "text": "his",
+      "start": 54.035,
+      "end": 54.345
+    },
+    {
+      "text": "sword.",
+      "start": 54.343,
+      "end": 54.733
+    },
+    {
+      "text": "After",
+      "start": 55.141,
+      "end": 55.482
+    },
+    {
+      "text": "twenty-nine",
+      "start": 55.487,
+      "end": 56.633
+    },
+    {
+      "text": "years...",
+      "start": 56.621,
+      "end": 56.666
+    },
+    {
+      "text": "his",
+      "start": 57.074,
+      "end": 57.351
+    },
+    {
+      "text": "war",
+      "start": 57.348,
+      "end": 57.778
+    },
+    {
+      "text": "is",
+      "start": 57.909,
+      "end": 58.195
+    },
+    {
+      "text": "finally",
+      "start": 58.183,
+      "end": 58.747
+    },
+    {
+      "text": "over.",
+      "start": 58.959,
+      "end": 59.299
+    }
+  ],
+  "keywords": [
+    "fighting",
+    "never",
+    "surrender",
+    "trick",
+    "trick.",
+    "one",
+    "thirty",
+    "finds",
+    "commander",
+    "bookseller",
+    "Stop",
+    "rifle",
+    "over",
+    "won't",
+    "sword.",
+    "finally"
+  ],
+  "keywordsAlt": [
+    "1974",
+    "1974.",
+    "1944",
+    "Onoda",
+    "Philippines",
+    "Two",
+    "family",
+    "ends"
+  ],
+  "cast": {
+    "onoda": {
+      "name": "Hiroo Onoda",
+      "role": "SECOND LIEUTENANT",
+      "skin": "#E8C39E",
+      "outfit": "#A89260",
+      "outfitDark": "#7A6840",
+      "trim": "#4A3B22",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#7A6840",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "prop": "rifle"
+    },
+    "onoda74": {
+      "name": "Hiroo Onoda",
+      "role": "STILL AT WAR",
+      "skin": "#D9AE84",
+      "outfit": "#8E7A4E",
+      "outfitDark": "#5E5030",
+      "trim": "#4A3B22",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#6A5A36",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "beard": "stubble",
+      "prop": "rifle"
+    },
+    "major": {
+      "name": "Yoshimi Taniguchi",
+      "role": "MAJOR",
+      "skin": "#E8C39E",
+      "outfit": "#A89260",
+      "outfitDark": "#7A6840",
+      "trim": "#D7372B",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#7A6840",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "beard": "mustache",
+      "height": 1.06
+    },
+    "oldmajor": {
+      "name": "Yoshimi Taniguchi",
+      "role": "NOW A BOOKSELLER",
+      "skin": "#E8C39E",
+      "outfit": "#8A93A6",
+      "outfitDark": "#5E667A",
+      "trim": "#E8EBF2",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#C9CDD6",
+      "beard": "mustache",
+      "height": 1.02
+    },
+    "suzuki": {
+      "name": "Norio Suzuki",
+      "role": "TRAVELLER, 24",
+      "skin": "#E8C39E",
+      "outfit": "#E7A93A",
+      "outfitDark": "#2EC4B6",
+      "trim": "#FBF6EA",
+      "eyeColor": "#2B2B33",
+      "hair": "long",
+      "hairColor": "#1E1E26"
+    },
+    "soldier": {
+      "name": "Soldier",
+      "skin": "#E8C39E",
+      "outfit": "#A89260",
+      "outfitDark": "#7A6840",
+      "trim": "#4A3B22",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#7A6840",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "height": 0.92
+    },
+    "villager": {
+      "name": "Villager",
+      "skin": "#B9825A",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#3E9C5A",
+      "eyeColor": "#3A2A20",
+      "headgear": "wide-hat",
+      "headgearColor": "#E9C98B",
+      "hair": "short",
+      "hairColor": "#1E1E26"
+    },
+    "onodaSword": {
+      "name": "Hiroo Onoda",
+      "role": "SURRENDERS",
+      "skin": "#D9AE84",
+      "outfit": "#8E7A4E",
+      "outfitDark": "#5E5030",
+      "trim": "#4A3B22",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#6A5A36",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "beard": "stubble",
+      "prop": "sword"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "This soldier is still fighting World War Two.",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "bush",
+          "x": 180,
+          "y": 1380,
+          "scale": 1
+        },
+        {
+          "kind": "bush",
+          "x": 900,
+          "y": 1400,
+          "scale": 1.1,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "onoda74",
+          "x": 540,
+          "y": 1340,
+          "scale": 1.5,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "hold",
+          "sweat": true
+        }
+      ],
+      "punch": {
+        "text": "WORLD WAR II",
+        "onWord": "World",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "World",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 3.8169999999999997,
+      "words": [
+        {
+          "text": "This",
+          "start": 0,
+          "end": 0.279
+        },
+        {
+          "text": "soldier",
+          "start": 0.276,
+          "end": 0.682
+        },
+        {
+          "text": "is",
+          "start": 0.913,
+          "end": 1.12
+        },
+        {
+          "text": "still",
+          "start": 1.117,
+          "end": 1.396
+        },
+        {
+          "text": "fighting",
+          "start": 1.393,
+          "end": 1.871
+        },
+        {
+          "text": "World",
+          "start": 1.958,
+          "end": 2.283
+        },
+        {
+          "text": "War",
+          "start": 2.282,
+          "end": 2.608
+        },
+        {
+          "text": "Two.",
+          "start": 2.596,
+          "end": 3.611
+        }
+      ],
+      "t": {
+        "punch": 1.958
+      }
+    },
+    {
+      "id": "year",
+      "narration": "The year... is 1974.",
+      "transition": "cut",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "bush",
+          "x": 300,
+          "y": 1360,
+          "scale": 0.9
+        },
+        {
+          "kind": "bush",
+          "x": 780,
+          "y": 1380,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "onoda74",
+          "x": 560,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "sly",
+          "pose": "hold"
+        }
+      ],
+      "stamp": {
+        "text": "1974",
+        "sub": "still at war",
+        "onWord": "1974",
+        "x": 540,
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "1974",
+          "gainDb": -3
+        }
+      ],
+      "delivery": "punchline",
+      "start": 3.8169999999999997,
+      "end": 6.274,
+      "words": [
+        {
+          "text": "The",
+          "start": 3.937,
+          "end": 4.393
+        },
+        {
+          "text": "year...",
+          "start": 4.389,
+          "end": 4.43
+        },
+        {
+          "text": "is",
+          "start": 4.642,
+          "end": 5.031
+        },
+        {
+          "text": "1974.",
+          "start": 5.027,
+          "end": 5.856
+        }
+      ],
+      "t": {
+        "stamp": 5.027
+      }
+    },
+    {
+      "id": "land",
+      "narration": "1944. Lieutenant Hiroo Onoda lands on an island in the Philippines.",
+      "transition": "ink",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          600,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "island",
+          "x": 620,
+          "y": 1330,
+          "scale": 1.1
+        },
+        {
+          "kind": "palm",
+          "x": 720,
+          "y": 1250,
+          "scale": 0.5
+        }
+      ],
+      "stamp": {
+        "text": "1944",
+        "sub": "philippines",
+        "onWord": "1944",
+        "x": 600,
+        "y": 700
+      },
+      "labels": [
+        {
+          "kicker": "second lieutenant",
+          "title": "Hiroo Onoda",
+          "onWord": "Lieutenant",
+          "x": 90,
+          "y": 300,
+          "hold": 1.8
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "seagulls-waves",
+          "at": 0,
+          "gainDb": -14,
+          "dur": 3.5
+        }
+      ],
+      "delivery": "normal",
+      "characters": [
+        {
+          "who": "onoda",
+          "x": 560,
+          "y": 1250,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "hold",
+          "enter": "drop",
+          "onWord": "lands"
+        }
+      ],
+      "start": 6.274,
+      "end": 10.762,
+      "words": [
+        {
+          "text": "1944.",
+          "start": 6.394,
+          "end": 7.254
+        },
+        {
+          "text": "Lieutenant",
+          "start": 7.541,
+          "end": 8.072
+        },
+        {
+          "text": "Hiroo",
+          "start": 8.06,
+          "end": 8.424
+        },
+        {
+          "text": "Onoda",
+          "start": 8.444,
+          "end": 9.052
+        },
+        {
+          "text": "lands",
+          "start": 9.049,
+          "end": 9.271
+        },
+        {
+          "text": "on",
+          "start": 9.269,
+          "end": 9.414
+        },
+        {
+          "text": "an",
+          "start": 9.411,
+          "end": 9.489
+        },
+        {
+          "text": "island",
+          "start": 9.477,
+          "end": 9.776
+        },
+        {
+          "text": "in",
+          "start": 9.774,
+          "end": 9.841
+        },
+        {
+          "text": "the",
+          "start": 9.839,
+          "end": 9.877
+        },
+        {
+          "text": "Philippines.",
+          "start": 9.904,
+          "end": 10.464
+        }
+      ],
+      "t": {
+        "label:0": 7.541,
+        "stamp": 6.394
+      }
+    },
+    {
+      "id": "orders",
+      "narration": "His orders: never surrender. Never die by your own hand.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#E8D0AC"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "characters": [
+        {
+          "who": "major",
+          "x": 300,
+          "y": 1340,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "point",
+          "talking": false
+        },
+        {
+          "who": "onoda",
+          "x": 780,
+          "y": 1340,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "determined",
+          "pose": "hold"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "his commander",
+          "title": "Major Taniguchi",
+          "onWord": "orders",
+          "x": 90,
+          "y": 300,
+          "hold": 1.4
+        }
+      ],
+      "punch": {
+        "text": "NEVER SURRENDER",
+        "onWord": "surrender",
+        "y": 560,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "war-horn",
+          "onWord": "never",
+          "gainDb": -10,
+          "dur": 2
+        }
+      ],
+      "delivery": "weighty",
+      "start": 10.762,
+      "end": 15.056000000000001,
+      "words": [
+        {
+          "text": "His",
+          "start": 10.882,
+          "end": 11.214
+        },
+        {
+          "text": "orders:",
+          "start": 11.212,
+          "end": 11.886
+        },
+        {
+          "text": "never",
+          "start": 11.885,
+          "end": 12.217
+        },
+        {
+          "text": "surrender.",
+          "start": 12.216,
+          "end": 12.74
+        },
+        {
+          "text": "Never",
+          "start": 13.148,
+          "end": 13.479
+        },
+        {
+          "text": "die",
+          "start": 13.478,
+          "end": 13.81
+        },
+        {
+          "text": "by",
+          "start": 13.809,
+          "end": 14.055
+        },
+        {
+          "text": "your",
+          "start": 14.053,
+          "end": 14.214
+        },
+        {
+          "text": "own",
+          "start": 14.213,
+          "end": 14.459
+        },
+        {
+          "text": "hand.",
+          "start": 14.457,
+          "end": 14.768
+        }
+      ],
+      "t": {
+        "label:0": 11.212,
+        "punch": 12.216
+      }
+    },
+    {
+      "id": "ends",
+      "narration": "A year later... the war ends.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "stamp": {
+        "text": "1945",
+        "sub": "war over",
+        "onWord": "ends",
+        "x": 540,
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "ends",
+          "gainDb": -3
+        }
+      ],
+      "delivery": "normal",
+      "objects": [
+        {
+          "kind": "newspaper",
+          "variant": "telegram",
+          "text": "15 AUG 1945|JAPAN|SURRENDERS.|THE WAR|IS OVER.",
+          "x": 540,
+          "y": 1350,
+          "scale": 0.95,
+          "enter": "pop"
+        }
+      ],
+      "start": 15.056000000000001,
+      "end": 17.884,
+      "words": [
+        {
+          "text": "A",
+          "start": 15.176,
+          "end": 15.446
+        },
+        {
+          "text": "year",
+          "start": 15.446,
+          "end": 15.728
+        },
+        {
+          "text": "later...",
+          "start": 15.716,
+          "end": 16.033
+        },
+        {
+          "text": "the",
+          "start": 16.441,
+          "end": 16.723
+        },
+        {
+          "text": "war",
+          "start": 16.711,
+          "end": 17.17
+        },
+        {
+          "text": "ends.",
+          "start": 17.17,
+          "end": 17.616
+        }
+      ],
+      "t": {
+        "stamp": 17.17
+      }
+    },
+    {
+      "id": "leaflets",
+      "narration": "Planes drop leaflets: the war is over. Onoda calls them a trick.",
+      "transition": "whip",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "rise"
+      },
+      "objects": [
+        {
+          "kind": "plane",
+          "x": -100,
+          "y": 520,
+          "scale": 0.9,
+          "drift": 420,
+          "enter": "none"
+        },
+        {
+          "kind": "leaflets",
+          "x": 540,
+          "y": 1400,
+          "scale": 1,
+          "onWord": "leaflets",
+          "enter": "none"
+        },
+        {
+          "kind": "bush",
+          "x": 160,
+          "y": 1400,
+          "scale": 0.9,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "onoda",
+          "x": 600,
+          "y": 1340,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "hold",
+          "react": {
+            "expression": "smug",
+            "onWord": "trick",
+            "pose": "arms-crossed"
+          }
+        }
+      ],
+      "punch": {
+        "text": "A TRICK.",
+        "onWord": "trick",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "at": 0.1,
+          "gainDb": -8
+        },
+        {
+          "sfx": "newspaper-slap",
+          "onWord": "trick",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "light",
+      "start": 17.884,
+      "end": 22.828,
+      "words": [
+        {
+          "text": "Planes",
+          "start": 18.004,
+          "end": 18.494
+        },
+        {
+          "text": "drop",
+          "start": 18.492,
+          "end": 18.815
+        },
+        {
+          "text": "leaflets:",
+          "start": 18.814,
+          "end": 19.262
+        },
+        {
+          "text": "the",
+          "start": 19.51,
+          "end": 19.552
+        },
+        {
+          "text": "war",
+          "start": 19.665,
+          "end": 19.988
+        },
+        {
+          "text": "is",
+          "start": 19.986,
+          "end": 20.226
+        },
+        {
+          "text": "over.",
+          "start": 20.224,
+          "end": 20.401
+        },
+        {
+          "text": "Onoda",
+          "start": 20.389,
+          "end": 21.684
+        },
+        {
+          "text": "calls",
+          "start": 21.784,
+          "end": 22.024
+        },
+        {
+          "text": "them",
+          "start": 22.022,
+          "end": 22.126
+        },
+        {
+          "text": "a",
+          "start": 22.177,
+          "end": 22.333
+        },
+        {
+          "text": "trick.",
+          "start": 22.332,
+          "end": 22.54
+        }
+      ],
+      "t": {
+        "punch": 22.332,
+        "react:0": 22.332,
+        "obj:1": 18.814
+      }
+    },
+    {
+      "id": "letters",
+      "narration": "Letters from his own family... a trick.",
+      "transition": "cut",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "objects": [
+        {
+          "kind": "letter",
+          "x": 540,
+          "y": 1000,
+          "scale": 1.1,
+          "onWord": "Letters",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "onoda",
+          "x": 820,
+          "y": 1380,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "sad",
+          "pose": "idle",
+          "react": {
+            "expression": "angry",
+            "onWord": "trick",
+            "pose": "arms-crossed"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "1952",
+          "title": "Photos from home",
+          "onWord": "family",
+          "x": 90,
+          "y": 300,
+          "hold": 1.4
+        }
+      ],
+      "punch": {
+        "text": "A TRICK?!",
+        "onWord": "trick",
+        "y": 470,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "thud",
+          "onWord": "trick",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense",
+      "start": 22.828,
+      "end": 26.11,
+      "words": [
+        {
+          "text": "Letters",
+          "start": 22.948,
+          "end": 23.489
+        },
+        {
+          "text": "from",
+          "start": 23.477,
+          "end": 23.737
+        },
+        {
+          "text": "his",
+          "start": 23.736,
+          "end": 23.905
+        },
+        {
+          "text": "own",
+          "start": 23.904,
+          "end": 24.164
+        },
+        {
+          "text": "family...",
+          "start": 24.163,
+          "end": 24.671
+        },
+        {
+          "text": "a",
+          "start": 25.079,
+          "end": 25.326
+        },
+        {
+          "text": "trick.",
+          "start": 25.364,
+          "end": 25.822
+        }
+      ],
+      "t": {
+        "label:0": 24.163,
+        "punch": 25.364,
+        "react:0": 25.364,
+        "obj:0": 22.948
+      }
+    },
+    {
+      "id": "men",
+      "narration": "His men die, one by one.",
+      "transition": "ink",
+      "background": {
+        "kind": "jungle",
+        "color": "night"
+      },
+      "camera": {
+        "move": "pan-left"
+      },
+      "objects": [
+        {
+          "kind": "grave",
+          "x": 260,
+          "y": 1330,
+          "scale": 0.6,
+          "text": "1954",
+          "onWord": "die",
+          "enter": "rise"
+        },
+        {
+          "kind": "grave",
+          "x": 540,
+          "y": 1330,
+          "scale": 0.6,
+          "text": "1972",
+          "onWord": "one",
+          "enter": "rise"
+        }
+      ],
+      "characters": [
+        {
+          "who": "onoda",
+          "x": 820,
+          "y": 1360,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "sad",
+          "pose": "idle",
+          "tears": true
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "at": 0,
+          "gainDb": -12,
+          "dur": 2.5
+        }
+      ],
+      "delivery": "weighty",
+      "start": 26.11,
+      "end": 29.041,
+      "words": [
+        {
+          "text": "His",
+          "start": 26.23,
+          "end": 26.604
+        },
+        {
+          "text": "men",
+          "start": 26.604,
+          "end": 27.073
+        },
+        {
+          "text": "die,",
+          "start": 27.073,
+          "end": 27.422
+        },
+        {
+          "text": "one",
+          "start": 27.67,
+          "end": 28.055
+        },
+        {
+          "text": "by",
+          "start": 28.043,
+          "end": 28.561
+        },
+        {
+          "text": "one.",
+          "start": 28.705,
+          "end": 28.753
+        }
+      ],
+      "t": {
+        "obj:0": 27.073,
+        "obj:1": 27.67
+      }
+    },
+    {
+      "id": "villagers",
+      "narration": "And his war kills up to thirty villagers.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#7E6A4A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "crowds": [
+        {
+          "who": "villager",
+          "x": 150,
+          "y": 1200,
+          "rows": 2,
+          "cols": 5,
+          "spacingX": 190,
+          "spacingY": 110,
+          "scale": 0.6,
+          "expression": "sad"
+        }
+      ],
+      "punch": {
+        "text": "30 LIVES",
+        "onWord": "thirty",
+        "y": 520,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "thirty",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "weighty",
+      "start": 29.041,
+      "end": 32.498000000000005,
+      "words": [
+        {
+          "text": "And",
+          "start": 29.161,
+          "end": 29.447
+        },
+        {
+          "text": "his",
+          "start": 29.435,
+          "end": 29.721
+        },
+        {
+          "text": "war",
+          "start": 29.709,
+          "end": 30.174
+        },
+        {
+          "text": "kills",
+          "start": 30.174,
+          "end": 30.639
+        },
+        {
+          "text": "up",
+          "start": 30.639,
+          "end": 30.77
+        },
+        {
+          "text": "to",
+          "start": 30.818,
+          "end": 30.997
+        },
+        {
+          "text": "thirty",
+          "start": 30.997,
+          "end": 31.462
+        },
+        {
+          "text": "villagers.",
+          "start": 31.461,
+          "end": 32.093
+        }
+      ],
+      "t": {
+        "punch": 30.997
+      }
+    },
+    {
+      "id": "traveler",
+      "narration": "1974. A young traveler finds him.",
+      "transition": "ink",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          700,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "bush",
+          "x": 820,
+          "y": 1400,
+          "scale": 1.1,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "suzuki",
+          "x": 300,
+          "y": 1360,
+          "scale": 1,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "wave",
+          "walk": true,
+          "enter": "slide-left",
+          "react": {
+            "expression": "shocked",
+            "onWord": "finds"
+          }
+        },
+        {
+          "who": "onoda74",
+          "x": 780,
+          "y": 1320,
+          "scale": 1,
+          "facing": "left",
+          "expression": "angry",
+          "pose": "hold",
+          "enter": "pop",
+          "react": {
+            "expression": "shocked",
+            "onWord": "finds"
+          }
+        }
+      ],
+      "stamp": {
+        "text": "1974",
+        "sub": "lubang island",
+        "onWord": "1974",
+        "x": 760,
+        "y": 700
+      },
+      "labels": [
+        {
+          "kicker": "japanese adventurer",
+          "title": "Norio Suzuki",
+          "onWord": "traveler",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-gasp",
+          "onWord": "finds",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "tense",
+      "start": 32.498000000000005,
+      "end": 35.231,
+      "words": [
+        {
+          "text": "1974.",
+          "start": 32.618,
+          "end": 33.442
+        },
+        {
+          "text": "A",
+          "start": 33.599,
+          "end": 33.803
+        },
+        {
+          "text": "young",
+          "start": 33.8,
+          "end": 34.004
+        },
+        {
+          "text": "traveler",
+          "start": 34.001,
+          "end": 34.471
+        },
+        {
+          "text": "finds",
+          "start": 34.556,
+          "end": 34.866
+        },
+        {
+          "text": "him.",
+          "start": 34.899,
+          "end": 34.943
+        }
+      ],
+      "t": {
+        "label:0": 34.001,
+        "stamp": 32.618,
+        "react:0": 34.556,
+        "react:1": 34.556
+      }
+    },
+    {
+      "id": "refuse",
+      "narration": "But Onoda won't come out. Only his commander can order him home.",
+      "transition": "cut",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          700,
+          1000
+        ]
+      },
+      "characters": [
+        {
+          "who": "suzuki",
+          "x": 280,
+          "y": 1360,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "shocked",
+          "pose": "shrug"
+        },
+        {
+          "who": "onoda74",
+          "x": 760,
+          "y": 1360,
+          "scale": 1.15,
+          "facing": "left",
+          "expression": "determined",
+          "pose": "arms-crossed",
+          "react": {
+            "expression": "angry",
+            "onWord": "commander",
+            "pose": "point"
+          }
+        }
+      ],
+      "punch": {
+        "text": "ONLY MY COMMANDER",
+        "onWord": "commander",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "won't",
+          "gainDb": -9
+        }
+      ],
+      "delivery": "tense",
+      "start": 35.231,
+      "end": 39.765,
+      "words": [
+        {
+          "text": "But",
+          "start": 35.351,
+          "end": 35.402
+        },
+        {
+          "text": "Onoda",
+          "start": 35.39,
+          "end": 36.188
+        },
+        {
+          "text": "won't",
+          "start": 36.245,
+          "end": 36.653
+        },
+        {
+          "text": "come",
+          "start": 36.641,
+          "end": 36.832
+        },
+        {
+          "text": "out.",
+          "start": 36.833,
+          "end": 36.948
+        },
+        {
+          "text": "Only",
+          "start": 37.356,
+          "end": 37.649
+        },
+        {
+          "text": "his",
+          "start": 37.65,
+          "end": 37.943
+        },
+        {
+          "text": "commander",
+          "start": 37.944,
+          "end": 38.454
+        },
+        {
+          "text": "can",
+          "start": 38.442,
+          "end": 38.633
+        },
+        {
+          "text": "order",
+          "start": 38.634,
+          "end": 39.131
+        },
+        {
+          "text": "him",
+          "start": 39.132,
+          "end": 39.425
+        },
+        {
+          "text": "home.",
+          "start": 39.426,
+          "end": 39.477
+        }
+      ],
+      "t": {
+        "punch": 37.944,
+        "react:1": 37.944
+      }
+    },
+    {
+      "id": "bookseller",
+      "narration": "So Japan finds his old commander. [pause 0.2] He's now... [pause 0.35] a bookseller.",
+      "transition": "whip",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D0AC",
+        "ground": "#B98859"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "books",
+          "x": 300,
+          "y": 1300,
+          "scale": 1
+        },
+        {
+          "kind": "books",
+          "x": 820,
+          "y": 1300,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "oldmajor",
+          "x": 560,
+          "y": 1380,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "hold",
+          "react": {
+            "expression": "happy",
+            "onWord": "bookseller",
+            "pose": "wave"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "his old commander",
+          "title": "Yoshimi Taniguchi",
+          "onWord": "commander",
+          "x": 90,
+          "y": 300,
+          "hold": 1.4
+        }
+      ],
+      "punch": {
+        "text": "A BOOKSELLER",
+        "onWord": "bookseller",
+        "y": 560,
+        "color": "#2EC4B6"
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "onWord": "bookseller",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "punchline",
+      "start": 39.765,
+      "end": 44.974000000000004,
+      "words": [
+        {
+          "text": "So",
+          "start": 39.885,
+          "end": 40.163
+        },
+        {
+          "text": "Japan",
+          "start": 40.151,
+          "end": 40.697
+        },
+        {
+          "text": "finds",
+          "start": 40.697,
+          "end": 40.975
+        },
+        {
+          "text": "his",
+          "start": 40.963,
+          "end": 41.15
+        },
+        {
+          "text": "old",
+          "start": 41.138,
+          "end": 41.404
+        },
+        {
+          "text": "commander.",
+          "start": 41.404,
+          "end": 41.776
+        },
+        {
+          "text": "He's",
+          "start": 42.204,
+          "end": 42.896
+        },
+        {
+          "text": "now...",
+          "start": 42.897,
+          "end": 43.048
+        },
+        {
+          "text": "a",
+          "start": 43.464,
+          "end": 43.526
+        },
+        {
+          "text": "bookseller.",
+          "start": 43.814,
+          "end": 44.686
+        }
+      ],
+      "t": {
+        "label:0": 41.404,
+        "punch": 43.814,
+        "react:0": 43.814
+      }
+    },
+    {
+      "id": "order",
+      "narration": "The old man flies in... and reads the order: stop fighting.",
+      "transition": "ink",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "newspaper",
+          "variant": "order",
+          "text": "Cease all|combat.|You are|relieved.",
+          "x": 540,
+          "y": 900,
+          "scale": 0.75,
+          "onWord": "order",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "oldmajor",
+          "x": 250,
+          "y": 1380,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "sad",
+          "pose": "hold"
+        },
+        {
+          "who": "onoda74",
+          "x": 820,
+          "y": 1380,
+          "scale": 1,
+          "facing": "left",
+          "expression": "determined",
+          "pose": "hold",
+          "react": {
+            "expression": "shocked",
+            "onWord": "stop"
+          }
+        }
+      ],
+      "punch": {
+        "text": "STOP.",
+        "onWord": "stop",
+        "y": 1060
+      },
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "onWord": "reads",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "weighty",
+      "start": 44.974000000000004,
+      "end": 49.618,
+      "words": [
+        {
+          "text": "The",
+          "start": 45.094,
+          "end": 45.368
+        },
+        {
+          "text": "old",
+          "start": 45.368,
+          "end": 45.653
+        },
+        {
+          "text": "man",
+          "start": 45.641,
+          "end": 45.915
+        },
+        {
+          "text": "flies",
+          "start": 45.915,
+          "end": 46.569
+        },
+        {
+          "text": "in...",
+          "start": 46.569,
+          "end": 46.617
+        },
+        {
+          "text": "and",
+          "start": 47.025,
+          "end": 47.394
+        },
+        {
+          "text": "reads",
+          "start": 47.394,
+          "end": 47.775
+        },
+        {
+          "text": "the",
+          "start": 47.763,
+          "end": 47.941
+        },
+        {
+          "text": "order:",
+          "start": 47.941,
+          "end": 48.215
+        },
+        {
+          "text": "stop",
+          "start": 48.463,
+          "end": 49.058
+        },
+        {
+          "text": "fighting.",
+          "start": 49.308,
+          "end": 49.748
+        }
+      ],
+      "t": {
+        "punch": 48.463,
+        "react:1": 48.463,
+        "obj:0": 47.941
+      }
+    },
+    {
+      "id": "rifle",
+      "narration": "Onoda lowers his rifle.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#F7D8A8"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "characters": [
+        {
+          "who": "onoda74",
+          "x": 540,
+          "y": 1380,
+          "scale": 1.55,
+          "facing": "right",
+          "expression": "sad",
+          "pose": "hold",
+          "tears": true,
+          "react": {
+            "expression": "sad",
+            "onWord": "lowers",
+            "pose": "idle"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "onWord": "rifle",
+          "gainDb": -8
+        }
+      ],
+      "pauseAfter": 0.4,
+      "delivery": "weighty",
+      "start": 49.618,
+      "end": 51.815000000000005,
+      "words": [
+        {
+          "text": "Onoda",
+          "start": 49.738,
+          "end": 50.814
+        },
+        {
+          "text": "lowers",
+          "start": 50.895,
+          "end": 51.155
+        },
+        {
+          "text": "his",
+          "start": 51.152,
+          "end": 51.278
+        },
+        {
+          "text": "rifle.",
+          "start": 51.275,
+          "end": 51.527
+        }
+      ],
+      "t": {
+        "react:0": 50.895
+      }
+    },
+    {
+      "id": "sword",
+      "narration": "Days later, he hands over his sword.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#E8D0AC"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "characters": [
+        {
+          "who": "onodaSword",
+          "x": 540,
+          "y": 1380,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "sad",
+          "pose": "hold",
+          "react": {
+            "expression": "neutral",
+            "onWord": "sword",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "stamp": {
+        "text": "11 MARCH",
+        "sub": "1974 · surrender",
+        "onWord": "Days",
+        "x": 540,
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "sword-clash",
+          "onWord": "sword",
+          "gainDb": -12
+        },
+        {
+          "sfx": "stamp",
+          "onWord": "Days",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.815000000000005,
+      "end": 55.021,
+      "words": [
+        {
+          "text": "Days",
+          "start": 51.935,
+          "end": 52.405
+        },
+        {
+          "text": "later,",
+          "start": 52.403,
+          "end": 52.703
+        },
+        {
+          "text": "he",
+          "start": 52.951,
+          "end": 53.181
+        },
+        {
+          "text": "hands",
+          "start": 53.179,
+          "end": 53.739
+        },
+        {
+          "text": "over",
+          "start": 53.727,
+          "end": 54.037
+        },
+        {
+          "text": "his",
+          "start": 54.035,
+          "end": 54.345
+        },
+        {
+          "text": "sword.",
+          "start": 54.343,
+          "end": 54.733
+        }
+      ],
+      "t": {
+        "stamp": 51.935,
+        "react:0": 54.343
+      }
+    },
+    {
+      "id": "end",
+      "narration": "After twenty-nine years... his war is finally over.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#4F6B3A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1200
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 150,
+          "y": 1300,
+          "scale": 1
+        },
+        {
+          "kind": "palm",
+          "x": 930,
+          "y": 1280,
+          "scale": 0.85,
+          "facing": "left"
+        },
+        {
+          "kind": "bush",
+          "x": 760,
+          "y": 1320,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "onoda74",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.7,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "idle",
+          "walk": true
+        }
+      ],
+      "punch": {
+        "text": "FINALLY OVER",
+        "onWord": "over",
+        "y": 520,
+        "color": "#2EC4B6"
+      },
+      "delivery": "weighty",
+      "pauseAfter": 0.5,
+      "start": 55.021,
+      "end": 59.8,
+      "words": [
+        {
+          "text": "After",
+          "start": 55.141,
+          "end": 55.482
+        },
+        {
+          "text": "twenty-nine",
+          "start": 55.487,
+          "end": 56.633
+        },
+        {
+          "text": "years...",
+          "start": 56.621,
+          "end": 56.666
+        },
+        {
+          "text": "his",
+          "start": 57.074,
+          "end": 57.351
+        },
+        {
+          "text": "war",
+          "start": 57.348,
+          "end": 57.778
+        },
+        {
+          "text": "is",
+          "start": 57.909,
+          "end": 58.195
+        },
+        {
+          "text": "finally",
+          "start": 58.183,
+          "end": 58.747
+        },
+        {
+          "text": "over.",
+          "start": 58.959,
+          "end": 59.299
+        }
+      ],
+      "t": {
+        "punch": 58.959
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "dramatic-hit",
+      "at": 1.958,
+      "gainDb": -6
+    },
+    {
+      "file": "stamp",
+      "at": 5.027,
+      "gainDb": -3
+    },
+    {
+      "file": "seagulls-waves",
+      "at": 6.274,
+      "gainDb": -14,
+      "dur": 3.5
+    },
+    {
+      "file": "war-horn",
+      "at": 11.885,
+      "gainDb": -10,
+      "dur": 2
+    },
+    {
+      "file": "stamp",
+      "at": 17.17,
+      "gainDb": -3
+    },
+    {
+      "file": "whoosh",
+      "at": 17.984,
+      "gainDb": -8
+    },
+    {
+      "file": "newspaper-slap",
+      "at": 22.332,
+      "gainDb": -8
+    },
+    {
+      "file": "thud",
+      "at": 25.364,
+      "gainDb": -6
+    },
+    {
+      "file": "heartbeat",
+      "at": 26.11,
+      "gainDb": -12,
+      "dur": 2.5
+    },
+    {
+      "file": "dramatic-hit",
+      "at": 30.997,
+      "gainDb": -8
+    },
+    {
+      "file": "crowd-gasp",
+      "at": 34.556,
+      "gainDb": -10
+    },
+    {
+      "file": "dramatic-hit",
+      "at": 36.245,
+      "gainDb": -9
+    },
+    {
+      "file": "ding",
+      "at": 43.814,
+      "gainDb": -8
+    },
+    {
+      "file": "scribble",
+      "at": 47.394,
+      "gainDb": -10
+    },
+    {
+      "file": "thud",
+      "at": 51.275,
+      "gainDb": -8
+    },
+    {
+      "file": "stamp",
+      "at": 51.935,
+      "gainDb": -4
+    },
+    {
+      "file": "sword-clash",
+      "at": 54.343,
+      "gainDb": -12
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "score-thumba-mystery",
+      "from": "hook",
+      "to": "land",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 0,
+      "end": 10.762
+    },
+    {
+      "track": "score-war-looms",
+      "from": "orders",
+      "to": "letters",
+      "gainDb": -20,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "start": 10.762,
+      "end": 26.11
+    },
+    {
+      "track": "somber",
+      "from": "men",
+      "to": "villagers",
+      "gainDb": -19,
+      "fadeIn": 0.6,
+      "fadeOut": 0.6,
+      "start": 26.11,
+      "end": 32.498000000000005
+    },
+    {
+      "track": "epic-tension",
+      "from": "traveler",
+      "to": "refuse",
+      "gainDb": -20,
+      "fadeIn": 0.4,
+      "fadeOut": 0.3,
+      "start": 32.498000000000005,
+      "end": 39.765
+    },
+    {
+      "track": "score-resolution",
+      "from": "order",
+      "to": "end",
+      "gainDb": -19,
+      "fadeIn": 0.8,
+      "fadeOut": 1.6,
+      "start": 44.974000000000004,
+      "end": 59.8
+    }
+  ],
+  "audio": "reels/onoda/mix.wav",
+  "showSafeArea": false
+}

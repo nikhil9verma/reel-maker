@@ -93,3 +93,11 @@ Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide
 - Storyboard `scoreLufs`: each score cue is matched to this loudness before its `gainDb`, so cues from different sources sit at the same level (ElevenLabs cues can differ by 25+ dB).
 - Storyboard `autoSfx: false`: only the story SFX you place play (no automatic whooshes and pops), as the reference reels do. The automatic cannon sound now fires only for `cannon` and `ship` objects.
 - Punch words shrink with their length so long words stay on screen.
+
+## Added for the Onoda reel (`onoda`)
+
+- Background `jungle` (canopy, trunks, vines, light shafts; `"color": "night"` for a moonlit version).
+- Objects: `plane` (propeller plane, fly it across with `drift`), `leaflets` (paper sheets fluttering down from the top of a 900 × 1200 box; anchor it at the ground), `bush` (swaying jungle fern), `books` (bookshop shelf), `letter` (envelope with a family photo), and newspaper variant `order` (a telegram-style sheet headed "ORDERS"; `text` lines split by `|`).
+- Gemini retakes stop once a take is within `VOICE_MAX_BAD` (default 0.1) word mismatch, so a misheard name doesn't burn the 10-request daily quota.
+- `scripts/reshape.py voice-raw.wav words-raw.json edits.json out.wav out-words.json` re-performs single lines after TTS (WORLD vocoder): an F0 contour (`pitch: [1.1, 1.16, 0.9]`), `tempo` and `gainDb` per word span, with word times shifted to match. Use it when the TTS quota is gone or a line reads flat. Then run `tighten.py` on its output.
+- `scripts/smooth.py voice.wav words.json plan.json out.wav out-words.json` evens out pace (rubberband time-stretch to a target wpm per word span) and level across stitched TTS takes; run before tighten.py.

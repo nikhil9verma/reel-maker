@@ -28,6 +28,8 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
       return <Space t={t} />;
     case 'lunar':
       return <Space t={t} lunar />;
+    case 'jungle':
+      return <Jungle t={t} dark={bg.color === 'night'} />;
     case 'sky':
     default:
       return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
@@ -134,3 +136,46 @@ const Space: React.FC<{t: number; lunar?: boolean}> = ({t, lunar}) => (
     </svg>
   </AbsoluteFill>
 );
+
+/** Dense jungle: canopy overhead, trunk silhouettes, light shafts, dark undergrowth floor. color "night" = moonlit. */
+const Jungle: React.FC<{t: number; dark?: boolean}> = ({t, dark}) => {
+  const horizon = 1250;
+  const c = dark
+    ? {top: '#0F1A22', mid: '#1C2E33', far: '#22383A', trunk: '#16242A', floor: '#1E2B22', leaf1: '#1F3A2C', leaf2: '#2A4A34', shaft: '#9FB8C8'}
+    : {top: '#2F5A3A', mid: '#7FA77A', far: '#5E8A5E', trunk: '#4E5F45', floor: '#4F6B3A', leaf1: '#3E7D3A', leaf2: '#5A9A45', shaft: '#FFF1C2'};
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(${c.top}, ${c.mid} 75%)`}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {/* light shafts */}
+        {[0, 1, 2].map((i) => (
+          <path key={i} d={`M ${260 + i * 260} 0 L ${340 + i * 260} 0 L ${200 + i * 300} ${horizon} L ${60 + i * 300} ${horizon} Z`} fill={c.shaft} opacity={0.08 + 0.04 * Math.sin(t * 0.8 + i)} />
+        ))}
+        {/* far trunks */}
+        {[60, 230, 470, 690, 900, 1030].map((x, i) => (
+          <rect key={i} x={x} y={0} width={34 + (i % 3) * 10} height={horizon} fill={c.far} opacity={0.7} />
+        ))}
+        {/* near trunks with vines */}
+        {[20, 980].map((x, i) => (
+          <g key={i}>
+            <rect x={x - 40} y={0} width={110} height={horizon + 40} fill={c.trunk} stroke={INK} strokeWidth={5} />
+            <path d={`M ${x + 10} 0 q 30 200 -10 420 q -30 200 20 520`} fill="none" stroke={c.leaf1} strokeWidth={10} strokeLinecap="round" />
+          </g>
+        ))}
+        {/* hanging vines */}
+        {[180, 400, 640, 820].map((x, i) => {
+          const sw = Math.sin(t * 0.9 + i) * 10;
+          return <path key={i} d={`M ${x} 0 q ${sw} ${180 + i * 30} ${sw * 0.5} ${320 + i * 60}`} fill="none" stroke={c.leaf1} strokeWidth={6} strokeLinecap="round" />;
+        })}
+        {/* canopy */}
+        {Array.from({length: 14}, (_, i) => (
+          <ellipse key={i} cx={(i * 97) % 1160 - 40} cy={40 + (i % 3) * 70} rx={150} ry={90} fill={i % 2 ? c.leaf1 : c.leaf2} stroke={INK} strokeWidth={4} />
+        ))}
+        {/* floor */}
+        <path d={`M 0 ${horizon} Q 540 ${horizon - 30} 1080 ${horizon} L 1080 1920 L 0 1920 Z`} fill={c.floor} stroke={INK} strokeWidth={6} />
+        {Array.from({length: 16}, (_, i) => (
+          <path key={i} d={`M ${(i * 211) % 1080} ${horizon + 80 + ((i * 97) % 600)} q 14 -26 28 0 q 10 -20 22 0`} fill="none" stroke={INK} strokeWidth={4} opacity={0.25} />
+        ))}
+      </svg>
+    </AbsoluteFill>
+  );
+};

@@ -477,12 +477,12 @@ const Newspaper: React.FC<{text?: string}> = ({text}) => (
 );
 
 /** Telegram form (same 560 x 700 box as the newspaper): header strip and typed message lines. */
-const Telegram: React.FC<{text?: string}> = ({text}) => (
+const Telegram: React.FC<{text?: string; header?: string}> = ({text, header}) => (
   <g>
     <rect x={10} y={10} width={540} height={680} fill="#F4E7C8" {...S} />
     <rect x={10} y={10} width={540} height={110} fill="#E7A93A" {...S} />
     <text x={280} y={86} textAnchor="middle" fontFamily={fonts.title} fontSize={54} fill={INK}>
-      TELEGRAM
+      {header ?? 'TELEGRAM'}
     </text>
     {(text ?? '').split('|').map((line, i) => (
       <text key={i} x={50} y={210 + i * 70} fontFamily={fonts.typewriter} fontSize={44} fill={INK}>
@@ -522,7 +522,105 @@ const Planet: React.FC<{t: number}> = ({t}) => {
   );
 };
 
+
+/** Small propeller plane in profile, facing right. Box 520 x 220. Use drift to fly it across. */
+const Plane: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 40 120 Q 60 80 160 82 L 420 90 Q 480 96 500 120 Q 480 146 420 150 L 160 156 Q 60 158 40 120 Z" fill="#8A93A6" {...S} />
+    <path d="M 60 110 L 20 40 L 80 40 L 130 100 Z" fill="#5E667A" {...S} />
+    <path d="M 220 120 L 160 200 L 250 200 L 320 124 Z" fill="#5E667A" {...S} />
+    <path d="M 200 116 L 170 30 L 240 30 L 290 112 Z" fill="#7A8294" {...S} />
+    {[300, 350, 400].map((x) => (
+      <circle key={x} cx={x} cy={110} r={10} fill="#BFE3F0" {...S} strokeWidth={3} />
+    ))}
+    <rect x={496} y={108} width={14} height={24} fill={INK} />
+    <ellipse cx={514} cy={120} rx={6} ry={60 * Math.abs(Math.sin(t * 40))} fill={INK} opacity={0.5} />
+  </g>
+);
+
+/** Paper leaflets fluttering down from the top of their box. Box 900 x 1200. */
+const Leaflets: React.FC<{tt: number}> = ({tt}) => (
+  <g>
+    {Array.from({length: 22}, (_, i) => {
+      const x0 = random(`lf${i}`) * 860 + 20;
+      const delay = random(`ld${i}`) * 1.6;
+      const k = Math.max(0, tt - delay);
+      const y = -80 + k * (260 + random(`lv${i}`) * 160);
+      if (y > 1180) return null;
+      const x = x0 + Math.sin(k * 3 + i) * 40;
+      const r = Math.sin(k * 4 + i * 2) * 35;
+      return (
+        <g key={i} transform={`translate(${x} ${y}) rotate(${r})`}>
+          <rect x={-28} y={-20} width={56} height={40} fill="#FBF6EA" stroke={INK} strokeWidth={3} />
+          <path d="M -18 -8 H 18 M -18 2 H 14 M -18 11 H 8" stroke={INK} strokeWidth={2.5} opacity={0.6} />
+        </g>
+      );
+    })}
+  </g>
+);
+
+/** Jungle fern / leafy bush. Box 420 x 260. */
+const Bush: React.FC<{t: number; idx: number}> = ({t, idx}) => {
+  const sw = Math.sin(t * 1.4 + idx) * 3;
+  return (
+    <g transform={`rotate(${sw} 210 260)`}>
+      {[-70, -45, -20, 0, 20, 45, 70].map((a, i) => {
+        const r = ((a - 90) * Math.PI) / 180;
+        const ex = 210 + Math.cos(r) * 230;
+        const ey = 260 + Math.sin(r) * 230;
+        return <path key={i} d={`M 210 260 Q ${210 + Math.cos(r) * 120 - 30} ${260 + Math.sin(r) * 140} ${ex} ${ey} Q ${210 + Math.cos(r) * 120 + 30} ${260 + Math.sin(r) * 100} 210 260 Z`} fill={i % 2 ? '#2F6B33' : '#4C8C3E'} {...S} strokeWidth={4} />;
+      })}
+    </g>
+  );
+};
+
+/** Bookshop shelf full of book spines. Box 520 x 520. */
+const Books: React.FC = () => {
+  const cols = ['#C8323A', '#3D6FD8', '#E7A93A', '#3E9C5A', '#7B45C2', '#F1EEE6', '#B5553A'];
+  return (
+    <g>
+      <rect x={10} y={10} width={500} height={500} fill="#8A5B3A" {...S} />
+      {[0, 1, 2].map((row) => (
+        <g key={row}>
+          {Array.from({length: 11}, (_, i) => {
+            const h = 110 + ((i * 37 + row * 13) % 30);
+            const w = 34 + ((i * 7 + row) % 3) * 4;
+            const x = 30 + i * 42;
+            const yb = 170 + row * 160;
+            return <rect key={i} x={x} y={yb - h} width={w} height={h} fill={cols[(i + row * 3) % cols.length]} stroke={INK} strokeWidth={3} />;
+          })}
+          <rect x={10} y={170 + row * 160} width={500} height={14} fill="#6E3B2A" {...S} strokeWidth={4} />
+        </g>
+      ))}
+    </g>
+  );
+};
+
+/** Letter from home: envelope with a family photo poking out. Box 520 x 420. */
+const Letter: React.FC = () => (
+  <g>
+    <g transform="rotate(-8 260 180)">
+      <rect x={140} y={20} width={240} height={190} fill="#FBF6EA" {...S} />
+      <rect x={160} y={40} width={200} height={150} fill="#C9C3B4" stroke={INK} strokeWidth={3} />
+      {[200, 260, 320].map((x, i) => (
+        <g key={x}>
+          <circle cx={x} cy={110 - (i === 1 ? 10 : 0)} r={20} fill="#E0B48A" stroke={INK} strokeWidth={3} />
+          <path d={`M ${x - 26} 190 Q ${x} 130 ${x + 26} 190 Z`} fill={i === 1 ? '#8A93A6' : '#5E667A'} stroke={INK} strokeWidth={3} />
+        </g>
+      ))}
+    </g>
+    <rect x={20} y={170} width={480} height={240} fill="#F4E7C8" {...S} />
+    <path d="M 20 170 L 260 310 L 500 170" fill="none" {...S} />
+    <circle cx={260} cy={310} r={22} fill={palette.stampRed} {...S} strokeWidth={4} />
+  </g>
+);
+
 const BOX: Record<SceneObject['kind'], [number, number]> = {
+  plane: [520, 220],
+  leaflets: [900, 1200],
+  bush: [420, 260],
+  books: [520, 520],
+  letter: [520, 420],
   bicycle: [480, 300],
   rocket: [220, 720],
   church: [560, 560],
@@ -621,10 +719,25 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       body = <Lander t={t} fire={fire} />;
       break;
     case 'newspaper':
-      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : <Newspaper text={o.text} />;
+      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : <Newspaper text={o.text} />;
       break;
     case 'planet':
       body = <Planet t={tt} />;
+      break;
+    case 'plane':
+      body = <Plane t={t} />;
+      break;
+    case 'leaflets':
+      body = <Leaflets tt={local} />;
+      break;
+    case 'bush':
+      body = <Bush t={t} idx={idx} />;
+      break;
+    case 'books':
+      body = <Books />;
+      break;
+    case 'letter':
+      body = <Letter />;
       break;
     case 'smoke':
       body = (
