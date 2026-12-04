@@ -142,3 +142,10 @@ Characters also gained `animal: "pig"`, `ghost` (halo, floating), headgear `wide
 - Scene `endCard: {title, sub, onWord}`: a closing title card that stays to the end of the reel (`|` splits lines), used for "HAPPY NAVY DAY".
 - In-house music `stealth`, `naval-fanfare`; SFX `missile-launch`, `ship-explosion`, `radio-static`, `sea-night`.
 - `scripts/review_video.mjs` reads the story summary from `REVIEW_STORY`.
+
+## Added for the Petrov reel (`petrov`, 1983 nuclear false alarm)
+
+- Background `bunker` (Soviet early-warning command bunker; `color: "alarm"` = red siren pulse).
+- Objects: `warnscreen` (Oko wall display; green polar map + "OKO · STANDBY", flashes red with `text` from `fireOnWord`, `|` = new line; `variant: "off"` = dark), `console` (operator desk, `variant: "alarm"`), `phone` (rings from `fireOnWord`; `variant: "lifted"`), `satellite` (Oko; lens glints from `fireOnWord`), `sunclouds` (high cloud tops; glints and light beams from `fireOnWord`), `radar` (ground-radar scope with a rotating sweep). Flag variant `ussr`. Newspaper `variant: "header:<TEXT>"` = telegram sheet with a custom header.
+- In-house SFX `phone-ring`.
+- `scripts/compare_takes.mjs` now takes the takes folder from `TAKES_DIR` and the brief from `TAKES_BRIEF`.

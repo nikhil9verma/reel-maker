@@ -194,7 +194,8 @@ export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'gr
   | 'mushroom' | 'train' | 'rubble' | 'ointment' | 'parachute'
   | 'radio' | 'storybook' | 'chains' | 'desk' | 'doves' | 'wire'
   | 'trench' | 'boulder' | 'sheep' | 'burst' | 'flare'
-  | 'missileboat' | 'missile' | 'oiltanks' | 'cargo';
+  | 'missileboat' | 'missile' | 'oiltanks' | 'cargo'
+  | 'warnscreen' | 'console' | 'phone' | 'satellite' | 'sunclouds' | 'radar';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {
@@ -227,7 +228,7 @@ export interface SceneObject {
   sinkAfter?: number;
 }
 
-export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel' | 'paris' | 'cell' | 'study' | 'snow';
+export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior' | 'town' | 'office' | 'tunnel' | 'paris' | 'cell' | 'study' | 'snow' | 'bunker';
 
 export interface Background {
   kind: BackgroundKind;

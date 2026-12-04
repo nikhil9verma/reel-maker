@@ -56,6 +56,15 @@ const PakFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   </g>
 );
 
+const UssrFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h} fill="#CC2A1E" />
+    <path d={`M ${w * 0.1} ${h * 0.12} l ${h * 0.05} ${h * 0.1} l ${h * 0.11} 0 l ${-h * 0.09} ${h * 0.07} l ${h * 0.04} ${h * 0.11} l ${-h * 0.11} ${-h * 0.07} l ${-h * 0.11} ${h * 0.07} l ${h * 0.04} ${-h * 0.11} l ${-h * 0.09} ${-h * 0.07} l ${h * 0.11} 0 Z`} fill="#F2C14E" />
+    <path d={`M ${w * 0.09} ${h * 0.52} Q ${w * 0.17} ${h * 0.6} ${w * 0.24} ${h * 0.4}`} stroke="#F2C14E" strokeWidth={h * 0.06} fill="none" strokeLinecap="round" />
+    <path d={`M ${w * 0.1} ${h * 0.4} L ${w * 0.22} ${h * 0.56}`} stroke="#F2C14E" strokeWidth={h * 0.05} strokeLinecap="round" />
+  </g>
+);
+
 /** Waving flag on a pole. Box 220 x 300. */
 const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
   const w = 170;
@@ -73,7 +82,7 @@ const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
             <path d={clip} />
           </clipPath>
         </defs>
-        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : variant === 'navy' ? <NavyEnsign w={w} h={h + 10} /> : variant === 'pak' ? <PakFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
+        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : variant === 'navy' ? <NavyEnsign w={w} h={h + 10} /> : variant === 'pak' ? <PakFlag w={w} h={h + 10} /> : variant === 'ussr' ? <UssrFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
         <path d={clip} fill="none" {...S} strokeWidth={5} />
       </g>
     </g>
@@ -1293,6 +1302,12 @@ const BOX: Record<SceneObject['kind'], [number, number]> = {
   burst: [400, 420],
   flare: [300, 600],
   radio: [360, 300],
+  warnscreen: [920, 520],
+  console: [760, 330],
+  phone: [240, 200],
+  satellite: [560, 320],
+  sunclouds: [1080, 420],
+  radar: [440, 440],
   storybook: [560, 380],
   chains: [300, 520],
   desk: [600, 360],
@@ -1413,7 +1428,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       body = <Lander t={t} fire={fire} />;
       break;
     case 'newspaper':
-      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : o.variant === 'news' ? <Telegram text={o.text} header="NEWS · 2002" /> : <Newspaper text={o.text} />;
+      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : o.variant === 'news' ? <Telegram text={o.text} header="NEWS · 2002" /> : o.variant?.startsWith('header:') ? <Telegram text={o.text} header={o.variant.slice(7)} /> : <Newspaper text={o.text} />;
       break;
     case 'planet':
       body = <Planet t={tt} />;
@@ -1511,6 +1526,24 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
     case 'cargo':
       body = <Cargo t={t} fire={fire} />;
       break;
+    case 'warnscreen':
+      body = <WarnScreen t={t} fire={fire} text={o.text} off={o.variant === 'off'} />;
+      break;
+    case 'console':
+      body = <Console t={t} alarm={o.variant === 'alarm'} />;
+      break;
+    case 'phone':
+      body = <Phone t={t} fire={fire} lifted={o.variant === 'lifted'} />;
+      break;
+    case 'satellite':
+      body = <Satellite t={t} fire={fire} />;
+      break;
+    case 'sunclouds':
+      body = <SunClouds t={t} fire={fire} />;
+      break;
+    case 'radar':
+      body = <Radar t={t} />;
+      break;
     case 'smoke':
       body = (
         <g>
@@ -1530,5 +1563,174 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
     >
       <g transform={flip}>{body}</g>
     </svg>
+  );
+};
+
+
+const HEAD = '"Lilita One", "Arial Black", sans-serif';
+
+/** Big wall display of the Oko early-warning system. Before fire: green polar map, "STANDBY".
+ *  From fireOnWord: flashes red with `text` (| = new line), e.g. "LAUNCH". variant 'off' = dark. Box 920 x 520. */
+const WarnScreen: React.FC<{t: number; fire?: number; text?: string; off?: boolean}> = ({t, fire, text, off}) => {
+  const lit = !off && fire !== undefined && t >= fire;
+  const k = lit ? t - fire! : 0;
+  const flash = lit ? (Math.sin(k * 7) > -0.3 ? 1 : 0.55) : 0;
+  const lines = (text ?? 'LAUNCH').split('|');
+  return (
+    <g>
+      {lit && <rect x={-60} y={-60} width={1040} height={640} rx={40} fill="#FF2A1A" opacity={0.18 * flash} />}
+      <rect x={0} y={0} width={920} height={520} rx={22} fill="#2A2E30" {...S} strokeWidth={8} />
+      <rect x={30} y={30} width={860} height={420} rx={12} fill={off ? '#101614' : '#0F2A1E'} stroke={INK} strokeWidth={5} />
+      {!off && (
+        <g opacity={lit ? 0.35 : 0.9} fill="none" stroke="#5FD38A" strokeWidth={3}>
+          {/* polar map: rings + meridians + two land masses */}
+          <circle cx={460} cy={240} r={180} />
+          <circle cx={460} cy={240} r={110} opacity={0.6} />
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <line key={i} x1={460} y1={240} x2={460 + Math.cos((i * Math.PI) / 3) * 200} y2={240 + Math.sin((i * Math.PI) / 3) * 200} opacity={0.5} />
+          ))}
+          <path d="M 300 330 Q 340 270 420 300 Q 430 360 380 400 Q 320 400 300 330 Z" fill="#1E5A3A" />
+          <path d="M 500 90 Q 620 70 660 160 Q 640 220 560 200 Q 500 170 500 90 Z" fill="#1E5A3A" />
+          <text x={340} y={430} fill="#5FD38A" stroke="none" fontFamily={HEAD} fontSize={22}>USA</text>
+          <text x={590} y={70} fill="#5FD38A" stroke="none" fontFamily={HEAD} fontSize={22}>USSR</text>
+          {/* scan line */}
+          <line x1={30} x2={890} y1={30 + ((t * 120) % 420)} y2={30 + ((t * 120) % 420)} stroke="#9AF0B4" opacity={0.35} />
+        </g>
+      )}
+      {!off && !lit && (
+        <text x={460} y={480 - 60} textAnchor="middle" fill="#5FD38A" fontFamily={HEAD} fontSize={30} opacity={0.8}>OKO · STANDBY</text>
+      )}
+      {lit && (
+        <g>
+          <rect x={30} y={30} width={860} height={420} rx={12} fill="#D7261C" opacity={0.85 * flash} />
+          {lines.map((l, i) => (
+            <text key={i} x={460} y={240 + (i - (lines.length - 1) / 2) * 130 + 50} textAnchor="middle" fill="#FFF1D6" stroke={INK} strokeWidth={6} paintOrder="stroke"
+              fontFamily={HEAD} fontSize={lines.length > 1 ? 120 : 170} opacity={flash}>{l}</text>
+          ))}
+        </g>
+      )}
+      {/* frame bolts */}
+      {[[18, 18], [902, 18], [18, 502], [902, 502]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={7} fill="#5C6660" stroke={INK} strokeWidth={3} />)}
+    </g>
+  );
+};
+
+/** Operator's console: sloped panel with switches, blinking lights and two small round scopes. variant 'alarm' = lights go red. Box 760 x 330. */
+const Console: React.FC<{t: number; alarm?: boolean}> = ({t, alarm}) => (
+  <g>
+    <path d="M 40 110 L 720 110 L 760 330 L 0 330 Z" fill="#6E7A70" {...S} />
+    <path d="M 60 20 L 700 20 L 720 110 L 40 110 Z" fill="#8A968A" {...S} />
+    {Array.from({length: 14}, (_, i) => {
+      const on = Math.sin(t * (3 + (i % 4)) + i * 2.1) > 0;
+      return <rect key={i} x={90 + i * 42} y={44} width={24} height={20} rx={4} fill={alarm ? (on ? '#FF4A3A' : '#6A1E1A') : on ? (i % 3 ? '#7BE08A' : '#F2C14E') : '#2C3A30'} stroke={INK} strokeWidth={3} />;
+    })}
+    {[180, 580].map((cx, i) => (
+      <g key={i}>
+        <circle cx={cx} cy={200} r={56} fill="#0F2A1E" stroke={INK} strokeWidth={6} />
+        <line x1={cx} y1={200} x2={cx + Math.cos(t * 2 + i) * 50} y2={200 + Math.sin(t * 2 + i) * 50} stroke="#5FD38A" strokeWidth={4} />
+      </g>
+    ))}
+    {Array.from({length: 6}, (_, i) => (
+      <g key={i}>
+        <rect x={290 + i * 34} y={170} width={18} height={44} rx={4} fill="#2A2E30" stroke={INK} strokeWidth={3} />
+        <rect x={290 + i * 34} y={i % 2 ? 170 : 192} width={18} height={22} rx={4} fill="#E4DFD0" stroke={INK} strokeWidth={3} />
+      </g>
+    ))}
+    <rect x={300} y={250} width={180} height={40} rx={8} fill={alarm ? '#D7261C' : '#3A3E48'} stroke={INK} strokeWidth={4} />
+  </g>
+);
+
+/** Desk telephone (cream, rotary dial). From fireOnWord it rings (shakes, ring lines). variant 'lifted' = handset raised off the cradle. Box 240 x 200. */
+const Phone: React.FC<{t: number; fire?: number; lifted?: boolean}> = ({t, fire, lifted}) => {
+  const ring = !lifted && fire !== undefined && t >= fire && t - fire < 2.5;
+  const sh = ring ? Math.sin(t * 60) * 4 : 0;
+  return (
+    <g transform={`translate(${sh} 0)`}>
+      <path d="M 20 200 L 50 90 L 190 90 L 220 200 Z" fill="#E9DFC6" {...S} />
+      <circle cx={120} cy={150} r={38} fill="#F6F0E0" stroke={INK} strokeWidth={5} />
+      {Array.from({length: 8}, (_, i) => (
+        <circle key={i} cx={120 + Math.cos(i * 0.75 - 1) * 26} cy={150 + Math.sin(i * 0.75 - 1) * 26} r={5} fill={INK} />
+      ))}
+      <g transform={lifted ? 'translate(60 -120) rotate(-28 120 60)' : ''}>
+        <path d="M 10 70 Q 10 40 40 40 L 200 40 Q 230 40 230 70 L 230 90 L 190 90 L 180 70 L 60 70 L 50 90 L 10 90 Z" fill="#B8382E" {...S} />
+      </g>
+      {lifted && <path d="M 30 150 Q -20 80 60 20" fill="none" stroke={INK} strokeWidth={4} strokeDasharray="8 6" />}
+      {ring &&
+        [0, 1].map((i) => (
+          <g key={i} stroke={INK} strokeWidth={6} strokeLinecap="round" opacity={0.8}>
+            <line x1={i ? 250 : -10} y1={40} x2={i ? 290 : -50} y2={10} />
+            <line x1={i ? 260 : -20} y1={80} x2={i ? 300 : -60} y2={80} />
+          </g>
+        ))}
+    </g>
+  );
+};
+
+/** Oko early-warning satellite: gold body, two solar wings, a telescope. From fireOnWord the lens glints. Box 560 x 320. */
+const Satellite: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const g = fire !== undefined && t >= fire ? 0.6 + 0.4 * Math.sin((t - fire) * 9) : 0;
+  return (
+    <g transform={`rotate(${Math.sin(t * 0.6) * 3} 280 160)`}>
+      {[20, 380].map((x, i) => (
+        <g key={i}>
+          <rect x={x} y={110} width={160} height={90} fill="#2F4F8A" {...S} strokeWidth={5} />
+          {[1, 2, 3].map((k) => <line key={k} x1={x + k * 40} y1={110} x2={x + k * 40} y2={200} stroke="#8FB0E0" strokeWidth={3} />)}
+          <line x1={x} y1={155} x2={x + 160} y2={155} stroke="#8FB0E0" strokeWidth={3} />
+        </g>
+      ))}
+      <line x1={180} y1={155} x2={210} y2={155} stroke={INK} strokeWidth={6} />
+      <line x1={350} y1={155} x2={380} y2={155} stroke={INK} strokeWidth={6} />
+      <rect x={210} y={90} width={140} height={130} rx={10} fill="#D9A93C" {...S} />
+      <path d="M 210 120 L 350 120 M 210 190 L 350 190" stroke="#A8802A" strokeWidth={4} />
+      <rect x={250} y={220} width={60} height={60} fill="#5C6660" {...S} strokeWidth={5} />
+      <ellipse cx={280} cy={286} rx={30} ry={10} fill={g ? '#FFF6C8' : '#1A2030'} stroke={INK} strokeWidth={4} />
+      {g > 0 && <circle cx={280} cy={290} r={60 * g} fill="#FFF1A8" opacity={0.5 * g} />}
+      <text x={280} y={168} textAnchor="middle" fontFamily={HEAD} fontSize={30} fill={INK}>OKO</text>
+    </g>
+  );
+};
+
+/** High-altitude cloud tops lit by a low sun; from fireOnWord bright glints flare on them like rocket plumes. Box 1080 x 420. */
+const SunClouds: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const on = fire !== undefined && t >= fire;
+  const pts = [[220, 150], [430, 110], [610, 170], [790, 120], [930, 180]];
+  return (
+    <g>
+      {[0, 1, 2].map((r) => (
+        <path key={r} d={`M -20 ${420 - r * 70} ${Array.from({length: 9}, (_, i) => `Q ${i * 140 + 50 + Math.sin(t * 0.5 + i + r) * 10} ${300 - r * 80 - (i % 2) * 50} ${i * 140 + 120} ${330 - r * 70}`).join(' ')} L 1100 ${420 - r * 70} Z`}
+          fill={['#F3E4CF', '#FBEFDE', '#FFF8EC'][r]} {...S} strokeWidth={5} />
+      ))}
+      {on &&
+        pts.map(([x, y], i) => {
+          const k = Math.max(0, Math.min(1, (t - fire! - i * 0.18) * 3));
+          const tw = 0.75 + 0.25 * Math.sin(t * 11 + i * 2);
+          return (
+            <g key={i} opacity={k}>
+              <line x1={x} y1={y} x2={540 + (x - 540) * 0.08} y2={-420} stroke="#FFE27A" strokeWidth={10} opacity={0.55 * k} strokeLinecap="round" />
+              <circle cx={x} cy={y} r={46 * tw} fill="#FFE27A" opacity={0.45} />
+              <path d={`M ${x} ${y - 40 * tw} L ${x + 9} ${y - 9} L ${x + 40 * tw} ${y} L ${x + 9} ${y + 9} L ${x} ${y + 40 * tw} L ${x - 9} ${y + 9} L ${x - 40 * tw} ${y} L ${x - 9} ${y - 9} Z`} fill="#FFFBEA" stroke={INK} strokeWidth={3} />
+            </g>
+          );
+        })}
+    </g>
+  );
+};
+
+/** Ground radar scope: green screen, range rings, rotating sweep with afterglow, and nothing on it. Box 440 x 440. */
+const Radar: React.FC<{t: number}> = ({t}) => {
+  const a = t * 2.4;
+  return (
+    <g>
+      <rect x={0} y={0} width={440} height={440} rx={30} fill="#3A4440" {...S} />
+      <circle cx={220} cy={220} r={180} fill="#0B2418" stroke={INK} strokeWidth={6} />
+      {[60, 120, 180].map((r) => <circle key={r} cx={220} cy={220} r={r} fill="none" stroke="#2F8A55" strokeWidth={3} />)}
+      <line x1={40} y1={220} x2={400} y2={220} stroke="#2F8A55" strokeWidth={2} />
+      <line x1={220} y1={40} x2={220} y2={400} stroke="#2F8A55" strokeWidth={2} />
+      {Array.from({length: 10}, (_, i) => {
+        const b = a - i * 0.07;
+        return <path key={i} d={`M 220 220 L ${220 + Math.cos(b) * 178} ${220 + Math.sin(b) * 178} A 178 178 0 0 0 ${220 + Math.cos(b - 0.07) * 178} ${220 + Math.sin(b - 0.07) * 178} Z`} fill="#5FF09A" opacity={0.5 * (1 - i / 10)} />;
+      })}
+      <line x1={220} y1={220} x2={220 + Math.cos(a) * 178} y2={220 + Math.sin(a) * 178} stroke="#C8FFD8" strokeWidth={5} />
+    </g>
   );
 };

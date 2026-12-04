@@ -714,6 +714,22 @@ def bed_naval_fanfare(bars=10, bpm=92):
 
 MUSIC.update({'stealth': bed_stealth, 'naval-fanfare': bed_naval_fanfare})
 
+def phone_ring():
+    """Old Soviet desk phone: two bursts of a fast-striking bell (two metal tones, 20 Hz clapper)."""
+    out = np.zeros(int(2.2 * SR))
+    for start in (0.0, 0.6):
+        d = 0.45
+        tt = t(d)
+        clap = (np.sin(2 * np.pi * 20 * tt) > 0).astype(float)
+        bell = (np.sin(2 * np.pi * 1180 * tt) + 0.7 * np.sin(2 * np.pi * 1520 * tt) + 0.3 * np.sin(2 * np.pi * 2950 * tt)) * (0.55 + 0.45 * clap)
+        bell *= np.minimum(1, tt / 0.01) * np.minimum(1, (d - tt) / 0.05)
+        i = int(start * SR)
+        out[i:i + len(bell)] += bell
+    return norm(reverb(out, 0.2, 0.15), 0.8)
+
+SFX.update({'phone-ring': phone_ring})
+
+
 def write(path, x, stereo_width=0.25):
     st = stereo(np.asarray(x, dtype=np.float64), stereo_width, 11)
     pcm = (np.clip(st, -1, 1) * 32767).astype('<i2').tobytes()

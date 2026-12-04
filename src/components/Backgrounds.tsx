@@ -50,6 +50,8 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
       return <Study t={t} />;
     case 'snow':
       return <Snow t={t} mode={(bg.color as 'dawn' | 'night' | 'blizzard' | 'day') ?? 'day'} />;
+    case 'bunker':
+      return <Bunker t={t} alarm={bg.color === 'alarm'} />;
     case 'sky':
     default:
       return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
@@ -625,6 +627,48 @@ const Snow: React.FC<{t: number; mode: 'day' | 'dawn' | 'night' | 'blizzard'}> =
         })}
       </svg>
       {mode === 'blizzard' && <AbsoluteFill style={{background: 'rgba(235,240,245,0.25)'}} />}
+    </AbsoluteFill>
+  );
+};
+
+
+/** Soviet early-warning command bunker (Serpukhov-15, 1983): concrete walls, banks of indicator
+ *  lights, cable trays, a low ceiling lamp. color 'alarm' = red siren pulse over everything. */
+const Bunker: React.FC<{t: number; alarm?: boolean}> = ({t, alarm}) => {
+  const pulse = alarm ? 0.5 + 0.5 * Math.max(0, Math.sin(t * 5.2)) : 0;
+  return (
+    <AbsoluteFill style={{background: 'linear-gradient(#3E4A4A, #2A3234)'}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {/* concrete wall panels */}
+        {[0, 1, 2, 3].map((i) => (
+          <rect key={i} x={i * 270 + 6} y={120} width={258} height={1180} fill="#46524F" stroke="#1E2426" strokeWidth={4} opacity={0.7} />
+        ))}
+        {/* cable tray */}
+        <rect x={-10} y={110} width={1100} height={30} fill="#5C6660" stroke={INK} strokeWidth={5} />
+        {/* indicator banks on the side walls */}
+        {[[40, 860], [800, 860]].map(([x0, y0], b) => (
+          <g key={b}>
+            <rect x={x0} y={y0} width={240} height={300} rx={10} fill="#5E6B64" stroke={INK} strokeWidth={6} />
+            {Array.from({length: 24}, (_, i) => {
+              const cx = x0 + 34 + (i % 6) * 34;
+              const cy = y0 + 40 + Math.floor(i / 6) * 60;
+              const on = Math.sin(t * (2 + (i % 5)) + i * 1.3 + b) > 0.2;
+              const col = alarm ? (on ? '#FF4A3A' : '#5A1E1A') : on ? (i % 4 === 0 ? '#F2C14E' : '#7BE08A') : '#2C3A30';
+              return <circle key={i} cx={cx} cy={cy} r={11} fill={col} stroke={INK} strokeWidth={3} />;
+            })}
+          </g>
+        ))}
+        {/* ceiling lamp */}
+        <rect x={500} y={0} width={80} height={60} fill="#2A2E30" stroke={INK} strokeWidth={5} />
+        <path d="M 470 60 L 610 60 L 580 100 L 500 100 Z" fill={alarm ? '#FF3B2F' : '#F2E6C2'} stroke={INK} strokeWidth={5} />
+        <circle cx={540} cy={110} r={460} fill={alarm ? '#FF2A1A' : '#F2E6C2'} opacity={alarm ? pulse * 0.22 : 0.08} />
+        {/* floor */}
+        <rect x={0} y={1300} width={1080} height={620} fill="#2A3032" stroke={INK} strokeWidth={6} />
+        {Array.from({length: 9}, (_, i) => (
+          <line key={i} x1={i * 135} y1={1300} x2={i * 135 - 80} y2={1920} stroke="#000" strokeWidth={3} opacity={0.3} />
+        ))}
+      </svg>
+      {alarm && <AbsoluteFill style={{background: '#FF2A1A', opacity: pulse * 0.14, mixBlendMode: 'screen'}} />}
     </AbsoluteFill>
   );
 };
