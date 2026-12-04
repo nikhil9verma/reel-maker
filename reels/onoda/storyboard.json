@@ -17,7 +17,9 @@
     "Stop",
     "rifle",
     "over",
-    "won't"
+    "won't",
+    "sword.",
+    "finally"
   ],
   "keywordsAlt": [
     "1974",
@@ -164,6 +166,21 @@
       "headgearColor": "#E9C98B",
       "hair": "short",
       "hairColor": "#1E1E26"
+    },
+    "onodaSword": {
+      "name": "Hiroo Onoda",
+      "role": "SURRENDERS",
+      "skin": "#D9AE84",
+      "outfit": "#8E7A4E",
+      "outfitDark": "#5E5030",
+      "trim": "#4A3B22",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#6A5A36",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "beard": "stubble",
+      "prop": "sword"
     }
   },
   "scenes": [
@@ -687,7 +704,7 @@
     },
     {
       "id": "traveler",
-      "narration": "Then, 1974. A young traveler walks into the jungle... and finds him.",
+      "narration": "1974. A young traveler finds him.",
       "transition": "ink",
       "background": {
         "kind": "jungle"
@@ -758,11 +775,6 @@
         }
       ],
       "sfx": [
-        {
-          "sfx": "footstep",
-          "onWord": "walks",
-          "gainDb": -10
-        },
         {
           "sfx": "crowd-gasp",
           "onWord": "finds",
@@ -1006,8 +1018,61 @@
       "delivery": "weighty"
     },
     {
+      "id": "sword",
+      "narration": "Days later, he hands over his sword.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#E8D0AC"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "characters": [
+        {
+          "who": "onodaSword",
+          "x": 540,
+          "y": 1380,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "sad",
+          "pose": "hold",
+          "react": {
+            "expression": "neutral",
+            "onWord": "sword",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "stamp": {
+        "text": "11 MARCH",
+        "sub": "1974 \u00b7 surrender",
+        "onWord": "Days",
+        "x": 540,
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "sword-clash",
+          "onWord": "sword",
+          "gainDb": -12
+        },
+        {
+          "sfx": "stamp",
+          "onWord": "Days",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
       "id": "end",
-      "narration": "Twenty-nine years... for a war that was already over.",
+      "narration": "After twenty-nine years... his war is finally over.",
       "transition": "ink",
       "background": {
         "kind": "sunset",
@@ -1049,16 +1114,19 @@
           "y": 1300,
           "scale": 0.7,
           "facing": "right",
-          "expression": "sad",
-          "pose": "idle"
+          "expression": "neutral",
+          "pose": "idle",
+          "walk": true
         }
       ],
       "punch": {
-        "text": "29 YEARS",
-        "onWord": "Twenty-nine",
-        "y": 520
+        "text": "FINALLY OVER",
+        "onWord": "over",
+        "y": 520,
+        "color": "#2EC4B6"
       },
-      "delivery": "weighty"
+      "delivery": "weighty",
+      "pauseAfter": 0.8
     }
   ]
 }
