@@ -52,7 +52,7 @@
       "to": "no",
       "gainDb": -20,
       "fadeIn": 0.4,
-      "fadeOut": 0.3
+      "fadeOut": 1.0
     },
     {
       "track": "score-resolution",
