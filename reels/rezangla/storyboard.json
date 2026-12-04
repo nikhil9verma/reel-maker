@@ -335,15 +335,16 @@
      "y": 1290,
      "scale": 1.3,
      "facing": "right",
-     "expression": "exhausted",
+     "expression": "determined",
      "react": [
       {
-       "expression": "determined",
+       "expression": "angry",
        "onWord": "Ladakh.",
        "pop": false
       }
      ],
-     "pose": "hold"
+     "pose": "hold",
+     "sweat": false
     }
    ],
    "labels": [
@@ -591,12 +592,12 @@
     {
      "sfx": "shell",
      "onWord": "the",
-     "gainDb": -6
+     "gainDb": -3
     },
     {
      "sfx": "gunfire",
      "onWord": "Wave",
-     "gainDb": -8
+     "gainDb": -5
     },
     {
      "sfx": "impact-boom",
@@ -684,7 +685,7 @@
     {
      "sfx": "gunfire",
      "onWord": "under",
-     "gainDb": -9
+     "gainDb": -6
     }
    ],
    "delivery": "action"
@@ -755,7 +756,7 @@
     {
      "sfx": "impact-boom",
      "onWord": "hit.",
-     "gainDb": -5
+     "gainDb": -2
     },
     {
      "sfx": "heartbeat",
@@ -989,7 +990,7 @@
      "y": 1300,
      "scale": 1.35,
      "facing": "right",
-     "expression": "neutral",
+     "expression": "sad",
      "react": [
       {
        "expression": "shocked",
@@ -1161,31 +1162,59 @@
    },
    "objects": [
     {
+     "kind": "trench",
+     "x": 720,
+     "y": 1330,
+     "scale": 1.15,
+     "behind": false
+    },
+    {
      "kind": "flag",
      "variant": "india",
-     "x": 760,
-     "y": 1200,
-     "scale": 0.9
+     "x": 980,
+     "y": 1150,
+     "scale": 0.75
+    },
+    {
+     "kind": "sheep",
+     "x": 120,
+     "y": 1420,
+     "scale": 0.8
     }
    ],
    "characters": [
     {
+     "who": "jawan",
+     "x": 630,
+     "y": 1250,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "determined",
+     "frozen": true,
+     "pose": "hold"
+    },
+    {
+     "who": "jawan2",
+     "x": 830,
+     "y": 1250,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "determined",
+     "frozen": true,
+     "pose": "hold"
+    },
+    {
      "who": "survivor",
-     "x": 420,
-     "y": 1290,
-     "scale": 1.3,
+     "x": 270,
+     "y": 1300,
+     "scale": 1.25,
      "facing": "right",
      "expression": "grief",
      "react": [
       {
-       "expression": "relieved",
+       "expression": "tender",
        "onWord": "truth.",
        "tears": true
-      },
-      {
-       "expression": "determined",
-       "onWord": "mountain",
-       "pop": false
       }
      ]
     }
@@ -1195,7 +1224,7 @@
     "sub": "18 November 1962",
     "onWord": "kept",
     "x": 540,
-    "y": 430
+    "y": 510
    },
    "sfx": [
     {
