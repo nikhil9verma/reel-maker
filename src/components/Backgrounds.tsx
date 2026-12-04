@@ -30,6 +30,10 @@ export const BackgroundLayer: React.FC<{bg: Background; t: number}> = ({bg, t}) 
       return <Space t={t} lunar />;
     case 'jungle':
       return <Jungle t={t} dark={bg.color === 'night'} />;
+    case 'underwater':
+      return <Underwater t={t} deep={bg.color === 'deep'} />;
+    case 'subinterior':
+      return <SubInterior t={t} calm={bg.color === 'calm'} />;
     case 'sky':
     default:
       return <Landscape sky={bg.color ?? palette.sky} ground={bg.ground ?? palette.sand} t={t} sun="#FFF1C2" />;
@@ -176,6 +180,99 @@ const Jungle: React.FC<{t: number; dark?: boolean}> = ({t, dark}) => {
           <path key={i} d={`M ${(i * 211) % 1080} ${horizon + 80 + ((i * 97) % 600)} q 14 -26 28 0 q 10 -20 22 0`} fill="none" stroke={INK} strokeWidth={4} opacity={0.25} />
         ))}
       </svg>
+    </AbsoluteFill>
+  );
+};
+
+/** Open sea from below: light rays from the surface, drifting bubbles, dark depths. color "deep" = darker, no surface. */
+const Underwater: React.FC<{t: number; deep?: boolean}> = ({t, deep}) => {
+  const top = deep ? '#123B5A' : '#3A8DB8';
+  const mid = deep ? '#0B2238' : '#1F5C7E';
+  const bot = deep ? '#050F1E' : '#0D2A44';
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(${top}, ${mid} 45%, ${bot})`}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {!deep && (
+          <path
+            d={Array.from({length: 13}, (_, k) => `M ${k * 90 - 90 + ((t * 30) % 90)} 70 q 22 -14 45 0 q 22 14 45 0`).join(' ')}
+            fill="none"
+            stroke="#BFE3F0"
+            strokeWidth={6}
+            strokeLinecap="round"
+            opacity={0.5}
+          />
+        )}
+        {[0, 1, 2, 3, 4].map((i) => (
+          <path
+            key={i}
+            d={`M ${120 + i * 210} 0 L ${200 + i * 210} 0 L ${80 + i * 240 + Math.sin(t * 0.6 + i) * 40} 1500 L ${-20 + i * 240 + Math.sin(t * 0.6 + i) * 40} 1500 Z`}
+            fill="#DFF3FA"
+            opacity={(deep ? 0.035 : 0.07) + 0.03 * Math.sin(t * 0.9 + i * 1.7)}
+          />
+        ))}
+        {Array.from({length: 26}, (_, i) => {
+          const x = (i * 211 + 37) % 1080;
+          const y = 1920 - (((t * (40 + (i % 5) * 14) + i * 173) % 2100));
+          return <circle key={i} cx={x + Math.sin(t * 2 + i) * 10} cy={y} r={4 + (i % 4) * 3} fill="none" stroke="#BFE3F0" strokeWidth={3} opacity={0.45} />;
+        })}
+        <path d="M 0 1780 Q 200 1700 420 1760 T 820 1740 T 1080 1720 L 1080 1920 L 0 1920 Z" fill="#06121F" opacity={deep ? 0.9 : 0.6} />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+/** Inside a diesel submarine: hull ribs, pipes, valves, gauges, a pulsing red emergency lamp. color "calm" = lamp steady, lights up. */
+const SubInterior: React.FC<{t: number; calm?: boolean}> = ({t, calm}) => {
+  const pulse = calm ? 0.25 : 0.45 + 0.35 * Math.max(0, Math.sin(t * 4.2));
+  return (
+    <AbsoluteFill style={{background: calm ? 'linear-gradient(#5B6474, #3A414E)' : 'linear-gradient(#4A2A2E, #2A1A20)'}}>
+      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+        {/* curved hull ribs */}
+        {[-60, 220, 500, 780, 1060].map((x, i) => (
+          <path key={i} d={`M ${x} 0 Q ${x + 60} 650 ${x} 1300`} fill="none" stroke="#1B1418" strokeWidth={46} opacity={0.55} />
+        ))}
+        {/* pipes */}
+        {[150, 205, 1180].map((y, i) => (
+          <g key={i}>
+            <rect x={-10} y={y} width={1100} height={34} rx={17} fill={i === 2 ? '#6B5A48' : '#7A6A5A'} stroke={INK} strokeWidth={5} />
+            {[180, 470, 760].map((x) => (
+              <rect key={x} x={x} y={y - 6} width={26} height={46} rx={6} fill="#5A4A3E" stroke={INK} strokeWidth={4} />
+            ))}
+          </g>
+        ))}
+        {/* valve wheels */}
+        {[[160, 520], [930, 640]].map(([x, y], i) => (
+          <g key={i} transform={`rotate(${i * 30} ${x} ${y})`}>
+            <circle cx={x} cy={y} r={54} fill="none" stroke="#B0463C" strokeWidth={14} />
+            <circle cx={x} cy={y} r={54} fill="none" stroke={INK} strokeWidth={4} />
+            {[0, 1, 2].map((k) => (
+              <path key={k} d={`M ${x} ${y} L ${x + Math.cos((k * 2 * Math.PI) / 3) * 54} ${y + Math.sin((k * 2 * Math.PI) / 3) * 54}`} stroke="#B0463C" strokeWidth={10} />
+            ))}
+            <circle cx={x} cy={y} r={12} fill="#5A4A3E" stroke={INK} strokeWidth={4} />
+          </g>
+        ))}
+        {/* gauges */}
+        {[[330, 420], [430, 470], [700, 430]].map(([x, y], i) => {
+          const a = calm ? -40 : 30 + Math.sin(t * 7 + i) * 8;
+          return (
+            <g key={i}>
+              <circle cx={x} cy={y} r={44} fill="#F1EEE6" stroke={INK} strokeWidth={6} />
+              <path d={`M ${x} ${y} L ${x + Math.cos(((a - 90) * Math.PI) / 180) * 34} ${y + Math.sin(((a - 90) * Math.PI) / 180) * 34}`} stroke="#D7372B" strokeWidth={5} strokeLinecap="round" />
+              <circle cx={x} cy={y} r={6} fill={INK} />
+            </g>
+          );
+        })}
+        {/* emergency lamp */}
+        <rect x={500} y={240} width={80} height={30} fill="#3A2E2A" stroke={INK} strokeWidth={5} />
+        <path d="M 510 270 Q 540 330 570 270 Z" fill={calm ? '#F2E6C2' : '#FF3B2F'} stroke={INK} strokeWidth={5} />
+        <circle cx={540} cy={290} r={420} fill={calm ? '#F2E6C2' : '#FF2A1A'} opacity={pulse * 0.28} />
+        {/* deck */}
+        <rect x={0} y={1300} width={1080} height={620} fill={calm ? '#2E333C' : '#2A1E22'} stroke={INK} strokeWidth={6} />
+        {Array.from({length: 12}, (_, i) => (
+          <line key={i} x1={i * 100} y1={1300} x2={i * 100 - 60} y2={1920} stroke="#000" strokeWidth={3} opacity={0.3} />
+        ))}
+      </svg>
+      {!calm && <AbsoluteFill style={{background: '#FF2A1A', opacity: pulse * 0.12, mixBlendMode: 'screen'}} />}
     </AbsoluteFill>
   );
 };

@@ -615,7 +615,177 @@ const Letter: React.FC = () => (
   </g>
 );
 
+
+/** Soviet diesel attack submarine (Foxtrot-like) in profile, bow to the right. Box 900 x 300. */
+const Submarine: React.FC<{t: number; surfaced?: boolean}> = ({t, surfaced}) => (
+  <g>
+    {!surfaced &&
+      Array.from({length: 8}, (_, i) => {
+        const k = (t * 0.8 + i / 8) % 1;
+        return <circle key={i} cx={40 - k * 160} cy={210 - k * 120 + Math.sin(i * 3) * 14} r={6 + k * 10} fill="none" stroke="#BFE3F0" strokeWidth={3} opacity={0.7 * (1 - k)} />;
+      })}
+    {/* sail / conning tower */}
+    <path d="M 380 120 L 400 40 Q 405 26 420 26 L 540 26 Q 556 26 560 44 L 600 120 Z" fill="#2B3140" {...S} />
+    <rect x={455} y={-10} width={10} height={40} fill="#3A4152" {...S} strokeWidth={3} />
+    <rect x={480} y={-30} width={8} height={60} fill="#3A4152" {...S} strokeWidth={3} />
+    <path d="M 470 70 l 12 -10 l 12 10 l -4 14 h -16 Z" fill={palette.stampRed} stroke={INK} strokeWidth={3} />
+    {/* hull */}
+    <path d="M 40 170 Q 60 112 170 112 L 760 112 Q 880 120 892 186 Q 880 250 760 258 L 170 258 Q 60 258 40 200 Z" fill="#353C4E" {...S} />
+    <path d="M 70 214 Q 90 248 170 250 L 760 250 Q 860 244 884 204 Q 860 236 760 240 L 170 240 Q 100 238 70 214 Z" fill="#232838" />
+    {Array.from({length: 10}, (_, i) => (
+      <circle key={i} cx={240 + i * 52} cy={150} r={5} fill="#232838" />
+    ))}
+    {/* hydroplanes + rudder */}
+    <path d="M 120 186 L 60 150 L 90 150 L 150 180 Z" fill="#2B3140" {...S} strokeWidth={4} />
+    <path d="M 800 160 L 850 140 L 860 150 L 815 170 Z" fill="#2B3140" {...S} strokeWidth={4} />
+    <path d="M 36 150 L 10 120 L 10 240 L 36 214 Z" fill="#2B3140" {...S} strokeWidth={4} />
+    {/* propeller */}
+    <ellipse cx={18} cy={185} rx={8} ry={40 * Math.abs(Math.sin(t * 9))} fill={INK} opacity={0.6} />
+  </g>
+);
+
+/** 1960s US destroyer in profile, bow to the right, hull number 508. Box 760 x 340. */
+const Destroyer: React.FC<{t: number}> = ({t}) => (
+  <g>
+    {Array.from({length: 4}, (_, i) => {
+      const k = (t * 0.4 + i / 4) % 1;
+      return <circle key={i} cx={360 - k * 120} cy={70 - k * 120} r={18 + k * 34} fill="#9AA1AE" opacity={0.6 * (1 - k)} />;
+    })}
+    {/* mast + radar */}
+    <rect x={420} y={20} width={12} height={170} fill="#6E7685" {...S} strokeWidth={4} />
+    <rect x={386} y={40} width={80} height={14} rx={6} fill="#6E7685" {...S} strokeWidth={4} transform={`rotate(${Math.sin(t * 2) * 6} 426 47)`} />
+    {/* funnel */}
+    <path d="M 330 190 L 345 90 L 395 90 L 400 190 Z" fill="#7C8494" {...S} />
+    <rect x={340} y={90} width={58} height={16} fill="#2B2F3A" />
+    {/* superstructure */}
+    <path d="M 220 250 L 230 180 L 520 180 L 560 250 Z" fill="#9AA1AE" {...S} />
+    <path d="M 470 180 L 480 130 L 545 130 L 560 180 Z" fill="#9AA1AE" {...S} />
+    {[250, 300, 450, 500].map((x) => (
+      <rect key={x} x={x} y={200} width={26} height={16} fill="#2B2F3A" />
+    ))}
+    {/* guns */}
+    <rect x={580} y={222} width={70} height={30} rx={8} fill="#7C8494" {...S} strokeWidth={4} />
+    <path d="M 640 232 L 720 222" {...S} strokeWidth={9} />
+    <rect x={120} y={222} width={70} height={30} rx={8} fill="#7C8494" {...S} strokeWidth={4} />
+    <path d="M 130 232 L 60 222" {...S} strokeWidth={9} />
+    {/* hull */}
+    <path d="M 10 250 L 750 240 L 700 330 L 50 330 Z" fill="#7C8494" {...S} />
+    <path d="M 40 300 L 720 292 L 700 330 L 50 330 Z" fill="#5A6170" />
+    <text x={640} y={292} fontFamily={fonts.title} fontSize={40} fill="#FFFFFF" stroke={INK} strokeWidth={2} textAnchor="middle">508</text>
+    <path d="M 10 250 L 750 240 L 700 330 L 50 330 Z" fill="none" {...S} />
+  </g>
+);
+
+/** Depth charge sinking from the top of its box, bursting into a shock ring + bubbles. Box 400 x 900. burst = seconds after appearing (default 0.9). */
+const DepthCharge: React.FC<{tt: number; burst: number}> = ({tt, burst}) => {
+  const fall = Math.min(tt, burst) / burst;
+  const y = 40 + fall * fall * 520;
+  const k = (tt - burst) / 1.1;
+  return (
+    <g>
+      {tt < burst && (
+        <g transform={`translate(200 ${y}) rotate(${tt * 80})`}>
+          <rect x={-26} y={-36} width={52} height={72} rx={10} fill="#4A505E" {...S} strokeWidth={4} />
+          <path d="M -26 -14 H 26 M -26 14 H 26" stroke={INK} strokeWidth={4} />
+        </g>
+      )}
+      {k >= 0 && k < 1 && (
+        <g opacity={1 - k}>
+          <circle cx={200} cy={600} r={40 + k * 300} fill="none" stroke="#FFFFFF" strokeWidth={14 * (1 - k) + 2} />
+          <circle cx={200} cy={600} r={30 + k * 180} fill="#DFF3FA" opacity={0.5 * (1 - k)} />
+          {k < 0.25 && <circle cx={200} cy={600} r={90} fill="#FFF1C2" opacity={0.9} />}
+          {Array.from({length: 14}, (_, i) => (
+            <circle key={i} cx={200 + Math.cos(i * 2.1) * (60 + k * 220)} cy={600 + Math.sin(i * 2.1) * (40 + k * 160) - k * 220} r={8 + (i % 4) * 6} fill="none" stroke="#FFFFFF" strokeWidth={4} />
+          ))}
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Nuclear torpedo: long body, radiation trefoil, warning band; pulses red when armed (fire). Box 800 x 180. */
+const Torpedo: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const armed = fire !== undefined && t >= fire;
+  const glow = armed ? 0.35 + 0.3 * Math.sin((t - fire!) * 9) : 0;
+  return (
+    <g>
+      {armed && <ellipse cx={400} cy={90} rx={420} ry={110} fill="#FF2A1A" opacity={glow * 0.5} />}
+      <path d="M 60 50 L 640 50 Q 770 52 790 90 Q 770 128 640 130 L 60 130 Z" fill="#8C9077" {...S} />
+      <rect x={520} y={50} width={46} height={80} fill={palette.gold} stroke={INK} strokeWidth={4} />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <path key={i} d={`M ${524 + i * 7} 50 l -10 80`} stroke={INK} strokeWidth={4} opacity={0.7} />
+      ))}
+      <g transform="translate(330 90)">
+        <circle r={34} fill={palette.gold} stroke={INK} strokeWidth={4} />
+        {[0, 1, 2].map((k) => (
+          <path key={k} d="M 0 0 L -14 -26 A 30 30 0 0 1 14 -26 Z" fill={INK} transform={`rotate(${k * 120})`} />
+        ))}
+        <circle r={7} fill={palette.gold} stroke={INK} strokeWidth={3} />
+      </g>
+      <path d="M 60 50 L 20 20 L 20 160 L 60 130 Z" fill="#6E715C" {...S} strokeWidth={4} />
+      <ellipse cx={14} cy={90} rx={6} ry={40} fill={INK} />
+    </g>
+  );
+};
+
+/** Thermometer whose red column rises to `text` degrees (default 50) over 1.2 s. Box 200 x 620. */
+const Thermometer: React.FC<{tt: number; text?: string}> = ({tt, text}) => {
+  const deg = Number(text ?? 50);
+  const k = Math.min(1, tt / 1.2);
+  const ease = 1 - Math.pow(1 - k, 3);
+  const top = 520 - ease * (deg / 60) * 440;
+  const shown = Math.round(ease * deg);
+  return (
+    <g>
+      <rect x={70} y={40} width={60} height={500} rx={30} fill="#F1EEE6" {...S} />
+      <circle cx={100} cy={540} r={60} fill={palette.stampRed} {...S} />
+      <rect x={86} y={top} width={28} height={540 - top} fill={palette.stampRed} />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <path key={i} d={`M 130 ${520 - i * 73} h 22`} stroke={INK} strokeWidth={4} />
+      ))}
+      <text x={100} y={556} fontFamily={fonts.title} fontSize={40} fill="#FFFFFF" textAnchor="middle">{shown}°</text>
+    </g>
+  );
+};
+
+/** Earth seen from space, slowly turning; red alarm glow when fire is set. Box 700 x 700. */
+const Globe: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const shift = (t * 18) % 700;
+  const alarm = fire !== undefined && t >= fire ? 0.35 + 0.25 * Math.sin((t - fire) * 6) : 0;
+  const lands = (dx: number) => (
+    <g transform={`translate(${dx} 0)`}>
+      <path d="M 120 180 Q 220 120 300 190 Q 330 260 260 300 Q 300 360 250 420 Q 200 380 160 320 Q 90 280 120 180 Z" fill="#8DBF6A" stroke={INK} strokeWidth={4} />
+      <path d="M 260 440 Q 320 430 330 500 Q 320 590 270 620 Q 250 540 230 500 Q 230 450 260 440 Z" fill="#8DBF6A" stroke={INK} strokeWidth={4} />
+      <path d="M 420 160 Q 520 110 640 170 Q 660 260 560 270 Q 600 330 520 360 Q 470 300 430 260 Q 380 210 420 160 Z" fill="#8DBF6A" stroke={INK} strokeWidth={4} />
+      <path d="M 470 380 Q 540 370 560 440 Q 540 520 500 540 Q 460 480 450 420 Z" fill="#C9A86A" stroke={INK} strokeWidth={4} />
+    </g>
+  );
+  return (
+    <g>
+      {alarm > 0 && <circle cx={350} cy={350} r={380} fill="#FF2A1A" opacity={alarm * 0.45} />}
+      <defs>
+        <clipPath id="globeclip">
+          <circle cx={350} cy={350} r={320} />
+        </clipPath>
+      </defs>
+      <circle cx={350} cy={350} r={320} fill="#2F7FA6" />
+      <g clipPath="url(#globeclip)">
+        {lands(-shift)}
+        {lands(700 - shift)}
+        <circle cx={430} cy={430} r={330} fill="#0E1230" opacity={0.28} />
+      </g>
+      <circle cx={350} cy={350} r={320} fill="none" {...S} strokeWidth={8} />
+    </g>
+  );
+};
+
 const BOX: Record<SceneObject['kind'], [number, number]> = {
+  submarine: [900, 300],
+  destroyer: [760, 340],
+  depthcharge: [400, 900],
+  torpedo: [800, 180],
+  thermometer: [200, 620],
+  globe: [700, 700],
   plane: [520, 220],
   leaflets: [900, 1200],
   bush: [420, 260],
@@ -738,6 +908,24 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       break;
     case 'letter':
       body = <Letter />;
+      break;
+    case 'submarine':
+      body = <Submarine t={t} surfaced={o.variant === 'surfaced'} />;
+      break;
+    case 'destroyer':
+      body = <Destroyer t={t} />;
+      break;
+    case 'depthcharge':
+      body = <DepthCharge tt={local} burst={fire !== undefined ? Math.max(0.3, fire - appear) : 0.9} />;
+      break;
+    case 'torpedo':
+      body = <Torpedo t={t} fire={fire} />;
+      break;
+    case 'thermometer':
+      body = <Thermometer tt={local} text={o.text} />;
+      break;
+    case 'globe':
+      body = <Globe t={t} fire={fire} />;
       break;
     case 'smoke':
       body = (

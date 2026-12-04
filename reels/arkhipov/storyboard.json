@@ -1,0 +1,892 @@
+{
+  "id": "arkhipov",
+  "title": "The man who said no to nuclear war (Vasili Arkhipov, 1962)",
+  "autoSfx": false,
+  "scoreLufs": -14,
+  "keywords": [
+    "nuclear",
+    "one",
+    "stop",
+    "mistake",
+    "war?",
+    "fifty",
+    "faint",
+    "sink",
+    "ready",
+    "yes.",
+    "no.",
+    "alive"
+  ],
+  "keywordsAlt": [
+    "1962.",
+    "Cuba,",
+    "Soviet",
+    "Moscow.",
+    "American",
+    "warning...",
+    "Arkhipov.",
+    "surfaces.",
+    "forty",
+    "word."
+  ],
+  "score": [
+    {
+      "track": "score-thumba-mystery",
+      "from": "hook",
+      "to": "hide",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "track": "score-escalation",
+      "from": "charges",
+      "to": "arm",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "track": "somber",
+      "from": "vote",
+      "to": "no",
+      "gainDb": -20,
+      "fadeIn": 0.4,
+      "fadeOut": 0.3
+    },
+    {
+      "track": "score-resolution",
+      "from": "surface",
+      "to": "end",
+      "gainDb": -19,
+      "fadeIn": 0.8,
+      "fadeOut": 1.6
+    }
+  ],
+  "cast": {
+    "savitsky": {
+      "name": "Valentin Savitsky",
+      "role": "CAPTAIN OF B-59",
+      "skin": "#F0C9A6",
+      "outfit": "#23304F",
+      "outfitDark": "#172038",
+      "trim": "#F2B33D",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#1B2233",
+      "hair": "short",
+      "hairColor": "#2A2220",
+      "height": 1.05
+    },
+    "arkhipov": {
+      "name": "Vasili Arkhipov",
+      "role": "CHIEF OF STAFF",
+      "skin": "#F0C9A6",
+      "outfit": "#23304F",
+      "outfitDark": "#172038",
+      "trim": "#F2B33D",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#F1EEE6",
+      "hair": "short",
+      "hairColor": "#5A4030",
+      "height": 1.08
+    },
+    "political": {
+      "name": "Ivan Maslennikov",
+      "role": "POLITICAL OFFICER",
+      "skin": "#EBC09A",
+      "outfit": "#23304F",
+      "outfitDark": "#172038",
+      "trim": "#D7372B",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#1B2233",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "beard": "mustache",
+      "height": 1.0
+    },
+    "sailor": {
+      "name": "Sailor",
+      "skin": "#F0C9A6",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#3D6FD8",
+      "trim": "#1B2233",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#4A3424",
+      "height": 0.92
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "This captain is about to fire... a nuclear torpedo.",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          900
+        ],
+        "shakeOnWord": "nuclear"
+      },
+      "characters": [
+        {
+          "who": "savitsky",
+          "x": 540,
+          "y": 1420,
+          "scale": 1.6,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "point",
+          "sweat": true,
+          "anger": true
+        }
+      ],
+      "punch": {
+        "text": "NUCLEAR TORPEDO",
+        "onWord": "nuclear",
+        "y": 470,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "klaxon",
+          "at": 0.0,
+          "gainDb": -12
+        },
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "nuclear",
+          "gainDb": -5
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "oneman",
+      "narration": "And only one man... can stop him.",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "characters": [
+        {
+          "who": "savitsky",
+          "x": 300,
+          "y": 1380,
+          "scale": 1.0,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "point",
+          "sweat": true
+        },
+        {
+          "who": "arkhipov",
+          "x": 790,
+          "y": 1380,
+          "scale": 1.08,
+          "facing": "left",
+          "expression": "determined",
+          "pose": "arms-crossed",
+          "enter": "pop",
+          "onWord": "one"
+        }
+      ],
+      "punch": {
+        "text": "ONE MAN",
+        "onWord": "man",
+        "y": 470,
+        "color": "#2EC4B6"
+      },
+      "sfx": [
+        {
+          "sfx": "thud",
+          "onWord": "one",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "punchline"
+    },
+    {
+      "id": "world",
+      "narration": "October 1962. The world is one mistake away from nuclear war.",
+      "transition": "ink",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "globe",
+          "x": 540,
+          "y": 1500,
+          "scale": 1.15,
+          "fireOnWord": "nuclear"
+        }
+      ],
+      "stamp": {
+        "text": "1962",
+        "sub": "cuban missile crisis",
+        "onWord": "October",
+        "x": 540,
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "1962",
+          "gainDb": -3
+        },
+        {
+          "sfx": "heartbeat",
+          "onWord": "mistake",
+          "gainDb": -10,
+          "dur": 2.2
+        }
+      ],
+      "delivery": "normal"
+    },
+    {
+      "id": "hide",
+      "narration": "Near Cuba, a Soviet submarine hides, cut off from Moscow.",
+      "transition": "whip",
+      "background": {
+        "kind": "underwater",
+        "color": "deep"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "objects": [
+        {
+          "kind": "submarine",
+          "x": 420,
+          "y": 1250,
+          "scale": 1.0,
+          "drift": 40
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "soviet submarine",
+          "title": "B-59",
+          "onWord": "submarine",
+          "x": 90,
+          "y": 300,
+          "hold": 2.0
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "sonar-ping",
+          "at": 0.1,
+          "gainDb": -10
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "charges",
+      "narration": "American warships drop explosives to force it up.",
+      "transition": "cut",
+      "background": {
+        "kind": "underwater"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1000
+        ],
+        "shakeOnWord": "explosives"
+      },
+      "objects": [
+        {
+          "kind": "destroyer",
+          "x": 330,
+          "y": 330,
+          "scale": 0.62,
+          "drift": -10
+        },
+        {
+          "kind": "destroyer",
+          "x": 830,
+          "y": 300,
+          "scale": 0.5,
+          "facing": "left",
+          "drift": 8
+        },
+        {
+          "kind": "depthcharge",
+          "x": 300,
+          "y": 1350,
+          "scale": 1.0,
+          "onWord": "warships",
+          "fireOnWord": "explosives"
+        },
+        {
+          "kind": "depthcharge",
+          "x": 760,
+          "y": 1450,
+          "scale": 1.0,
+          "onWord": "drop"
+        },
+        {
+          "kind": "depthcharge",
+          "x": 520,
+          "y": 1550,
+          "scale": 1.0,
+          "onWord": "force"
+        },
+        {
+          "kind": "submarine",
+          "x": 540,
+          "y": 1650,
+          "scale": 0.8
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "us navy",
+          "title": "Destroyers",
+          "onWord": "American",
+          "x": 90,
+          "y": 560,
+          "hold": 1.4
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "depth-charge",
+          "onWord": "explosives",
+          "gainDb": -4
+        },
+        {
+          "sfx": "depth-charge",
+          "onWord": "force",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "action"
+    },
+    {
+      "id": "warning",
+      "narration": "Is it a warning... or war?",
+      "transition": "cut",
+      "background": {
+        "kind": "underwater",
+        "color": "deep"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "submarine",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.15,
+          "bob": true
+        }
+      ],
+      "punch": {
+        "text": "WARNING... OR WAR?",
+        "onWord": "war",
+        "y": 520,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "hull-creak",
+          "at": 0.0,
+          "gainDb": -10
+        },
+        {
+          "sfx": "depth-charge",
+          "onWord": "war",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "heat",
+      "narration": "Inside: fifty degrees. Air running out. Sailors faint, one by one.",
+      "transition": "ink",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "pan-left"
+      },
+      "objects": [
+        {
+          "kind": "thermometer",
+          "x": 880,
+          "y": 1100,
+          "scale": 1.0,
+          "text": "50",
+          "onWord": "fifty",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sailor",
+          "x": 180,
+          "y": 1420,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "scared",
+          "pose": "idle",
+          "sweat": true
+        },
+        {
+          "who": "sailor",
+          "x": 420,
+          "y": 1440,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "sad",
+          "pose": "idle",
+          "sweat": true,
+          "react": {
+            "expression": "shocked",
+            "onWord": "faint",
+            "pose": "arms-up"
+          }
+        },
+        {
+          "who": "sailor",
+          "x": 660,
+          "y": 1460,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "scared",
+          "pose": "idle",
+          "sweat": true,
+          "react": {
+            "expression": "sad",
+            "onWord": "one"
+          }
+        }
+      ],
+      "punch": {
+        "text": "50°C",
+        "onWord": "fifty",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "at": 0.0,
+          "gainDb": -9,
+          "dur": 3.5
+        },
+        {
+          "sfx": "thud",
+          "onWord": "faint",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "snap",
+      "narration": "The captain snaps: \"The war may have started. We will die... but we'll sink them all!\"",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          950
+        ],
+        "shakeOnWord": "snaps"
+      },
+      "characters": [
+        {
+          "who": "savitsky",
+          "x": 540,
+          "y": 1420,
+          "scale": 1.45,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "point",
+          "sweat": true,
+          "anger": true,
+          "talking": true,
+          "react": {
+            "expression": "angry",
+            "onWord": "sink",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "punch": {
+        "text": "WE'LL SINK THEM ALL",
+        "onWord": "sink",
+        "y": 470,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "snaps",
+          "gainDb": -7
+        },
+        {
+          "sfx": "impact-boom",
+          "onWord": "sink",
+          "gainDb": -9
+        }
+      ],
+      "delivery": "action"
+    },
+    {
+      "id": "arm",
+      "narration": "He orders the nuclear torpedo ready.",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "torpedo",
+          "x": 540,
+          "y": 1250,
+          "scale": 1.15,
+          "fireOnWord": "ready",
+          "enter": "slide-right"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "t-5 torpedo",
+          "title": "Nuclear warhead",
+          "onWord": "nuclear",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "klaxon",
+          "onWord": "ready",
+          "gainDb": -10
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "vote",
+      "narration": "But he needs two officers to agree. The political officer... yes.",
+      "transition": "whip",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "characters": [
+        {
+          "who": "political",
+          "x": 250,
+          "y": 1400,
+          "scale": 1.0,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "yes",
+            "pose": "arms-up"
+          }
+        },
+        {
+          "who": "savitsky",
+          "x": 540,
+          "y": 1400,
+          "scale": 1.0,
+          "facing": "right",
+          "expression": "angry",
+          "pose": "idle",
+          "sweat": true
+        },
+        {
+          "who": "arkhipov",
+          "x": 830,
+          "y": 1400,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "arms-crossed"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "political officer",
+          "title": "Ivan Maslennikov",
+          "onWord": "political",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        }
+      ],
+      "punch": {
+        "text": "YES",
+        "onWord": "yes",
+        "y": 600,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "yes",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "no",
+      "narration": "One man left. Vasili Arkhipov. He says... no.",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior",
+        "color": "calm"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.22,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "characters": [
+        {
+          "who": "arkhipov",
+          "x": 540,
+          "y": 1420,
+          "scale": 1.6,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "no",
+            "pose": "arms-crossed"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "chief of staff",
+          "title": "Vasili Arkhipov",
+          "onWord": "Vasili",
+          "x": 90,
+          "y": 300,
+          "hold": 1.8
+        }
+      ],
+      "punch": {
+        "text": "NO.",
+        "onWord": "no",
+        "y": 560,
+        "color": "#2EC4B6"
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "at": 0.0,
+          "gainDb": -10,
+          "dur": 3.0
+        },
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "no",
+          "gainDb": -4
+        }
+      ],
+      "pauseAfter": 0.4,
+      "delivery": "weighty"
+    },
+    {
+      "id": "surface",
+      "narration": "He calms the captain. The submarine surfaces. No shot is fired.",
+      "transition": "ink",
+      "background": {
+        "kind": "night",
+        "ground": "#1F3A5A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1250
+        ]
+      },
+      "objects": [
+        {
+          "kind": "destroyer",
+          "x": 200,
+          "y": 1270,
+          "scale": 0.42,
+          "bob": true
+        },
+        {
+          "kind": "destroyer",
+          "x": 900,
+          "y": 1260,
+          "scale": 0.36,
+          "facing": "left",
+          "bob": true
+        },
+        {
+          "kind": "submarine",
+          "x": 540,
+          "y": 1420,
+          "scale": 0.85,
+          "variant": "surfaced",
+          "enter": "rise",
+          "onWord": "surfaces",
+          "bob": true
+        }
+      ],
+      "punch": {
+        "text": "NO SHOT FIRED",
+        "onWord": "fired",
+        "y": 520,
+        "color": "#2EC4B6"
+      },
+      "sfx": [
+        {
+          "sfx": "water-splash",
+          "onWord": "surfaces",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "normal"
+    },
+    {
+      "id": "later",
+      "narration": "The world learns this forty years later. He'd already died.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "grave",
+          "x": 540,
+          "y": 1420,
+          "scale": 1.3,
+          "text": "ARKHIPOV|1926-1998",
+          "onWord": "died",
+          "enter": "rise"
+        }
+      ],
+      "stamp": {
+        "text": "2002",
+        "sub": "the world finds out",
+        "onWord": "learns",
+        "x": 540,
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "learns",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "end",
+      "narration": "One man. One word. And you're alive... because of it.",
+      "transition": "ink",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1200
+        ]
+      },
+      "objects": [
+        {
+          "kind": "globe",
+          "x": 540,
+          "y": 1560,
+          "scale": 1.15
+        }
+      ],
+      "punch": {
+        "text": "ONE WORD.",
+        "onWord": "word",
+        "y": 520,
+        "color": "#2EC4B6"
+      },
+      "pauseAfter": 0.6,
+      "delivery": "weighty"
+    }
+  ]
+}

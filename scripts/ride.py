@@ -10,7 +10,8 @@ for t in W:
     cur.append(t)
     if t['text'][-1] in '.!?:': grp.append(cur); cur = []
 if cur: grp.append(cur)
-QUIET = ('men', 'villagers', 'fighting.', 'rifle.', 'sword.', 'years...', 'over.')  # weighty lines sit ~2 dB under
+import os
+QUIET = tuple(os.environ.get('RIDE_QUIET', 'men,villagers,fighting.,rifle.,sword.,years...,over.').split(','))  # weighty lines sit ~2 dB under (RIDE_QUIET=word,word)
 env_pts = []
 for g in grp:
     s, e = g[0]['start'], g[-1]['end']

@@ -252,6 +252,46 @@ def comedic_slide():
     f = 900 * np.exp(-tt * 2.5)
     return norm(tone(f, d, 'sine') * env(len(tt), 0.01, 0.6, 2) * (1 + 0.3 * np.sin(2 * np.pi * 12 * tt)))
 
+def sonar_ping():
+    """Submarine sonar ping: pure tone with a long watery echo tail."""
+    d = 3.0
+    tt = t(d)
+    ping = np.sin(2 * np.pi * 1180 * tt) * env(len(tt), 0.004, 0.9, 3.5)
+    echo = np.zeros_like(ping)
+    for dl, g in [(0.55, 0.35), (1.1, 0.16), (1.65, 0.07)]:
+        k = int(dl * SR)
+        echo[k:] += ping[: len(ping) - k] * g
+    return norm(reverb(onepole_lp(ping + echo, 3000), 0.9, 0.5))
+
+def depth_charge():
+    """Muffled underwater explosion: deep thump, rumble, rising bubble wash, hull rattle."""
+    d = 2.6
+    tt = t(d)
+    thump = np.sin(2 * np.pi * (70 * np.exp(-tt * 5) + 28) * tt) * env(len(tt), 0.003, 1.1, 3)
+    rumble = onepole_lp(noise(d), 180) * env(len(tt), 0.01, 1.6, 3) * 4
+    bub = bandish(noise(d), 300, 1500) * np.clip((tt - 0.25) / 0.3, 0, 1) * np.exp(-np.maximum(tt - 0.5, 0) * 2) * 0.5
+    bub *= 0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 9 * tt + 3 * np.sin(2 * np.pi * 2 * tt)))
+    rattle = bandish(noise(d), 1500, 5000) * env(len(tt), 0.02, 0.25, 5) * 0.35
+    return norm(reverb(thump * 1.4 + rumble + bub + rattle, 0.8, 0.4))
+
+def klaxon():
+    """Submarine alarm: two 'aa-oo-ga' style horn blasts (square waves through a low-pass)."""
+    one = 0.6
+    tt = t(one)
+    f = 300 + 220 * np.clip(tt / 0.35, 0, 1)
+    blast = onepole_lp(tone(f, one, 'square') * 0.6 + tone(f * 1.5, one, 'saw') * 0.3, 2200) * env(len(tt), 0.02, 0.55, 1.5)
+    gap = np.zeros(int(0.25 * SR))
+    return norm(reverb(np.concatenate([blast, gap, blast, gap]), 0.5, 0.3))
+
+def hull_creak():
+    """Metal hull groaning under pressure."""
+    d = 2.2
+    tt = t(d)
+    f = 95 + 25 * np.sin(2 * np.pi * 0.7 * tt) + 8 * np.sin(2 * np.pi * 5.3 * tt)
+    groan = bandish(tone(f, d, 'saw'), 60, 900) * np.sin(np.pi * tt / d) ** 2
+    grit = bandish(noise(d), 400, 2500) * (0.5 + 0.5 * np.sin(2 * np.pi * 13 * tt)) * np.sin(np.pi * tt / d) ** 2 * 0.25
+    return norm(reverb(groan + grit, 0.7, 0.4))
+
 SFX = {
     'whoosh': whoosh, 'whoosh-fast': whoosh_fast, 'swoosh-ink': swoosh_ink, 'impact-boom': impact_boom,
     'thud': thud, 'stamp': stamp, 'pop': pop, 'blip': blip, 'tape-rip': tape_rip, 'scribble': scribble,
@@ -260,6 +300,7 @@ SFX = {
     'boing': boing, 'boing-soft': boing_soft, 'record-scratch': record_scratch, 'heartbeat': heartbeat,
     'ding': ding, 'cannon': cannon, 'water-splash': water_splash, 'tension-drone': tension_drone,
     'comedic-slide': comedic_slide,
+    'sonar-ping': sonar_ping, 'depth-charge': depth_charge, 'klaxon': klaxon, 'hull-creak': hull_creak,
 }
 
 # ---------------------------------------------------------------- music beds

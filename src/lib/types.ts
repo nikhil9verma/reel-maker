@@ -159,7 +159,8 @@ export interface MapSpec {
 
 export type ObjectKind = 'ship' | 'cannon' | 'potatoes' | 'cabin' | 'flag' | 'grave' | 'bottle' | 'island' | 'smoke' | 'coin' | 'fence'
   | 'bicycle' | 'rocket' | 'church' | 'palm' | 'glowcloud' | 'moon' | 'lander' | 'newspaper' | 'planet'
-  | 'plane' | 'leaflets' | 'bush' | 'books' | 'letter';
+  | 'plane' | 'leaflets' | 'bush' | 'books' | 'letter'
+  | 'submarine' | 'destroyer' | 'depthcharge' | 'torpedo' | 'thermometer' | 'globe';
 
 /** Drawn set pieces and props placed in a scene (brand style: ink outline, flat fill). */
 export interface SceneObject {
@@ -188,7 +189,7 @@ export interface SceneObject {
   behind?: boolean;
 }
 
-export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle';
+export type BackgroundKind = 'sky' | 'sunset' | 'night' | 'sea' | 'parchment' | 'image' | 'flat' | 'interior' | 'space' | 'lunar' | 'jungle' | 'underwater' | 'subinterior';
 
 export interface Background {
   kind: BackgroundKind;
