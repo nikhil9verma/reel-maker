@@ -41,3 +41,63 @@ def save(sb):
     check(sb)
     json.dump(sb,open(f"reels/{sb['id']}/storyboard.json",'w'),indent=1,ensure_ascii=False)
     print('saved',sb['id'],len(sb['scenes']),'scenes')
+
+# ---- on-screen facts must match the narration (added 2026-12-05) ----
+import re as _re
+_U={'zero':0,'one':1,'two':2,'three':3,'four':4,'five':5,'six':6,'seven':7,'eight':8,'nine':9,'ten':10,'eleven':11,'twelve':12,
+    'thirteen':13,'fourteen':14,'fifteen':15,'sixteen':16,'seventeen':17,'eighteen':18,'nineteen':19,'twenty':20,'thirty':30,
+    'forty':40,'fifty':50,'sixty':60,'seventy':70,'eighty':80,'ninety':90,'a':1}
+_ORD={'first':1,'second':2,'third':3,'tenth':10}
+def _nums(text):
+    """All numbers said in a narration: digits (1911, 13th, 2nd) and number words (fifty-five, nine hundred and eighty-six)."""
+    out=set(int(x.replace(',','')) for x in _re.findall(r'\d[\d,]*',text))
+    for chunk in _re.split(r"[.,;:!?]",text.lower().replace('-',' ')):
+        out|=_wordnums(_re.findall(r"[a-z]+",chunk))
+    return out
+def _wordnums(toks):
+    out=set()
+    cur=None;tot=0
+    def flush():
+        nonlocal cur,tot
+        if cur is not None: out.add(tot+cur)
+        cur=None;tot=0
+    for i,w in enumerate(toks):
+        if w in _ORD: flush(); out.add(_ORD[w]); continue
+        if w=='a' and not (i+1<len(toks) and toks[i+1] in ('hundred','thousand')): flush(); continue
+        if w in _U: cur=(cur or 0)+_U[w]
+        elif w=='hundred' and cur is not None: cur*=100
+        elif w=='thousand' and cur is not None: tot+=cur*1000; cur=0
+        elif w=='and' and cur is not None: continue
+        else: flush()
+    flush()
+    return out
+_MONTHS='JANUARY FEBRUARY MARCH APRIL MAY JUNE JULY AUGUST SEPTEMBER OCTOBER NOVEMBER DECEMBER'.split()
+def screen_texts(s):
+    t=[]
+    for l in s.get('labels',[]): t+= [l.get('kicker',''),l.get('title','')]
+    for k in ('stamp','punch','endCard'):
+        if s.get(k): t+=[s[k].get('text',''),s[k].get('sub',''),s[k].get('title','')]
+    for o in s.get('objects',[]):
+        if o.get('text'): t.append(o['text'])
+    return [x for x in t if x]
+def factcheck(sb):
+    """Every number and month shown on screen in a scene must be spoken in that scene (or the scene before).
+    Put deliberate extras in scene['screenOk'] (list of strings)."""
+    bad=[]
+    prev=''
+    for s in sb['scenes']:
+        said=_nums(prev+' '+s['narration']); txt=(prev+' '+s['narration']).upper()
+        ok=' '.join(s.get('screenOk',[])).upper()
+        for x in screen_texts(s):
+            for n in _re.findall(r'\d[\d,]*',x):
+                v=int(n.replace(',',''))
+                if v not in said and n not in ok: bad.append((s['id'],x,n))
+            for m in _MONTHS:
+                if m in x.upper() and m not in txt and m not in ok: bad.append((s['id'],x,m))
+        prev=s['narration']
+    return bad
+_save0=save
+def save(sb):
+    bad=factcheck(sb)
+    assert not bad, f'on-screen text not in narration: {bad}'
+    _save0(sb)

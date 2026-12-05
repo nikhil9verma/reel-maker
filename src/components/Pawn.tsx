@@ -608,6 +608,81 @@ function PropItem({prop, hand, t}: {prop: CharacterSpec['prop']; hand: [number, 
           <path d={`M ${x + 30} ${y - 18} L ${x + 70} ${y - 40}`} strokeWidth={9} stroke="#8B5E34" />
         </g>
       );
+    case 'hammer':
+      return (
+        <g {...s}>
+          <path d={`M ${x - 4} ${y + 30} L ${x + 30} ${y - 60}`} strokeWidth={14} />
+          <path d={`M ${x - 4} ${y + 30} L ${x + 30} ${y - 60}`} strokeWidth={7} stroke="#8B5E34" />
+          <rect x={x + 6} y={y - 92} width={54} height={30} rx={4} fill="#6E747A" transform={`rotate(20 ${x + 33} ${y - 77})`} />
+        </g>
+      );
+    case 'baby':
+      return (
+        <g {...s} strokeWidth={4.5}>
+          <ellipse cx={x - 30} cy={y - 6} rx={58} ry={30} fill="#EDE4CC" />
+          <circle cx={x - 70} cy={y - 22} r={22} fill="#F2CBA8" />
+          <path d={`M ${x - 78} ${y - 24} q 4 -4 8 0 M ${x - 66} ${y - 25} q 4 -4 8 0`} fill="none" strokeWidth={3} />
+        </g>
+      );
+    case 'toothbrush':
+      return (
+        <g {...s} strokeWidth={4}>
+          <rect x={x - 6} y={y - 70} width={14} height={80} rx={6} fill="#C9A77C" />
+          <rect x={x - 8} y={y - 96} width={18} height={30} rx={4} fill="#F4F1EA" />
+        </g>
+      );
+    case 'crate':
+      return (
+        <g {...s} strokeWidth={5}>
+          <rect x={x - 110} y={y - 80} width={130} height={86} fill="#7A6A3A" />
+          <path d={`M ${x - 110} ${y - 37} H ${x + 20}`} strokeWidth={4} />
+          <rect x={x - 84} y={y - 70} width={18} height={24} rx={4} fill="#C9A23A" strokeWidth={3} />
+          <rect x={x - 54} y={y - 70} width={18} height={24} rx={4} fill="#C9A23A" strokeWidth={3} />
+        </g>
+      );
+    case 'rod':
+      return (
+        <g {...s}>
+          <path d={`M ${x} ${y + 40} L ${x + 50} ${y - 120}`} strokeWidth={14} />
+          <path d={`M ${x} ${y + 40} L ${x + 50} ${y - 120}`} strokeWidth={7} stroke="#8A8F96" />
+        </g>
+      );
+    case 'vodka':
+      return (
+        <g {...s} strokeWidth={4.5}>
+          <path d={`M ${x - 14} ${y + 20} L ${x - 14} ${y - 20} L ${x - 6} ${y - 34} L ${x - 6} ${y - 50} L ${x + 6} ${y - 50} L ${x + 6} ${y - 34} L ${x + 14} ${y - 20} L ${x + 14} ${y + 20} Z`} fill="#CFE8EE" />
+          <rect x={x - 14} y={y - 8} width={28} height={22} fill="#F4F1EA" strokeWidth={3} />
+        </g>
+      );
+    case 'beer':
+      return (
+        <g {...s} strokeWidth={4.5}>
+          <path d={`M ${x - 12} ${y + 22} L ${x - 12} ${y - 16} L ${x - 5} ${y - 30} L ${x - 5} ${y - 46} L ${x + 5} ${y - 46} L ${x + 5} ${y - 30} L ${x + 12} ${y - 16} L ${x + 12} ${y + 22} Z`} fill="#7A4B1A" />
+          <rect x={x - 12} y={y - 6} width={24} height={16} fill={palette.gold} strokeWidth={3} />
+        </g>
+      );
+    case 'cigarette':
+      return (
+        <g>
+          <rect x={x - 4} y={y - 30} width={8} height={34} fill="#F4F1EA" stroke={INK} strokeWidth={3} />
+          <circle cx={x} cy={y - 32} r={4} fill={palette.accent} />
+        </g>
+      );
+    case 'pipe':
+      return (
+        <g {...s}>
+          <path d={`M ${x - 10} ${y + 10} L ${x - 70} ${y - 50}`} strokeWidth={14} />
+          <path d={`M ${x - 10} ${y + 10} L ${x - 70} ${y - 50}`} strokeWidth={7} stroke="#C9A77C" />
+        </g>
+      );
+    case 'drum':
+      return (
+        <g {...s} strokeWidth={5}>
+          <rect x={x - 70} y={y - 30} width={80} height={60} fill="#C8323A" />
+          <ellipse cx={x - 30} cy={y - 30} rx={40} ry={12} fill="#EDE4CC" />
+          <path d={`M ${x - 70} ${y - 20} L ${x - 50} ${y + 30} L ${x - 30} ${y - 20} L ${x - 10} ${y + 30}`} fill="none" stroke={palette.gold} strokeWidth={4} />
+        </g>
+      );
     case 'goblet':
       return (
         <g {...s}>
@@ -648,7 +723,10 @@ export const Pawn: React.FC<PawnProps> = ({
   const lidColor = shade(skin, -18);
   const pig = spec.animal === 'pig';
   const dog = spec.animal === 'dog';
-  const beast = pig || dog;
+  const bear = spec.animal === 'bear';
+  const emu = spec.animal === 'emu';
+  const furry = dog || bear;
+  const beast = pig || dog || bear || emu;
 
   // Blink every ~3.4 s (seeded), lasting ~0.12 s.
   const period = 3.4 + (seed % 7) * 0.23;
@@ -666,7 +744,7 @@ export const Pawn: React.FC<PawnProps> = ({
   const poseDef = POSES[pose];
   const fx = 6; // features shift toward facing direction
   const look = (face.look ?? 0) + 2;
-  const sleeve = dog ? skin : outfitDark;
+  const sleeve = furry || emu ? skin : outfitDark;
   const capeColor = spec.capeColor ?? palette.stampRed;
   const frontHand = handPosition(pose, g, 1);
 
@@ -696,8 +774,17 @@ export const Pawn: React.FC<PawnProps> = ({
         {/* legs */}
         {[-1, 1].map((s) => (
           <g key={s} transform={`rotate(${s * legSwing} ${100 + s * 22} 262)`}>
-            <rect x={100 + s * 22 - 11} y={250} width={22} height={40} rx={10} fill={dog ? skin : outfitDark} stroke={INK} strokeWidth={OUT} />
-            <ellipse cx={100 + s * 22 + 8} cy={290} rx={17} ry={9} fill={INK} />
+            {emu ? (
+              <g>
+                <rect x={100 + s * 22 - 5} y={240} width={10} height={50} fill="#8A8A86" stroke={INK} strokeWidth={3.5} />
+                <path d={`M ${100 + s * 22} 290 l -14 6 M ${100 + s * 22} 290 l 18 4 M ${100 + s * 22} 290 l 4 8`} stroke={INK} strokeWidth={5} strokeLinecap="round" />
+              </g>
+            ) : (
+              <>
+                <rect x={100 + s * 22 - 11} y={250} width={22} height={40} rx={10} fill={furry ? skin : outfitDark} stroke={INK} strokeWidth={OUT} />
+                <ellipse cx={100 + s * 22 + 8} cy={290} rx={17} ry={9} fill={INK} />
+              </>
+            )}
           </g>
         ))}
         {pig && <PigTail g={g} t={t} />}
@@ -718,6 +805,14 @@ export const Pawn: React.FC<PawnProps> = ({
           <g clipPath={`url(#pawn-body-${g})`}>
             {!beast && <rect x={0} y={150} width={200} height={140} fill={outfit} />}
             {dog && <ellipse cx={100} cy={215} rx={36 * g} ry={58} fill={spec.trim === 'none' ? skin : '#FFF4E2'} />}
+            {bear && <ellipse cx={100} cy={222} rx={40 * g} ry={52} fill={shade(skin, 28)} />}
+            {emu && (
+              <g fill="none" stroke={shade(skin, -35)} strokeWidth={4} strokeLinecap="round">
+                {Array.from({length: 26}, (_, i) => (
+                  <path key={i} d={`M ${40 + (i % 7) * 20 + (Math.floor(i / 7) % 2) * 10} ${150 + Math.floor(i / 7) * 34} q 4 14 -4 24`} />
+                ))}
+              </g>
+            )}
             {/* soft single shadow tone on the far side */}
             <path d={`M ${100 + 40 * g} 30 C ${100 + 70 * g} 80, ${100 + 70 * g} 240, ${100 + 30 * g} 280 L 200 280 L 200 30 Z`} fill={palette.shadow} opacity={0.5} />
             {!beast && (
@@ -737,6 +832,15 @@ export const Pawn: React.FC<PawnProps> = ({
           <path d={bodyPath(g)} fill="none" stroke={INK} strokeWidth={OUT} />
           {pig && <PigEars g={g} t={t} />}
           {dog && <DogEars g={g} t={t} color={skin} />}
+          {bear && (
+            <g stroke={INK} strokeWidth={OUT}>
+              <circle cx={100 - 46 * g} cy={36} r={22} fill={skin} />
+              <circle cx={100 - 46 * g} cy={38} r={11} fill={shade(skin, 28)} strokeWidth={0} />
+              <circle cx={100 + 46 * g} cy={36} r={22} fill={skin} />
+              <circle cx={100 + 46 * g} cy={38} r={11} fill={shade(skin, 28)} strokeWidth={0} />
+            </g>
+          )}
+          {emu && <path d={`M 92 20 q -6 -26 8 -34 q 2 18 8 -6 q 8 16 4 40`} fill={shade(skin, -40)} stroke={INK} strokeWidth={4} />}
           {dog && spec.outfit !== 'none' && <path d={`M ${100 - 56 * g} 150 Q 100 168 ${100 + 56 * g} 150`} fill="none" stroke={INK} strokeWidth={15} strokeLinecap="round" />}
           {dog && spec.outfit !== 'none' && <path d={`M ${100 - 56 * g} 150 Q 100 168 ${100 + 56 * g} 150`} fill="none" stroke={outfit} strokeWidth={8} strokeLinecap="round" />}
           <HairFront spec={spec} g={g} />
@@ -753,7 +857,17 @@ export const Pawn: React.FC<PawnProps> = ({
           <g transform={`translate(${fx} 0)`}>
             <Eye cx={78} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browL} browY={face.browY} side={-1} style={face.eyes} />
             <Eye cx={122} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browR} browY={face.browYR ?? face.browY} side={1} style={face.eyes} />
-            {dog ? (
+            {emu ? (
+              <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
+                <path d="M 86 108 Q 100 100 118 106 L 150 116 Q 120 128 88 120 Z" fill="#3A3A3A" />
+                <path d="M 92 114 L 146 116" stroke="#6E6E6A" strokeWidth={2.5} />
+              </g>
+            ) : bear ? (
+              <g stroke={INK} strokeWidth={OUT}>
+                <ellipse cx={100} cy={120} rx={30} ry={20} fill={shade(skin, 32)} />
+                <path d="M 90 108 Q 100 102 110 108 Q 110 118 100 120 Q 90 118 90 108 Z" fill={INK} />
+              </g>
+            ) : dog ? (
               <g stroke={INK} strokeWidth={OUT}>
                 <ellipse cx={100} cy={118} rx={30} ry={20} fill={spec.trim === 'none' ? shade(skin, 12) : '#FFF4E2'} />
                 <path d="M 90 106 Q 100 100 110 106 Q 110 116 100 118 Q 90 116 90 106 Z" fill={INK} />

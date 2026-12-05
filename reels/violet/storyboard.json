@@ -1,0 +1,1318 @@
+{
+ "id": "violet",
+ "title": "Miss Unsinkable: Violet Jessop survived the Olympic, Titanic and Britannic",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1911,",
+  "biggest",
+  "rams",
+  "scratch.",
+  "Titanic.",
+  "iceberg.",
+  "Fifteen",
+  "die.",
+  "baby",
+  "snatches",
+  "Britannic.",
+  "mine.",
+  "fifty-five",
+  "toothbrush.",
+  "skull",
+  "Again.",
+  "disasters."
+ ],
+ "keywordsAlt": [
+  "Violet",
+  "Jessop",
+  "Olympic.",
+  "sixteen,",
+  "lap.",
+  "dawn,",
+  "nurses",
+  "1912.",
+  "1916.",
+  "jumps.",
+  "fractured.",
+  "away"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "scratch",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "requiem",
+   "from": "titanic",
+   "to": "snatch",
+   "gainDb": -19,
+   "fadeIn": 0.5,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "nurse",
+   "to": "jumps",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "survives",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "violet": {
+   "skin": "#F2CBA8",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1E2230",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#4A2E1E",
+   "height": 0.98,
+   "name": "Violet Jessop",
+   "role": "STEWARDESS"
+  },
+  "violetBaby": {
+   "skin": "#F2CBA8",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1E2230",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#4A2E1E",
+   "height": 0.98,
+   "name": "Violet Jessop",
+   "prop": "baby"
+  },
+  "violetNurse": {
+   "skin": "#F2CBA8",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C8323A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "hood",
+   "hair": "bun",
+   "hairColor": "#4A2E1E",
+   "height": 0.98,
+   "headgearColor": "#F4F1EA",
+   "name": "Violet Jessop",
+   "role": "NURSE"
+  },
+  "violetBrush": {
+   "skin": "#F2CBA8",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C8323A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "hood",
+   "hair": "bun",
+   "hairColor": "#4A2E1E",
+   "height": 0.98,
+   "headgearColor": "#F4F1EA",
+   "name": "Violet Jessop",
+   "prop": "toothbrush"
+  },
+  "officer": {
+   "name": "Officer",
+   "skin": "#E8C29A",
+   "outfit": "#1E2A44",
+   "outfitDark": "#141C30",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#141C30",
+   "hair": "short",
+   "hairColor": "#2A2018",
+   "beard": "mustache",
+   "height": 1.05
+  },
+  "motherBaby": {
+   "name": "Mother",
+   "skin": "#EAC29C",
+   "outfit": "#6A4A6A",
+   "outfitDark": "#4A2E4A",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#7A4A2A",
+   "height": 0.98,
+   "prop": "baby"
+  },
+  "soldier": {
+   "name": "Wounded soldier",
+   "skin": "#E2B898",
+   "outfit": "#7A7A4A",
+   "outfitDark": "#5A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 0.95
+  },
+  "pax": {
+   "name": "Passenger",
+   "skin": "#EAC29C",
+   "outfit": "#5A6E8A",
+   "outfitDark": "#3E4E66",
+   "trim": "#F2C14E",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#2A2C34",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "In 1911, stewardess Violet Jessop works on the biggest ship in the world.",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 600,
+     "y": 1290,
+     "scale": 0.95,
+     "variant": "olympic",
+     "text": "OLYMPIC"
+    }
+   ],
+   "characters": [
+    {
+     "who": "violet",
+     "x": 190,
+     "y": 1310,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "smug",
+       "pop": false,
+       "onWord": "biggest"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1911",
+     "title": "VIOLET JESSOP · STEWARDESS",
+     "onWord": "Violet",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "gainDb": -24,
+     "at": 0
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -20,
+     "onWord": "biggest"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "olympic",
+   "narration": "The Olympic.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.05,
+     "variant": "olympic",
+     "text": "OLYMPIC"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "pax",
+     "x": 280,
+     "y": 1520,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 180,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BIGGEST SHIP IN THE WORLD",
+     "title": "RMS OLYMPIC",
+     "onWord": "Olympic.",
+     "hold": 2.0,
+     "y": 520
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "Olympic."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "rammed",
+   "narration": "A warship rams it.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "rams"
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 640,
+     "y": 1290,
+     "scale": 0.9,
+     "variant": "olympic",
+     "text": "OLYMPIC",
+     "fireOnWord": "rams"
+    },
+    {
+     "kind": "destroyer",
+     "x": 150,
+     "y": 1300,
+     "scale": 0.7,
+     "drift": 60
+    }
+   ],
+   "characters": [
+    {
+     "who": "violet",
+     "x": 860,
+     "y": 1560,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "rams"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "rams"
+    },
+    {
+     "sfx": "hull-creak",
+     "gainDb": -16,
+     "onWord": "it."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "scratch",
+   "narration": "Violet walks away without a scratch.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "characters": [
+    {
+     "who": "violet",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "skeptical",
+     "walk": true,
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "scratch."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "NOT A SCRATCH",
+    "onWord": "scratch.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "footstep",
+     "gainDb": -18,
+     "onWord": "walks"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "scratch."
+    }
+   ],
+   "screenOk": [],
+   "delivery": "light"
+  },
+  {
+   "id": "titanic",
+   "narration": "The next spring, she joins its sister ship... the Titanic.",
+   "transition": "ink",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 560,
+     "y": 1290,
+     "scale": 0.95,
+     "variant": "olympic",
+     "text": "TITANIC",
+     "onWord": "sister",
+     "enter": "slide-right"
+    }
+   ],
+   "characters": [
+    {
+     "who": "violet",
+     "x": 190,
+     "y": 1310,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Titanic."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ITS SISTER SHIP",
+     "title": "TITANIC",
+     "onWord": "Titanic.",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "sister"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "Titanic."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "iceberg",
+   "narration": "April 1912. An iceberg.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "shakeOnWord": "iceberg."
+   },
+   "objects": [
+    {
+     "kind": "iceberg",
+     "x": 220,
+     "y": 1290,
+     "scale": 0.8,
+     "onWord": "An",
+     "enter": "slide-left"
+    },
+    {
+     "kind": "liner",
+     "x": 650,
+     "y": 1290,
+     "scale": 0.85,
+     "variant": "titanic",
+     "text": "TITANIC",
+     "fireOnWord": "iceberg."
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "APRIL 1912",
+     "title": "AN ICEBERG",
+     "onWord": "April",
+     "hold": 2.0,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ice-crack",
+     "gainDb": -10,
+     "onWord": "iceberg."
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "iceberg."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "sinks",
+   "narration": "Fifteen hundred people die.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 560,
+     "y": 1290,
+     "scale": 0.9,
+     "variant": "titanic",
+     "text": "TITANIC",
+     "fireAt": -2,
+     "sinkAfter": 2.6
+    },
+    {
+     "kind": "lifeboat",
+     "x": 160,
+     "y": 1420,
+     "scale": 0.45
+    },
+    {
+     "kind": "lifeboat",
+     "x": 900,
+     "y": 1440,
+     "scale": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "1,500",
+    "sub": "people died",
+    "onWord": "die.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "hull-creak",
+     "gainDb": -12,
+     "at": 0.2
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "die."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "lifeboat",
+   "narration": "Violet is ordered into lifeboat sixteen,",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "lifeboat",
+     "x": 540,
+     "y": 1450,
+     "scale": 1.3
+    }
+   ],
+   "characters": [
+    {
+     "who": "officer",
+     "x": 820,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "determined",
+     "pose": "point"
+    },
+    {
+     "who": "violet",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "ordered"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ORDERED INTO",
+     "title": "LIFEBOAT 16",
+     "onWord": "sixteen,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "ordered"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "baby",
+   "narration": "and an officer drops a baby into her lap.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     480,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "lifeboat",
+     "x": 540,
+     "y": 1480,
+     "scale": 1.3
+    },
+    {
+     "kind": "baby",
+     "x": 500,
+     "y": 1270,
+     "scale": 0.9,
+     "onWord": "drops",
+     "enter": "drop",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "officer",
+     "x": 860,
+     "y": 1180,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "determined",
+     "pose": "point"
+    },
+    {
+     "who": "violet",
+     "x": 460,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "baby"
+      },
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "lap."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "drops"
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -20,
+     "onWord": "lap."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "dawn",
+   "narration": "At dawn, on the rescue ship,",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#3E6A92"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 600,
+     "y": 1290,
+     "scale": 0.8,
+     "variant": "carpathia"
+    },
+    {
+     "kind": "lifeboat",
+     "x": 230,
+     "y": 1420,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "violetBaby",
+     "x": 230,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "rescue"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -22,
+     "onWord": "dawn,"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "snatch",
+   "narration": "a woman snatches the baby and runs, without a word.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#C9A77C"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "motherBaby",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "walk": true,
+     "onWord": "snatches",
+     "enter": "slide-left",
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "runs,"
+      }
+     ]
+    },
+    {
+     "who": "violet",
+     "x": 340,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "tender",
+     "pose": "arms-up",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "snatches"
+      },
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "word."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -14,
+     "onWord": "snatches"
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "runs,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "nurse",
+   "narration": "In the war, Violet nurses on the third sister.",
+   "transition": "whip",
+   "background": {
+    "kind": "interior",
+    "color": "#E8E0CC",
+    "ground": "#A89A80"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 820,
+     "y": 1300,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "violetNurse",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "nurses"
+      }
+     ]
+    },
+    {
+     "who": "soldier",
+     "x": 800,
+     "y": 1260,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "exhausted",
+     "bandage": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE WAR",
+     "title": "NURSE VIOLET",
+     "onWord": "nurses",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "shell",
+     "gainDb": -22,
+     "onWord": "war,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "britannic",
+   "narration": "The Britannic.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.0,
+     "variant": "britannic",
+     "text": "BRITANNIC"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE THIRD SISTER",
+     "title": "HMHS BRITANNIC",
+     "onWord": "Britannic.",
+     "hold": 1.8,
+     "y": 520
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "Britannic."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "mine",
+   "narration": "November 1916. A mine.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "mine."
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 620,
+     "y": 1290,
+     "scale": 0.9,
+     "variant": "britannic",
+     "text": "BRITANNIC",
+     "fireOnWord": "mine."
+    },
+    {
+     "kind": "mine",
+     "x": 170,
+     "y": 1330,
+     "scale": 0.8,
+     "fireOnWord": "mine."
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "NOVEMBER 1916",
+     "title": "A MINE",
+     "onWord": "November",
+     "hold": 2.0,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "depth-charge",
+     "gainDb": -8,
+     "onWord": "mine."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "sinks55",
+   "narration": "The ship sinks in fifty-five minutes.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 560,
+     "y": 1290,
+     "scale": 0.9,
+     "variant": "britannic",
+     "text": "BRITANNIC",
+     "fireAt": -1,
+     "sinkAfter": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "55 MINUTES",
+    "sub": "to the bottom",
+    "onWord": "fifty-five",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "hull-creak",
+     "gainDb": -12,
+     "onWord": "sinks"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "minutes."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "brush",
+   "narration": "Violet runs back for one thing... her toothbrush.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#D9C9A8",
+    "ground": "#8A6A4A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "toothbrush",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.2,
+     "onWord": "toothbrush.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "violetNurse",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "scared",
+     "walk": true,
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "one"
+      },
+      {
+       "expression": "smug",
+       "onWord": "toothbrush."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HER TOOTHBRUSH",
+    "onWord": "toothbrush.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -18,
+     "onWord": "runs"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -12,
+     "onWord": "toothbrush."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "jumps",
+   "narration": "She jumps. The sea drags her under. Her skull is fractured.",
+   "transition": "cut",
+   "background": {
+    "kind": "underwater"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "skull"
+   },
+   "characters": [
+    {
+     "who": "violetNurse",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "scared",
+     "pose": "arms-up",
+     "bandage": false,
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "drags"
+      },
+      {
+       "expression": "pain",
+       "pop": true,
+       "onWord": "skull"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "SKULL FRACTURED",
+    "onWord": "fractured.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "water-splash",
+     "gainDb": -10,
+     "onWord": "jumps."
+    },
+    {
+     "sfx": "hull-creak",
+     "gainDb": -14,
+     "onWord": "under."
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -8,
+     "onWord": "skull"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "survives",
+   "narration": "She survives. Again.",
+   "transition": "ink",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "lifeboat",
+     "x": 540,
+     "y": 1460,
+     "scale": 1.2
+    }
+   ],
+   "characters": [
+    {
+     "who": "violetNurse",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "survives."
+      },
+      {
+       "expression": "smug",
+       "onWord": "Again."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "AGAIN.",
+    "onWord": "Again.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "survives."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "Again."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "end",
+   "narration": "Three sisters. Three disasters. Violet walked away from all of them.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 200,
+     "y": 1060,
+     "scale": 0.34,
+     "variant": "olympic",
+     "text": "OLYMPIC",
+     "onWord": "sisters.",
+     "enter": "pop"
+    },
+    {
+     "kind": "liner",
+     "x": 540,
+     "y": 1060,
+     "scale": 0.34,
+     "variant": "titanic",
+     "text": "TITANIC",
+     "onWord": "sisters.",
+     "enter": "pop"
+    },
+    {
+     "kind": "liner",
+     "x": 880,
+     "y": 1060,
+     "scale": 0.34,
+     "variant": "britannic",
+     "text": "BRITANNIC",
+     "onWord": "sisters.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "violetBrush",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "smug",
+     "walk": true,
+     "bandage": true,
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "walked"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "3 DISASTERS",
+    "sub": "she walked away",
+    "onWord": "disasters.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "sisters."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "disasters."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "them."
+    }
+   ],
+   "delivery": "punchline"
+  }
+ ]
+}

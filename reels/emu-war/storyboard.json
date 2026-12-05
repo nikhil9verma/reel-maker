@@ -1,0 +1,1385 @@
+{
+ "id": "emu-war",
+ "title": "The Great Emu War of 1932: the army vs the emus",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1932.",
+  "problem.",
+  "Twenty",
+  "emus",
+  "army.",
+  "Three",
+  "Meredith.",
+  "Two",
+  "thousand",
+  "2nd.",
+  "battle.",
+  "split",
+  "range.",
+  "ambush",
+  "jams.",
+  "truck.",
+  "outrun",
+  "lookout,",
+  "eighty-six",
+  "bullets.",
+  "tanks.",
+  "won",
+  "war."
+ ],
+ "keywordsAlt": [
+  "Australia,",
+  "wheat.",
+  "government",
+  "guns.",
+  "groups...",
+  "dam.",
+  "walk",
+  "mount",
+  "warn",
+  "December",
+  "claims",
+  "kills,",
+  "nearly",
+  "invulnerability"
+ ],
+ "score": [
+  {
+   "track": "mischief",
+   "from": "hook",
+   "to": "three",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "battle",
+   "from": "guns",
+   "to": "jams",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mischief",
+   "from": "truck",
+   "to": "bullets",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "naval-fanfare",
+   "from": "tanks",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "meredith": {
+   "name": "Major Meredith",
+   "role": "COMMANDER",
+   "skin": "#E8C29A",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#5A3A2A",
+   "height": 1.05,
+   "beard": "mustache"
+  },
+  "gunner": {
+   "name": "Gunner",
+   "role": "ROYAL AUSTRALIAN ARTILLERY",
+   "skin": "#E8C29A",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#5A3A2A",
+   "height": 1.0
+  },
+  "gunner2": {
+   "name": "Gunner",
+   "role": "ROYAL AUSTRALIAN ARTILLERY",
+   "skin": "#EAC29C",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 1.0
+  },
+  "farmer": {
+   "name": "Farmer",
+   "skin": "#E8B890",
+   "outfit": "#3E5A8A",
+   "outfitDark": "#2A3E66",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#A8823A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "beard": "stubble",
+   "height": 1.0
+  },
+  "farmer2": {
+   "name": "Farmer",
+   "skin": "#EAC29C",
+   "outfit": "#7A4A2A",
+   "outfitDark": "#5A341E",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "emu": {
+   "name": "Emu",
+   "skin": "#7A6650",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#C8643A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 1.15,
+   "girth": 1.05,
+   "animal": "emu"
+  },
+  "emu2": {
+   "name": "Emu",
+   "skin": "#6A5A48",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#C8643A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 1.2,
+   "girth": 1.05,
+   "animal": "emu"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Western Australia, 1932.",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "wheat",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0
+    },
+    {
+     "kind": "cabin",
+     "x": 880,
+     "y": 1180,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "farmer",
+     "x": 400,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "WESTERN AUSTRALIA",
+     "title": "1932",
+     "onWord": "Australia,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -22,
+     "at": 0
+    },
+    {
+     "sfx": "wind",
+     "gainDb": -26,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "problem",
+   "narration": "The farmers have a problem.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "wheat",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "farmer",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "problem."
+      }
+     ]
+    },
+    {
+     "who": "farmer2",
+     "x": 720,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "problem."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "problem."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "emus",
+   "narration": "Twenty thousand emus are eating their wheat.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "wheat",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "variant": "eaten"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "emu",
+     "x": 80,
+     "y": 1220,
+     "rows": 1,
+     "cols": 7,
+     "spacingX": 150,
+     "scale": 0.45,
+     "facing": "right",
+     "expression": "smug",
+     "march": false
+    },
+    {
+     "who": "emu",
+     "x": 120,
+     "y": 1330,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 175,
+     "scale": 0.58,
+     "facing": "left",
+     "expression": "happy",
+     "march": false
+    }
+   ],
+   "stamp": {
+    "text": "20,000 EMUS",
+    "sub": "eating the wheat",
+    "onWord": "emus",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "onWord": "Twenty"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "emus"
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -18,
+     "onWord": "wheat."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "army",
+   "narration": "So the government sends in the army.",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "crowds": [
+    {
+     "who": "gunner",
+     "x": 200,
+     "y": 1310,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 320,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "determined",
+     "march": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE GOVERNMENT",
+     "title": "SENDS IN THE ARMY",
+     "onWord": "army.",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "onWord": "sends"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "army."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "three",
+   "narration": "Three soldiers, led by Major Meredith.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "meredith",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "Meredith."
+      }
+     ]
+    },
+    {
+     "who": "gunner",
+     "x": 230,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined"
+    },
+    {
+     "who": "gunner2",
+     "x": 850,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "3 SOLDIERS",
+     "title": "MAJOR MEREDITH",
+     "onWord": "Major",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -16,
+     "onWord": "Meredith."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "guns",
+   "narration": "Two machine guns. Ten thousand bullets.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "lewisgun",
+     "x": 300,
+     "y": 1300,
+     "scale": 0.9,
+     "onWord": "Two",
+     "enter": "pop"
+    },
+    {
+     "kind": "lewisgun",
+     "x": 780,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "left",
+     "onWord": "machine",
+     "enter": "pop"
+    },
+    {
+     "kind": "crates",
+     "x": 540,
+     "y": 1320,
+     "scale": 0.8,
+     "onWord": "Ten",
+     "enter": "drop"
+    }
+   ],
+   "stamp": {
+    "text": "10,000 BULLETS",
+    "onWord": "thousand",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "Two"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "guns."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "bullets."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "nov2",
+   "narration": "November 2nd. The first battle.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "wheat",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0,
+     "variant": "eaten"
+    },
+    {
+     "kind": "lewisgun",
+     "x": 300,
+     "y": 1300,
+     "scale": 0.85
+    }
+   ],
+   "crowds": [
+    {
+     "who": "emu",
+     "x": 560,
+     "y": 1200,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 130,
+     "scale": 0.42,
+     "facing": "left",
+     "expression": "skeptical",
+     "march": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "gunner",
+     "x": 170,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "battle."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "NOVEMBER 2ND",
+     "title": "THE FIRST BATTLE",
+     "onWord": "November",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "November"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "split",
+   "narration": "The emus split into small groups... and run out of range.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "split"
+   },
+   "objects": [
+    {
+     "kind": "lewisgun",
+     "x": 260,
+     "y": 1300,
+     "scale": 0.85,
+     "fireOnWord": "split"
+    }
+   ],
+   "characters": [
+    {
+     "who": "gunner",
+     "x": 130,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "range."
+      }
+     ]
+    },
+    {
+     "who": "emu",
+     "x": 620,
+     "y": 1260,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "scared",
+     "walk": true,
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "run"
+      }
+     ]
+    },
+    {
+     "who": "emu2",
+     "x": 820,
+     "y": 1200,
+     "scale": 0.6,
+     "facing": "left",
+     "expression": "scared",
+     "walk": true,
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "range."
+      }
+     ]
+    },
+    {
+     "who": "emu",
+     "x": 960,
+     "y": 1290,
+     "scale": 0.65,
+     "facing": "right",
+     "expression": "smug",
+     "walk": true
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -12,
+     "onWord": "split"
+    },
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -14,
+     "onWord": "run"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "ambush",
+   "narration": "Two days later, an ambush at a dam.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "pond",
+     "x": 600,
+     "y": 1290,
+     "scale": 1.0
+    },
+    {
+     "kind": "bush",
+     "x": 200,
+     "y": 1320,
+     "scale": 0.9,
+     "behind": false
+    },
+    {
+     "kind": "lewisgun",
+     "x": 230,
+     "y": 1290,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "meredith",
+     "x": 140,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "sly",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "ambush"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "TWO DAYS LATER",
+     "title": "AN AMBUSH AT A DAM",
+     "onWord": "ambush",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -16,
+     "onWord": "ambush"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "thousand",
+   "narration": "A thousand emus walk right in.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "pond",
+     "x": 560,
+     "y": 1290,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "emu",
+     "x": 80,
+     "y": 1210,
+     "rows": 1,
+     "cols": 7,
+     "spacingX": 150,
+     "scale": 0.42,
+     "facing": "right",
+     "expression": "happy",
+     "march": true
+    },
+    {
+     "who": "emu",
+     "x": 160,
+     "y": 1320,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 190,
+     "scale": 0.55,
+     "facing": "left",
+     "expression": "neutral",
+     "march": true
+    }
+   ],
+   "characters": [],
+   "stamp": {
+    "text": "1,000 EMUS",
+    "sub": "walk right in",
+    "onWord": "thousand",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -16,
+     "onWord": "walk"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "thousand"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "jams",
+   "narration": "The gun jams.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     420,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "lewisgun",
+     "x": 460,
+     "y": 1300,
+     "scale": 1.2,
+     "variant": "jammed",
+     "fireAt": 0.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gunner",
+     "x": 150,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "jams."
+      },
+      {
+       "expression": "angry",
+       "anger": true,
+       "onWord": "jams."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "IT JAMS",
+    "onWord": "jams.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -12,
+     "onWord": "gun"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -10,
+     "onWord": "jams."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "truck",
+   "narration": "So they mount a gun on a truck.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "truck",
+     "x": 420,
+     "y": 1310,
+     "scale": 1.1,
+     "onWord": "truck.",
+     "enter": "slide-left"
+    }
+   ],
+   "characters": [
+    {
+     "who": "meredith",
+     "x": 860,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "smug",
+       "pose": "point",
+       "onWord": "truck."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -18,
+     "onWord": "truck."
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "truck."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "outrun",
+   "narration": "The emus outrun the truck.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "truck",
+     "x": 260,
+     "y": 1320,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "emu",
+     "x": 720,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "walk": true,
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "outrun"
+      }
+     ]
+    },
+    {
+     "who": "emu2",
+     "x": 920,
+     "y": 1260,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "happy",
+     "walk": true
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "comedic-slide",
+     "gainDb": -14,
+     "onWord": "outrun"
+    },
+    {
+     "sfx": "boing",
+     "gainDb": -16,
+     "onWord": "truck."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "lookout",
+   "narration": "Each flock even keeps a lookout, to warn the others.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "boulder",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.0
+    },
+    {
+     "kind": "wheat",
+     "x": 540,
+     "y": 1400,
+     "scale": 1.0,
+     "variant": "eaten"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "emu",
+     "x": 120,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy",
+     "march": false
+    },
+    {
+     "who": "emu",
+     "x": 760,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.6,
+     "facing": "left",
+     "expression": "happy",
+     "march": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "emu2",
+     "x": 540,
+     "y": 1020,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "pose": "point",
+       "onWord": "warn"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "EACH FLOCK",
+     "title": "KEEPS A LOOKOUT",
+     "onWord": "lookout,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "lookout,"
+    },
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -14,
+     "onWord": "warn"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "kills",
+   "narration": "By December 10th, the major claims nine hundred and eighty-six kills,",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "calendar",
+     "x": 820,
+     "y": 1150,
+     "scale": 0.85,
+     "text": "NOV 2|DEC 10",
+     "variant": "1932",
+     "onWord": "December",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "meredith",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "smug",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "kills,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 10TH",
+     "title": "THE MAJOR CLAIMS",
+     "onWord": "December",
+     "hold": 2.2,
+     "y": 420
+    }
+   ],
+   "stamp": {
+    "text": "986 KILLS",
+    "onWord": "eighty-six",
+    "y": 640
+   },
+   "screenOk": [
+    "NOV 2",
+    "1932"
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "claims"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "kills,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "bullets",
+   "narration": "for nearly ten thousand bullets.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "crates",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.1
+    }
+   ],
+   "stamp": {
+    "text": "~10,000 BULLETS",
+    "sub": "nearly",
+    "onWord": "bullets.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -16,
+     "onWord": "ten"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "bullets."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "tanks",
+   "narration": "He admits the birds could face machine guns with the invulnerability of tanks.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 740,
+     "y": 1180,
+     "scale": 0.75,
+     "variant": "header:MAJOR MEREDITH",
+     "text": "\"THEY CAN|FACE MACHINE|GUNS WITH THE|INVULNERABILITY|OF TANKS\"",
+     "onWord": "admits",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "meredith",
+     "x": 260,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "talking": false,
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "birds"
+      },
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "tanks."
+      }
+     ]
+    },
+    {
+     "who": "emu",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "smug",
+     "onWord": "birds",
+     "enter": "pop"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "admits"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -16,
+     "onWord": "tanks."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "The emus won the war.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#C9733E"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "wheat",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "variant": "eaten"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "emu",
+     "x": 110,
+     "y": 1240,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 170,
+     "scale": 0.45,
+     "facing": "right",
+     "expression": "happy",
+     "march": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "emu",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "won"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "EMUS WIN",
+    "onWord": "war.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "onWord": "won"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "war."
+    }
+   ],
+   "delivery": "punchline"
+  }
+ ]
+}

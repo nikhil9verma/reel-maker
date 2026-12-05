@@ -1,0 +1,1535 @@
+{
+ "id": "wojtek",
+ "title": "Private Wojtek: the bear who joined the Polish army",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1942.",
+  "cub",
+  "vodka",
+  "Wojtek.",
+  "wrestles",
+  "beer,",
+  "cigarettes.",
+  "not",
+  "soldier.",
+  "Private",
+  "Cassino.",
+  "Shells",
+  "bear",
+  "single",
+  "corporal,",
+  "badge",
+  "1963.",
+  "Polish...",
+  "running."
+ ],
+ "keywordsAlt": [
+  "Iran,",
+  "Polish",
+  "orphaned",
+  "1944,",
+  "Italy...",
+  "allowed",
+  "rank",
+  "number.",
+  "crates",
+  "shell.",
+  "zoo",
+  "Scottish",
+  "old"
+ ],
+ "score": [
+  {
+   "track": "tender",
+   "from": "hook",
+   "to": "name",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "mischief",
+   "from": "wrestle",
+   "to": "private",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "battle",
+   "from": "cassino",
+   "to": "notone",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "corporal",
+   "to": "badge",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tender",
+   "from": "zoo",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.6,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "bear": {
+   "name": "Wojtek",
+   "role": "SYRIAN BROWN BEAR",
+   "skin": "#7A4E2E",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#3A2A1A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 1.05,
+   "girth": 1.2,
+   "animal": "bear"
+  },
+  "cub": {
+   "name": "Wojtek (cub)",
+   "role": "SYRIAN BROWN BEAR",
+   "skin": "#7A4E2E",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#3A2A1A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 0.7,
+   "girth": 1.1,
+   "animal": "bear"
+  },
+  "bearBeer": {
+   "name": "Wojtek",
+   "role": "SYRIAN BROWN BEAR",
+   "skin": "#7A4E2E",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#3A2A1A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 1.05,
+   "girth": 1.2,
+   "animal": "bear",
+   "prop": "beer"
+  },
+  "bearCrate": {
+   "name": "Wojtek",
+   "role": "CARRYING SHELLS",
+   "skin": "#7A4E2E",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#3A2A1A",
+   "headgear": "none",
+   "hair": "none",
+   "height": 1.05,
+   "girth": 1.2,
+   "animal": "bear",
+   "prop": "crate"
+  },
+  "bearSoldier": {
+   "name": "Wojtek",
+   "role": "PRIVATE, POLISH ARMY",
+   "skin": "#7A4E2E",
+   "outfit": "none",
+   "trim": "none",
+   "eyeColor": "#3A2A1A",
+   "headgear": "peaked-cap",
+   "hair": "none",
+   "height": 1.05,
+   "girth": 1.2,
+   "animal": "bear",
+   "headgearColor": "#6A5A34"
+  },
+  "soldier": {
+   "name": "Polish soldier",
+   "role": "POLISH ARMY",
+   "skin": "#E8C29A",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 1.0
+  },
+  "soldier2": {
+   "name": "Polish soldier",
+   "role": "POLISH ARMY",
+   "skin": "#EAC29C",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "height": 1.0,
+   "beard": "mustache"
+  },
+  "soldierVodka": {
+   "name": "Polish soldier",
+   "role": "POLISH ARMY",
+   "skin": "#E8C29A",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 1.0,
+   "prop": "vodka"
+  },
+  "soldierCig": {
+   "name": "Polish soldier",
+   "role": "POLISH ARMY",
+   "skin": "#E8C29A",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 1.0,
+   "prop": "cigarette"
+  },
+  "boy": {
+   "name": "Persian boy",
+   "skin": "#C99A70",
+   "outfit": "#E8DFC8",
+   "outfitDark": "#C9C3B4",
+   "trim": "#5A7A9A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.8
+  },
+  "brit": {
+   "name": "British officer",
+   "skin": "#EAC29C",
+   "outfit": "#6E6A4A",
+   "outfitDark": "#4E4A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#4E4A34",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "beard": "mustache",
+   "height": 1.05
+  },
+  "veteran": {
+   "name": "Old soldier",
+   "role": "POLISH ARMY",
+   "skin": "#E8C29A",
+   "outfit": "#5A6E5A",
+   "outfitDark": "#3E4E3E",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#C9C3B4",
+   "height": 1.0,
+   "beard": "mustache"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Iran, 1942.",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1260,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "soldier",
+     "x": 200,
+     "y": 1300,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 230,
+     "scale": 0.7,
+     "facing": "right",
+     "expression": "exhausted",
+     "march": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "IRAN, 1942",
+     "title": "POLISH SOLDIERS",
+     "onWord": "Iran,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "wind",
+     "gainDb": -24,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "buy",
+   "narration": "Polish soldiers buy an orphaned bear cub from a boy.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1260,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "boy",
+     "x": 260,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "sad"
+    },
+    {
+     "who": "cub",
+     "x": 470,
+     "y": 1300,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "orphaned"
+      },
+      {
+       "expression": "hopeful",
+       "pop": false,
+       "onWord": "buy"
+      }
+     ]
+    },
+    {
+     "who": "soldier",
+     "x": 800,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "cub"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "AN ORPHANED",
+     "title": "BROWN BEAR CUB",
+     "onWord": "orphaned",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -16,
+     "onWord": "buy"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "bottle",
+   "narration": "They feed him milk from a vodka bottle,",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#C9A77C"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 150,
+     "y": 1250,
+     "scale": 0.5
+    },
+    {
+     "kind": "cabin",
+     "x": 930,
+     "y": 1250,
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "soldierVodka",
+     "x": 680,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "tender",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "vodka"
+      }
+     ]
+    },
+    {
+     "who": "cub",
+     "x": 380,
+     "y": 1300,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "milk"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -18,
+     "onWord": "vodka"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "name",
+   "narration": "and name him Wojtek.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#C9A77C"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 150,
+     "y": 1250,
+     "scale": 0.5
+    },
+    {
+     "kind": "cabin",
+     "x": 930,
+     "y": 1250,
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "cub",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "Wojtek."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THEY NAME HIM",
+     "title": "WOJTEK",
+     "onWord": "Wojtek.",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Wojtek."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "wrestle",
+   "narration": "He wrestles the soldiers,",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#C9A77C"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "wrestles"
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 150,
+     "y": 1250,
+     "scale": 0.5
+    },
+    {
+     "kind": "cabin",
+     "x": 930,
+     "y": 1250,
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "bear",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "happy",
+     "pose": "arms-up",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "soldiers,"
+      }
+     ]
+    },
+    {
+     "who": "soldier",
+     "x": 720,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "shocked",
+     "pose": "arms-up",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "soldiers,"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "wrestles"
+    },
+    {
+     "sfx": "boing",
+     "gainDb": -16,
+     "onWord": "soldiers,"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "beer",
+   "narration": "drinks their beer, and even eats their cigarettes.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#C9A77C"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 150,
+     "y": 1250,
+     "scale": 0.5
+    },
+    {
+     "kind": "cabin",
+     "x": 930,
+     "y": 1250,
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "bearBeer",
+     "x": 400,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "happy",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "eats"
+      }
+     ]
+    },
+    {
+     "who": "soldierCig",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "neutral",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "eats"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS FAVOURITES",
+     "title": "BEER & CIGARETTES",
+     "onWord": "beer,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "beer,"
+    },
+    {
+     "sfx": "comedic-slide",
+     "gainDb": -16,
+     "onWord": "cigarettes."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "sail",
+   "narration": "In 1944, the army must sail to Italy...",
+   "transition": "ink",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 540,
+     "y": 1290,
+     "scale": 0.95,
+     "variant": "troop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1944",
+     "title": "SAILING TO ITALY",
+     "onWord": "Italy...",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "gainDb": -22,
+     "at": 0
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "sail"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "nopets",
+   "narration": "and pets are not allowed on board.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 540,
+     "y": 1100,
+     "scale": 0.7,
+     "variant": "troop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "brit",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "angry",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "angry",
+       "anger": true,
+       "onWord": "not"
+      }
+     ]
+    },
+    {
+     "who": "bear",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "allowed"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "NO PETS",
+    "sub": "not allowed on board",
+    "onWord": "allowed",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "not"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "allowed"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "enlist",
+   "narration": "So they make him a soldier.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#C9A77C"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 150,
+     "y": 1250,
+     "scale": 0.5
+    },
+    {
+     "kind": "cabin",
+     "x": 930,
+     "y": 1250,
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "bearSoldier",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "wave",
+       "onWord": "soldier."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "soldier."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "private",
+   "narration": "Private Wojtek. With a rank and a number.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "idcard",
+     "x": 540,
+     "y": 1150,
+     "scale": 1.3,
+     "text": "POLISH ARMY|NAME: WOJTEK|RANK: PRIVATE|NUMBER: ON FILE",
+     "onWord": "Private",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bearSoldier",
+     "x": 820,
+     "y": 1450,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "smug",
+     "onWord": "rank",
+     "enter": "pop"
+    }
+   ],
+   "stamp": {
+    "text": "PRIVATE WOJTEK",
+    "onWord": "Wojtek.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "Private"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Wojtek."
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "number."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "cassino",
+   "narration": "May 1944. Monte Cassino.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#B8C8D0",
+    "ground": "#8A8F6A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     900
+    ]
+   },
+   "objects": [
+    {
+     "kind": "abbey",
+     "x": 540,
+     "y": 1260,
+     "scale": 1.0,
+     "variant": "ruined"
+    },
+    {
+     "kind": "shellburst",
+     "x": 300,
+     "y": 1100,
+     "scale": 0.6
+    },
+    {
+     "kind": "shellburst",
+     "x": 800,
+     "y": 1000,
+     "scale": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MAY 1944",
+     "title": "MONTE CASSINO, ITALY",
+     "onWord": "Monte",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "shell",
+     "gainDb": -16,
+     "onWord": "May"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "Cassino."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "shells",
+   "narration": "Shells are falling everywhere.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#B8C8D0",
+    "ground": "#8A8F6A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "falling"
+   },
+   "objects": [
+    {
+     "kind": "abbey",
+     "x": 540,
+     "y": 1000,
+     "scale": 0.7,
+     "variant": "ruined"
+    },
+    {
+     "kind": "shellburst",
+     "x": 200,
+     "y": 1250,
+     "scale": 0.8
+    },
+    {
+     "kind": "shellburst",
+     "x": 540,
+     "y": 1150,
+     "scale": 0.7
+    },
+    {
+     "kind": "shellburst",
+     "x": 880,
+     "y": 1260,
+     "scale": 0.8
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1420,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "soldier",
+     "x": 320,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "terrified",
+     "sweat": true
+    },
+    {
+     "who": "soldier2",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "everywhere."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "shell",
+     "gainDb": -12,
+     "onWord": "Shells"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "falling"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -14,
+     "onWord": "everywhere."
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "carry",
+   "narration": "And soldiers swear they saw a bear carrying crates of shells...",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#B8C8D0",
+    "ground": "#8A8F6A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "crates",
+     "x": 180,
+     "y": 1300,
+     "scale": 0.9
+    },
+    {
+     "kind": "shellburst",
+     "x": 900,
+     "y": 1150,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "bearCrate",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "determined",
+     "walk": true,
+     "onWord": "bear",
+     "enter": "slide-left"
+    },
+    {
+     "who": "soldier",
+     "x": 900,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "bear"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MONTE CASSINO",
+     "title": "A BEAR CARRYING SHELLS",
+     "onWord": "carrying",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "bear"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "crates"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "notone",
+   "narration": "without dropping a single one.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#B8C8D0",
+    "ground": "#8A8F6A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "crates",
+     "x": 820,
+     "y": 1300,
+     "scale": 1.1
+    }
+   ],
+   "characters": [
+    {
+     "who": "bearCrate",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "single"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "NOT ONE DROPPED",
+    "onWord": "single",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "single"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "corporal",
+   "narration": "He is made a corporal,",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#C9A77C"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 150,
+     "y": 1250,
+     "scale": 0.5
+    },
+    {
+     "kind": "cabin",
+     "x": 930,
+     "y": 1250,
+     "scale": 0.45
+    }
+   ],
+   "crowds": [
+    {
+     "who": "soldier",
+     "x": 150,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.7,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "soldier2",
+     "x": 760,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.7,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bearSoldier",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "wave",
+       "onWord": "corporal,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "PROMOTED",
+     "title": "CORPORAL WOJTEK",
+     "onWord": "corporal,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "corporal,"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "badge",
+   "narration": "and his unit's new badge is a bear holding a shell.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "badge",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.4,
+     "onWord": "badge",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS UNIT'S NEW BADGE",
+     "title": "A BEAR HOLDING A SHELL",
+     "onWord": "badge",
+     "hold": 2.6,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "badge"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "shell."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "zoo",
+   "narration": "After the war, Wojtek lives in a Scottish zoo until 1963.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#C9D4DA",
+    "ground": "#7A9A5A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "zoo",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "bear",
+     "x": 330,
+     "y": 1250,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "zoo"
+      },
+      {
+       "expression": "exhausted",
+       "pop": false,
+       "onWord": "1963."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A ZOO IN SCOTLAND",
+     "title": "UNTIL 1963",
+     "onWord": "Scottish",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -22,
+     "onWord": "war,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "calls",
+   "narration": "And whenever an old soldier calls to him in Polish...",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9D4DA",
+    "ground": "#7A9A5A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "zoo",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "veteran",
+     "x": 800,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "tender",
+     "pose": "wave",
+     "talking": true,
+     "onWord": "old",
+     "enter": "slide-right",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "calls"
+      }
+     ]
+    },
+    {
+     "who": "bear",
+     "x": 300,
+     "y": 1250,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "Polish..."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footstep",
+     "gainDb": -18,
+     "onWord": "old"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "the bear comes running.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9D4DA",
+    "ground": "#7A9A5A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "zoo",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "bear",
+     "x": 480,
+     "y": 1250,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "walk": true,
+     "react": [
+      {
+       "expression": "relieved",
+       "pose": "arms-up",
+       "onWord": "running."
+      }
+     ]
+    },
+    {
+     "who": "veteran",
+     "x": 860,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "tender",
+     "tears": true,
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "running."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "COMES RUNNING",
+    "onWord": "running.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -18,
+     "onWord": "comes"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "running."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

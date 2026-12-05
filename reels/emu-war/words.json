@@ -1,0 +1,622 @@
+[
+{
+"text": "Western",
+"start": 0.144,
+"end": 0.913
+},
+{
+"text": "Australia,",
+"start": 0.913,
+"end": 1.808
+},
+{
+"text": "1932.",
+"start": 2.221,
+"end": 2.962
+},
+{
+"text": "The",
+"start": 4.249,
+"end": 4.403
+},
+{
+"text": "farmers",
+"start": 4.403,
+"end": 5.086
+},
+{
+"text": "have",
+"start": 5.095,
+"end": 5.249
+},
+{
+"text": "a",
+"start": 5.326,
+"end": 5.624
+},
+{
+"text": "problem.",
+"start": 5.634,
+"end": 5.999
+},
+{
+"text": "Twenty",
+"start": 5.999,
+"end": 6.438
+},
+{
+"text": "thousand",
+"start": 6.505,
+"end": 7.526
+},
+{
+"text": "emus",
+"start": 7.614,
+"end": 8.345
+},
+{
+"text": "are",
+"start": 8.384,
+"end": 8.499
+},
+{
+"text": "eating",
+"start": 8.614,
+"end": 9.066
+},
+{
+"text": "their",
+"start": 9.076,
+"end": 9.297
+},
+{
+"text": "wheat.",
+"start": 9.307,
+"end": 9.662
+},
+{
+"text": "So",
+"start": 9.908,
+"end": 10.129
+},
+{
+"text": "the",
+"start": 10.138,
+"end": 10.369
+},
+{
+"text": "government",
+"start": 10.369,
+"end": 10.898
+},
+{
+"text": "sends",
+"start": 10.975,
+"end": 11.42
+},
+{
+"text": "in",
+"start": 11.43,
+"end": 11.574
+},
+{
+"text": "the",
+"start": 11.584,
+"end": 11.805
+},
+{
+"text": "army.",
+"start": 11.814,
+"end": 12.161
+},
+{
+"text": "Three",
+"start": 12.508,
+"end": 12.96
+},
+{
+"text": "soldiers,",
+"start": 12.969,
+"end": 13.662
+},
+{
+"text": "led",
+"start": 13.787,
+"end": 14.085
+},
+{
+"text": "by",
+"start": 14.094,
+"end": 14.315
+},
+{
+"text": "Major",
+"start": 14.325,
+"end": 14.863
+},
+{
+"text": "Meredith.",
+"start": 14.863,
+"end": 15.479
+},
+{
+"text": "Two",
+"start": 15.727,
+"end": 16.112
+},
+{
+"text": "machine",
+"start": 16.112,
+"end": 16.717
+},
+{
+"text": "guns.",
+"start": 16.727,
+"end": 17.112
+},
+{
+"text": "Ten",
+"start": 17.336,
+"end": 17.884
+},
+{
+"text": "thousand",
+"start": 17.951,
+"end": 18.634
+},
+{
+"text": "bullets.",
+"start": 18.643,
+"end": 19.239
+},
+{
+"text": "November",
+"start": 19.393,
+"end": 20.044
+},
+{
+"text": "2nd.",
+"start": 20.054,
+"end": 20.41
+},
+{
+"text": "The",
+"start": 20.698,
+"end": 20.929
+},
+{
+"text": "first",
+"start": 20.929,
+"end": 21.15
+},
+{
+"text": "battle.",
+"start": 21.16,
+"end": 21.631
+},
+{
+"text": "The",
+"start": 21.823,
+"end": 21.967
+},
+{
+"text": "emus",
+"start": 21.977,
+"end": 22.66
+},
+{
+"text": "split",
+"start": 22.669,
+"end": 23.121
+},
+{
+"text": "into",
+"start": 23.131,
+"end": 23.352
+},
+{
+"text": "small",
+"start": 23.362,
+"end": 23.737
+},
+{
+"text": "groups...",
+"start": 23.746,
+"end": 24.294
+},
+{
+"text": "and",
+"start": 24.772,
+"end": 25.07
+},
+{
+"text": "run",
+"start": 25.08,
+"end": 25.378
+},
+{
+"text": "out",
+"start": 25.387,
+"end": 25.589
+},
+{
+"text": "of",
+"start": 25.618,
+"end": 25.916
+},
+{
+"text": "range.",
+"start": 25.926,
+"end": 26.253
+},
+{
+"text": "Two",
+"start": 26.402,
+"end": 26.623
+},
+{
+"text": "days",
+"start": 26.633,
+"end": 26.931
+},
+{
+"text": "later,",
+"start": 26.94,
+"end": 27.277
+},
+{
+"text": "an",
+"start": 27.387,
+"end": 27.54
+},
+{
+"text": "ambush",
+"start": 27.617,
+"end": 28.146
+},
+{
+"text": "at",
+"start": 28.156,
+"end": 28.3
+},
+{
+"text": "a",
+"start": 28.31,
+"end": 28.54
+},
+{
+"text": "dam.",
+"start": 28.54,
+"end": 28.848
+},
+{
+"text": "A",
+"start": 29.035,
+"end": 29.237
+},
+{
+"text": "thousand",
+"start": 29.265,
+"end": 29.852
+},
+{
+"text": "emus",
+"start": 29.881,
+"end": 30.496
+},
+{
+"text": "walk",
+"start": 30.496,
+"end": 31.025
+},
+{
+"text": "right",
+"start": 31.035,
+"end": 31.208
+},
+{
+"text": "in.",
+"start": 31.265,
+"end": 31.342
+},
+{
+"text": "The",
+"start": 31.512,
+"end": 31.742
+},
+{
+"text": "gun",
+"start": 31.742,
+"end": 32.088
+},
+{
+"text": "jams.",
+"start": 32.127,
+"end": 32.675
+},
+{
+"text": "So",
+"start": 32.843,
+"end": 33.055
+},
+{
+"text": "they",
+"start": 33.064,
+"end": 33.209
+},
+{
+"text": "mount",
+"start": 33.218,
+"end": 33.439
+},
+{
+"text": "a",
+"start": 33.449,
+"end": 33.516
+},
+{
+"text": "gun",
+"start": 33.526,
+"end": 33.747
+},
+{
+"text": "on",
+"start": 33.757,
+"end": 33.911
+},
+{
+"text": "a",
+"start": 33.911,
+"end": 34.064
+},
+{
+"text": "truck.",
+"start": 34.064,
+"end": 34.401
+},
+{
+"text": "The",
+"start": 34.617,
+"end": 34.8
+},
+{
+"text": "emus",
+"start": 34.848,
+"end": 35.483
+},
+{
+"text": "outrun",
+"start": 35.617,
+"end": 36.146
+},
+{
+"text": "the",
+"start": 36.156,
+"end": 36.377
+},
+{
+"text": "truck.",
+"start": 36.387,
+"end": 36.752
+},
+{
+"text": "Each",
+"start": 36.893,
+"end": 37.262
+},
+{
+"text": "flock",
+"start": 37.271,
+"end": 37.656
+},
+{
+"text": "even",
+"start": 37.733,
+"end": 37.944
+},
+{
+"text": "keeps",
+"start": 37.963,
+"end": 38.185
+},
+{
+"text": "a",
+"start": 38.194,
+"end": 38.415
+},
+{
+"text": "lookout,",
+"start": 38.425,
+"end": 38.887
+},
+{
+"text": "to",
+"start": 39.04,
+"end": 39.271
+},
+{
+"text": "warn",
+"start": 39.271,
+"end": 39.646
+},
+{
+"text": "the",
+"start": 39.656,
+"end": 39.877
+},
+{
+"text": "others.",
+"start": 39.887,
+"end": 40.165
+},
+{
+"text": "By",
+"start": 40.327,
+"end": 40.507
+},
+{
+"text": "December",
+"start": 40.516,
+"end": 40.911
+},
+{
+"text": "10th,",
+"start": 40.978,
+"end": 41.353
+},
+{
+"text": "the",
+"start": 41.433,
+"end": 41.433
+},
+{
+"text": "major",
+"start": 41.491,
+"end": 41.876
+},
+{
+"text": "claims",
+"start": 41.953,
+"end": 42.405
+},
+{
+"text": "nine",
+"start": 42.405,
+"end": 42.677
+},
+{
+"text": "hundred",
+"start": 42.701,
+"end": 43.177
+},
+{
+"text": "and",
+"start": 43.219,
+"end": 43.423
+},
+{
+"text": "eighty-six",
+"start": 43.44,
+"end": 44.054
+},
+{
+"text": "kills,",
+"start": 44.107,
+"end": 44.549
+},
+{
+"text": "for",
+"start": 44.71,
+"end": 44.894
+},
+{
+"text": "nearly",
+"start": 44.904,
+"end": 45.115
+},
+{
+"text": "ten",
+"start": 45.115,
+"end": 45.352
+},
+{
+"text": "thousand",
+"start": 45.372,
+"end": 46.003
+},
+{
+"text": "bullets.",
+"start": 46.058,
+"end": 46.625
+},
+{
+"text": "He",
+"start": 46.782,
+"end": 46.82
+},
+{
+"text": "admits",
+"start": 46.936,
+"end": 47.464
+},
+{
+"text": "the",
+"start": 47.474,
+"end": 47.695
+},
+{
+"text": "birds",
+"start": 47.705,
+"end": 48.157
+},
+{
+"text": "could",
+"start": 48.166,
+"end": 48.311
+},
+{
+"text": "face",
+"start": 48.32,
+"end": 48.628
+},
+{
+"text": "machine",
+"start": 48.628,
+"end": 49.157
+},
+{
+"text": "guns",
+"start": 49.166,
+"end": 49.532
+},
+{
+"text": "with",
+"start": 49.628,
+"end": 49.772
+},
+{
+"text": "the",
+"start": 49.782,
+"end": 49.926
+},
+{
+"text": "invulnerability",
+"start": 50.012,
+"end": 50.993
+},
+{
+"text": "of",
+"start": 51.166,
+"end": 51.311
+},
+{
+"text": "tanks.",
+"start": 51.397,
+"end": 51.955
+},
+{
+"text": "The",
+"start": 52.095,
+"end": 52.316
+},
+{
+"text": "emus",
+"start": 52.326,
+"end": 52.961
+},
+{
+"text": "won",
+"start": 53.051,
+"end": 53.484
+},
+{
+"text": "the",
+"start": 53.512,
+"end": 53.647
+},
+{
+"text": "war.",
+"start": 53.666,
+"end": 54.176
+}
+]

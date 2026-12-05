@@ -50,7 +50,7 @@ export type Headgear =
 
 export type Hair = 'none' | 'short' | 'long' | 'bun' | 'curly';
 export type Beard = 'none' | 'stubble' | 'short' | 'long' | 'mustache' | 'braided';
-export type Prop = 'none' | 'spear' | 'sword' | 'scroll' | 'shield' | 'torch' | 'cigar' | 'map' | 'goblet' | 'rifle' | 'telescope' | 'orb';
+export type Prop = 'none' | 'spear' | 'sword' | 'scroll' | 'shield' | 'torch' | 'cigar' | 'map' | 'goblet' | 'rifle' | 'telescope' | 'orb' | 'hammer' | 'baby' | 'toothbrush' | 'crate' | 'rod' | 'vodka' | 'beer' | 'pipe' | 'drum' | 'cigarette';
 
 /** Reference sheet for one character. Keep these stable across a reel (and a series). */
 export interface CharacterSpec {
@@ -78,7 +78,7 @@ export interface CharacterSpec {
   /** 1 = standard. Wider for heavy characters. */
   girth?: number;
   /** Animal variant of the pawn silhouette (no costume, animal features). */
-  animal?: 'pig' | 'dog';
+  animal?: 'pig' | 'dog' | 'bear' | 'emu';
 }
 
 export interface ReactCue {

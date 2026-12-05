@@ -3,6 +3,7 @@ import {interpolate, random, spring, useVideoConfig} from 'remotion';
 import {fonts, INK, palette} from '../brand/theme';
 import type {SceneObject} from '../lib/types';
 import {BOX2, renderObject2} from './Objects2';
+import {BOX3} from './Objects3';
 
 /**
  * Drawn set pieces in the brand style (ink-navy outline, flat fill, one shadow tone).
@@ -1379,7 +1380,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
   dy += (o.fall ?? 0) * (t - sceneStart);
   if (o.bob) dy += Math.sin(t * 2.2 + idx) * 8;
   const rot = o.bob ? Math.sin(t * 1.7 + idx) * 1.5 : 0;
-  const [w, h] = BOX[o.kind] ?? BOX2[o.kind] ?? [300, 300];
+  const [w, h] = BOX[o.kind] ?? BOX2[o.kind] ?? BOX3[o.kind] ?? [300, 300];
   const scale = (o.scale ?? 1) * sc;
   const flip = o.facing === 'left' ? `translate(${w} 0) scale(-1 1)` : '';
   const tt = t - sceneStart;

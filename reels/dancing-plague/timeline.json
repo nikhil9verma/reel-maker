@@ -1,0 +1,2937 @@
+{
+  "id": "dancing-plague",
+  "fps": 30,
+  "duration": 58.666666666666664,
+  "words": [
+    {
+      "text": "Strasbourg,",
+      "start": 0.139,
+      "end": 1.037
+    },
+    {
+      "text": "July",
+      "start": 1.466,
+      "end": 2.132
+    },
+    {
+      "text": "1518.",
+      "start": 2.132,
+      "end": 3.012
+    },
+    {
+      "text": "A",
+      "start": 4.194,
+      "end": 4.406
+    },
+    {
+      "text": "woman",
+      "start": 4.416,
+      "end": 4.925
+    },
+    {
+      "text": "steps",
+      "start": 4.934,
+      "end": 5.444
+    },
+    {
+      "text": "into",
+      "start": 5.453,
+      "end": 5.74
+    },
+    {
+      "text": "the",
+      "start": 5.749,
+      "end": 6.036
+    },
+    {
+      "text": "street...",
+      "start": 6.045,
+      "end": 6.434
+    },
+    {
+      "text": "and",
+      "start": 6.852,
+      "end": 7.287
+    },
+    {
+      "text": "starts",
+      "start": 7.296,
+      "end": 7.806
+    },
+    {
+      "text": "to",
+      "start": 7.888,
+      "end": 8.075
+    },
+    {
+      "text": "dance.",
+      "start": 8.084,
+      "end": 8.825
+    },
+    {
+      "text": "No",
+      "start": 9,
+      "end": 9.435
+    },
+    {
+      "text": "music.",
+      "start": 9.444,
+      "end": 9.889
+    },
+    {
+      "text": "No",
+      "start": 10.074,
+      "end": 10.509
+    },
+    {
+      "text": "joy.",
+      "start": 10.519,
+      "end": 10.963
+    },
+    {
+      "text": "She",
+      "start": 11.274,
+      "end": 11.57
+    },
+    {
+      "text": "simply",
+      "start": 11.57,
+      "end": 12.228
+    },
+    {
+      "text": "cannot",
+      "start": 12.237,
+      "end": 12.969
+    },
+    {
+      "text": "stop.",
+      "start": 13.2,
+      "end": 13.422
+    },
+    {
+      "text": "She",
+      "start": 13.569,
+      "end": 13.781
+    },
+    {
+      "text": "dances",
+      "start": 13.791,
+      "end": 14.457
+    },
+    {
+      "text": "for",
+      "start": 14.457,
+      "end": 14.67
+    },
+    {
+      "text": "days,",
+      "start": 14.68,
+      "end": 15.263
+    },
+    {
+      "text": "collapses...",
+      "start": 15.357,
+      "end": 16.316
+    },
+    {
+      "text": "then",
+      "start": 16.612,
+      "end": 16.825
+    },
+    {
+      "text": "gets",
+      "start": 16.908,
+      "end": 17.195
+    },
+    {
+      "text": "up",
+      "start": 17.205,
+      "end": 17.492
+    },
+    {
+      "text": "and",
+      "start": 17.501,
+      "end": 17.631
+    },
+    {
+      "text": "dances",
+      "start": 17.649,
+      "end": 18.529
+    },
+    {
+      "text": "again.",
+      "start": 18.538,
+      "end": 18.881
+    },
+    {
+      "text": "Within",
+      "start": 19.032,
+      "end": 19.408
+    },
+    {
+      "text": "a",
+      "start": 19.418,
+      "end": 19.631
+    },
+    {
+      "text": "week,",
+      "start": 19.64,
+      "end": 20.12
+    },
+    {
+      "text": "more",
+      "start": 20.13,
+      "end": 20.5
+    },
+    {
+      "text": "than",
+      "start": 20.5,
+      "end": 20.667
+    },
+    {
+      "text": "thirty",
+      "start": 20.722,
+      "end": 21.194
+    },
+    {
+      "text": "people",
+      "start": 21.315,
+      "end": 21.602
+    },
+    {
+      "text": "have",
+      "start": 21.611,
+      "end": 21.87
+    },
+    {
+      "text": "joined",
+      "start": 21.907,
+      "end": 22.472
+    },
+    {
+      "text": "her.",
+      "start": 22.5,
+      "end": 22.546
+    },
+    {
+      "text": "Within",
+      "start": 22.623,
+      "end": 23.058
+    },
+    {
+      "text": "a",
+      "start": 23.068,
+      "end": 23.355
+    },
+    {
+      "text": "month...",
+      "start": 23.364,
+      "end": 23.614
+    },
+    {
+      "text": "about",
+      "start": 24.076,
+      "end": 24.511
+    },
+    {
+      "text": "four",
+      "start": 24.511,
+      "end": 25.356
+    },
+    {
+      "text": "hundred.",
+      "start": 25.431,
+      "end": 26.079
+    },
+    {
+      "text": "The",
+      "start": 26.079,
+      "end": 26.224
+    },
+    {
+      "text": "city's",
+      "start": 26.233,
+      "end": 26.743
+    },
+    {
+      "text": "doctors",
+      "start": 26.752,
+      "end": 27.27
+    },
+    {
+      "text": "have",
+      "start": 27.27,
+      "end": 27.483
+    },
+    {
+      "text": "a",
+      "start": 27.493,
+      "end": 27.715
+    },
+    {
+      "text": "cure.",
+      "start": 27.715,
+      "end": 28.131
+    },
+    {
+      "text": "More",
+      "start": 28.378,
+      "end": 28.896
+    },
+    {
+      "text": "dancing.",
+      "start": 28.896,
+      "end": 29.707
+    },
+    {
+      "text": "So",
+      "start": 29.875,
+      "end": 30.088
+    },
+    {
+      "text": "the",
+      "start": 30.097,
+      "end": 30.236
+    },
+    {
+      "text": "council",
+      "start": 30.245,
+      "end": 30.755
+    },
+    {
+      "text": "builds",
+      "start": 30.764,
+      "end": 31.051
+    },
+    {
+      "text": "a",
+      "start": 31.06,
+      "end": 31.199
+    },
+    {
+      "text": "wooden",
+      "start": 31.208,
+      "end": 31.644
+    },
+    {
+      "text": "stage,",
+      "start": 31.653,
+      "end": 32.227
+    },
+    {
+      "text": "and",
+      "start": 32.245,
+      "end": 32.532
+    },
+    {
+      "text": "hires",
+      "start": 32.542,
+      "end": 32.903
+    },
+    {
+      "text": "musicians",
+      "start": 32.912,
+      "end": 33.69
+    },
+    {
+      "text": "to",
+      "start": 33.727,
+      "end": 34.023
+    },
+    {
+      "text": "keep",
+      "start": 34.023,
+      "end": 34.236
+    },
+    {
+      "text": "them",
+      "start": 34.245,
+      "end": 34.532
+    },
+    {
+      "text": "moving.",
+      "start": 34.542,
+      "end": 34.884
+    },
+    {
+      "text": "It",
+      "start": 35.049,
+      "end": 35.262
+    },
+    {
+      "text": "only",
+      "start": 35.271,
+      "end": 35.558
+    },
+    {
+      "text": "makes",
+      "start": 35.568,
+      "end": 36.077
+    },
+    {
+      "text": "things",
+      "start": 36.086,
+      "end": 36.373
+    },
+    {
+      "text": "worse.",
+      "start": 36.382,
+      "end": 37.073
+    },
+    {
+      "text": "Dancers",
+      "start": 37.082,
+      "end": 37.629
+    },
+    {
+      "text": "faint",
+      "start": 37.675,
+      "end": 38.119
+    },
+    {
+      "text": "in",
+      "start": 38.119,
+      "end": 38.268
+    },
+    {
+      "text": "the",
+      "start": 38.268,
+      "end": 38.332
+    },
+    {
+      "text": "summer",
+      "start": 38.342,
+      "end": 38.703
+    },
+    {
+      "text": "heat,",
+      "start": 38.712,
+      "end": 39.24
+    },
+    {
+      "text": "and",
+      "start": 39.305,
+      "end": 39.444
+    },
+    {
+      "text": "one",
+      "start": 39.453,
+      "end": 39.666
+    },
+    {
+      "text": "chronicle",
+      "start": 39.675,
+      "end": 40.268
+    },
+    {
+      "text": "says",
+      "start": 40.268,
+      "end": 40.629
+    },
+    {
+      "text": "some",
+      "start": 40.638,
+      "end": 40.851
+    },
+    {
+      "text": "danced",
+      "start": 40.86,
+      "end": 41.592
+    },
+    {
+      "text": "until",
+      "start": 41.601,
+      "end": 42.129
+    },
+    {
+      "text": "they",
+      "start": 42.194,
+      "end": 42.381
+    },
+    {
+      "text": "died.",
+      "start": 42.391,
+      "end": 42.881
+    },
+    {
+      "text": "At",
+      "start": 43.042,
+      "end": 43.401
+    },
+    {
+      "text": "last,",
+      "start": 43.41,
+      "end": 43.975
+    },
+    {
+      "text": "the",
+      "start": 44.003,
+      "end": 44.04
+    },
+    {
+      "text": "dancers",
+      "start": 44.151,
+      "end": 44.734
+    },
+    {
+      "text": "are",
+      "start": 44.744,
+      "end": 44.79
+    },
+    {
+      "text": "carted",
+      "start": 44.892,
+      "end": 45.281
+    },
+    {
+      "text": "to",
+      "start": 45.336,
+      "end": 45.447
+    },
+    {
+      "text": "a",
+      "start": 45.484,
+      "end": 45.623
+    },
+    {
+      "text": "shrine",
+      "start": 45.632,
+      "end": 46.077
+    },
+    {
+      "text": "of",
+      "start": 46.077,
+      "end": 46.225
+    },
+    {
+      "text": "Saint",
+      "start": 46.225,
+      "end": 46.475
+    },
+    {
+      "text": "Vitus,",
+      "start": 46.521,
+      "end": 47.299
+    },
+    {
+      "text": "for",
+      "start": 47.336,
+      "end": 47.549
+    },
+    {
+      "text": "red",
+      "start": 47.558,
+      "end": 47.929
+    },
+    {
+      "text": "shoes",
+      "start": 47.929,
+      "end": 48.595
+    },
+    {
+      "text": "and",
+      "start": 48.595,
+      "end": 48.892
+    },
+    {
+      "text": "prayers.",
+      "start": 48.892,
+      "end": 49.41
+    },
+    {
+      "text": "And",
+      "start": 49.649,
+      "end": 49.686
+    },
+    {
+      "text": "slowly...",
+      "start": 49.797,
+      "end": 50.538
+    },
+    {
+      "text": "the",
+      "start": 50.878,
+      "end": 51.091
+    },
+    {
+      "text": "dancing",
+      "start": 51.1,
+      "end": 51.952
+    },
+    {
+      "text": "stops.",
+      "start": 51.989,
+      "end": 52.563
+    },
+    {
+      "text": "Five",
+      "start": 52.831,
+      "end": 53.415
+    },
+    {
+      "text": "hundred",
+      "start": 53.424,
+      "end": 54.007
+    },
+    {
+      "text": "years",
+      "start": 54.017,
+      "end": 54.304
+    },
+    {
+      "text": "later,",
+      "start": 54.313,
+      "end": 55.128
+    },
+    {
+      "text": "nobody",
+      "start": 55.128,
+      "end": 55.637
+    },
+    {
+      "text": "knows",
+      "start": 55.646,
+      "end": 56.081
+    },
+    {
+      "text": "for",
+      "start": 56.091,
+      "end": 56.387
+    },
+    {
+      "text": "sure",
+      "start": 56.387,
+      "end": 56.628
+    },
+    {
+      "text": "why",
+      "start": 56.683,
+      "end": 56.97
+    },
+    {
+      "text": "it",
+      "start": 56.98,
+      "end": 57.267
+    },
+    {
+      "text": "started.",
+      "start": 57.35,
+      "end": 57.757
+    }
+  ],
+  "keywords": [
+    "1518.",
+    "dance.",
+    "stop.",
+    "days,",
+    "collapses...",
+    "again.",
+    "thirty",
+    "four",
+    "hundred.",
+    "cure.",
+    "dancing.",
+    "stage,",
+    "musicians",
+    "worse.",
+    "faint",
+    "died.",
+    "Vitus,",
+    "red",
+    "stops.",
+    "why"
+  ],
+  "keywordsAlt": [
+    "Strasbourg,",
+    "woman",
+    "music.",
+    "joy.",
+    "week,",
+    "month...",
+    "doctors",
+    "council",
+    "heat,",
+    "chronicle",
+    "carted",
+    "prayers.",
+    "Five",
+    "nobody"
+  ],
+  "cast": {
+    "frau": {
+      "name": "The first dancer",
+      "role": "STRASBOURG, 1518",
+      "skin": "#F0C8A4",
+      "outfit": "#3E6A8A",
+      "outfitDark": "#2A4E6A",
+      "trim": "#F4F1EA",
+      "eyeColor": "#4A6A3A",
+      "headgear": "hood",
+      "headgearColor": "#F4F1EA",
+      "hair": "none",
+      "height": 0.98
+    },
+    "towns": {
+      "name": "Townsman",
+      "skin": "#E8C29A",
+      "outfit": "#8A5A3A",
+      "outfitDark": "#6A3E24",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#5A3A2A",
+      "beard": "short",
+      "height": 1
+    },
+    "towns2": {
+      "name": "Townswoman",
+      "skin": "#EAC29C",
+      "outfit": "#7A3A4A",
+      "outfitDark": "#5A2A34",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#E8DFC8",
+      "hair": "none",
+      "height": 0.95
+    },
+    "doctor": {
+      "name": "City physician",
+      "role": "DOCTOR",
+      "skin": "#E8C29A",
+      "outfit": "#2A2A3A",
+      "outfitDark": "#1A1A26",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "wide-hat",
+      "headgearColor": "#1A1A26",
+      "hair": "long",
+      "hairColor": "#7A6A5A",
+      "beard": "long",
+      "height": 1.05
+    },
+    "councillor": {
+      "name": "Councillor",
+      "role": "CITY COUNCIL",
+      "skin": "#EAC29C",
+      "outfit": "#7A2A2A",
+      "outfitDark": "#5A1E1E",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "bicorne",
+      "headgearColor": "#2A2A2A",
+      "hair": "short",
+      "hairColor": "#3A2A1A",
+      "beard": "mustache",
+      "height": 1
+    },
+    "piper": {
+      "name": "Piper",
+      "skin": "#E8C29A",
+      "outfit": "#2F6B45",
+      "outfitDark": "#1F4B30",
+      "trim": "#F2C14E",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#C8323A",
+      "hair": "none",
+      "height": 0.95,
+      "prop": "pipe"
+    },
+    "drummer": {
+      "name": "Drummer",
+      "skin": "#E2B898",
+      "outfit": "#C9A23A",
+      "outfitDark": "#9A7A2A",
+      "trim": "#C8323A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "curly",
+      "hairColor": "#5A3A2A",
+      "height": 0.95,
+      "prop": "drum"
+    },
+    "priest": {
+      "name": "Priest",
+      "skin": "#E8C29A",
+      "outfit": "#3A3A4A",
+      "outfitDark": "#2A2A34",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#3A3A4A",
+      "hair": "none",
+      "beard": "short",
+      "height": 1
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Strasbourg, July 1518.",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "crowds": [
+        {
+          "who": "towns",
+          "x": 170,
+          "y": 1320,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 240,
+          "scale": 0.65,
+          "facing": "right",
+          "expression": "neutral"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "STRASBOURG",
+          "title": "JULY 1518",
+          "onWord": "Strasbourg,",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -22,
+          "at": 0
+        },
+        {
+          "sfx": "birds",
+          "gainDb": -26,
+          "at": 0
+        }
+      ],
+      "delivery": "light",
+      "start": 0,
+      "end": 4.074,
+      "words": [
+        {
+          "text": "Strasbourg,",
+          "start": 0.139,
+          "end": 1.037
+        },
+        {
+          "text": "July",
+          "start": 1.466,
+          "end": 2.132
+        },
+        {
+          "text": "1518.",
+          "start": 2.132,
+          "end": 3.012
+        }
+      ],
+      "t": {
+        "label:0": 0.139
+      }
+    },
+    {
+      "id": "steps",
+      "narration": "A woman steps into the street... and starts to dance.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "neutral",
+          "walk": true,
+          "react": [
+            {
+              "expression": "shocked",
+              "pose": "arms-up",
+              "onWord": "dance."
+            }
+          ]
+        },
+        {
+          "who": "towns",
+          "x": 180,
+          "y": 1300,
+          "scale": 0.9,
+          "facing": "right",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "dance."
+            }
+          ]
+        },
+        {
+          "who": "towns2",
+          "x": 900,
+          "y": 1300,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "skeptical",
+              "onWord": "dance."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footstep",
+          "gainDb": -16,
+          "onWord": "steps"
+        },
+        {
+          "sfx": "boing",
+          "gainDb": -16,
+          "onWord": "dance."
+        }
+      ],
+      "delivery": "normal",
+      "start": 4.074,
+      "end": 8.88,
+      "words": [
+        {
+          "text": "A",
+          "start": 4.194,
+          "end": 4.406
+        },
+        {
+          "text": "woman",
+          "start": 4.416,
+          "end": 4.925
+        },
+        {
+          "text": "steps",
+          "start": 4.934,
+          "end": 5.444
+        },
+        {
+          "text": "into",
+          "start": 5.453,
+          "end": 5.74
+        },
+        {
+          "text": "the",
+          "start": 5.749,
+          "end": 6.036
+        },
+        {
+          "text": "street...",
+          "start": 6.045,
+          "end": 6.434
+        },
+        {
+          "text": "and",
+          "start": 6.852,
+          "end": 7.287
+        },
+        {
+          "text": "starts",
+          "start": 7.296,
+          "end": 7.806
+        },
+        {
+          "text": "to",
+          "start": 7.888,
+          "end": 8.075
+        },
+        {
+          "text": "dance.",
+          "start": 8.084,
+          "end": 8.825
+        }
+      ],
+      "t": {
+        "react:0:0": 8.084,
+        "react:1:0": 8.084,
+        "react:2:0": 8.084
+      }
+    },
+    {
+      "id": "nostop",
+      "narration": "No music. No joy. She simply cannot stop.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "stop."
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.35,
+          "facing": "right",
+          "expression": "scared",
+          "walk": true,
+          "react": [
+            {
+              "expression": "scared",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "music."
+            },
+            {
+              "expression": "scared",
+              "pose": "wave",
+              "pop": true,
+              "onWord": "joy."
+            },
+            {
+              "expression": "scared",
+              "pose": "shrug",
+              "pop": true,
+              "onWord": "simply"
+            },
+            {
+              "expression": "scared",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "cannot"
+            },
+            {
+              "expression": "scared",
+              "pose": "point",
+              "pop": true,
+              "onWord": "stop."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "CANNOT STOP",
+        "onWord": "stop.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "No"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -14,
+          "onWord": "stop."
+        }
+      ],
+      "delivery": "tense",
+      "start": 8.88,
+      "end": 13.449000000000002,
+      "words": [
+        {
+          "text": "No",
+          "start": 9,
+          "end": 9.435
+        },
+        {
+          "text": "music.",
+          "start": 9.444,
+          "end": 9.889
+        },
+        {
+          "text": "No",
+          "start": 10.074,
+          "end": 10.509
+        },
+        {
+          "text": "joy.",
+          "start": 10.519,
+          "end": 10.963
+        },
+        {
+          "text": "She",
+          "start": 11.274,
+          "end": 11.57
+        },
+        {
+          "text": "simply",
+          "start": 11.57,
+          "end": 12.228
+        },
+        {
+          "text": "cannot",
+          "start": 12.237,
+          "end": 12.969
+        },
+        {
+          "text": "stop.",
+          "start": 13.2,
+          "end": 13.422
+        }
+      ],
+      "t": {
+        "punch": 13.2,
+        "react:0:0": 9.444,
+        "react:0:1": 10.519,
+        "react:0:2": 11.57,
+        "react:0:3": 12.237,
+        "react:0:4": 13.2,
+        "shake": 13.2
+      }
+    },
+    {
+      "id": "days",
+      "narration": "She dances for days, collapses...",
+      "transition": "ink",
+      "background": {
+        "kind": "night",
+        "ground": "#6A6052"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1,
+          "variant": "night"
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "exhausted",
+          "walk": true,
+          "react": [
+            {
+              "expression": "exhausted",
+              "pose": "shrug",
+              "onWord": "days,"
+            },
+            {
+              "expression": "pain",
+              "pose": "idle",
+              "sweat": true,
+              "onWord": "collapses..."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DAY AFTER DAY",
+          "title": "SHE KEEPS DANCING",
+          "onWord": "days,",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "collapses..."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 13.449000000000002,
+      "end": 16.491999999999997,
+      "words": [
+        {
+          "text": "She",
+          "start": 13.569,
+          "end": 13.781
+        },
+        {
+          "text": "dances",
+          "start": 13.791,
+          "end": 14.457
+        },
+        {
+          "text": "for",
+          "start": 14.457,
+          "end": 14.67
+        },
+        {
+          "text": "days,",
+          "start": 14.68,
+          "end": 15.263
+        },
+        {
+          "text": "collapses...",
+          "start": 15.357,
+          "end": 16.316
+        }
+      ],
+      "t": {
+        "label:0": 14.68,
+        "react:0:0": 14.68,
+        "react:0:1": 15.357
+      }
+    },
+    {
+      "id": "again",
+      "narration": "then gets up and dances again.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "terrified",
+          "walk": true,
+          "react": [
+            {
+              "expression": "terrified",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "gets"
+            },
+            {
+              "expression": "terrified",
+              "pose": "wave",
+              "pop": true,
+              "onWord": "dances"
+            },
+            {
+              "expression": "terrified",
+              "pose": "shrug",
+              "pop": true,
+              "onWord": "again."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "boing",
+          "gainDb": -16,
+          "onWord": "dances"
+        }
+      ],
+      "delivery": "tense",
+      "start": 16.491999999999997,
+      "end": 18.912,
+      "words": [
+        {
+          "text": "then",
+          "start": 16.612,
+          "end": 16.825
+        },
+        {
+          "text": "gets",
+          "start": 16.908,
+          "end": 17.195
+        },
+        {
+          "text": "up",
+          "start": 17.205,
+          "end": 17.492
+        },
+        {
+          "text": "and",
+          "start": 17.501,
+          "end": 17.631
+        },
+        {
+          "text": "dances",
+          "start": 17.649,
+          "end": 18.529
+        },
+        {
+          "text": "again.",
+          "start": 18.538,
+          "end": 18.881
+        }
+      ],
+      "t": {
+        "react:0:0": 16.908,
+        "react:0:1": 17.649,
+        "react:0:2": 18.538
+      }
+    },
+    {
+      "id": "thirty",
+      "narration": "Within a week, more than thirty people have joined her.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "crowds": [
+        {
+          "who": "towns",
+          "x": 130,
+          "y": 1330,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 205,
+          "scale": 0.72,
+          "facing": "right",
+          "expression": "terrified",
+          "march": true
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "terrified",
+          "walk": true,
+          "react": [
+            {
+              "expression": "terrified",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "week,"
+            },
+            {
+              "expression": "terrified",
+              "pose": "wave",
+              "pop": true,
+              "onWord": "thirty"
+            },
+            {
+              "expression": "terrified",
+              "pose": "shrug",
+              "pop": true,
+              "onWord": "joined"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "30+",
+        "sub": "in one week",
+        "onWord": "thirty",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -16,
+          "onWord": "week,"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "thirty"
+        }
+      ],
+      "delivery": "normal",
+      "start": 18.912,
+      "end": 22.503,
+      "words": [
+        {
+          "text": "Within",
+          "start": 19.032,
+          "end": 19.408
+        },
+        {
+          "text": "a",
+          "start": 19.418,
+          "end": 19.631
+        },
+        {
+          "text": "week,",
+          "start": 19.64,
+          "end": 20.12
+        },
+        {
+          "text": "more",
+          "start": 20.13,
+          "end": 20.5
+        },
+        {
+          "text": "than",
+          "start": 20.5,
+          "end": 20.667
+        },
+        {
+          "text": "thirty",
+          "start": 20.722,
+          "end": 21.194
+        },
+        {
+          "text": "people",
+          "start": 21.315,
+          "end": 21.602
+        },
+        {
+          "text": "have",
+          "start": 21.611,
+          "end": 21.87
+        },
+        {
+          "text": "joined",
+          "start": 21.907,
+          "end": 22.472
+        },
+        {
+          "text": "her.",
+          "start": 22.5,
+          "end": 22.546
+        }
+      ],
+      "t": {
+        "stamp": 20.722,
+        "react:0:0": 19.64,
+        "react:0:1": 20.722,
+        "react:0:2": 21.907
+      }
+    },
+    {
+      "id": "fourhundred",
+      "narration": "Within a month... about four hundred.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "shakeOnWord": "hundred."
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "crowds": [
+        {
+          "who": "towns2",
+          "x": 80,
+          "y": 1230,
+          "rows": 1,
+          "cols": 7,
+          "spacingX": 155,
+          "scale": 0.5,
+          "facing": "right",
+          "expression": "terrified",
+          "march": true
+        },
+        {
+          "who": "towns",
+          "x": 110,
+          "y": 1320,
+          "rows": 1,
+          "cols": 6,
+          "spacingX": 175,
+          "scale": 0.62,
+          "facing": "left",
+          "expression": "scared",
+          "march": true
+        },
+        {
+          "who": "frau",
+          "x": 150,
+          "y": 1420,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 200,
+          "scale": 0.72,
+          "facing": "right",
+          "expression": "terrified",
+          "march": true
+        }
+      ],
+      "stamp": {
+        "text": "~400",
+        "sub": "dancing in the streets",
+        "onWord": "hundred.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -12,
+          "onWord": "month..."
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "hundred."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 22.503,
+      "end": 25.959,
+      "words": [
+        {
+          "text": "Within",
+          "start": 22.623,
+          "end": 23.058
+        },
+        {
+          "text": "a",
+          "start": 23.068,
+          "end": 23.355
+        },
+        {
+          "text": "month...",
+          "start": 23.364,
+          "end": 23.614
+        },
+        {
+          "text": "about",
+          "start": 24.076,
+          "end": 24.511
+        },
+        {
+          "text": "four",
+          "start": 24.511,
+          "end": 25.356
+        },
+        {
+          "text": "hundred.",
+          "start": 25.431,
+          "end": 26.079
+        }
+      ],
+      "t": {
+        "stamp": 25.431,
+        "shake": 25.431
+      }
+    },
+    {
+      "id": "cure",
+      "narration": "The city's doctors have a cure. More dancing.",
+      "transition": "whip",
+      "background": {
+        "kind": "study"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "characters": [
+        {
+          "who": "doctor",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "smug",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "point",
+              "onWord": "More"
+            }
+          ]
+        },
+        {
+          "who": "councillor",
+          "x": 800,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "dancing."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "MORE DANCING",
+        "onWord": "dancing.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "cure."
+        },
+        {
+          "sfx": "record-scratch",
+          "gainDb": -14,
+          "onWord": "dancing."
+        }
+      ],
+      "delivery": "punchline",
+      "start": 25.959,
+      "end": 29.755,
+      "words": [
+        {
+          "text": "The",
+          "start": 26.079,
+          "end": 26.224
+        },
+        {
+          "text": "city's",
+          "start": 26.233,
+          "end": 26.743
+        },
+        {
+          "text": "doctors",
+          "start": 26.752,
+          "end": 27.27
+        },
+        {
+          "text": "have",
+          "start": 27.27,
+          "end": 27.483
+        },
+        {
+          "text": "a",
+          "start": 27.493,
+          "end": 27.715
+        },
+        {
+          "text": "cure.",
+          "start": 27.715,
+          "end": 28.131
+        },
+        {
+          "text": "More",
+          "start": 28.378,
+          "end": 28.896
+        },
+        {
+          "text": "dancing.",
+          "start": 28.896,
+          "end": 29.707
+        }
+      ],
+      "t": {
+        "punch": 28.896,
+        "react:0:0": 28.378,
+        "react:1:0": 28.896
+      }
+    },
+    {
+      "id": "stage",
+      "narration": "So the council builds a wooden stage,",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        },
+        {
+          "kind": "stage",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.25,
+          "onWord": "wooden",
+          "enter": "rise"
+        }
+      ],
+      "characters": [
+        {
+          "who": "councillor",
+          "x": 870,
+          "y": 1300,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "smug",
+          "pose": "point"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE COUNCIL BUILDS",
+          "title": "A WOODEN STAGE",
+          "onWord": "wooden",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -14,
+          "onWord": "builds"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -14,
+          "onWord": "stage,"
+        }
+      ],
+      "delivery": "normal",
+      "start": 29.755,
+      "end": 32.125,
+      "words": [
+        {
+          "text": "So",
+          "start": 29.875,
+          "end": 30.088
+        },
+        {
+          "text": "the",
+          "start": 30.097,
+          "end": 30.236
+        },
+        {
+          "text": "council",
+          "start": 30.245,
+          "end": 30.755
+        },
+        {
+          "text": "builds",
+          "start": 30.764,
+          "end": 31.051
+        },
+        {
+          "text": "a",
+          "start": 31.06,
+          "end": 31.199
+        },
+        {
+          "text": "wooden",
+          "start": 31.208,
+          "end": 31.644
+        },
+        {
+          "text": "stage,",
+          "start": 31.653,
+          "end": 32.227
+        }
+      ],
+      "t": {
+        "label:0": 31.208,
+        "obj:1": 31.208
+      }
+    },
+    {
+      "id": "musicians",
+      "narration": "and hires musicians to keep them moving.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        },
+        {
+          "kind": "stage",
+          "x": 540,
+          "y": 1360,
+          "scale": 1.25,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "piper",
+          "x": 200,
+          "y": 1300,
+          "scale": 1,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "hold",
+          "talking": false
+        },
+        {
+          "who": "drummer",
+          "x": 880,
+          "y": 1300,
+          "scale": 1,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "hold"
+        },
+        {
+          "who": "frau",
+          "x": 440,
+          "y": 1240,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "terrified",
+          "walk": true,
+          "react": [
+            {
+              "expression": "terrified",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "musicians"
+            },
+            {
+              "expression": "terrified",
+              "pose": "wave",
+              "pop": true,
+              "onWord": "keep"
+            },
+            {
+              "expression": "terrified",
+              "pose": "shrug",
+              "pop": true,
+              "onWord": "moving."
+            }
+          ]
+        },
+        {
+          "who": "towns",
+          "x": 650,
+          "y": 1240,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "scared",
+          "walk": true,
+          "react": [
+            {
+              "expression": "scared",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "hires"
+            },
+            {
+              "expression": "scared",
+              "pose": "wave",
+              "pop": true,
+              "onWord": "them"
+            },
+            {
+              "expression": "scared",
+              "pose": "shrug",
+              "pop": true,
+              "onWord": "moving."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "boing",
+          "gainDb": -18,
+          "onWord": "musicians"
+        }
+      ],
+      "delivery": "light",
+      "start": 32.125,
+      "end": 34.929,
+      "words": [
+        {
+          "text": "and",
+          "start": 32.245,
+          "end": 32.532
+        },
+        {
+          "text": "hires",
+          "start": 32.542,
+          "end": 32.903
+        },
+        {
+          "text": "musicians",
+          "start": 32.912,
+          "end": 33.69
+        },
+        {
+          "text": "to",
+          "start": 33.727,
+          "end": 34.023
+        },
+        {
+          "text": "keep",
+          "start": 34.023,
+          "end": 34.236
+        },
+        {
+          "text": "them",
+          "start": 34.245,
+          "end": 34.532
+        },
+        {
+          "text": "moving.",
+          "start": 34.542,
+          "end": 34.884
+        }
+      ],
+      "t": {
+        "react:2:0": 32.912,
+        "react:2:1": 34.023,
+        "react:2:2": 34.542,
+        "react:3:0": 32.542,
+        "react:3:1": 34.245,
+        "react:3:2": 34.542
+      }
+    },
+    {
+      "id": "worse",
+      "narration": "It only makes things worse.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        },
+        {
+          "kind": "stage",
+          "x": 540,
+          "y": 1360,
+          "scale": 1.25,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 420,
+          "y": 1240,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "exhausted",
+          "walk": true,
+          "react": [
+            {
+              "expression": "exhausted",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "only"
+            },
+            {
+              "expression": "exhausted",
+              "pose": "wave",
+              "pop": true,
+              "onWord": "things"
+            },
+            {
+              "expression": "exhausted",
+              "pose": "shrug",
+              "pop": true,
+              "onWord": "worse."
+            }
+          ]
+        },
+        {
+          "who": "towns2",
+          "x": 660,
+          "y": 1240,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "pain",
+          "walk": true,
+          "react": [
+            {
+              "expression": "pain",
+              "pose": "arms-up",
+              "pop": true,
+              "onWord": "makes"
+            },
+            {
+              "expression": "pain",
+              "pose": "wave",
+              "pop": true,
+              "onWord": "worse."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "worse."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 34.929,
+      "end": 36.962,
+      "words": [
+        {
+          "text": "It",
+          "start": 35.049,
+          "end": 35.262
+        },
+        {
+          "text": "only",
+          "start": 35.271,
+          "end": 35.558
+        },
+        {
+          "text": "makes",
+          "start": 35.568,
+          "end": 36.077
+        },
+        {
+          "text": "things",
+          "start": 36.086,
+          "end": 36.373
+        },
+        {
+          "text": "worse.",
+          "start": 36.382,
+          "end": 37.073
+        }
+      ],
+      "t": {
+        "react:0:0": 35.271,
+        "react:0:1": 36.086,
+        "react:0:2": 36.382,
+        "react:1:0": 35.568,
+        "react:1:1": 36.382
+      }
+    },
+    {
+      "id": "faint",
+      "narration": "Dancers faint in the summer heat,",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "faint"
+      },
+      "objects": [
+        {
+          "kind": "sun",
+          "x": 800,
+          "y": 640,
+          "scale": 1.1
+        },
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "towns",
+          "x": 360,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "pain",
+              "sweat": true,
+              "onWord": "faint"
+            }
+          ]
+        },
+        {
+          "who": "frau",
+          "x": 720,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "left",
+          "expression": "exhausted",
+          "walk": true,
+          "react": [
+            {
+              "expression": "pain",
+              "sweat": true,
+              "onWord": "heat,"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "faint"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 36.962,
+      "end": 39.185,
+      "words": [
+        {
+          "text": "Dancers",
+          "start": 37.082,
+          "end": 37.629
+        },
+        {
+          "text": "faint",
+          "start": 37.675,
+          "end": 38.119
+        },
+        {
+          "text": "in",
+          "start": 38.119,
+          "end": 38.268
+        },
+        {
+          "text": "the",
+          "start": 38.268,
+          "end": 38.332
+        },
+        {
+          "text": "summer",
+          "start": 38.342,
+          "end": 38.703
+        },
+        {
+          "text": "heat,",
+          "start": 38.712,
+          "end": 39.24
+        }
+      ],
+      "t": {
+        "react:0:0": 37.675,
+        "react:1:0": 38.712,
+        "shake": 37.675
+      }
+    },
+    {
+      "id": "died",
+      "narration": "and one chronicle says some danced until they died.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "storybook",
+          "x": 540,
+          "y": 1260,
+          "scale": 1.2,
+          "text": "SOME DANCED|UNTIL|THEY DIED",
+          "onWord": "chronicle",
+          "enter": "pop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "ONE CHRONICLE",
+          "title": "SAYS",
+          "onWord": "chronicle",
+          "hold": 2,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "gainDb": -16,
+          "onWord": "chronicle"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "died."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 39.185,
+      "end": 42.922000000000004,
+      "words": [
+        {
+          "text": "and",
+          "start": 39.305,
+          "end": 39.444
+        },
+        {
+          "text": "one",
+          "start": 39.453,
+          "end": 39.666
+        },
+        {
+          "text": "chronicle",
+          "start": 39.675,
+          "end": 40.268
+        },
+        {
+          "text": "says",
+          "start": 40.268,
+          "end": 40.629
+        },
+        {
+          "text": "some",
+          "start": 40.638,
+          "end": 40.851
+        },
+        {
+          "text": "danced",
+          "start": 40.86,
+          "end": 41.592
+        },
+        {
+          "text": "until",
+          "start": 41.601,
+          "end": 42.129
+        },
+        {
+          "text": "they",
+          "start": 42.194,
+          "end": 42.381
+        },
+        {
+          "text": "died.",
+          "start": 42.391,
+          "end": 42.881
+        }
+      ],
+      "t": {
+        "label:0": 39.675,
+        "obj:0": 39.675
+      }
+    },
+    {
+      "id": "carted",
+      "narration": "At last, the dancers are carted to a shrine of Saint Vitus,",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#7A9A5A"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "chapel",
+          "x": 820,
+          "y": 1270,
+          "scale": 0.9
+        },
+        {
+          "kind": "cart",
+          "x": 300,
+          "y": 1330,
+          "scale": 0.8,
+          "drift": 70
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 320,
+          "y": 1170,
+          "scale": 0.7,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "hopeful",
+              "pop": false,
+              "onWord": "Vitus,"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "A SHRINE OF",
+          "title": "SAINT VITUS",
+          "onWord": "Saint",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -20,
+          "onWord": "carted"
+        }
+      ],
+      "delivery": "normal",
+      "start": 42.922000000000004,
+      "end": 47.216,
+      "words": [
+        {
+          "text": "At",
+          "start": 43.042,
+          "end": 43.401
+        },
+        {
+          "text": "last,",
+          "start": 43.41,
+          "end": 43.975
+        },
+        {
+          "text": "the",
+          "start": 44.003,
+          "end": 44.04
+        },
+        {
+          "text": "dancers",
+          "start": 44.151,
+          "end": 44.734
+        },
+        {
+          "text": "are",
+          "start": 44.744,
+          "end": 44.79
+        },
+        {
+          "text": "carted",
+          "start": 44.892,
+          "end": 45.281
+        },
+        {
+          "text": "to",
+          "start": 45.336,
+          "end": 45.447
+        },
+        {
+          "text": "a",
+          "start": 45.484,
+          "end": 45.623
+        },
+        {
+          "text": "shrine",
+          "start": 45.632,
+          "end": 46.077
+        },
+        {
+          "text": "of",
+          "start": 46.077,
+          "end": 46.225
+        },
+        {
+          "text": "Saint",
+          "start": 46.225,
+          "end": 46.475
+        },
+        {
+          "text": "Vitus,",
+          "start": 46.521,
+          "end": 47.299
+        }
+      ],
+      "t": {
+        "label:0": 46.225,
+        "react:0:0": 46.521
+      }
+    },
+    {
+      "id": "shoes",
+      "narration": "for red shoes and prayers.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D8B8",
+        "ground": "#8A6A4A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "redshoes",
+          "x": 540,
+          "y": 1000,
+          "scale": 1.4,
+          "onWord": "red",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "priest",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "left",
+          "expression": "tender",
+          "pose": "hold"
+        },
+        {
+          "who": "frau",
+          "x": 330,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "hopeful",
+              "pop": false,
+              "onWord": "prayers."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "pop",
+          "gainDb": -16,
+          "onWord": "red"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "prayers."
+        }
+      ],
+      "delivery": "light",
+      "start": 47.216,
+      "end": 49.529,
+      "words": [
+        {
+          "text": "for",
+          "start": 47.336,
+          "end": 47.549
+        },
+        {
+          "text": "red",
+          "start": 47.558,
+          "end": 47.929
+        },
+        {
+          "text": "shoes",
+          "start": 47.929,
+          "end": 48.595
+        },
+        {
+          "text": "and",
+          "start": 48.595,
+          "end": 48.892
+        },
+        {
+          "text": "prayers.",
+          "start": 48.892,
+          "end": 49.41
+        }
+      ],
+      "t": {
+        "react:1:0": 48.892,
+        "obj:0": 47.558
+      }
+    },
+    {
+      "id": "stops",
+      "narration": "And slowly... the dancing stops.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#BFDCEB",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "frau",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "relieved",
+              "pop": false,
+              "onWord": "stops."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "IT STOPS",
+        "onWord": "stops.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "stops."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 49.529,
+      "end": 52.711000000000006,
+      "words": [
+        {
+          "text": "And",
+          "start": 49.649,
+          "end": 49.686
+        },
+        {
+          "text": "slowly...",
+          "start": 49.797,
+          "end": 50.538
+        },
+        {
+          "text": "the",
+          "start": 50.878,
+          "end": 51.091
+        },
+        {
+          "text": "dancing",
+          "start": 51.1,
+          "end": 51.952
+        },
+        {
+          "text": "stops.",
+          "start": 51.989,
+          "end": 52.563
+        }
+      ],
+      "t": {
+        "punch": 51.989,
+        "react:0:0": 51.989
+      }
+    },
+    {
+      "id": "end",
+      "narration": "Five hundred years later, nobody knows for sure why it started.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#B8A68A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "medievalhouses",
+          "x": 540,
+          "y": 1265,
+          "scale": 1
+        }
+      ],
+      "crowds": [
+        {
+          "who": "towns",
+          "x": 170,
+          "y": 1320,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 240,
+          "scale": 0.65,
+          "facing": "right",
+          "expression": "skeptical"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "500 YEARS LATER",
+          "title": "STILL A MYSTERY",
+          "onWord": "Five",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "WHY?",
+        "onWord": "why",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "gainDb": -16,
+          "onWord": "why"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "started."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 52.711000000000006,
+      "end": 58.666666666666664,
+      "words": [
+        {
+          "text": "Five",
+          "start": 52.831,
+          "end": 53.415
+        },
+        {
+          "text": "hundred",
+          "start": 53.424,
+          "end": 54.007
+        },
+        {
+          "text": "years",
+          "start": 54.017,
+          "end": 54.304
+        },
+        {
+          "text": "later,",
+          "start": 54.313,
+          "end": 55.128
+        },
+        {
+          "text": "nobody",
+          "start": 55.128,
+          "end": 55.637
+        },
+        {
+          "text": "knows",
+          "start": 55.646,
+          "end": 56.081
+        },
+        {
+          "text": "for",
+          "start": 56.091,
+          "end": 56.387
+        },
+        {
+          "text": "sure",
+          "start": 56.387,
+          "end": 56.628
+        },
+        {
+          "text": "why",
+          "start": 56.683,
+          "end": 56.97
+        },
+        {
+          "text": "it",
+          "start": 56.98,
+          "end": 57.267
+        },
+        {
+          "text": "started.",
+          "start": 57.35,
+          "end": 57.757
+        }
+      ],
+      "t": {
+        "label:0": 52.831,
+        "punch": 56.683
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "crowd-murmur",
+      "at": 0,
+      "gainDb": -22
+    },
+    {
+      "file": "birds",
+      "at": 0,
+      "gainDb": -26
+    },
+    {
+      "file": "footstep",
+      "at": 4.934,
+      "gainDb": -16
+    },
+    {
+      "file": "boing",
+      "at": 8.084,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 9,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 13.2,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 15.357,
+      "gainDb": -10
+    },
+    {
+      "file": "boing",
+      "at": 17.649,
+      "gainDb": -16
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 19.64,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 20.722,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 23.364,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 25.431,
+      "gainDb": -12
+    },
+    {
+      "file": "ding",
+      "at": 27.715,
+      "gainDb": -16
+    },
+    {
+      "file": "record-scratch",
+      "at": 28.896,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 30.764,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 31.653,
+      "gainDb": -14
+    },
+    {
+      "file": "boing",
+      "at": 32.912,
+      "gainDb": -18
+    },
+    {
+      "file": "heartbeat",
+      "at": 36.382,
+      "gainDb": -12
+    },
+    {
+      "file": "thud",
+      "at": 37.675,
+      "gainDb": -10
+    },
+    {
+      "file": "scribble",
+      "at": 39.675,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 42.391,
+      "gainDb": -10
+    },
+    {
+      "file": "footsteps-march",
+      "at": 44.892,
+      "gainDb": -20
+    },
+    {
+      "file": "pop",
+      "at": 47.558,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 48.892,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 51.989,
+      "gainDb": -16
+    },
+    {
+      "file": "riser-short",
+      "at": 56.683,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 57.35,
+      "gainDb": -16
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "fairytale",
+      "from": "hook",
+      "to": "steps",
+      "gainDb": -22,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 0,
+      "end": 8.88
+    },
+    {
+      "track": "spy-pulse",
+      "from": "nostop",
+      "to": "fourhundred",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 8.88,
+      "end": 25.959
+    },
+    {
+      "track": "mischief",
+      "from": "cure",
+      "to": "musicians",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 25.959,
+      "end": 34.929
+    },
+    {
+      "track": "requiem",
+      "from": "worse",
+      "to": "shoes",
+      "gainDb": -19,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "start": 34.929,
+      "end": 49.529
+    },
+    {
+      "track": "wonder",
+      "from": "stops",
+      "to": "end",
+      "gainDb": -20,
+      "fadeIn": 0.5,
+      "fadeOut": 1.5,
+      "start": 49.529,
+      "end": 58.666666666666664
+    }
+  ],
+  "showSafeArea": false
+}

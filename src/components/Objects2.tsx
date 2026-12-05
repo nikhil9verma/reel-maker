@@ -2,6 +2,7 @@ import React from 'react';
 import {random} from 'remotion';
 import {INK, palette} from '../brand/theme';
 import type {SceneObject} from '../lib/types';
+import {renderObject3} from './Objects3';
 
 /**
  * Set pieces added for the seven-reel batch (Christmas Truce, Koepcke, Apollo 13, Hachiko,
@@ -642,6 +643,6 @@ export function renderObject2(o: SceneObject, p: {t: number; tt: number; local: 
     case 'stormclouds':
       return <StormClouds t={t} fire={fire} />;
     default:
-      return null;
+      return renderObject3(o, p);
   }
 }

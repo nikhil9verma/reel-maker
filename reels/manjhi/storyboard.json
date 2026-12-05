@@ -1,0 +1,1205 @@
+{
+ "id": "manjhi",
+ "title": "The Mountain Man: Dashrath Manjhi cut through a mountain for 22 years",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "Bihar,",
+  "ridge.",
+  "around.",
+  "Fifty-five",
+  "slips",
+  "hurt.",
+  "dies.",
+  "1960,",
+  "hammer",
+  "hitting",
+  "madman.",
+  "day.",
+  "burning",
+  "monsoon",
+  "twenty-two",
+  "1982,",
+  "gives",
+  "hundred",
+  "fifteen.",
+  "love",
+  "mountain."
+ ],
+ "keywordsAlt": [
+  "India.",
+  "Manjhi's",
+  "hospital,",
+  "kilometres.",
+  "Falguni",
+  "goats,",
+  "chisel...",
+  "laughs.",
+  "going.",
+  "years.",
+  "metres",
+  "became"
+ ],
+ "score": [
+  {
+   "track": "desert",
+   "from": "hook",
+   "to": "around",
+   "gainDb": -22,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "slips",
+   "to": "goats",
+   "gainDb": -19,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "hits",
+   "to": "years",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "gives",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "manjhi": {
+   "name": "Dashrath Manjhi",
+   "role": "THE MOUNTAIN MAN",
+   "skin": "#A8724A",
+   "outfit": "#EDE4CC",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "stubble",
+   "height": 1.0
+  },
+  "seller": {
+   "name": "Seller",
+   "skin": "#B07A52",
+   "outfit": "#8A5A3A",
+   "outfitDark": "#6A3E24",
+   "trim": "#F2C14E",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#C8643A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 1.0,
+   "prop": "hammer"
+  },
+  "manjhiHammer": {
+   "name": "Dashrath Manjhi",
+   "role": "THE MOUNTAIN MAN",
+   "skin": "#A8724A",
+   "outfit": "#EDE4CC",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "stubble",
+   "height": 1.0,
+   "prop": "hammer"
+  },
+  "manjhiOld": {
+   "name": "Dashrath Manjhi",
+   "role": "THE MOUNTAIN MAN",
+   "skin": "#A8724A",
+   "outfit": "#EDE4CC",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#C9C3B4",
+   "beard": "short",
+   "height": 1.0,
+   "prop": "hammer"
+  },
+  "falguni": {
+   "name": "Falguni",
+   "role": "HIS WIFE",
+   "skin": "#B07A52",
+   "outfit": "#C8323A",
+   "outfitDark": "#9A2A26",
+   "trim": "#F2C14E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  },
+  "villager": {
+   "name": "Villager",
+   "skin": "#B07A52",
+   "outfit": "#5A7A9A",
+   "outfitDark": "#3E5A74",
+   "trim": "#F2C14E",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8DFC8",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "villager2": {
+   "name": "Villager",
+   "skin": "#A8724A",
+   "outfit": "#7A9A5A",
+   "outfitDark": "#5A7A3E",
+   "trim": "#F2C14E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Bihar, India.",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "whole"
+    },
+    {
+     "kind": "hut",
+     "x": 150,
+     "y": 1290,
+     "scale": 0.6
+    },
+    {
+     "kind": "hut",
+     "x": 930,
+     "y": 1290,
+     "scale": 0.55
+    },
+    {
+     "kind": "goat",
+     "x": 380,
+     "y": 1300,
+     "scale": 0.7
+    },
+    {
+     "kind": "goat",
+     "x": 700,
+     "y": 1310,
+     "scale": 0.6,
+     "facing": "left"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BIHAR, INDIA",
+     "title": "A VILLAGE BY THE HILLS",
+     "onWord": "Bihar,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -22,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "cutoff",
+   "narration": "Dashrath Manjhi's village is cut off by a rocky ridge.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "whole"
+    },
+    {
+     "kind": "hut",
+     "x": 150,
+     "y": 1290,
+     "scale": 0.6
+    },
+    {
+     "kind": "hut",
+     "x": 930,
+     "y": 1290,
+     "scale": 0.55
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhi",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "ridge."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MEET",
+     "title": "DASHRATH MANJHI",
+     "onWord": "Manjhi's",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -18,
+     "onWord": "ridge."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "around",
+   "narration": "To reach the nearest town and its hospital, people must go all the way around.",
+   "transition": "whip",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.05
+   },
+   "objects": [
+    {
+     "kind": "detour",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.98,
+     "text": " | ",
+     "onWord": "reach",
+     "enter": "pop"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "around."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "km55",
+   "narration": "Fifty-five kilometres.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     900
+    ]
+   },
+   "objects": [
+    {
+     "kind": "detour",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.98,
+     "text": "55 KM| "
+    }
+   ],
+   "stamp": {
+    "text": "55 KM",
+    "sub": "the long way round",
+    "onWord": "Fifty-five",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Fifty-five"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "slips",
+   "narration": "One day, his wife Falguni slips on the mountain path, and she is badly hurt.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "slips"
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "whole"
+    }
+   ],
+   "characters": [
+    {
+     "who": "falguni",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "sweat": true,
+       "onWord": "slips"
+      },
+      {
+       "expression": "pain",
+       "onWord": "hurt."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS WIFE",
+     "title": "FALGUNI",
+     "onWord": "Falguni",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -12,
+     "onWord": "slips"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "path,"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "hurt."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "dies",
+   "narration": "The hospital is too far. She dies.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "ground": "#6A5A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     480,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "hut",
+     "x": 150,
+     "y": 1290,
+     "scale": 0.6
+    },
+    {
+     "kind": "hut",
+     "x": 930,
+     "y": 1290,
+     "scale": 0.55
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhi",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "dies."
+      }
+     ]
+    },
+    {
+     "who": "falguni",
+     "x": 760,
+     "y": 1240,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "tender",
+     "ghost": true,
+     "onWord": "dies."
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "far."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -20,
+     "onWord": "dies."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "goats",
+   "narration": "So in 1960, Dashrath sells his goats, buys a hammer and a chisel...",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "goat",
+     "x": 220,
+     "y": 1300,
+     "scale": 0.8,
+     "drift": -120
+    },
+    {
+     "kind": "goat",
+     "x": 380,
+     "y": 1310,
+     "scale": 0.7,
+     "drift": -120
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhi",
+     "x": 560,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "buys"
+      }
+     ]
+    },
+    {
+     "who": "seller",
+     "x": 820,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "smug",
+     "onWord": "hammer",
+     "enter": "pop",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1960",
+     "title": "A HAMMER AND A CHISEL",
+     "onWord": "hammer",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -14,
+     "onWord": "sells"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "hammer"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "hits",
+   "narration": "and starts hitting the mountain.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "hitting"
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "whole"
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiHammer",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "hitting"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "hitting"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "mountain."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "laughs",
+   "narration": "The village laughs. They call him a madman.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "whole"
+    }
+   ],
+   "characters": [
+    {
+     "who": "villager",
+     "x": 220,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "smug",
+       "pose": "point",
+       "onWord": "madman."
+      }
+     ]
+    },
+    {
+     "who": "villager2",
+     "x": 420,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "sly",
+       "onWord": "madman."
+      }
+     ]
+    },
+    {
+     "who": "manjhiHammer",
+     "x": 820,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "determined",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "madman."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "MADMAN",
+    "onWord": "madman.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -14,
+     "onWord": "laughs."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "madman."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "keeps",
+   "narration": "He keeps going. Every single day.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "cut"
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiHammer",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "arms-up",
+     "react": [
+      {
+       "expression": "exhausted",
+       "pop": false,
+       "onWord": "day."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "keeps"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "going."
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "day."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "summers",
+   "narration": "Through burning summers",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#D9A060"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "sun",
+     "x": 540,
+     "y": 620,
+     "scale": 1.2
+    },
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "cut"
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiHammer",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "sweat": true,
+     "pose": "arms-up"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "burning"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "rains",
+   "narration": "and monsoon rains.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#6A5A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "stormclouds",
+     "x": 540,
+     "y": 700,
+     "scale": 1.0
+    },
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "cut"
+    },
+    {
+     "kind": "rainfall",
+     "x": 540,
+     "y": 1700,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiHammer",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "arms-up"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "rain",
+     "gainDb": -12,
+     "at": 0
+    },
+    {
+     "sfx": "thunder",
+     "gainDb": -14,
+     "onWord": "monsoon"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "years",
+   "narration": "For twenty-two years.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "cut"
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiOld",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "exhausted",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "years."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "22 YEARS",
+    "sub": "hammer and chisel",
+    "onWord": "twenty-two",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "years."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "gives",
+   "narration": "In 1982, the rock finally gives way.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "gives"
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "whole",
+     "fireOnWord": "gives"
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiOld",
+     "x": 230,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "arms-up",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "gives"
+      },
+      {
+       "expression": "relieved",
+       "onWord": "way."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1982",
+     "title": "THE ROCK GIVES WAY",
+     "onWord": "rock",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "gives"
+    },
+    {
+     "sfx": "ice-crack",
+     "gainDb": -14,
+     "onWord": "gives"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "path",
+   "narration": "A path a hundred and ten metres long.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#D9B07A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "road"
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiOld",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "relieved",
+     "walk": true,
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "long."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "110 METRES",
+    "sub": "cut by hand",
+    "onWord": "metres",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "metres"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "km15",
+   "narration": "Fifty-five kilometres... became fifteen.",
+   "transition": "whip",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "detour",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.98,
+     "variant": "short",
+     "text": "55 KM|15 KM",
+     "fireOnWord": "became"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "became"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "fifteen."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "One man. One hammer. And a love that moved a mountain.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#D9A060"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "ridge",
+     "x": 540,
+     "y": 1265,
+     "scale": 0.85,
+     "variant": "road"
+    }
+   ],
+   "characters": [
+    {
+     "who": "manjhiHammer",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "love"
+      }
+     ]
+    },
+    {
+     "who": "falguni",
+     "x": 760,
+     "y": 1230,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "tender",
+     "ghost": true,
+     "onWord": "love"
+    }
+   ],
+   "punch": {
+    "text": "MOVED A MOUNTAIN",
+    "onWord": "mountain.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "love"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "mountain."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

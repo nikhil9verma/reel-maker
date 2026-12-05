@@ -1,0 +1,1420 @@
+{
+ "id": "dancing-plague",
+ "title": "The Dancing Plague of 1518: hundreds danced and could not stop",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1518.",
+  "dance.",
+  "stop.",
+  "days,",
+  "collapses...",
+  "again.",
+  "thirty",
+  "four",
+  "hundred.",
+  "cure.",
+  "dancing.",
+  "stage,",
+  "musicians",
+  "worse.",
+  "faint",
+  "died.",
+  "Vitus,",
+  "red",
+  "stops.",
+  "why"
+ ],
+ "keywordsAlt": [
+  "Strasbourg,",
+  "woman",
+  "music.",
+  "joy.",
+  "week,",
+  "month...",
+  "doctors",
+  "council",
+  "heat,",
+  "chronicle",
+  "carted",
+  "prayers.",
+  "Five",
+  "nobody"
+ ],
+ "score": [
+  {
+   "track": "fairytale",
+   "from": "hook",
+   "to": "steps",
+   "gainDb": -22,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "spy-pulse",
+   "from": "nostop",
+   "to": "fourhundred",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "mischief",
+   "from": "cure",
+   "to": "musicians",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "worse",
+   "to": "shoes",
+   "gainDb": -19,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "wonder",
+   "from": "stops",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.5,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "frau": {
+   "name": "The first dancer",
+   "role": "STRASBOURG, 1518",
+   "skin": "#F0C8A4",
+   "outfit": "#3E6A8A",
+   "outfitDark": "#2A4E6A",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A3A",
+   "headgear": "hood",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "height": 0.98
+  },
+  "towns": {
+   "name": "Townsman",
+   "skin": "#E8C29A",
+   "outfit": "#8A5A3A",
+   "outfitDark": "#6A3E24",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#5A3A2A",
+   "beard": "short",
+   "height": 1.0
+  },
+  "towns2": {
+   "name": "Townswoman",
+   "skin": "#EAC29C",
+   "outfit": "#7A3A4A",
+   "outfitDark": "#5A2A34",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#E8DFC8",
+   "hair": "none",
+   "height": 0.95
+  },
+  "doctor": {
+   "name": "City physician",
+   "role": "DOCTOR",
+   "skin": "#E8C29A",
+   "outfit": "#2A2A3A",
+   "outfitDark": "#1A1A26",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#1A1A26",
+   "hair": "long",
+   "hairColor": "#7A6A5A",
+   "beard": "long",
+   "height": 1.05
+  },
+  "councillor": {
+   "name": "Councillor",
+   "role": "CITY COUNCIL",
+   "skin": "#EAC29C",
+   "outfit": "#7A2A2A",
+   "outfitDark": "#5A1E1E",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "bicorne",
+   "headgearColor": "#2A2A2A",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "piper": {
+   "name": "Piper",
+   "skin": "#E8C29A",
+   "outfit": "#2F6B45",
+   "outfitDark": "#1F4B30",
+   "trim": "#F2C14E",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#C8323A",
+   "hair": "none",
+   "height": 0.95,
+   "prop": "pipe"
+  },
+  "drummer": {
+   "name": "Drummer",
+   "skin": "#E2B898",
+   "outfit": "#C9A23A",
+   "outfitDark": "#9A7A2A",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#5A3A2A",
+   "height": 0.95,
+   "prop": "drum"
+  },
+  "priest": {
+   "name": "Priest",
+   "skin": "#E8C29A",
+   "outfit": "#3A3A4A",
+   "outfitDark": "#2A2A34",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#3A3A4A",
+   "hair": "none",
+   "beard": "short",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Strasbourg, July 1518.",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     900
+    ]
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "towns",
+     "x": 170,
+     "y": 1320,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 240,
+     "scale": 0.65,
+     "facing": "right",
+     "expression": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "STRASBOURG",
+     "title": "JULY 1518",
+     "onWord": "Strasbourg,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -22,
+     "at": 0
+    },
+    {
+     "sfx": "birds",
+     "gainDb": -26,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "steps",
+   "narration": "A woman steps into the street... and starts to dance.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "neutral",
+     "walk": true,
+     "react": [
+      {
+       "expression": "shocked",
+       "pose": "arms-up",
+       "onWord": "dance."
+      }
+     ]
+    },
+    {
+     "who": "towns",
+     "x": 180,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "dance."
+      }
+     ]
+    },
+    {
+     "who": "towns2",
+     "x": 900,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "dance."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footstep",
+     "gainDb": -16,
+     "onWord": "steps"
+    },
+    {
+     "sfx": "boing",
+     "gainDb": -16,
+     "onWord": "dance."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "nostop",
+   "narration": "No music. No joy. She simply cannot stop.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "stop."
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "scared",
+     "walk": true,
+     "react": [
+      {
+       "expression": "scared",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "music."
+      },
+      {
+       "expression": "scared",
+       "pose": "wave",
+       "pop": true,
+       "onWord": "joy."
+      },
+      {
+       "expression": "scared",
+       "pose": "shrug",
+       "pop": true,
+       "onWord": "simply"
+      },
+      {
+       "expression": "scared",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "cannot"
+      },
+      {
+       "expression": "scared",
+       "pose": "point",
+       "pop": true,
+       "onWord": "stop."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "CANNOT STOP",
+    "onWord": "stop.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "No"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "stop."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "days",
+   "narration": "She dances for days, collapses...",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "ground": "#6A6052"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0,
+     "variant": "night"
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "react": [
+      {
+       "expression": "exhausted",
+       "pose": "shrug",
+       "onWord": "days,"
+      },
+      {
+       "expression": "pain",
+       "pose": "idle",
+       "sweat": true,
+       "onWord": "collapses..."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DAY AFTER DAY",
+     "title": "SHE KEEPS DANCING",
+     "onWord": "days,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "collapses..."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "again",
+   "narration": "then gets up and dances again.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "terrified",
+     "walk": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "gets"
+      },
+      {
+       "expression": "terrified",
+       "pose": "wave",
+       "pop": true,
+       "onWord": "dances"
+      },
+      {
+       "expression": "terrified",
+       "pose": "shrug",
+       "pop": true,
+       "onWord": "again."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "boing",
+     "gainDb": -16,
+     "onWord": "dances"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "thirty",
+   "narration": "Within a week, more than thirty people have joined her.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "towns",
+     "x": 130,
+     "y": 1330,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 205,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "terrified",
+     "march": true
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "terrified",
+     "walk": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "week,"
+      },
+      {
+       "expression": "terrified",
+       "pose": "wave",
+       "pop": true,
+       "onWord": "thirty"
+      },
+      {
+       "expression": "terrified",
+       "pose": "shrug",
+       "pop": true,
+       "onWord": "joined"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "30+",
+    "sub": "in one week",
+    "onWord": "thirty",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "week,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "thirty"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "fourhundred",
+   "narration": "Within a month... about four hundred.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12,
+    "shakeOnWord": "hundred."
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "towns2",
+     "x": 80,
+     "y": 1230,
+     "rows": 1,
+     "cols": 7,
+     "spacingX": 155,
+     "scale": 0.5,
+     "facing": "right",
+     "expression": "terrified",
+     "march": true
+    },
+    {
+     "who": "towns",
+     "x": 110,
+     "y": 1320,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 175,
+     "scale": 0.62,
+     "facing": "left",
+     "expression": "scared",
+     "march": true
+    },
+    {
+     "who": "frau",
+     "x": 150,
+     "y": 1420,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 200,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "terrified",
+     "march": true
+    }
+   ],
+   "stamp": {
+    "text": "~400",
+    "sub": "dancing in the streets",
+    "onWord": "hundred.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -12,
+     "onWord": "month..."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "hundred."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "cure",
+   "narration": "The city's doctors have a cure. More dancing.",
+   "transition": "whip",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "doctor",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "point",
+       "onWord": "More"
+      }
+     ]
+    },
+    {
+     "who": "councillor",
+     "x": 800,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "dancing."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "MORE DANCING",
+    "onWord": "dancing.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "cure."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "dancing."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "stage",
+   "narration": "So the council builds a wooden stage,",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    },
+    {
+     "kind": "stage",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "onWord": "wooden",
+     "enter": "rise"
+    }
+   ],
+   "characters": [
+    {
+     "who": "councillor",
+     "x": 870,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "smug",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE COUNCIL BUILDS",
+     "title": "A WOODEN STAGE",
+     "onWord": "wooden",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "builds"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "stage,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "musicians",
+   "narration": "and hires musicians to keep them moving.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    },
+    {
+     "kind": "stage",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.25
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 420,
+     "y": 1200,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "terrified",
+     "walk": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "musicians"
+      },
+      {
+       "expression": "terrified",
+       "pose": "wave",
+       "pop": true,
+       "onWord": "keep"
+      },
+      {
+       "expression": "terrified",
+       "pose": "shrug",
+       "pop": true,
+       "onWord": "moving."
+      }
+     ]
+    },
+    {
+     "who": "towns",
+     "x": 660,
+     "y": 1200,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "scared",
+     "walk": true,
+     "react": [
+      {
+       "expression": "scared",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "hires"
+      },
+      {
+       "expression": "scared",
+       "pose": "wave",
+       "pop": true,
+       "onWord": "them"
+      },
+      {
+       "expression": "scared",
+       "pose": "shrug",
+       "pop": true,
+       "onWord": "moving."
+      }
+     ]
+    },
+    {
+     "who": "piper",
+     "x": 150,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "pose": "hold",
+     "onWord": "musicians",
+     "enter": "pop"
+    },
+    {
+     "who": "drummer",
+     "x": 930,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "happy",
+     "pose": "hold",
+     "onWord": "musicians",
+     "enter": "pop"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "boing",
+     "gainDb": -18,
+     "onWord": "musicians"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "worse",
+   "narration": "It only makes things worse.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    },
+    {
+     "kind": "stage",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.25
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 420,
+     "y": 1200,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "react": [
+      {
+       "expression": "exhausted",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "only"
+      },
+      {
+       "expression": "exhausted",
+       "pose": "wave",
+       "pop": true,
+       "onWord": "things"
+      },
+      {
+       "expression": "exhausted",
+       "pose": "shrug",
+       "pop": true,
+       "onWord": "worse."
+      }
+     ]
+    },
+    {
+     "who": "towns2",
+     "x": 660,
+     "y": 1200,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "pain",
+     "walk": true,
+     "react": [
+      {
+       "expression": "pain",
+       "pose": "arms-up",
+       "pop": true,
+       "onWord": "makes"
+      },
+      {
+       "expression": "pain",
+       "pose": "wave",
+       "pop": true,
+       "onWord": "worse."
+      }
+     ]
+    },
+    {
+     "who": "drummer",
+     "x": 930,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "worse."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "faint",
+   "narration": "Dancers faint in the summer heat,",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "faint"
+   },
+   "objects": [
+    {
+     "kind": "sun",
+     "x": 800,
+     "y": 640,
+     "scale": 1.1
+    },
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "towns",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "faint"
+      }
+     ]
+    },
+    {
+     "who": "frau",
+     "x": 720,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "exhausted",
+     "walk": true,
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "heat,"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "faint"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "died",
+   "narration": "and one chronicle says some danced until they died.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "storybook",
+     "x": 540,
+     "y": 1260,
+     "scale": 1.2,
+     "text": "SOME DANCED|UNTIL|THEY DIED",
+     "onWord": "chronicle",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ONE CHRONICLE",
+     "title": "SAYS",
+     "onWord": "chronicle",
+     "hold": 2.0,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "chronicle"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "died."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "carted",
+   "narration": "At last, the dancers are carted to a shrine of Saint Vitus,",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#7A9A5A"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "chapel",
+     "x": 840,
+     "y": 1270,
+     "scale": 0.9
+    },
+    {
+     "kind": "cart",
+     "x": 300,
+     "y": 1330,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 420,
+     "y": 1195,
+     "scale": 0.7,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "hopeful",
+       "pop": false,
+       "onWord": "Vitus,"
+      }
+     ]
+    },
+    {
+     "who": "towns",
+     "x": 540,
+     "y": 1195,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "exhausted"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A SHRINE OF",
+     "title": "SAINT VITUS",
+     "onWord": "Saint",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -20,
+     "onWord": "carted"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "shoes",
+   "narration": "for red shoes and prayers.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8D8B8",
+    "ground": "#8A6A4A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "redshoes",
+     "x": 545,
+     "y": 1300,
+     "scale": 1.3,
+     "onWord": "red",
+     "enter": "pop",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "priest",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "tender",
+     "pose": "hold"
+    },
+    {
+     "who": "frau",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "hopeful",
+       "pop": false,
+       "onWord": "prayers."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "red"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "prayers."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "stops",
+   "narration": "And slowly... the dancing stops.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#BFDCEB",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "frau",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "relieved",
+       "pop": false,
+       "onWord": "stops."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "IT STOPS",
+    "onWord": "stops.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "stops."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "Five hundred years later, nobody knows for sure why it started.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#B8A68A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1265,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "towns",
+     "x": 170,
+     "y": 1320,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 240,
+     "scale": 0.65,
+     "facing": "right",
+     "expression": "skeptical"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "500 YEARS LATER",
+     "title": "STILL A MYSTERY",
+     "onWord": "Five",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "WHY?",
+    "onWord": "why",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "why"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "started."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

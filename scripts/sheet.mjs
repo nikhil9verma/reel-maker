@@ -24,5 +24,5 @@ for (const s of tl.scenes) {
   const f = Math.min(Math.round((s.start + (s.end - s.start) * pos) * tl.fps), Math.round(tl.duration * tl.fps) - 1);
   await renderStill({composition, serveUrl, output: `${dir}/${String(n++).padStart(2, '0')}.jpg`, frame: f, inputProps, imageFormat: 'jpeg', scale: 0.25, browserExecutable});
 }
-execFileSync('ffmpeg', ['-y', '-v', 'error', '-pattern_type', 'glob', '-i', `${dir}/*.jpg`, '-vf', 'tile=6x3:padding=4', '-frames:v', '1', `out/${id}/sheet.jpg`]);
+execFileSync('ffmpeg', ['-y', '-v', 'error', '-pattern_type', 'glob', '-i', `${dir}/*.jpg`, '-vf', `tile=6x${Math.ceil(n / 6)}:padding=4`, '-frames:v', '1', `out/${id}/sheet.jpg`]);
 console.log(`out/${id}/sheet.jpg (${n} scenes, ${tl.duration.toFixed(1)} s)`);
