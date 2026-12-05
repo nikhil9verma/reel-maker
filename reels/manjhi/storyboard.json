@@ -181,7 +181,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -250,7 +253,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "pull-out",
@@ -389,7 +395,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -461,7 +470,11 @@
    "transition": "ink",
    "background": {
     "kind": "night",
-    "ground": "#6A5A3A"
+    "ground": "#6A5A3A",
+    "addDressing": [
+     "rocks",
+     "rain"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -533,7 +546,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "pan-right",
@@ -612,7 +628,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -666,7 +685,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -754,7 +776,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -812,7 +837,10 @@
    "transition": "cut",
    "background": {
     "kind": "sunset",
-    "ground": "#D9A060"
+    "ground": "#D9A060",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -860,7 +888,11 @@
    "transition": "cut",
    "background": {
     "kind": "night",
-    "ground": "#6A5A3A"
+    "ground": "#6A5A3A",
+    "addDressing": [
+     "rocks",
+     "rain"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -919,7 +951,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -974,7 +1009,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -1042,7 +1080,10 @@
    "background": {
     "kind": "sky",
     "color": "#CFE6EE",
-    "ground": "#D9B07A"
+    "ground": "#D9B07A",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",
@@ -1135,7 +1176,10 @@
    "transition": "ink",
    "background": {
     "kind": "sunset",
-    "ground": "#D9A060"
+    "ground": "#D9A060",
+    "addDressing": [
+     "rocks"
+    ]
    },
    "camera": {
     "move": "push-in",

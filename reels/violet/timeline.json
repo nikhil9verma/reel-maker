@@ -1111,7 +1111,7 @@
           ]
         }
       ],
-      "punch": {
+      "stamp": {
         "text": "NOT A SCRATCH",
         "onWord": "scratch.",
         "y": 470
@@ -1165,7 +1165,7 @@
         }
       ],
       "t": {
-        "punch": 11.872,
+        "stamp": 11.872,
         "react:0:0": 11.872
       }
     },
@@ -1400,7 +1400,19 @@
           "variant": "titanic",
           "text": "TITANIC",
           "fireAt": -2,
-          "sinkAfter": 1.6
+          "sinkAfter": 2.6
+        },
+        {
+          "kind": "lifeboat",
+          "x": 160,
+          "y": 1420,
+          "scale": 0.45
+        },
+        {
+          "kind": "lifeboat",
+          "x": 900,
+          "y": 1440,
+          "scale": 0.4
         }
       ],
       "stamp": {
@@ -2578,7 +2590,7 @@
         {
           "kind": "liner",
           "x": 200,
-          "y": 820,
+          "y": 1060,
           "scale": 0.34,
           "variant": "olympic",
           "text": "OLYMPIC",
@@ -2588,7 +2600,7 @@
         {
           "kind": "liner",
           "x": 540,
-          "y": 820,
+          "y": 1060,
           "scale": 0.34,
           "variant": "titanic",
           "text": "TITANIC",
@@ -2598,7 +2610,7 @@
         {
           "kind": "liner",
           "x": 880,
-          "y": 820,
+          "y": 1060,
           "scale": 0.34,
           "variant": "britannic",
           "text": "BRITANNIC",
@@ -2936,5 +2948,6 @@
       "end": 59.96666666666667
     }
   ],
+  "audio": "reels/violet/mix.wav",
   "showSafeArea": false
 }

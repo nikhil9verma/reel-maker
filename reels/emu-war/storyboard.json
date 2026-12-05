@@ -1141,14 +1141,16 @@
    },
    "objects": [
     {
-     "kind": "calendar",
+     "kind": "lewisgun",
      "x": 820,
-     "y": 1150,
-     "scale": 0.85,
-     "text": "NOV 2|DEC 10",
-     "variant": "1932",
-     "onWord": "December",
-     "enter": "pop"
+     "y": 1240,
+     "scale": 0.8
+    },
+    {
+     "kind": "crates",
+     "x": 820,
+     "y": 1360,
+     "scale": 0.6
     }
    ],
    "characters": [
@@ -1182,10 +1184,6 @@
     "onWord": "eighty-six",
     "y": 640
    },
-   "screenOk": [
-    "NOV 2",
-    "1932"
-   ],
    "sfx": [
     {
      "sfx": "scribble",
@@ -1217,6 +1215,23 @@
      "x": 540,
      "y": 1300,
      "scale": 1.1
+    },
+    {
+     "kind": "lewisgun",
+     "x": 230,
+     "y": 1250,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "meredith",
+     "x": 850,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "exhausted",
+     "pose": "hold"
     }
    ],
    "stamp": {
@@ -1364,6 +1379,7 @@
    ],
    "punch": {
     "text": "EMUS WIN",
+    "qa": "the narration says the emus won the war",
     "onWord": "war.",
     "y": 470
    },

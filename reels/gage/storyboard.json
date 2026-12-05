@@ -1,0 +1,1369 @@
+{
+ "id": "gage",
+ "title": "Phineas Gage: an iron rod through the skull, 1848",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1848.",
+  "Gage",
+  "foreman,",
+  "gunpowder.",
+  "rod,",
+  "metre",
+  "September",
+  "spark.",
+  "blast",
+  "skull.",
+  "twenty-five",
+  "sits",
+  "minutes.",
+  "cart",
+  "business",
+  "survives.",
+  "swears,",
+  "plan.",
+  "longer",
+  "clues",
+  "brain",
+  "are."
+ ],
+ "keywordsAlt": [
+  "Vermont,",
+  "Phineas",
+  "blasting",
+  "powder",
+  "13th.",
+  "cheek,",
+  "eye,",
+  "lands",
+  "talking",
+  "town,",
+  "doctor",
+  "polite",
+  "rages,",
+  "friends",
+  "first",
+  "front"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "date",
+   "gainDb": -22,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "spark",
+   "to": "sits",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "mischief",
+   "from": "talking",
+   "to": "survives",
+   "gainDb": -22,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "swears",
+   "to": "friends",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tender",
+   "from": "brain",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "gage": {
+   "name": "Phineas Gage",
+   "role": "RAILWAY FOREMAN",
+   "skin": "#EAC29C",
+   "outfit": "#6A4A2A",
+   "outfitDark": "#4A321C",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#3A2A1A",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 1.0
+  },
+  "gageRod": {
+   "name": "Phineas Gage",
+   "role": "RAILWAY FOREMAN",
+   "skin": "#EAC29C",
+   "outfit": "#6A4A2A",
+   "outfitDark": "#4A321C",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#3A2A1A",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 1.0,
+   "prop": "rod"
+  },
+  "gageHurt": {
+   "name": "Phineas Gage",
+   "role": "RAILWAY FOREMAN",
+   "skin": "#EAC29C",
+   "outfit": "#6A4A2A",
+   "outfitDark": "#4A321C",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#3A2A1A",
+   "hair": "short",
+   "hairColor": "#3A2A1A",
+   "height": 1.0
+  },
+  "worker": {
+   "name": "Railway worker",
+   "skin": "#E8C29A",
+   "outfit": "#5A6E8A",
+   "outfitDark": "#3E4E66",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#5A3A2A",
+   "beard": "stubble",
+   "height": 1.0
+  },
+  "worker2": {
+   "name": "Railway worker",
+   "skin": "#F0C8A4",
+   "outfit": "#8A4A3A",
+   "outfitDark": "#6A3428",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#7A5A3A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "doctor": {
+   "name": "Dr. Edward Williams",
+   "role": "DOCTOR",
+   "skin": "#E8C29A",
+   "outfit": "#2A2A3A",
+   "outfitDark": "#1A1A26",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#1A1A26",
+   "hair": "short",
+   "hairColor": "#7A7A7A",
+   "beard": "short",
+   "height": 1.05
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Vermont, 1848.",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1050,
+     "scale": 1.0
+    },
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    },
+    {
+     "kind": "train",
+     "x": 880,
+     "y": 1220,
+     "scale": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "VERMONT",
+     "title": "1848",
+     "onWord": "Vermont,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -24,
+     "at": 0
+    },
+    {
+     "sfx": "birds",
+     "gainDb": -24,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "foreman",
+   "narration": "Phineas Gage is a railway foreman, blasting rock with gunpowder.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1050,
+     "scale": 1.0
+    },
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    },
+    {
+     "kind": "boulder",
+     "x": 820,
+     "y": 1200,
+     "scale": 0.8
+    },
+    {
+     "kind": "smoke",
+     "x": 820,
+     "y": 1000,
+     "scale": 0.7,
+     "onWord": "blasting",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "gage",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "blasting"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "worker",
+     "x": 640,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 260,
+     "scale": 0.7,
+     "facing": "left",
+     "expression": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "PHINEAS GAGE",
+     "title": "RAILWAY FOREMAN",
+     "onWord": "foreman,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -16,
+     "onWord": "blasting"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -18,
+     "onWord": "gunpowder."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "packs",
+   "narration": "He packs the powder with an iron rod, more than a metre long.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "blasthole",
+     "x": 700,
+     "y": 1300,
+     "scale": 1.0
+    },
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageRod",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "metre"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "AN IRON ROD",
+     "title": "MORE THAN A METRE LONG",
+     "onWord": "metre",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "packs"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "rod,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "date",
+   "narration": "September 13th.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "blasthole",
+     "x": 700,
+     "y": 1300,
+     "scale": 1.0
+    },
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageRod",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "neutral",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE DAY",
+     "title": "SEPTEMBER 13TH",
+     "onWord": "September",
+     "hold": 1.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "September"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "spark",
+   "narration": "A spark.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.25,
+    "focus": [
+     700,
+     1250
+    ]
+   },
+   "objects": [
+    {
+     "kind": "blasthole",
+     "x": 700,
+     "y": 1300,
+     "scale": 1.0,
+     "fireOnWord": "spark."
+    },
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageRod",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "neutral",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "spark."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "SPARK",
+    "onWord": "spark."
+   },
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -10,
+     "onWord": "spark."
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "spark."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "blast",
+   "narration": "The blast fires the rod straight up... through his cheek, behind his eye, and out the top of his skull.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "shakeOnWord": "blast"
+   },
+   "objects": [
+    {
+     "kind": "brainmap",
+     "x": 540,
+     "y": 1150,
+     "scale": 1.15,
+     "fireOnWord": "cheek,",
+     "text": ""
+    },
+    {
+     "kind": "burst",
+     "x": 540,
+     "y": 1420,
+     "scale": 0.7,
+     "onWord": "blast",
+     "enter": "pop"
+    },
+    {
+     "kind": "rod",
+     "x": 880,
+     "y": 800,
+     "scale": 0.7,
+     "variant": "flying",
+     "onWord": "up...",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE ROD GOES",
+     "title": "THROUGH HIS SKULL",
+     "onWord": "skull.",
+     "hold": 1.8,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "blast"
+    },
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -12,
+     "onWord": "up..."
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "cheek,"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "skull."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "lands",
+   "narration": "It lands twenty-five metres away.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1050,
+     "scale": 1.0
+    },
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    },
+    {
+     "kind": "rod",
+     "x": 760,
+     "y": 1280,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "worker",
+     "x": 180,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 200,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "terrified"
+    }
+   ],
+   "stamp": {
+    "text": "25 METRES",
+    "sub": "away",
+    "onWord": "twenty-five",
+    "y": 460
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "lands"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "twenty-five"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "sits",
+   "narration": "And Phineas... sits up.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     480,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "smoke",
+     "x": 700,
+     "y": 1050,
+     "scale": 0.8
+    },
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 460,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "pain",
+       "onWord": "sits"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "worker",
+     "x": 760,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 180,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "shocked"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "Phineas..."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "sits"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "talking",
+   "narration": "He is talking within minutes.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "pain",
+     "pose": "point",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "talking"
+      }
+     ]
+    },
+    {
+     "who": "worker",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "minutes."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "WITHIN MINUTES",
+     "title": "HE IS TALKING",
+     "onWord": "talking",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "talking"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "cart",
+   "narration": "He rides an ox cart into town,",
+   "transition": "whip",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "cart",
+     "x": 520,
+     "y": 1300,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 520,
+     "y": 1180,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true
+    }
+   ],
+   "crowds": [
+    {
+     "who": "worker",
+     "x": 860,
+     "y": 1310,
+     "rows": 1,
+     "cols": 1,
+     "spacingX": 180,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "scared"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footstep",
+     "gainDb": -18,
+     "onWord": "ox"
+    },
+    {
+     "sfx": "hull-creak",
+     "gainDb": -18,
+     "onWord": "cart"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "doctor",
+   "narration": "and greets the doctor with: Here is business enough for you.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "pain",
+     "pose": "wave",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "business"
+      }
+     ]
+    },
+    {
+     "who": "doctor",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "business"
+      },
+      {
+       "expression": "terrified",
+       "onWord": "you."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS GREETING",
+     "title": "\"HERE IS BUSINESS ENOUGH FOR YOU\"",
+     "onWord": "business",
+     "hold": 2.8,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "doctor"
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -16,
+     "onWord": "you."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "survives",
+   "narration": "He survives.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "survives."
+      }
+     ]
+    },
+    {
+     "who": "doctor",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "relieved"
+    }
+   ],
+   "stamp": {
+    "text": "HE SURVIVES",
+    "onWord": "survives.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "survives."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "swears",
+   "narration": "But the polite foreman now swears, rages,",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "rages,"
+   },
+   "objects": [
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    },
+    {
+     "kind": "boulder",
+     "x": 850,
+     "y": 1220,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "angry",
+       "sweat": true,
+       "onWord": "swears,"
+      },
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "rages,"
+      }
+     ]
+    },
+    {
+     "who": "worker",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "swears,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ONCE POLITE",
+     "title": "NOW SWEARS AND RAGES",
+     "onWord": "swears,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "swears,"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "rages,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "plan",
+   "narration": "and cannot stick to a plan.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    },
+    {
+     "kind": "letter",
+     "x": 760,
+     "y": 1150,
+     "scale": 0.7,
+     "text": "THE PLAN"
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "skeptical",
+     "pose": "shrug",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "exhausted",
+       "onWord": "plan."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "stick"
+    },
+    {
+     "sfx": "comedic-slide",
+     "gainDb": -18,
+     "onWord": "plan."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "friends",
+   "narration": "His friends say he is no longer Gage.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#7A8A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "rails",
+     "x": 540,
+     "y": 1360,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "gageHurt",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "bandage": true
+    },
+    {
+     "who": "worker",
+     "x": 640,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "longer"
+      }
+     ]
+    },
+    {
+     "who": "worker2",
+     "x": 880,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "Gage."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS FRIENDS SAY",
+     "title": "\"NO LONGER GAGE\"",
+     "onWord": "longer",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -20,
+     "onWord": "friends"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "brain",
+   "narration": "His case became one of the first clues",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "brainmap",
+     "x": 620,
+     "y": 1150,
+     "scale": 1.0,
+     "fireOnWord": "clues",
+     "text": "FRONT"
+    },
+    {
+     "kind": "books",
+     "x": 200,
+     "y": 1380,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "doctor",
+     "x": 230,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "skeptical",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "clues"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ONE OF",
+     "title": "THE FIRST CLUES",
+     "onWord": "clues",
+     "hold": 2.0,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "clues"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "end",
+   "narration": "that the front of the brain shapes who we are.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "skull",
+     "x": 740,
+     "y": 1250,
+     "scale": 1.0
+    },
+    {
+     "kind": "rod",
+     "x": 740,
+     "y": 1150,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "doctor",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "hopeful",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "who"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "WHO WE ARE",
+    "onWord": "who",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "riser",
+     "gainDb": -16,
+     "onWord": "front"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "are."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+[
+ {
+  "text": "Bihar,",
+  "start": 0.16,
+  "end": 1.04
+ },
+ {
+  "text": "India.",
+  "start": 1.04,
+  "end": 1.68
+ },
+ {
+  "text": "Dashroth",
+  "start": 1.68,
+  "end": 2.48
+ },
+ {
+  "text": "Manji's",
+  "start": 2.48,
+  "end": 3.12
+ },
+ {
+  "text": "village",
+  "start": 3.12,
+  "end": 3.6
+ },
+ {
+  "text": "is",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "text": "cut",
+  "start": 3.84,
+  "end": 4.24
+ },
+ {
+  "text": "off",
+  "start": 4.24,
+  "end": 4.48
+ },
+ {
+  "text": "by",
+  "start": 4.48,
+  "end": 4.72
+ },
+ {
+  "text": "a",
+  "start": 4.72,
+  "end": 4.96
+ },
+ {
+  "text": "rocky",
+  "start": 4.96,
+  "end": 5.44
+ },
+ {
+  "text": "ridge.",
+  "start": 5.44,
+  "end": 6.24
+ },
+ {
+  "text": "To",
+  "start": 6.24,
+  "end": 6.48
+ },
+ {
+  "text": "reach",
+  "start": 6.48,
+  "end": 6.8
+ },
+ {
+  "text": "the",
+  "start": 6.8,
+  "end": 6.96
+ },
+ {
+  "text": "nearest",
+  "start": 6.96,
+  "end": 7.52
+ },
+ {
+  "text": "town",
+  "start": 7.52,
+  "end": 7.92
+ },
+ {
+  "text": "and",
+  "start": 7.92,
+  "end": 8.16
+ },
+ {
+  "text": "its",
+  "start": 8.16,
+  "end": 8.4
+ },
+ {
+  "text": "hospital,",
+  "start": 8.4,
+  "end": 9.04
+ },
+ {
+  "text": "people",
+  "start": 9.04,
+  "end": 9.36
+ },
+ {
+  "text": "must",
+  "start": 9.36,
+  "end": 9.76
+ },
+ {
+  "text": "go",
+  "start": 9.76,
+  "end": 10.08
+ },
+ {
+  "text": "all",
+  "start": 10.08,
+  "end": 10.4
+ },
+ {
+  "text": "the",
+  "start": 10.4,
+  "end": 10.72
+ },
+ {
+  "text": "way",
+  "start": 10.72,
+  "end": 11.12
+ },
+ {
+  "text": "around.",
+  "start": 11.12,
+  "end": 12.02
+ },
+ {
+  "text": "55",
+  "start": 12.08,
+  "end": 12.98
+ },
+ {
+  "text": "kilometers.",
+  "start": 13.12,
+  "end": 14.02
+ },
+ {
+  "text": "One",
+  "start": 14.56,
+  "end": 14.88
+ },
+ {
+  "text": "day,",
+  "start": 14.88,
+  "end": 15.2
+ },
+ {
+  "text": "his",
+  "start": 15.2,
+  "end": 15.44
+ },
+ {
+  "text": "wife",
+  "start": 15.44,
+  "end": 15.76
+ },
+ {
+  "text": "Fulguni",
+  "start": 15.76,
+  "end": 16.66
+ },
+ {
+  "text": "slips",
+  "start": 16.72,
+  "end": 17.12
+ },
+ {
+  "text": "on",
+  "start": 17.12,
+  "end": 17.28
+ },
+ {
+  "text": "the",
+  "start": 17.28,
+  "end": 17.36
+ },
+ {
+  "text": "mountain",
+  "start": 17.36,
+  "end": 17.76
+ },
+ {
+  "text": "path",
+  "start": 17.76,
+  "end": 18.16
+ },
+ {
+  "text": "and",
+  "start": 18.16,
+  "end": 18.4
+ },
+ {
+  "text": "she",
+  "start": 18.4,
+  "end": 18.56
+ },
+ {
+  "text": "is",
+  "start": 18.56,
+  "end": 18.72
+ },
+ {
+  "text": "badly",
+  "start": 18.72,
+  "end": 19.2
+ },
+ {
+  "text": "hurt.",
+  "start": 19.2,
+  "end": 19.76
+ },
+ {
+  "text": "The",
+  "start": 19.76,
+  "end": 20.0
+ },
+ {
+  "text": "hospital",
+  "start": 20.0,
+  "end": 20.72
+ },
+ {
+  "text": "is",
+  "start": 20.72,
+  "end": 20.96
+ },
+ {
+  "text": "too",
+  "start": 20.96,
+  "end": 21.2
+ },
+ {
+  "text": "far.",
+  "start": 21.2,
+  "end": 21.92
+ },
+ {
+  "text": "She",
+  "start": 21.92,
+  "end": 22.24
+ },
+ {
+  "text": "dies.",
+  "start": 22.24,
+  "end": 23.14
+ },
+ {
+  "text": "So",
+  "start": 23.2,
+  "end": 23.44
+ },
+ {
+  "text": "in",
+  "start": 23.44,
+  "end": 23.6
+ },
+ {
+  "text": "1960,",
+  "start": 23.6,
+  "end": 24.5
+ },
+ {
+  "text": "Dashroth",
+  "start": 24.64,
+  "end": 25.52
+ },
+ {
+  "text": "sells",
+  "start": 25.52,
+  "end": 25.84
+ },
+ {
+  "text": "his",
+  "start": 25.84,
+  "end": 26.0
+ },
+ {
+  "text": "goats,",
+  "start": 26.0,
+  "end": 26.56
+ },
+ {
+  "text": "buys",
+  "start": 26.56,
+  "end": 26.88
+ },
+ {
+  "text": "a",
+  "start": 26.88,
+  "end": 27.04
+ },
+ {
+  "text": "hammer",
+  "start": 27.04,
+  "end": 27.52
+ },
+ {
+  "text": "and",
+  "start": 27.52,
+  "end": 27.76
+ },
+ {
+  "text": "a",
+  "start": 27.76,
+  "end": 27.84
+ },
+ {
+  "text": "chisel,",
+  "start": 27.84,
+  "end": 28.72
+ },
+ {
+  "text": "and",
+  "start": 28.72,
+  "end": 28.96
+ },
+ {
+  "text": "starts",
+  "start": 28.96,
+  "end": 29.28
+ },
+ {
+  "text": "hitting",
+  "start": 29.28,
+  "end": 29.76
+ },
+ {
+  "text": "the",
+  "start": 29.76,
+  "end": 29.92
+ },
+ {
+  "text": "mountain.",
+  "start": 29.92,
+  "end": 30.56
+ },
+ {
+  "text": "The",
+  "start": 30.56,
+  "end": 30.72
+ },
+ {
+  "text": "village",
+  "start": 30.72,
+  "end": 31.12
+ },
+ {
+  "text": "laughs.",
+  "start": 31.12,
+  "end": 31.84
+ },
+ {
+  "text": "They",
+  "start": 31.84,
+  "end": 32.0
+ },
+ {
+  "text": "call",
+  "start": 32.0,
+  "end": 32.24
+ },
+ {
+  "text": "him",
+  "start": 32.24,
+  "end": 32.4
+ },
+ {
+  "text": "a",
+  "start": 32.4,
+  "end": 32.56
+ },
+ {
+  "text": "madman.",
+  "start": 32.56,
+  "end": 33.44
+ },
+ {
+  "text": "He",
+  "start": 33.44,
+  "end": 33.68
+ },
+ {
+  "text": "keeps",
+  "start": 33.68,
+  "end": 34.32
+ },
+ {
+  "text": "going",
+  "start": 34.32,
+  "end": 34.96
+ },
+ {
+  "text": "every",
+  "start": 34.96,
+  "end": 35.28
+ },
+ {
+  "text": "single",
+  "start": 35.28,
+  "end": 36.0
+ },
+ {
+  "text": "day",
+  "start": 36.0,
+  "end": 36.56
+ },
+ {
+  "text": "through",
+  "start": 36.56,
+  "end": 36.8
+ },
+ {
+  "text": "burning",
+  "start": 36.8,
+  "end": 37.36
+ },
+ {
+  "text": "summers",
+  "start": 37.36,
+  "end": 37.84
+ },
+ {
+  "text": "and",
+  "start": 37.84,
+  "end": 38.0
+ },
+ {
+  "text": "monsoon",
+  "start": 38.0,
+  "end": 38.64
+ },
+ {
+  "text": "rains",
+  "start": 38.64,
+  "end": 39.36
+ },
+ {
+  "text": "for",
+  "start": 39.36,
+  "end": 39.6
+ },
+ {
+  "text": "22",
+  "start": 39.6,
+  "end": 40.5
+ },
+ {
+  "text": "years.",
+  "start": 40.96,
+  "end": 41.84
+ },
+ {
+  "text": "In",
+  "start": 41.84,
+  "end": 42.08
+ },
+ {
+  "text": "1982,",
+  "start": 42.08,
+  "end": 42.98
+ },
+ {
+  "text": "the",
+  "start": 43.44,
+  "end": 43.68
+ },
+ {
+  "text": "rock",
+  "start": 43.68,
+  "end": 44.16
+ },
+ {
+  "text": "finally",
+  "start": 44.16,
+  "end": 44.64
+ },
+ {
+  "text": "gives",
+  "start": 44.64,
+  "end": 45.2
+ },
+ {
+  "text": "way.",
+  "start": 45.2,
+  "end": 45.68
+ },
+ {
+  "text": "A",
+  "start": 45.68,
+  "end": 45.84
+ },
+ {
+  "text": "path",
+  "start": 45.84,
+  "end": 46.32
+ },
+ {
+  "text": "110",
+  "start": 46.32,
+  "end": 47.22
+ },
+ {
+  "text": "meters",
+  "start": 47.52,
+  "end": 48.16
+ },
+ {
+  "text": "long,",
+  "start": 48.16,
+  "end": 48.8
+ },
+ {
+  "text": "55",
+  "start": 48.8,
+  "end": 49.68
+ },
+ {
+  "text": "kilometers,",
+  "start": 49.68,
+  "end": 50.58
+ },
+ {
+  "text": "became",
+  "start": 50.64,
+  "end": 51.04
+ },
+ {
+  "text": "15.",
+  "start": 51.04,
+  "end": 51.94
+ },
+ {
+  "text": "One",
+  "start": 52.08,
+  "end": 52.48
+ },
+ {
+  "text": "man,",
+  "start": 52.48,
+  "end": 53.04
+ },
+ {
+  "text": "one",
+  "start": 53.04,
+  "end": 53.44
+ },
+ {
+  "text": "hammer,",
+  "start": 53.44,
+  "end": 54.08
+ },
+ {
+  "text": "and",
+  "start": 54.08,
+  "end": 54.24
+ },
+ {
+  "text": "a",
+  "start": 54.24,
+  "end": 54.4
+ },
+ {
+  "text": "love",
+  "start": 54.4,
+  "end": 54.8
+ },
+ {
+  "text": "that",
+  "start": 54.8,
+  "end": 55.04
+ },
+ {
+  "text": "moved",
+  "start": 55.04,
+  "end": 55.52
+ },
+ {
+  "text": "a",
+  "start": 55.52,
+  "end": 55.68
+ },
+ {
+  "text": "mountain.",
+  "start": 55.68,
+  "end": 56.33
+ }
+]

@@ -1,0 +1,2901 @@
+{
+  "id": "gage",
+  "fps": 30,
+  "duration": 54.56666666666667,
+  "words": [
+    {
+      "text": "Vermont,",
+      "start": 0.144,
+      "end": 1
+    },
+    {
+      "text": "1848.",
+      "start": 1.157,
+      "end": 1.964
+    },
+    {
+      "text": "Phineas",
+      "start": 3.319,
+      "end": 4.002
+    },
+    {
+      "text": "Gage",
+      "start": 4.012,
+      "end": 4.704
+    },
+    {
+      "text": "is",
+      "start": 4.704,
+      "end": 4.925
+    },
+    {
+      "text": "a",
+      "start": 4.935,
+      "end": 5.165
+    },
+    {
+      "text": "railway",
+      "start": 5.165,
+      "end": 5.704
+    },
+    {
+      "text": "foreman,",
+      "start": 5.704,
+      "end": 6.271
+    },
+    {
+      "text": "blasting",
+      "start": 6.397,
+      "end": 7.08
+    },
+    {
+      "text": "rock",
+      "start": 7.089,
+      "end": 7.464
+    },
+    {
+      "text": "with",
+      "start": 7.551,
+      "end": 7.782
+    },
+    {
+      "text": "gunpowder.",
+      "start": 7.782,
+      "end": 8.551
+    },
+    {
+      "text": "He",
+      "start": 8.817,
+      "end": 9.038
+    },
+    {
+      "text": "packs",
+      "start": 9.048,
+      "end": 9.5
+    },
+    {
+      "text": "the",
+      "start": 9.51,
+      "end": 9.644
+    },
+    {
+      "text": "powder",
+      "start": 9.663,
+      "end": 10.038
+    },
+    {
+      "text": "with",
+      "start": 10.048,
+      "end": 10.279
+    },
+    {
+      "text": "an",
+      "start": 10.279,
+      "end": 10.433
+    },
+    {
+      "text": "iron",
+      "start": 10.433,
+      "end": 10.885
+    },
+    {
+      "text": "rod,",
+      "start": 10.894,
+      "end": 11.288
+    },
+    {
+      "text": "more",
+      "start": 11.382,
+      "end": 11.588
+    },
+    {
+      "text": "than",
+      "start": 11.597,
+      "end": 11.818
+    },
+    {
+      "text": "a",
+      "start": 11.828,
+      "end": 11.972
+    },
+    {
+      "text": "metre",
+      "start": 11.972,
+      "end": 12.688
+    },
+    {
+      "text": "long.",
+      "start": 12.751,
+      "end": 12.895
+    },
+    {
+      "text": "September",
+      "start": 13.223,
+      "end": 13.915
+    },
+    {
+      "text": "13th.",
+      "start": 13.992,
+      "end": 14.54
+    },
+    {
+      "text": "A",
+      "start": 15.081,
+      "end": 15.302
+    },
+    {
+      "text": "spark.",
+      "start": 15.312,
+      "end": 15.965
+    },
+    {
+      "text": "The",
+      "start": 16.352,
+      "end": 16.573
+    },
+    {
+      "text": "blast",
+      "start": 16.583,
+      "end": 17.035
+    },
+    {
+      "text": "fires",
+      "start": 17.044,
+      "end": 17.573
+    },
+    {
+      "text": "the",
+      "start": 17.583,
+      "end": 17.737
+    },
+    {
+      "text": "rod",
+      "start": 17.737,
+      "end": 18.112
+    },
+    {
+      "text": "straight",
+      "start": 18.121,
+      "end": 18.573
+    },
+    {
+      "text": "up...",
+      "start": 18.583,
+      "end": 18.871
+    },
+    {
+      "text": "through",
+      "start": 18.967,
+      "end": 19.188
+    },
+    {
+      "text": "his",
+      "start": 19.198,
+      "end": 19.352
+    },
+    {
+      "text": "cheek,",
+      "start": 19.429,
+      "end": 19.775
+    },
+    {
+      "text": "behind",
+      "start": 19.89,
+      "end": 20.265
+    },
+    {
+      "text": "his",
+      "start": 20.275,
+      "end": 20.419
+    },
+    {
+      "text": "eye,",
+      "start": 20.429,
+      "end": 20.862
+    },
+    {
+      "text": "and",
+      "start": 20.89,
+      "end": 21.015
+    },
+    {
+      "text": "out",
+      "start": 21.044,
+      "end": 21.256
+    },
+    {
+      "text": "the",
+      "start": 21.352,
+      "end": 21.429
+    },
+    {
+      "text": "top",
+      "start": 21.506,
+      "end": 21.804
+    },
+    {
+      "text": "of",
+      "start": 21.813,
+      "end": 21.958
+    },
+    {
+      "text": "his",
+      "start": 21.967,
+      "end": 22.112
+    },
+    {
+      "text": "skull.",
+      "start": 22.121,
+      "end": 22.525
+    },
+    {
+      "text": "It",
+      "start": 22.913,
+      "end": 23.143
+    },
+    {
+      "text": "lands",
+      "start": 23.143,
+      "end": 23.586
+    },
+    {
+      "text": "twenty-five",
+      "start": 23.682,
+      "end": 24.653
+    },
+    {
+      "text": "metres",
+      "start": 24.653,
+      "end": 25.316
+    },
+    {
+      "text": "away.",
+      "start": 25.374,
+      "end": 25.73
+    },
+    {
+      "text": "And",
+      "start": 25.967,
+      "end": 26.179
+    },
+    {
+      "text": "Phineas...",
+      "start": 26.198,
+      "end": 26.996
+    },
+    {
+      "text": "sits",
+      "start": 27.626,
+      "end": 28.386
+    },
+    {
+      "text": "up.",
+      "start": 28.395,
+      "end": 28.585
+    },
+    {
+      "text": "He",
+      "start": 28.585,
+      "end": 28.738
+    },
+    {
+      "text": "is",
+      "start": 28.738,
+      "end": 28.892
+    },
+    {
+      "text": "talking",
+      "start": 28.969,
+      "end": 29.354
+    },
+    {
+      "text": "within",
+      "start": 29.354,
+      "end": 29.729
+    },
+    {
+      "text": "minutes.",
+      "start": 29.738,
+      "end": 30.248
+    },
+    {
+      "text": "He",
+      "start": 30.525,
+      "end": 30.756
+    },
+    {
+      "text": "rides",
+      "start": 30.756,
+      "end": 31.131
+    },
+    {
+      "text": "an",
+      "start": 31.14,
+      "end": 31.237
+    },
+    {
+      "text": "ox",
+      "start": 31.237,
+      "end": 31.466
+    },
+    {
+      "text": "cart",
+      "start": 31.487,
+      "end": 31.946
+    },
+    {
+      "text": "into",
+      "start": 31.987,
+      "end": 32.208
+    },
+    {
+      "text": "town,",
+      "start": 32.217,
+      "end": 32.506
+    },
+    {
+      "text": "and",
+      "start": 32.525,
+      "end": 32.746
+    },
+    {
+      "text": "greets",
+      "start": 32.756,
+      "end": 33.14
+    },
+    {
+      "text": "the",
+      "start": 33.14,
+      "end": 33.294
+    },
+    {
+      "text": "doctor",
+      "start": 33.294,
+      "end": 33.669
+    },
+    {
+      "text": "with:",
+      "start": 33.679,
+      "end": 34.208
+    },
+    {
+      "text": "Here",
+      "start": 34.217,
+      "end": 34.515
+    },
+    {
+      "text": "is",
+      "start": 34.525,
+      "end": 34.756
+    },
+    {
+      "text": "business",
+      "start": 34.756,
+      "end": 35.438
+    },
+    {
+      "text": "enough",
+      "start": 35.448,
+      "end": 35.9
+    },
+    {
+      "text": "for",
+      "start": 35.91,
+      "end": 36.16
+    },
+    {
+      "text": "you.",
+      "start": 36.217,
+      "end": 36.41
+    },
+    {
+      "text": "He",
+      "start": 36.599,
+      "end": 36.82
+    },
+    {
+      "text": "survives.",
+      "start": 36.83,
+      "end": 37.657
+    },
+    {
+      "text": "But",
+      "start": 38.193,
+      "end": 38.299
+    },
+    {
+      "text": "the",
+      "start": 38.347,
+      "end": 38.511
+    },
+    {
+      "text": "polite",
+      "start": 38.578,
+      "end": 39.03
+    },
+    {
+      "text": "foreman",
+      "start": 39.039,
+      "end": 39.722
+    },
+    {
+      "text": "now",
+      "start": 39.732,
+      "end": 40.03
+    },
+    {
+      "text": "swears,",
+      "start": 40.039,
+      "end": 40.886
+    },
+    {
+      "text": "rages,",
+      "start": 41.005,
+      "end": 41.851
+    },
+    {
+      "text": "and",
+      "start": 41.928,
+      "end": 41.995
+    },
+    {
+      "text": "cannot",
+      "start": 42.082,
+      "end": 42.611
+    },
+    {
+      "text": "stick",
+      "start": 42.62,
+      "end": 42.803
+    },
+    {
+      "text": "to",
+      "start": 42.928,
+      "end": 43.082
+    },
+    {
+      "text": "a",
+      "start": 43.082,
+      "end": 43.389
+    },
+    {
+      "text": "plan.",
+      "start": 43.389,
+      "end": 43.745
+    },
+    {
+      "text": "His",
+      "start": 43.953,
+      "end": 44.222
+    },
+    {
+      "text": "friends",
+      "start": 44.261,
+      "end": 44.943
+    },
+    {
+      "text": "say",
+      "start": 44.953,
+      "end": 45.164
+    },
+    {
+      "text": "he",
+      "start": 45.25,
+      "end": 45.535
+    },
+    {
+      "text": "is",
+      "start": 45.544,
+      "end": 45.842
+    },
+    {
+      "text": "no",
+      "start": 45.852,
+      "end": 46.15
+    },
+    {
+      "text": "longer",
+      "start": 46.16,
+      "end": 46.64
+    },
+    {
+      "text": "Gage.",
+      "start": 46.732,
+      "end": 47.388
+    },
+    {
+      "text": "His",
+      "start": 47.558,
+      "end": 47.837
+    },
+    {
+      "text": "case",
+      "start": 47.865,
+      "end": 48.24
+    },
+    {
+      "text": "became",
+      "start": 48.25,
+      "end": 48.635
+    },
+    {
+      "text": "one",
+      "start": 48.635,
+      "end": 48.788
+    },
+    {
+      "text": "of",
+      "start": 48.788,
+      "end": 48.942
+    },
+    {
+      "text": "the",
+      "start": 48.942,
+      "end": 48.99
+    },
+    {
+      "text": "first",
+      "start": 49.096,
+      "end": 49.375
+    },
+    {
+      "text": "clues",
+      "start": 49.404,
+      "end": 50.058
+    },
+    {
+      "text": "that",
+      "start": 50.096,
+      "end": 50.394
+    },
+    {
+      "text": "the",
+      "start": 50.404,
+      "end": 50.442
+    },
+    {
+      "text": "front",
+      "start": 50.558,
+      "end": 50.933
+    },
+    {
+      "text": "of",
+      "start": 50.942,
+      "end": 50.981
+    },
+    {
+      "text": "the",
+      "start": 51.019,
+      "end": 51.154
+    },
+    {
+      "text": "brain",
+      "start": 51.173,
+      "end": 51.702
+    },
+    {
+      "text": "shapes",
+      "start": 51.712,
+      "end": 52.481
+    },
+    {
+      "text": "who",
+      "start": 52.481,
+      "end": 52.74
+    },
+    {
+      "text": "we",
+      "start": 52.788,
+      "end": 52.875
+    },
+    {
+      "text": "are.",
+      "start": 53.096,
+      "end": 53.654
+    }
+  ],
+  "keywords": [
+    "1848.",
+    "Gage",
+    "foreman,",
+    "gunpowder.",
+    "rod,",
+    "metre",
+    "September",
+    "spark.",
+    "blast",
+    "skull.",
+    "twenty-five",
+    "sits",
+    "minutes.",
+    "cart",
+    "business",
+    "survives.",
+    "swears,",
+    "plan.",
+    "longer",
+    "clues",
+    "brain",
+    "are."
+  ],
+  "keywordsAlt": [
+    "Vermont,",
+    "Phineas",
+    "blasting",
+    "powder",
+    "13th.",
+    "cheek,",
+    "eye,",
+    "lands",
+    "talking",
+    "town,",
+    "doctor",
+    "polite",
+    "rages,",
+    "friends",
+    "first",
+    "front"
+  ],
+  "cast": {
+    "gage": {
+      "name": "Phineas Gage",
+      "role": "RAILWAY FOREMAN",
+      "skin": "#EAC29C",
+      "outfit": "#6A4A2A",
+      "outfitDark": "#4A321C",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "wide-hat",
+      "headgearColor": "#3A2A1A",
+      "hair": "short",
+      "hairColor": "#3A2A1A",
+      "height": 1
+    },
+    "gageRod": {
+      "name": "Phineas Gage",
+      "role": "RAILWAY FOREMAN",
+      "skin": "#EAC29C",
+      "outfit": "#6A4A2A",
+      "outfitDark": "#4A321C",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "wide-hat",
+      "headgearColor": "#3A2A1A",
+      "hair": "short",
+      "hairColor": "#3A2A1A",
+      "height": 1,
+      "prop": "rod"
+    },
+    "gageHurt": {
+      "name": "Phineas Gage",
+      "role": "RAILWAY FOREMAN",
+      "skin": "#EAC29C",
+      "outfit": "#6A4A2A",
+      "outfitDark": "#4A321C",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "headgearColor": "#3A2A1A",
+      "hair": "short",
+      "hairColor": "#3A2A1A",
+      "height": 1
+    },
+    "worker": {
+      "name": "Railway worker",
+      "skin": "#E8C29A",
+      "outfit": "#5A6E8A",
+      "outfitDark": "#3E4E66",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "wide-hat",
+      "headgearColor": "#7A5A3A",
+      "hair": "short",
+      "hairColor": "#5A3A2A",
+      "beard": "stubble",
+      "height": 1
+    },
+    "worker2": {
+      "name": "Railway worker",
+      "skin": "#F0C8A4",
+      "outfit": "#8A4A3A",
+      "outfitDark": "#6A3428",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "wide-hat",
+      "headgearColor": "#7A5A3A",
+      "hair": "short",
+      "hairColor": "#7A5A3A",
+      "beard": "mustache",
+      "height": 1
+    },
+    "doctor": {
+      "name": "Dr. Edward Williams",
+      "role": "DOCTOR",
+      "skin": "#E8C29A",
+      "outfit": "#2A2A3A",
+      "outfitDark": "#1A1A26",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "top-hat",
+      "headgearColor": "#1A1A26",
+      "hair": "short",
+      "hairColor": "#7A7A7A",
+      "beard": "short",
+      "height": 1.05
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Vermont, 1848.",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1050,
+          "scale": 1
+        },
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        },
+        {
+          "kind": "train",
+          "x": 880,
+          "y": 1220,
+          "scale": 0.45
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "VERMONT",
+          "title": "1848",
+          "onWord": "Vermont,",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -24,
+          "at": 0
+        },
+        {
+          "sfx": "birds",
+          "gainDb": -24,
+          "at": 0
+        }
+      ],
+      "delivery": "light",
+      "start": 0,
+      "end": 3.199,
+      "words": [
+        {
+          "text": "Vermont,",
+          "start": 0.144,
+          "end": 1
+        },
+        {
+          "text": "1848.",
+          "start": 1.157,
+          "end": 1.964
+        }
+      ],
+      "t": {
+        "label:0": 0.144
+      }
+    },
+    {
+      "id": "foreman",
+      "narration": "Phineas Gage is a railway foreman, blasting rock with gunpowder.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1050,
+          "scale": 1
+        },
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        },
+        {
+          "kind": "boulder",
+          "x": 820,
+          "y": 1200,
+          "scale": 0.8
+        },
+        {
+          "kind": "smoke",
+          "x": 820,
+          "y": 1000,
+          "scale": 0.7,
+          "onWord": "blasting",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "gage",
+          "x": 330,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "blasting"
+            }
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "who": "worker",
+          "x": 640,
+          "y": 1310,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 260,
+          "scale": 0.7,
+          "facing": "left",
+          "expression": "neutral"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "PHINEAS GAGE",
+          "title": "RAILWAY FOREMAN",
+          "onWord": "foreman,",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "impact-boom",
+          "gainDb": -16,
+          "onWord": "blasting"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -18,
+          "onWord": "gunpowder."
+        }
+      ],
+      "delivery": "normal",
+      "start": 3.199,
+      "end": 8.697000000000001,
+      "words": [
+        {
+          "text": "Phineas",
+          "start": 3.319,
+          "end": 4.002
+        },
+        {
+          "text": "Gage",
+          "start": 4.012,
+          "end": 4.704
+        },
+        {
+          "text": "is",
+          "start": 4.704,
+          "end": 4.925
+        },
+        {
+          "text": "a",
+          "start": 4.935,
+          "end": 5.165
+        },
+        {
+          "text": "railway",
+          "start": 5.165,
+          "end": 5.704
+        },
+        {
+          "text": "foreman,",
+          "start": 5.704,
+          "end": 6.271
+        },
+        {
+          "text": "blasting",
+          "start": 6.397,
+          "end": 7.08
+        },
+        {
+          "text": "rock",
+          "start": 7.089,
+          "end": 7.464
+        },
+        {
+          "text": "with",
+          "start": 7.551,
+          "end": 7.782
+        },
+        {
+          "text": "gunpowder.",
+          "start": 7.782,
+          "end": 8.551
+        }
+      ],
+      "t": {
+        "label:0": 5.704,
+        "react:0:0": 6.397,
+        "obj:3": 6.397
+      }
+    },
+    {
+      "id": "packs",
+      "narration": "He packs the powder with an iron rod, more than a metre long.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "blasthole",
+          "x": 700,
+          "y": 1300,
+          "scale": 1
+        },
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageRod",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "hold",
+          "react": [
+            {
+              "expression": "smug",
+              "onWord": "metre"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "AN IRON ROD",
+          "title": "MORE THAN A METRE LONG",
+          "onWord": "metre",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -16,
+          "onWord": "packs"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -16,
+          "onWord": "rod,"
+        }
+      ],
+      "delivery": "normal",
+      "start": 8.697000000000001,
+      "end": 13.103000000000002,
+      "words": [
+        {
+          "text": "He",
+          "start": 8.817,
+          "end": 9.038
+        },
+        {
+          "text": "packs",
+          "start": 9.048,
+          "end": 9.5
+        },
+        {
+          "text": "the",
+          "start": 9.51,
+          "end": 9.644
+        },
+        {
+          "text": "powder",
+          "start": 9.663,
+          "end": 10.038
+        },
+        {
+          "text": "with",
+          "start": 10.048,
+          "end": 10.279
+        },
+        {
+          "text": "an",
+          "start": 10.279,
+          "end": 10.433
+        },
+        {
+          "text": "iron",
+          "start": 10.433,
+          "end": 10.885
+        },
+        {
+          "text": "rod,",
+          "start": 10.894,
+          "end": 11.288
+        },
+        {
+          "text": "more",
+          "start": 11.382,
+          "end": 11.588
+        },
+        {
+          "text": "than",
+          "start": 11.597,
+          "end": 11.818
+        },
+        {
+          "text": "a",
+          "start": 11.828,
+          "end": 11.972
+        },
+        {
+          "text": "metre",
+          "start": 11.972,
+          "end": 12.688
+        },
+        {
+          "text": "long.",
+          "start": 12.751,
+          "end": 12.895
+        }
+      ],
+      "t": {
+        "label:0": 11.972,
+        "react:0:0": 11.972
+      }
+    },
+    {
+      "id": "date",
+      "narration": "September 13th.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "blasthole",
+          "x": 700,
+          "y": 1300,
+          "scale": 1
+        },
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageRod",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "hold"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE DAY",
+          "title": "SEPTEMBER 13TH",
+          "onWord": "September",
+          "hold": 1.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -18,
+          "onWord": "September"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 13.103000000000002,
+      "end": 14.961,
+      "words": [
+        {
+          "text": "September",
+          "start": 13.223,
+          "end": 13.915
+        },
+        {
+          "text": "13th.",
+          "start": 13.992,
+          "end": 14.54
+        }
+      ],
+      "t": {
+        "label:0": 13.223
+      }
+    },
+    {
+      "id": "spark",
+      "narration": "A spark.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.25,
+        "focus": [
+          700,
+          1250
+        ]
+      },
+      "objects": [
+        {
+          "kind": "blasthole",
+          "x": 700,
+          "y": 1300,
+          "scale": 1,
+          "fireOnWord": "spark."
+        },
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageRod",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "hold",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "spark."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "SPARK",
+        "onWord": "spark."
+      },
+      "sfx": [
+        {
+          "sfx": "blip",
+          "gainDb": -10,
+          "onWord": "spark."
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "spark."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 14.961,
+      "end": 16.232,
+      "words": [
+        {
+          "text": "A",
+          "start": 15.081,
+          "end": 15.302
+        },
+        {
+          "text": "spark.",
+          "start": 15.312,
+          "end": 15.965
+        }
+      ],
+      "t": {
+        "punch": 15.312,
+        "react:0:0": 15.312,
+        "fire:0": 15.312
+      }
+    },
+    {
+      "id": "blast",
+      "narration": "The blast fires the rod straight up... through his cheek, behind his eye, and out the top of his skull.",
+      "transition": "whiteout",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "shakeOnWord": "blast"
+      },
+      "objects": [
+        {
+          "kind": "brainmap",
+          "x": 540,
+          "y": 1150,
+          "scale": 1.15,
+          "fireOnWord": "cheek,",
+          "text": ""
+        },
+        {
+          "kind": "burst",
+          "x": 540,
+          "y": 1420,
+          "scale": 0.7,
+          "onWord": "blast",
+          "enter": "pop"
+        },
+        {
+          "kind": "rod",
+          "x": 880,
+          "y": 800,
+          "scale": 0.7,
+          "variant": "flying",
+          "onWord": "up...",
+          "enter": "pop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE ROD GOES",
+          "title": "THROUGH HIS SKULL",
+          "onWord": "skull.",
+          "hold": 1.8,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "impact-boom",
+          "gainDb": -8,
+          "onWord": "blast"
+        },
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -12,
+          "onWord": "up..."
+        },
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -14,
+          "onWord": "cheek,"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "skull."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 16.232,
+      "end": 22.793,
+      "words": [
+        {
+          "text": "The",
+          "start": 16.352,
+          "end": 16.573
+        },
+        {
+          "text": "blast",
+          "start": 16.583,
+          "end": 17.035
+        },
+        {
+          "text": "fires",
+          "start": 17.044,
+          "end": 17.573
+        },
+        {
+          "text": "the",
+          "start": 17.583,
+          "end": 17.737
+        },
+        {
+          "text": "rod",
+          "start": 17.737,
+          "end": 18.112
+        },
+        {
+          "text": "straight",
+          "start": 18.121,
+          "end": 18.573
+        },
+        {
+          "text": "up...",
+          "start": 18.583,
+          "end": 18.871
+        },
+        {
+          "text": "through",
+          "start": 18.967,
+          "end": 19.188
+        },
+        {
+          "text": "his",
+          "start": 19.198,
+          "end": 19.352
+        },
+        {
+          "text": "cheek,",
+          "start": 19.429,
+          "end": 19.775
+        },
+        {
+          "text": "behind",
+          "start": 19.89,
+          "end": 20.265
+        },
+        {
+          "text": "his",
+          "start": 20.275,
+          "end": 20.419
+        },
+        {
+          "text": "eye,",
+          "start": 20.429,
+          "end": 20.862
+        },
+        {
+          "text": "and",
+          "start": 20.89,
+          "end": 21.015
+        },
+        {
+          "text": "out",
+          "start": 21.044,
+          "end": 21.256
+        },
+        {
+          "text": "the",
+          "start": 21.352,
+          "end": 21.429
+        },
+        {
+          "text": "top",
+          "start": 21.506,
+          "end": 21.804
+        },
+        {
+          "text": "of",
+          "start": 21.813,
+          "end": 21.958
+        },
+        {
+          "text": "his",
+          "start": 21.967,
+          "end": 22.112
+        },
+        {
+          "text": "skull.",
+          "start": 22.121,
+          "end": 22.525
+        }
+      ],
+      "t": {
+        "label:0": 22.121,
+        "fire:0": 19.429,
+        "obj:1": 16.583,
+        "obj:2": 18.583,
+        "shake": 16.583
+      }
+    },
+    {
+      "id": "lands",
+      "narration": "It lands twenty-five metres away.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1050,
+          "scale": 1
+        },
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        },
+        {
+          "kind": "rod",
+          "x": 760,
+          "y": 1280,
+          "scale": 1
+        }
+      ],
+      "crowds": [
+        {
+          "who": "worker",
+          "x": 180,
+          "y": 1310,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 200,
+          "scale": 0.72,
+          "facing": "right",
+          "expression": "terrified"
+        }
+      ],
+      "stamp": {
+        "text": "25 METRES",
+        "sub": "away",
+        "onWord": "twenty-five",
+        "y": 460
+      },
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "lands"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "twenty-five"
+        }
+      ],
+      "delivery": "normal",
+      "start": 22.793,
+      "end": 25.846999999999998,
+      "words": [
+        {
+          "text": "It",
+          "start": 22.913,
+          "end": 23.143
+        },
+        {
+          "text": "lands",
+          "start": 23.143,
+          "end": 23.586
+        },
+        {
+          "text": "twenty-five",
+          "start": 23.682,
+          "end": 24.653
+        },
+        {
+          "text": "metres",
+          "start": 24.653,
+          "end": 25.316
+        },
+        {
+          "text": "away.",
+          "start": 25.374,
+          "end": 25.73
+        }
+      ],
+      "t": {
+        "stamp": 23.682
+      }
+    },
+    {
+      "id": "sits",
+      "narration": "And Phineas... sits up.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          480,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "smoke",
+          "x": 700,
+          "y": 1050,
+          "scale": 0.8
+        },
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 460,
+          "y": 1300,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "exhausted",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "pain",
+              "onWord": "sits"
+            }
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "who": "worker",
+          "x": 760,
+          "y": 1310,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 180,
+          "scale": 0.72,
+          "facing": "left",
+          "expression": "shocked"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "Phineas..."
+        },
+        {
+          "sfx": "record-scratch",
+          "gainDb": -16,
+          "onWord": "sits"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 25.846999999999998,
+      "end": 28.465,
+      "words": [
+        {
+          "text": "And",
+          "start": 25.967,
+          "end": 26.179
+        },
+        {
+          "text": "Phineas...",
+          "start": 26.198,
+          "end": 26.996
+        },
+        {
+          "text": "sits",
+          "start": 27.626,
+          "end": 28.386
+        },
+        {
+          "text": "up.",
+          "start": 28.395,
+          "end": 28.585
+        }
+      ],
+      "t": {
+        "react:0:0": 27.626
+      }
+    },
+    {
+      "id": "talking",
+      "narration": "He is talking within minutes.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 380,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "pain",
+          "pose": "point",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "talking"
+            }
+          ]
+        },
+        {
+          "who": "worker",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "shocked",
+          "react": [
+            {
+              "expression": "skeptical",
+              "onWord": "minutes."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "WITHIN MINUTES",
+          "title": "HE IS TALKING",
+          "onWord": "talking",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "pop",
+          "gainDb": -16,
+          "onWord": "talking"
+        }
+      ],
+      "delivery": "normal",
+      "start": 28.465,
+      "end": 30.404999999999998,
+      "words": [
+        {
+          "text": "He",
+          "start": 28.585,
+          "end": 28.738
+        },
+        {
+          "text": "is",
+          "start": 28.738,
+          "end": 28.892
+        },
+        {
+          "text": "talking",
+          "start": 28.969,
+          "end": 29.354
+        },
+        {
+          "text": "within",
+          "start": 29.354,
+          "end": 29.729
+        },
+        {
+          "text": "minutes.",
+          "start": 29.738,
+          "end": 30.248
+        }
+      ],
+      "t": {
+        "label:0": 28.969,
+        "react:0:0": 28.969,
+        "react:1:0": 29.738
+      }
+    },
+    {
+      "id": "cart",
+      "narration": "He rides an ox cart into town,",
+      "transition": "whip",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "cart",
+          "x": 520,
+          "y": 1300,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 520,
+          "y": 1180,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "exhausted",
+          "bandage": true
+        }
+      ],
+      "crowds": [
+        {
+          "who": "worker",
+          "x": 860,
+          "y": 1310,
+          "rows": 1,
+          "cols": 1,
+          "spacingX": 180,
+          "scale": 0.72,
+          "facing": "left",
+          "expression": "scared"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footstep",
+          "gainDb": -18,
+          "onWord": "ox"
+        },
+        {
+          "sfx": "hull-creak",
+          "gainDb": -18,
+          "onWord": "cart"
+        }
+      ],
+      "delivery": "normal",
+      "start": 30.404999999999998,
+      "end": 32.405,
+      "words": [
+        {
+          "text": "He",
+          "start": 30.525,
+          "end": 30.756
+        },
+        {
+          "text": "rides",
+          "start": 30.756,
+          "end": 31.131
+        },
+        {
+          "text": "an",
+          "start": 31.14,
+          "end": 31.237
+        },
+        {
+          "text": "ox",
+          "start": 31.237,
+          "end": 31.466
+        },
+        {
+          "text": "cart",
+          "start": 31.487,
+          "end": 31.946
+        },
+        {
+          "text": "into",
+          "start": 31.987,
+          "end": 32.208
+        },
+        {
+          "text": "town,",
+          "start": 32.217,
+          "end": 32.506
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "doctor",
+      "narration": "and greets the doctor with: Here is business enough for you.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 360,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "pain",
+          "pose": "wave",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "smug",
+              "onWord": "business"
+            }
+          ]
+        },
+        {
+          "who": "doctor",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "left",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "business"
+            },
+            {
+              "expression": "terrified",
+              "onWord": "you."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HIS GREETING",
+          "title": "\"HERE IS BUSINESS ENOUGH FOR YOU\"",
+          "onWord": "business",
+          "hold": 2.8,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -18,
+          "onWord": "doctor"
+        },
+        {
+          "sfx": "boing-soft",
+          "gainDb": -16,
+          "onWord": "you."
+        }
+      ],
+      "delivery": "punchline",
+      "start": 32.405,
+      "end": 36.479,
+      "words": [
+        {
+          "text": "and",
+          "start": 32.525,
+          "end": 32.746
+        },
+        {
+          "text": "greets",
+          "start": 32.756,
+          "end": 33.14
+        },
+        {
+          "text": "the",
+          "start": 33.14,
+          "end": 33.294
+        },
+        {
+          "text": "doctor",
+          "start": 33.294,
+          "end": 33.669
+        },
+        {
+          "text": "with:",
+          "start": 33.679,
+          "end": 34.208
+        },
+        {
+          "text": "Here",
+          "start": 34.217,
+          "end": 34.515
+        },
+        {
+          "text": "is",
+          "start": 34.525,
+          "end": 34.756
+        },
+        {
+          "text": "business",
+          "start": 34.756,
+          "end": 35.438
+        },
+        {
+          "text": "enough",
+          "start": 35.448,
+          "end": 35.9
+        },
+        {
+          "text": "for",
+          "start": 35.91,
+          "end": 36.16
+        },
+        {
+          "text": "you.",
+          "start": 36.217,
+          "end": 36.41
+        }
+      ],
+      "t": {
+        "label:0": 34.756,
+        "react:0:0": 34.756,
+        "react:1:0": 34.756,
+        "react:1:1": 36.217
+      }
+    },
+    {
+      "id": "survives",
+      "narration": "He survives.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "exhausted",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "relieved",
+              "onWord": "survives."
+            }
+          ]
+        },
+        {
+          "who": "doctor",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "relieved"
+        }
+      ],
+      "stamp": {
+        "text": "HE SURVIVES",
+        "onWord": "survives.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "survives."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 36.479,
+      "end": 38.073,
+      "words": [
+        {
+          "text": "He",
+          "start": 36.599,
+          "end": 36.82
+        },
+        {
+          "text": "survives.",
+          "start": 36.83,
+          "end": 37.657
+        }
+      ],
+      "t": {
+        "stamp": 36.83,
+        "react:0:0": 36.83
+      }
+    },
+    {
+      "id": "swears",
+      "narration": "But the polite foreman now swears, rages,",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "shakeOnWord": "rages,"
+      },
+      "objects": [
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        },
+        {
+          "kind": "boulder",
+          "x": 850,
+          "y": 1220,
+          "scale": 0.7
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 360,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "happy",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "angry",
+              "sweat": true,
+              "onWord": "swears,"
+            },
+            {
+              "expression": "angry",
+              "pose": "arms-up",
+              "onWord": "rages,"
+            }
+          ]
+        },
+        {
+          "who": "worker",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "scared",
+              "onWord": "swears,"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "ONCE POLITE",
+          "title": "NOW SWEARS AND RAGES",
+          "onWord": "swears,",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "record-scratch",
+          "gainDb": -14,
+          "onWord": "swears,"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "rages,"
+        }
+      ],
+      "delivery": "normal",
+      "start": 38.073,
+      "end": 41.808,
+      "words": [
+        {
+          "text": "But",
+          "start": 38.193,
+          "end": 38.299
+        },
+        {
+          "text": "the",
+          "start": 38.347,
+          "end": 38.511
+        },
+        {
+          "text": "polite",
+          "start": 38.578,
+          "end": 39.03
+        },
+        {
+          "text": "foreman",
+          "start": 39.039,
+          "end": 39.722
+        },
+        {
+          "text": "now",
+          "start": 39.732,
+          "end": 40.03
+        },
+        {
+          "text": "swears,",
+          "start": 40.039,
+          "end": 40.886
+        },
+        {
+          "text": "rages,",
+          "start": 41.005,
+          "end": 41.851
+        }
+      ],
+      "t": {
+        "label:0": 40.039,
+        "react:0:0": 40.039,
+        "react:0:1": 41.005,
+        "react:1:0": 40.039,
+        "shake": 41.005
+      }
+    },
+    {
+      "id": "plan",
+      "narration": "and cannot stick to a plan.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        },
+        {
+          "kind": "letter",
+          "x": 760,
+          "y": 1150,
+          "scale": 0.7,
+          "text": "THE PLAN"
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 380,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "skeptical",
+          "pose": "shrug",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "exhausted",
+              "onWord": "plan."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "gainDb": -16,
+          "onWord": "stick"
+        },
+        {
+          "sfx": "comedic-slide",
+          "gainDb": -18,
+          "onWord": "plan."
+        }
+      ],
+      "delivery": "normal",
+      "start": 41.808,
+      "end": 43.833000000000006,
+      "words": [
+        {
+          "text": "and",
+          "start": 41.928,
+          "end": 41.995
+        },
+        {
+          "text": "cannot",
+          "start": 42.082,
+          "end": 42.611
+        },
+        {
+          "text": "stick",
+          "start": 42.62,
+          "end": 42.803
+        },
+        {
+          "text": "to",
+          "start": 42.928,
+          "end": 43.082
+        },
+        {
+          "text": "a",
+          "start": 43.082,
+          "end": 43.389
+        },
+        {
+          "text": "plan.",
+          "start": 43.389,
+          "end": 43.745
+        }
+      ],
+      "t": {
+        "react:0:0": 43.389
+      }
+    },
+    {
+      "id": "friends",
+      "narration": "His friends say he is no longer Gage.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9DCE6",
+        "ground": "#7A8A5A",
+        "addDressing": [
+          "rocks"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "rails",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "gageHurt",
+          "x": 300,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "sad",
+          "bandage": true
+        },
+        {
+          "who": "worker",
+          "x": 640,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "longer"
+            }
+          ]
+        },
+        {
+          "who": "worker2",
+          "x": 880,
+          "y": 1300,
+          "scale": 1,
+          "facing": "left",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "sad",
+              "onWord": "Gage."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HIS FRIENDS SAY",
+          "title": "\"NO LONGER GAGE\"",
+          "onWord": "longer",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -20,
+          "onWord": "friends"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 43.833000000000006,
+      "end": 47.438,
+      "words": [
+        {
+          "text": "His",
+          "start": 43.953,
+          "end": 44.222
+        },
+        {
+          "text": "friends",
+          "start": 44.261,
+          "end": 44.943
+        },
+        {
+          "text": "say",
+          "start": 44.953,
+          "end": 45.164
+        },
+        {
+          "text": "he",
+          "start": 45.25,
+          "end": 45.535
+        },
+        {
+          "text": "is",
+          "start": 45.544,
+          "end": 45.842
+        },
+        {
+          "text": "no",
+          "start": 45.852,
+          "end": 46.15
+        },
+        {
+          "text": "longer",
+          "start": 46.16,
+          "end": 46.64
+        },
+        {
+          "text": "Gage.",
+          "start": 46.732,
+          "end": 47.388
+        }
+      ],
+      "t": {
+        "label:0": 46.16,
+        "react:1:0": 46.16,
+        "react:2:0": 46.732
+      }
+    },
+    {
+      "id": "brain",
+      "narration": "His case became one of the first clues",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "brainmap",
+          "x": 620,
+          "y": 1150,
+          "scale": 1,
+          "fireOnWord": "clues",
+          "text": "FRONT"
+        },
+        {
+          "kind": "books",
+          "x": 200,
+          "y": 1380,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "doctor",
+          "x": 230,
+          "y": 1300,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "skeptical",
+          "pose": "point",
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "clues"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "ONE OF",
+          "title": "THE FIRST CLUES",
+          "onWord": "clues",
+          "hold": 2,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -14,
+          "onWord": "clues"
+        }
+      ],
+      "delivery": "normal",
+      "start": 47.438,
+      "end": 49.976,
+      "words": [
+        {
+          "text": "His",
+          "start": 47.558,
+          "end": 47.837
+        },
+        {
+          "text": "case",
+          "start": 47.865,
+          "end": 48.24
+        },
+        {
+          "text": "became",
+          "start": 48.25,
+          "end": 48.635
+        },
+        {
+          "text": "one",
+          "start": 48.635,
+          "end": 48.788
+        },
+        {
+          "text": "of",
+          "start": 48.788,
+          "end": 48.942
+        },
+        {
+          "text": "the",
+          "start": 48.942,
+          "end": 48.99
+        },
+        {
+          "text": "first",
+          "start": 49.096,
+          "end": 49.375
+        },
+        {
+          "text": "clues",
+          "start": 49.404,
+          "end": 50.058
+        }
+      ],
+      "t": {
+        "label:0": 49.404,
+        "react:0:0": 49.404,
+        "fire:0": 49.404
+      }
+    },
+    {
+      "id": "end",
+      "narration": "that the front of the brain shapes who we are.",
+      "transition": "cut",
+      "background": {
+        "kind": "study"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "skull",
+          "x": 740,
+          "y": 1250,
+          "scale": 1
+        },
+        {
+          "kind": "rod",
+          "x": 740,
+          "y": 1150,
+          "scale": 0.7
+        }
+      ],
+      "characters": [
+        {
+          "who": "doctor",
+          "x": 330,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "hopeful",
+          "pose": "point",
+          "react": [
+            {
+              "expression": "tender",
+              "onWord": "who"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "WHO WE ARE",
+        "onWord": "who",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "riser",
+          "gainDb": -16,
+          "onWord": "front"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -14,
+          "onWord": "are."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 49.976,
+      "end": 54.56666666666667,
+      "words": [
+        {
+          "text": "that",
+          "start": 50.096,
+          "end": 50.394
+        },
+        {
+          "text": "the",
+          "start": 50.404,
+          "end": 50.442
+        },
+        {
+          "text": "front",
+          "start": 50.558,
+          "end": 50.933
+        },
+        {
+          "text": "of",
+          "start": 50.942,
+          "end": 50.981
+        },
+        {
+          "text": "the",
+          "start": 51.019,
+          "end": 51.154
+        },
+        {
+          "text": "brain",
+          "start": 51.173,
+          "end": 51.702
+        },
+        {
+          "text": "shapes",
+          "start": 51.712,
+          "end": 52.481
+        },
+        {
+          "text": "who",
+          "start": 52.481,
+          "end": 52.74
+        },
+        {
+          "text": "we",
+          "start": 52.788,
+          "end": 52.875
+        },
+        {
+          "text": "are.",
+          "start": 53.096,
+          "end": 53.654
+        }
+      ],
+      "t": {
+        "stamp": 52.481,
+        "react:0:0": 52.481
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "wind",
+      "at": 0,
+      "gainDb": -24
+    },
+    {
+      "file": "birds",
+      "at": 0,
+      "gainDb": -24
+    },
+    {
+      "file": "impact-boom",
+      "at": 6.397,
+      "gainDb": -16
+    },
+    {
+      "file": "thud",
+      "at": 7.782,
+      "gainDb": -18
+    },
+    {
+      "file": "thud",
+      "at": 9.048,
+      "gainDb": -16
+    },
+    {
+      "file": "thud",
+      "at": 10.894,
+      "gainDb": -16
+    },
+    {
+      "file": "tension-drone",
+      "at": 13.223,
+      "gainDb": -18
+    },
+    {
+      "file": "blip",
+      "at": 15.312,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 15.312,
+      "gainDb": -12
+    },
+    {
+      "file": "impact-boom",
+      "at": 16.583,
+      "gainDb": -8
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 18.583,
+      "gainDb": -12
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 19.429,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 22.121,
+      "gainDb": -12
+    },
+    {
+      "file": "thud",
+      "at": 23.143,
+      "gainDb": -10
+    },
+    {
+      "file": "stamp",
+      "at": 23.682,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 26.198,
+      "gainDb": -12
+    },
+    {
+      "file": "record-scratch",
+      "at": 27.626,
+      "gainDb": -16
+    },
+    {
+      "file": "pop",
+      "at": 28.969,
+      "gainDb": -16
+    },
+    {
+      "file": "footstep",
+      "at": 31.237,
+      "gainDb": -18
+    },
+    {
+      "file": "hull-creak",
+      "at": 31.487,
+      "gainDb": -18
+    },
+    {
+      "file": "ding",
+      "at": 33.294,
+      "gainDb": -18
+    },
+    {
+      "file": "boing-soft",
+      "at": 36.217,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 36.83,
+      "gainDb": -12
+    },
+    {
+      "file": "record-scratch",
+      "at": 40.039,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 41.005,
+      "gainDb": -12
+    },
+    {
+      "file": "scribble",
+      "at": 42.62,
+      "gainDb": -16
+    },
+    {
+      "file": "comedic-slide",
+      "at": 43.389,
+      "gainDb": -18
+    },
+    {
+      "file": "tension-drone",
+      "at": 44.261,
+      "gainDb": -20
+    },
+    {
+      "file": "ding",
+      "at": 49.404,
+      "gainDb": -14
+    },
+    {
+      "file": "riser",
+      "at": 50.558,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 53.096,
+      "gainDb": -14
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "wonder",
+      "from": "hook",
+      "to": "date",
+      "gainDb": -22,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "start": 0,
+      "end": 14.961
+    },
+    {
+      "track": "epic-tension",
+      "from": "spark",
+      "to": "sits",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6,
+      "start": 14.961,
+      "end": 28.465
+    },
+    {
+      "track": "mischief",
+      "from": "talking",
+      "to": "survives",
+      "gainDb": -22,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 28.465,
+      "end": 38.073
+    },
+    {
+      "track": "somber",
+      "from": "swears",
+      "to": "friends",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 38.073,
+      "end": 47.438
+    },
+    {
+      "track": "tender",
+      "from": "brain",
+      "to": "end",
+      "gainDb": -20,
+      "fadeIn": 0.4,
+      "fadeOut": 1.5,
+      "start": 47.438,
+      "end": 54.56666666666667
+    }
+  ],
+  "audio": "reels/gage/mix.wav",
+  "showSafeArea": false
+}

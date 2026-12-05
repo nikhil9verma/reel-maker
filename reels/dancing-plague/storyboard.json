@@ -614,7 +614,7 @@
    ],
    "stamp": {
     "text": "30+",
-    "sub": "in one week",
+    "sub": "within a week",
     "onWord": "thirty",
     "y": 470
    },
@@ -1139,11 +1139,28 @@
     {
      "kind": "storybook",
      "x": 540,
-     "y": 1260,
-     "scale": 1.2,
+     "y": 1180,
+     "scale": 1.1,
      "text": "SOME DANCED|UNTIL|THEY DIED",
      "onWord": "chronicle",
      "enter": "pop"
+    },
+    {
+     "kind": "redshoes",
+     "x": 540,
+     "y": 1450,
+     "scale": 0.7,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "priest",
+     "x": 200,
+     "y": 1330,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "grief"
     }
    ],
    "labels": [

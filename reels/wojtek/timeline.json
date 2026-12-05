@@ -1122,6 +1122,7 @@
           "scale": 1.15,
           "facing": "left",
           "expression": "tender",
+          "pose": "hold",
           "react": [
             {
               "expression": "happy",
@@ -1428,6 +1429,7 @@
           "scale": 1.3,
           "facing": "right",
           "expression": "happy",
+          "pose": "hold",
           "react": [
             {
               "expression": "smug",
@@ -1442,6 +1444,7 @@
           "scale": 1.05,
           "facing": "left",
           "expression": "neutral",
+          "pose": "hold",
           "react": [
             {
               "expression": "shocked",
@@ -2314,7 +2317,8 @@
         }
       ],
       "stamp": {
-        "text": "NOT ONE DROPPED",
+        "text": "NOT A SINGLE ONE",
+        "qa": "narration: without dropping a single one",
         "onWord": "single",
         "y": 470
       },
@@ -2494,10 +2498,26 @@
         {
           "kind": "badge",
           "x": 540,
-          "y": 1250,
-          "scale": 1.4,
+          "y": 1180,
+          "scale": 1.3,
           "onWord": "badge",
           "enter": "pop"
+        },
+        {
+          "kind": "crates",
+          "x": 880,
+          "y": 1360,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "soldier",
+          "x": 200,
+          "y": 1320,
+          "scale": 0.9,
+          "facing": "right",
+          "expression": "proud"
         }
       ],
       "labels": [
@@ -2734,8 +2754,7 @@
           "kind": "zoo",
           "x": 540,
           "y": 1320,
-          "scale": 1,
-          "behind": false
+          "scale": 1
         }
       ],
       "characters": [
@@ -2862,8 +2881,7 @@
           "kind": "zoo",
           "x": 540,
           "y": 1320,
-          "scale": 1,
-          "behind": false
+          "scale": 1
         }
       ],
       "characters": [
@@ -3163,5 +3181,6 @@
       "end": 56.4
     }
   ],
+  "audio": "reels/wojtek/mix.wav",
   "showSafeArea": false
 }

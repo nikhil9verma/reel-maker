@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0,'scripts/sb')
 from common import *
-VIL=dict(kind='sky',color='#CFE6EE',ground='#D9B07A'); HOT=dict(kind='sunset',ground='#D9A060'); DUSK=dict(kind='night',ground='#6A5A3A')
+VIL=dict(kind='sky',color='#CFE6EE',ground='#D9B07A',addDressing=['rocks']); HOT=dict(kind='sunset',ground='#D9A060',addDressing=['rocks']); DUSK=dict(kind='night',ground='#6A5A3A',addDressing=['rocks','rain'])
 RIDGE=lambda v='whole',**k: O('ridge',540,1265,scale=0.85,variant=v,**k)
 HUTS=lambda: [O('hut',150,1290,scale=0.6),O('hut',930,1290,scale=0.55)]
 scenes=[
