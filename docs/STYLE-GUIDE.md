@@ -251,7 +251,7 @@ Rules taken from the references: exaggerate. Tears that fly when running, a huge
 - **Three planes minimum:** far (sky and hills, low contrast, no outline), middle (buildings, ships, 3–4 px ink-soft lines), near (characters and props, full ink lines).
 - **Vertical framing:** horizon at 55–62% of height (y about 1050–1200) so characters' feet sit around y 1150–1330 and the sky gives room for labels.
 - **One location prop** that identifies the place in under a second.
-- **Texture:** paper grain on everything; at most a few doodle tufts or pebbles on the ground.
+- **Texture and set dressing:** paper grain on everything, plus the set-dressing layers in section 15.4 (horizon trees, ground tufts and stones, weather, interior clutter). Scenes must look like a real place, not a flat colour field.
 - **AI image backgrounds** (when OpenAI credits exist): environment plates only, never characters, prompted with the brand style prefix, and toned to the scene palette in 4.3.
 - **Cross-sections and cutaways** are encouraged for "inside" stories (a mine, a ship's hull, a fortress wall, a borewell).
 - **Death and violence:** symbolic only (the empty helmet, the fallen banner, a dark smoke column). No gore.
@@ -433,3 +433,41 @@ For every scene: duration, narration, characters (with expression and pose), act
 - [ ] At least one history stamp, one tape label, one map or stat card where the story allows.
 - [ ] No bean heads, yellow chips, cream subtitle pills or other copied identity.
 - [ ] Cover reads in the 4:5 and 1:1 crops.
+- [ ] `npm run qa -- <id>` passes: every date, number and month on screen is said in the narration at that moment; no line names a thing that is not shown; no sparse scenes (section 15).
+
+---
+
+## 15. Script, audio and screen must match (rule from 2026-12-05)
+
+nikhi: "Sometimes audio says another date and scene shows another. Add more details to scene visuals and ensure that what is being shown in scenes matches the script and audio."
+
+### 15.1 One source of truth
+
+- **The narration is the only source of facts on screen.** Every date, day, month, year, number, unit, name and place shown on screen (labels, stamps, punch words, end cards, calendars, newspapers, signs, map markers, the office wall calendar) must be said in the narration **while it is on screen** (it may be said up to 2 s before it appears, or earlier in the same scene).
+- **Same value, same unit, same precision.** If the voice says "two miles", the stamp says "2 MILES", not "3 KM". If the voice says "about seven degrees", the screen says "7°", not "7.2°". If the voice says "December 1971", the label says "DECEMBER 1971", not "24 DECEMBER 1971". Want the exact day on screen? Then say the day in the script.
+- **No extra dates or numbers in kickers.** Flight numbers, death tolls, "36 HOURS", "~12 YEARS", "1375": either write them into the narration or leave them off. Context words without numbers (a role, "HER FATHER · BIOLOGIST") are fine.
+- **Never a date the storyboard did not set.** Components show no default dates (wall calendar, tear-off calendar and newspaper headers are blank unless the storyboard gives the text).
+- **Deliberate exceptions** carry `"qa": "why"` on that element (for example a ship's name painted on its hull). They are listed as WAIVED in the QA report.
+
+### 15.2 Timing follows the voice
+
+- Scene cuts come from the word timestamps of the real take (`resolve.mjs`), never hand timing.
+- Every label, stamp, punch and fact-carrying object appears with `onWord` on the word that says that fact, not `at:` offsets. A label carrying "1983" appears on "1983", not on "Midnight" 11 s earlier.
+- No spoken word may cross a scene cut.
+- After the voice is made, speech-to-text of the real audio (`scripts/asr_check.py`) is compared with the script: if the voice says "twelve twenty-four" where the script says 1324, the reel fails before it is rendered. Redo that take.
+
+### 15.3 Every line is pictured
+
+- When the line names a thing (a plane, the Amazon, rain, a ship, fire, a station, a newspaper, gold, missiles), that thing is on screen in that scene. "A plane over the Amazon" shows the plane **and** the jungle canopy below it.
+- Night lines are night scenes; day lines are day scenes.
+
+### 15.4 Scene detail (replaces "at most a few doodle tufts")
+
+- **At least three story elements per scene**: characters, crowds, props or a map, chosen from the line (who is there, what they hold, what is around them). A lone character on a plain background is not a scene.
+- **Set dressing on every background** (`src/brand/dressing.json`, drawn by `src/components/Dressing.tsx`): far trees, grass, stones, birds, telegraph poles, skylines, dunes, palms, smoke on the horizon, ice floes, picture frames, a clock, a lamp, filing cabinet and papers; and in front: ferns, vines, rain, snow, fog, fireflies, dust motes, embers, bubbles, sandbags, barbed wire, wave crests, rubble. Every background kind has defaults; a scene adds the ones its line needs with `background.addDressing` (for example `["canopy", "rain"]` for a storm over the Amazon) or replaces them with `background.dressing`. `docs/dressing-packs.jpg` shows them all.
+- **Period and place details**: pick props, costume and dressing that fit the year and country (sandbags and barbed wire for 1914, telegraph poles for 1920s Japan, dunes and palms for Mali and Cairo, ice floes for the Weddell Sea).
+- Keep the caption band (y 1280–1480) and faces readable: dressing never covers a face or sits behind caption words at full contrast.
+
+### 15.5 The gate
+
+`npm run qa -- <id>` (scripts/qa_sync.mjs) runs on `save()` of every Python storyboard (static mode, before the voice) and again in `npm run render` after the voice (with speech-to-text). FAIL stops the render: number, month, unit, hidden default, transcript, audio (ASR), cue and cut errors. WARN is printed for unspoken names, lines with nothing pictured, day/night clashes and sparse scenes; `--strict` makes those fail too.

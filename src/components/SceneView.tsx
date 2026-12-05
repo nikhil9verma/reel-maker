@@ -3,6 +3,7 @@ import React from 'react';
 import {AbsoluteFill, interpolate, random, spring, useVideoConfig} from 'remotion';
 import {Pawn} from './Pawn';
 import {BackgroundLayer} from './Backgrounds';
+import {DressingLayer} from './Dressing';
 import {MapView} from './MapView';
 import {ObjectView} from './Objects';
 import {HistoryStamp, ImpactFrame, Punch, TapeLabel} from './Overlays';
@@ -174,6 +175,7 @@ export const SceneView: React.FC<{scene: ResolvedScene; cast: Record<string, Cha
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <AbsoluteFill style={{transform: cameraTransform(scene, t)}}>
         <BackgroundLayer bg={scene.background} t={t} />
+        <DressingLayer bg={scene.background} t={t} layer="back" seed={scene.id} />
         {scene.map && <MapView map={scene.map} times={scene.t} />}
         {(scene.objects ?? []).map((o, i) =>
           o.behind === false ? null : <ObjectView key={`o${i}`} o={o} t={t} sceneStart={scene.start} at={scene.t[`obj:${i}`]} fire={scene.t[`fire:${i}`]} idx={i} />,
@@ -186,6 +188,7 @@ export const SceneView: React.FC<{scene: ResolvedScene; cast: Record<string, Cha
         {(scene.objects ?? []).map((o, i) =>
           o.behind === false ? <ObjectView key={`of${i}`} o={o} t={t} sceneStart={scene.start} at={scene.t[`obj:${i}`]} fire={scene.t[`fire:${i}`]} idx={i} /> : null,
         )}
+        <DressingLayer bg={scene.background} t={t} layer="front" seed={scene.id} />
       </AbsoluteFill>
       {(scene.labels ?? []).map((l, i) => (
         <TapeLabel key={i} kicker={l.kicker} title={l.title} at={scene.t[`label:${i}`]} hold={l.hold} x={l.x} y={l.y} tilt={l.tilt} />

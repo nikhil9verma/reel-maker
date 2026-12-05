@@ -3,7 +3,7 @@
  * One command from storyboard to finished reel:
  *   voice -> images -> resolve -> mix -> render video -> mux -> QA frames
  *
- * usage: node scripts/render.mjs <reelId> [--provider gemini|elevenlabs|kokoro|espeak] [--skip-voice] [--skip-images]
+ * usage: node scripts/render.mjs <reelId> [--provider gemini|elevenlabs|kokoro|espeak] [--skip-voice] [--skip-images] [--no-qa] [--strict]
  *                                [--safe] (draw Instagram UI zones) [--frames 0-89] (partial render)
  */
 import fs from 'node:fs';
@@ -11,6 +11,7 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {args, outDir, publicDir, reelDir, ROOT} from './lib.mjs';
 import {resolve} from './resolve.mjs';
+import {qaSync} from './qa_sync.mjs';
 
 const a = args();
 const id = a._[0];
@@ -37,6 +38,28 @@ if (!a['skip-images']) {
 }
 step('resolve timeline');
 resolve(id, {showSafeArea: !!a.safe});
+
+// Script / audio / visual sync gate: any date, number or month on screen must be what the
+// narration says at that moment. Fails before the (slow) render. --no-qa skips, --strict also fails on WARN.
+step('sync QA (on-screen facts vs narration)');
+if (!a['no-qa']) {
+  const asrFile = path.join(reelDir(id), 'asr.json');
+  const voiceWav = path.join(publicDir(id), 'voice.wav');
+  if (fs.existsSync(voiceWav) && (!fs.existsSync(asrFile) || fs.statSync(voiceWav).mtimeMs > fs.statSync(asrFile).mtimeMs)) {
+    try {
+      sh('python3', ['scripts/asr_check.py', id]);
+    } catch {
+      console.warn('[render] speech-to-text check unavailable; audio numbers not verified');
+    }
+  }
+  const r = qaSync(id, {strict: !!a.strict, asrPath: asrFile});
+  for (const f of r.findings) if (f.level !== 'INFO') console.log(`  ${f.level.padEnd(6)} ${f.check.padEnd(10)} ${String(f.scene).padEnd(12)} ${f.msg}${f.waiver ? `  [waived: ${f.waiver}]` : ''}`);
+  console.log(`[qa-sync] ${r.fail} FAIL, ${r.warn} WARN, ${r.waived} waived`);
+  if (r.fail) {
+    console.error('[render] stopped: fix the FAIL lines (or add "qa": "reason" to a deliberate element), or pass --no-qa');
+    process.exit(1);
+  }
+}
 step('mix audio');
 sh('python3', ['scripts/mix.py', id]);
 const tl = resolve(id, {showSafeArea: !!a.safe}); // picks up mix.wav

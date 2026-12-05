@@ -22,10 +22,10 @@ const AUTO_SFX = {
   fire: 'cannon',
 };
 
-export function resolve(id, {showSafeArea = false} = {}) {
+export function resolve(id, {showSafeArea = false, write = true, warn = console.warn, words: wordsOverride} = {}) {
   const dir = reelDir(id);
   const sb = readJson(path.join(dir, 'storyboard.json'));
-  const words = readJson(path.join(dir, 'words.json'));
+  const words = wordsOverride ?? readJson(path.join(dir, 'words.json'));
   const fps = sb.fps ?? 30;
 
   // 1. assign words to scenes by token count, checking text as we go
@@ -34,12 +34,12 @@ export function resolve(id, {showSafeArea = false} = {}) {
     const toks = tokens(s.narration);
     const ws = words.slice(k, k + toks.length);
     toks.forEach((tok, j) => {
-      if (ws[j] && norm(ws[j].text) !== norm(tok)) console.warn(`[resolve] scene ${s.id}: expected "${tok}" got "${ws[j].text}"`);
+      if (ws[j] && norm(ws[j].text) !== norm(tok)) warn(`[resolve] scene ${s.id}: expected "${tok}" got "${ws[j].text}"`);
     });
     k += toks.length;
     return ws;
   });
-  if (k !== words.length) console.warn(`[resolve] narration has ${k} words but TTS returned ${words.length}`);
+  if (k !== words.length) warn(`[resolve] narration has ${k} words but TTS returned ${words.length}`);
 
   // 2. scene boundaries: a scene starts just before its first word
   const LEAD = 0.12;
@@ -62,7 +62,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
       const k = Math.max(1, Number(nth) || 1);
       const exact = ws.filter((x) => norm(x.text) === n);
       const w = exact[k - 1] ?? ws.filter((x) => norm(x.text).startsWith(n))[k - 1];
-      if (!w) console.warn(`[resolve] scene ${s.id}: onWord "${word}" not found`);
+      if (!w) warn(`[resolve] scene ${s.id}: onWord "${word}" not found`);
       return w?.start;
     };
     const when = (cue, dflt = 0.15) => find(cue?.onWord) ?? (cue?.at !== undefined ? start + cue.at : start + dflt);
@@ -109,7 +109,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
       const f = `reels/${id}/bg-${s.id}.png`;
       if (fs.existsSync(path.join(publicDir(id), `bg-${s.id}.png`))) background.src = f;
       else {
-        console.warn(`[resolve] scene ${s.id}: image background missing, using "${background.fallback ?? 'sky'}" (run npm run images -- ${id})`);
+        warn(`[resolve] scene ${s.id}: image background missing, using "${background.fallback ?? 'sky'}" (run npm run images -- ${id})`);
         Object.assign(background, {kind: background.fallback ?? 'sky'});
       }
     }
@@ -141,7 +141,7 @@ export function resolve(id, {showSafeArea = false} = {}) {
     showSafeArea,
     ...(sb.watermark !== undefined ? {watermark: sb.watermark} : {}),
   };
-  writeJson(path.join(dir, 'timeline.json'), timeline);
+  if (write) writeJson(path.join(dir, 'timeline.json'), timeline);
   return timeline;
 }
 

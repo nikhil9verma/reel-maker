@@ -1,0 +1,622 @@
+[
+ {
+  "text": "Egypt.",
+  "start": 0.24,
+  "end": 1.12
+ },
+ {
+  "text": "Around",
+  "start": 1.12,
+  "end": 1.52
+ },
+ {
+  "text": "240",
+  "start": 1.52,
+  "end": 2.4
+ },
+ {
+  "text": "BC,",
+  "start": 2.4,
+  "end": 3.3
+ },
+ {
+  "text": "Eratosthenes",
+  "start": 3.36,
+  "end": 4.26
+ },
+ {
+  "text": "runs",
+  "start": 4.64,
+  "end": 4.96
+ },
+ {
+  "text": "the",
+  "start": 4.96,
+  "end": 5.12
+ },
+ {
+  "text": "greatest",
+  "start": 5.12,
+  "end": 5.6
+ },
+ {
+  "text": "library",
+  "start": 5.6,
+  "end": 6.32
+ },
+ {
+  "text": "in",
+  "start": 6.32,
+  "end": 6.56
+ },
+ {
+  "text": "the",
+  "start": 6.56,
+  "end": 6.72
+ },
+ {
+  "text": "world,",
+  "start": 6.72,
+  "end": 7.2
+ },
+ {
+  "text": "in",
+  "start": 7.2,
+  "end": 7.44
+ },
+ {
+  "text": "Alexandria.",
+  "start": 7.44,
+  "end": 8.34
+ },
+ {
+  "text": "He",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "text": "hears",
+  "start": 8.96,
+  "end": 9.6
+ },
+ {
+  "text": "something",
+  "start": 9.6,
+  "end": 9.92
+ },
+ {
+  "text": "strange.",
+  "start": 9.92,
+  "end": 10.82
+ },
+ {
+  "text": "Far",
+  "start": 11.12,
+  "end": 11.44
+ },
+ {
+  "text": "to",
+  "start": 11.44,
+  "end": 11.68
+ },
+ {
+  "text": "the",
+  "start": 11.68,
+  "end": 11.84
+ },
+ {
+  "text": "south,",
+  "start": 11.84,
+  "end": 12.48
+ },
+ {
+  "text": "in",
+  "start": 12.48,
+  "end": 12.64
+ },
+ {
+  "text": "the",
+  "start": 12.64,
+  "end": 12.72
+ },
+ {
+  "text": "town",
+  "start": 12.72,
+  "end": 12.96
+ },
+ {
+  "text": "of",
+  "start": 12.96,
+  "end": 13.12
+ },
+ {
+  "text": "Cyene,",
+  "start": 13.12,
+  "end": 14.02
+ },
+ {
+  "text": "at",
+  "start": 14.16,
+  "end": 14.32
+ },
+ {
+  "text": "noon",
+  "start": 14.32,
+  "end": 14.88
+ },
+ {
+  "text": "on",
+  "start": 14.88,
+  "end": 15.12
+ },
+ {
+  "text": "the",
+  "start": 15.12,
+  "end": 15.36
+ },
+ {
+  "text": "longest",
+  "start": 15.36,
+  "end": 15.92
+ },
+ {
+  "text": "day,",
+  "start": 15.92,
+  "end": 16.4
+ },
+ {
+  "text": "the",
+  "start": 16.4,
+  "end": 16.64
+ },
+ {
+  "text": "sun",
+  "start": 16.64,
+  "end": 17.12
+ },
+ {
+  "text": "shines",
+  "start": 17.12,
+  "end": 17.76
+ },
+ {
+  "text": "straight",
+  "start": 17.76,
+  "end": 18.4
+ },
+ {
+  "text": "down",
+  "start": 18.4,
+  "end": 18.72
+ },
+ {
+  "text": "a",
+  "start": 18.72,
+  "end": 19.04
+ },
+ {
+  "text": "well.",
+  "start": 19.04,
+  "end": 19.68
+ },
+ {
+  "text": "No",
+  "start": 19.68,
+  "end": 19.92
+ },
+ {
+  "text": "shadow",
+  "start": 19.92,
+  "end": 20.56
+ },
+ {
+  "text": "at",
+  "start": 20.56,
+  "end": 20.72
+ },
+ {
+  "text": "all.",
+  "start": 20.72,
+  "end": 21.04
+ },
+ {
+  "text": "But",
+  "start": 21.04,
+  "end": 21.2
+ },
+ {
+  "text": "in",
+  "start": 21.2,
+  "end": 21.36
+ },
+ {
+  "text": "Alexandria,",
+  "start": 21.36,
+  "end": 22.26
+ },
+ {
+  "text": "at",
+  "start": 22.48,
+  "end": 22.64
+ },
+ {
+  "text": "that",
+  "start": 22.64,
+  "end": 22.88
+ },
+ {
+  "text": "same",
+  "start": 22.88,
+  "end": 23.12
+ },
+ {
+  "text": "moment,",
+  "start": 23.12,
+  "end": 23.84
+ },
+ {
+  "text": "a",
+  "start": 23.84,
+  "end": 24.08
+ },
+ {
+  "text": "stick",
+  "start": 24.08,
+  "end": 24.88
+ },
+ {
+  "text": "still",
+  "start": 24.88,
+  "end": 25.2
+ },
+ {
+  "text": "casts",
+  "start": 25.2,
+  "end": 25.84
+ },
+ {
+  "text": "a",
+  "start": 25.84,
+  "end": 26.0
+ },
+ {
+  "text": "shadow.",
+  "start": 26.0,
+  "end": 26.8
+ },
+ {
+  "text": "If",
+  "start": 26.8,
+  "end": 26.96
+ },
+ {
+  "text": "the",
+  "start": 26.96,
+  "end": 27.12
+ },
+ {
+  "text": "earth",
+  "start": 27.12,
+  "end": 27.44
+ },
+ {
+  "text": "were",
+  "start": 27.44,
+  "end": 27.6
+ },
+ {
+  "text": "flat,",
+  "start": 27.6,
+  "end": 28.32
+ },
+ {
+  "text": "both",
+  "start": 28.32,
+  "end": 28.72
+ },
+ {
+  "text": "would",
+  "start": 28.72,
+  "end": 28.96
+ },
+ {
+  "text": "match.",
+  "start": 28.96,
+  "end": 29.86
+ },
+ {
+  "text": "So",
+  "start": 29.92,
+  "end": 30.08
+ },
+ {
+  "text": "the",
+  "start": 30.08,
+  "end": 30.32
+ },
+ {
+  "text": "earth",
+  "start": 30.32,
+  "end": 30.72
+ },
+ {
+  "text": "must",
+  "start": 30.72,
+  "end": 31.04
+ },
+ {
+  "text": "be",
+  "start": 31.04,
+  "end": 31.28
+ },
+ {
+  "text": "round.",
+  "start": 31.28,
+  "end": 32.16
+ },
+ {
+  "text": "He",
+  "start": 32.16,
+  "end": 32.32
+ },
+ {
+  "text": "measures",
+  "start": 32.32,
+  "end": 32.88
+ },
+ {
+  "text": "the",
+  "start": 32.88,
+  "end": 33.04
+ },
+ {
+  "text": "shadow,",
+  "start": 33.04,
+  "end": 33.76
+ },
+ {
+  "text": "about",
+  "start": 33.76,
+  "end": 34.08
+ },
+ {
+  "text": "seven",
+  "start": 34.08,
+  "end": 34.56
+ },
+ {
+  "text": "degrees,",
+  "start": 34.56,
+  "end": 35.46
+ },
+ {
+  "text": "one",
+  "start": 35.76,
+  "end": 36.16
+ },
+ {
+  "text": "fiftieth",
+  "start": 36.16,
+  "end": 36.88
+ },
+ {
+  "text": "of",
+  "start": 36.88,
+  "end": 37.04
+ },
+ {
+  "text": "a",
+  "start": 37.04,
+  "end": 37.12
+ },
+ {
+  "text": "circle.",
+  "start": 37.12,
+  "end": 37.84
+ },
+ {
+  "text": "Cyene",
+  "start": 37.84,
+  "end": 38.64
+ },
+ {
+  "text": "is",
+  "start": 38.64,
+  "end": 38.88
+ },
+ {
+  "text": "five",
+  "start": 38.88,
+  "end": 39.28
+ },
+ {
+  "text": "thousand",
+  "start": 39.28,
+  "end": 39.84
+ },
+ {
+  "text": "stadia",
+  "start": 39.84,
+  "end": 40.48
+ },
+ {
+  "text": "away,",
+  "start": 40.48,
+  "end": 40.96
+ },
+ {
+  "text": "so",
+  "start": 40.96,
+  "end": 41.2
+ },
+ {
+  "text": "the",
+  "start": 41.2,
+  "end": 41.36
+ },
+ {
+  "text": "whole",
+  "start": 41.36,
+  "end": 41.68
+ },
+ {
+  "text": "earth",
+  "start": 41.68,
+  "end": 42.16
+ },
+ {
+  "text": "is",
+  "start": 42.16,
+  "end": 42.4
+ },
+ {
+  "text": "fifty",
+  "start": 42.4,
+  "end": 43.04
+ },
+ {
+  "text": "times",
+  "start": 43.04,
+  "end": 43.44
+ },
+ {
+  "text": "that.",
+  "start": 43.44,
+  "end": 44.0
+ },
+ {
+  "text": "His",
+  "start": 44.0,
+  "end": 44.24
+ },
+ {
+  "text": "answer",
+  "start": 44.24,
+  "end": 44.88
+ },
+ {
+  "text": "works",
+  "start": 44.88,
+  "end": 45.28
+ },
+ {
+  "text": "out",
+  "start": 45.28,
+  "end": 45.44
+ },
+ {
+  "text": "to",
+  "start": 45.44,
+  "end": 45.6
+ },
+ {
+  "text": "roughly",
+  "start": 45.6,
+  "end": 46.0
+ },
+ {
+  "text": "forty",
+  "start": 46.0,
+  "end": 46.56
+ },
+ {
+  "text": "thousand",
+  "start": 46.56,
+  "end": 47.04
+ },
+ {
+  "text": "kilometers.",
+  "start": 47.04,
+  "end": 47.94
+ },
+ {
+  "text": "The",
+  "start": 48.0,
+  "end": 48.16
+ },
+ {
+  "text": "real",
+  "start": 48.16,
+  "end": 48.48
+ },
+ {
+  "text": "answer?",
+  "start": 48.48,
+  "end": 49.28
+ },
+ {
+  "text": "Forty",
+  "start": 49.28,
+  "end": 49.84
+ },
+ {
+  "text": "thousand.",
+  "start": 49.84,
+  "end": 50.74
+ },
+ {
+  "text": "No",
+  "start": 50.8,
+  "end": 51.04
+ },
+ {
+  "text": "telescope,",
+  "start": 51.04,
+  "end": 51.94
+ },
+ {
+  "text": "no",
+  "start": 52.0,
+  "end": 52.24
+ },
+ {
+  "text": "satellite,",
+  "start": 52.24,
+  "end": 53.12
+ },
+ {
+  "text": "just",
+  "start": 53.12,
+  "end": 53.36
+ },
+ {
+  "text": "a",
+  "start": 53.36,
+  "end": 53.52
+ },
+ {
+  "text": "stick,",
+  "start": 53.52,
+  "end": 54.08
+ },
+ {
+  "text": "a",
+  "start": 54.08,
+  "end": 54.32
+ },
+ {
+  "text": "shadow,",
+  "start": 54.32,
+  "end": 55.12
+ },
+ {
+  "text": "and",
+  "start": 55.12,
+  "end": 55.36
+ },
+ {
+  "text": "a",
+  "start": 55.36,
+  "end": 55.52
+ },
+ {
+  "text": "curious",
+  "start": 55.52,
+  "end": 56.16
+ },
+ {
+  "text": "mind.",
+  "start": 56.16,
+  "end": 56.81
+ }
+]
