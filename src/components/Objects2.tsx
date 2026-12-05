@@ -271,11 +271,12 @@ const Pedestal: React.FC<{text?: string}> = ({text}) => (
   </g>
 );
 
-/** Tear-off calendar whose year counts up from `text` "1925|1935" across ~3 s after it appears. Box 300 x 360. */
+/** Tear-off calendar that counts from `text` "a|b" (e.g. "1925|1935") over ~3 s after it appears; "a" alone holds still. Box 300 x 360. */
 const Calendar: React.FC<{tt: number; text?: string; head?: string}> = ({tt, text, head}) => {
-  const [a, b] = (text ?? '1925|1935').split('|').map(Number);
+  // no default years: a calendar shows only what the storyboard says (blank page without text)
+  const [a, b] = (text ?? '').split('|').map((x) => (x.trim() === '' ? NaN : Number(x)));
   const k = clamp((tt - 0.3) / 2.6);
-  const year = Math.round(a + (b - a) * k);
+  const year = Number.isNaN(a) ? '' : Number.isNaN(b) ? a : Math.round(a + (b - a) * k);
   const flip = (tt * 4) % 1;
   return (
     <g>
