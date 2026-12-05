@@ -1,0 +1,567 @@
+[
+{
+"text": "May",
+"start": 0.15,
+"end": 0.62
+},
+{
+"text": "1914.",
+"start": 0.63,
+"end": 1.61
+},
+{
+"text": "A",
+"start": 2.497,
+"end": 2.727
+},
+{
+"text": "Japanese",
+"start": 2.737,
+"end": 3.447
+},
+{
+"text": "ship,",
+"start": 3.457,
+"end": 3.757
+},
+{
+"text": "the",
+"start": 3.903,
+"end": 3.903
+},
+{
+"text": "Komagata",
+"start": 3.987,
+"end": 4.857
+},
+{
+"text": "Maru,",
+"start": 4.867,
+"end": 5.657
+},
+{
+"text": "sails",
+"start": 5.667,
+"end": 6.217
+},
+{
+"text": "into",
+"start": 6.227,
+"end": 6.537
+},
+{
+"text": "Vancouver.",
+"start": 6.547,
+"end": 7.197
+},
+{
+"text": "On",
+"start": 7.656,
+"end": 7.976
+},
+{
+"text": "board:",
+"start": 7.976,
+"end": 8.635
+},
+{
+"text": "three",
+"start": 8.635,
+"end": 8.974
+},
+{
+"text": "hundred",
+"start": 9.003,
+"end": 9.477
+},
+{
+"text": "and",
+"start": 9.518,
+"end": 9.721
+},
+{
+"text": "seventy-six",
+"start": 9.739,
+"end": 10.416
+},
+{
+"text": "passengers,",
+"start": 10.475,
+"end": 11.175
+},
+{
+"text": "most",
+"start": 11.401,
+"end": 11.631
+},
+{
+"text": "of",
+"start": 11.641,
+"end": 11.771
+},
+{
+"text": "them",
+"start": 11.801,
+"end": 11.951
+},
+{
+"text": "Sikhs",
+"start": 12.121,
+"end": 12.651
+},
+{
+"text": "from",
+"start": 12.681,
+"end": 12.841
+},
+{
+"text": "Punjab.",
+"start": 12.841,
+"end": 13.461
+},
+{
+"text": "They",
+"start": 13.871,
+"end": 14.021
+},
+{
+"text": "are",
+"start": 14.031,
+"end": 14.271
+},
+{
+"text": "British",
+"start": 14.271,
+"end": 14.981
+},
+{
+"text": "subjects.",
+"start": 14.991,
+"end": 15.501
+},
+{
+"text": "Canada",
+"start": 15.876,
+"end": 16.446
+},
+{
+"text": "is",
+"start": 16.516,
+"end": 16.716
+},
+{
+"text": "part",
+"start": 16.756,
+"end": 16.906
+},
+{
+"text": "of",
+"start": 16.916,
+"end": 16.986
+},
+{
+"text": "the",
+"start": 16.996,
+"end": 17.146
+},
+{
+"text": "British",
+"start": 17.156,
+"end": 17.626
+},
+{
+"text": "Empire.",
+"start": 17.636,
+"end": 18.367
+},
+{
+"text": "They",
+"start": 18.397,
+"end": 18.707
+},
+{
+"text": "believe",
+"start": 18.717,
+"end": 19.167
+},
+{
+"text": "they",
+"start": 19.357,
+"end": 19.677
+},
+{
+"text": "can",
+"start": 19.677,
+"end": 19.997
+},
+{
+"text": "land.",
+"start": 19.997,
+"end": 20.297
+},
+{
+"text": "They",
+"start": 20.513,
+"end": 20.743
+},
+{
+"text": "cannot.",
+"start": 20.753,
+"end": 21.163
+},
+{
+"text": "A",
+"start": 21.484,
+"end": 21.714
+},
+{
+"text": "law",
+"start": 21.724,
+"end": 22.114
+},
+{
+"text": "says",
+"start": 22.124,
+"end": 22.444
+},
+{
+"text": "migrants",
+"start": 22.444,
+"end": 22.994
+},
+{
+"text": "must",
+"start": 23.004,
+"end": 23.234
+},
+{
+"text": "arrive",
+"start": 23.244,
+"end": 23.634
+},
+{
+"text": "by",
+"start": 23.644,
+"end": 23.874
+},
+{
+"text": "one",
+"start": 23.884,
+"end": 24.114
+},
+{
+"text": "continuous",
+"start": 24.124,
+"end": 25.074
+},
+{
+"text": "journey",
+"start": 25.084,
+"end": 25.714
+},
+{
+"text": "from",
+"start": 25.724,
+"end": 26.034
+},
+{
+"text": "home...",
+"start": 26.044,
+"end": 26.254
+},
+{
+"text": "and",
+"start": 26.78,
+"end": 27.01
+},
+{
+"text": "no",
+"start": 27.02,
+"end": 27.25
+},
+{
+"text": "such",
+"start": 27.26,
+"end": 27.54
+},
+{
+"text": "ship",
+"start": 27.58,
+"end": 28.05
+},
+{
+"text": "exists.",
+"start": 28.06,
+"end": 28.45
+},
+{
+"text": "For",
+"start": 28.755,
+"end": 28.965
+},
+{
+"text": "two",
+"start": 28.995,
+"end": 29.315
+},
+{
+"text": "months,",
+"start": 29.315,
+"end": 29.865
+},
+{
+"text": "the",
+"start": 29.875,
+"end": 30.025
+},
+{
+"text": "ship",
+"start": 30.035,
+"end": 30.285
+},
+{
+"text": "sits",
+"start": 30.355,
+"end": 30.745
+},
+{
+"text": "in",
+"start": 30.755,
+"end": 30.835
+},
+{
+"text": "the",
+"start": 30.835,
+"end": 30.995
+},
+{
+"text": "harbour.",
+"start": 30.995,
+"end": 31.545
+},
+{
+"text": "Food",
+"start": 31.622,
+"end": 32.012
+},
+{
+"text": "and",
+"start": 32.022,
+"end": 32.252
+},
+{
+"text": "water",
+"start": 32.262,
+"end": 32.652
+},
+{
+"text": "run",
+"start": 32.662,
+"end": 33.052
+},
+{
+"text": "low.",
+"start": 33.062,
+"end": 33.192
+},
+{
+"text": "Only",
+"start": 33.632,
+"end": 33.952
+},
+{
+"text": "twenty-four",
+"start": 33.952,
+"end": 34.742
+},
+{
+"text": "passengers",
+"start": 34.752,
+"end": 35.382
+},
+{
+"text": "are",
+"start": 35.392,
+"end": 35.542
+},
+{
+"text": "allowed",
+"start": 35.552,
+"end": 36.072
+},
+{
+"text": "in.",
+"start": 36.112,
+"end": 36.162
+},
+{
+"text": "In",
+"start": 36.388,
+"end": 36.618
+},
+{
+"text": "July,",
+"start": 36.628,
+"end": 37.128
+},
+{
+"text": "a",
+"start": 37.367,
+"end": 37.597
+},
+{
+"text": "warship",
+"start": 37.607,
+"end": 38.217
+},
+{
+"text": "escorts",
+"start": 38.247,
+"end": 38.957
+},
+{
+"text": "them",
+"start": 38.967,
+"end": 39.117
+},
+{
+"text": "back",
+"start": 39.127,
+"end": 39.277
+},
+{
+"text": "out",
+"start": 39.287,
+"end": 39.527
+},
+{
+"text": "to",
+"start": 39.527,
+"end": 39.727
+},
+{
+"text": "sea.",
+"start": 39.847,
+"end": 39.897
+},
+{
+"text": "In",
+"start": 40.19,
+"end": 40.43
+},
+{
+"text": "India,",
+"start": 40.43,
+"end": 40.92
+},
+{
+"text": "at",
+"start": 41.037,
+"end": 41.205
+},
+{
+"text": "Budge",
+"start": 41.215,
+"end": 41.635
+},
+{
+"text": "Budge,",
+"start": 41.695,
+"end": 42.274
+},
+{
+"text": "police",
+"start": 42.284,
+"end": 42.854
+},
+{
+"text": "open",
+"start": 42.924,
+"end": 43.254
+},
+{
+"text": "fire",
+"start": 43.324,
+"end": 43.714
+},
+{
+"text": "on",
+"start": 43.724,
+"end": 43.874
+},
+{
+"text": "the",
+"start": 43.884,
+"end": 44.034
+},
+{
+"text": "returning",
+"start": 44.044,
+"end": 44.524
+},
+{
+"text": "passengers.",
+"start": 44.524,
+"end": 45.074
+},
+{
+"text": "Around",
+"start": 45.277,
+"end": 45.637
+},
+{
+"text": "twenty",
+"start": 45.757,
+"end": 46.127
+},
+{
+"text": "are",
+"start": 46.237,
+"end": 46.467
+},
+{
+"text": "killed.",
+"start": 46.477,
+"end": 46.777
+},
+{
+"text": "In",
+"start": 47.088,
+"end": 47.318
+},
+{
+"text": "2016,",
+"start": 47.328,
+"end": 48.218
+},
+{
+"text": "Canada's",
+"start": 48.471,
+"end": 49.071
+},
+{
+"text": "prime",
+"start": 49.111,
+"end": 49.421
+},
+{
+"text": "minister",
+"start": 49.431,
+"end": 49.811
+},
+{
+"text": "finally",
+"start": 49.991,
+"end": 50.411
+},
+{
+"text": "said",
+"start": 50.471,
+"end": 50.871
+},
+{
+"text": "sorry.",
+"start": 50.871,
+"end": 51.191
+}
+]

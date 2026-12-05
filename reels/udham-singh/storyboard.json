@@ -1,0 +1,1205 @@
+{
+ "id": "udham-singh",
+ "title": "Udham Singh: he waited 21 years to avenge Jallianwala Bagh",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "Amritsar,",
+  "1919.",
+  "Thousands",
+  "Jallianwala",
+  "Dyer",
+  "fire.",
+  "ten",
+  "Hundreds",
+  "backs",
+  "Udham",
+  "forgets.",
+  "twenty-one",
+  "1940.",
+  "London.",
+  "revolver,",
+  "book.",
+  "fires.",
+  "dead.",
+  "run.",
+  "Azad.",
+  "free.",
+  "hanged",
+  "statues"
+ ],
+ "keywordsAlt": [
+  "April",
+  "13th,",
+  "Bagh.",
+  "exit,",
+  "minutes.",
+  "killed.",
+  "Governor",
+  "O'Dwyer,",
+  "orphan",
+  "waits.",
+  "Caxton",
+  "speech.",
+  "hidden",
+  "falls",
+  "trial,",
+  "Hindu,",
+  "Muslim,",
+  "Sikh...",
+  "31st,",
+  "Punjab."
+ ],
+ "score": [
+  {
+   "track": "somber",
+   "from": "hook",
+   "to": "gather",
+   "gainDb": -22,
+   "fadeIn": 0.4,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "battle",
+   "from": "dyer",
+   "to": "tenmin",
+   "gainDb": -21,
+   "fadeIn": 0.1,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "killed",
+   "to": "waits",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "spy-pulse",
+   "from": "caxton",
+   "to": "norun",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "trial",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "udham": {
+   "name": "Udham Singh",
+   "role": "REVOLUTIONARY",
+   "skin": "#C99A70",
+   "outfit": "#3A3A4A",
+   "outfitDark": "#2A2A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "udhamYoung": {
+   "name": "Udham Singh",
+   "role": "ORPHAN",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.85,
+   "headgearColor": "#E8A030"
+  },
+  "punjabi": {
+   "name": "Punjabi",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "troop": {
+   "name": "Soldier",
+   "skin": "#C99A70",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#8A7A4A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "beard": "long",
+   "height": 1.0,
+   "prop": "rifle"
+  },
+  "dyer": {
+   "name": "General Dyer",
+   "skin": "#EAC29C",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#6A5A34",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "beard": "mustache",
+   "height": 1.05,
+   "role": "BRITISH ARMY"
+  },
+  "odwyer": {
+   "name": "Michael O'Dwyer",
+   "role": "GOVERNOR OF PUNJAB",
+   "skin": "#EAC29C",
+   "outfit": "#E8E0CC",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "wide-hat",
+   "headgearColor": "#E8E0CC",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "beard": "mustache",
+   "height": 1.05
+  },
+  "odwyerOld": {
+   "name": "Michael O'Dwyer",
+   "role": "FORMER GOVERNOR",
+   "skin": "#EAC29C",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1A1E26",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#C9C3B4",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "londoner": {
+   "name": "Audience",
+   "skin": "#EAC29C",
+   "outfit": "#4A4A5A",
+   "outfitDark": "#3A3A44",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#1A1A26",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "height": 1.0
+  },
+  "bobby": {
+   "name": "Policeman",
+   "skin": "#EAC29C",
+   "outfit": "#1A2A4A",
+   "outfitDark": "#101A30",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#1A2A4A",
+   "hair": "short",
+   "hairColor": "#5A3A2A",
+   "height": 1.0
+  },
+  "judge": {
+   "name": "Judge",
+   "skin": "#EAC29C",
+   "outfit": "#B0303A",
+   "outfitDark": "#7A1E26",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#F4F1EA",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Amritsar, April 13th, 1919.",
+   "background": {
+    "kind": "sky",
+    "color": "#D9E2D0",
+    "ground": "#9A8A5A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "bagh",
+     "x": 540,
+     "y": 1280,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "punjabi",
+     "x": 90,
+     "y": 1330,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 170,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "AMRITSAR",
+     "title": "APRIL 13TH, 1919",
+     "onWord": "April",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "birds",
+     "gainDb": -24,
+     "at": 0
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "gather",
+   "narration": "Thousands gather in Jallianwala Bagh.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#D9E2D0",
+    "ground": "#9A8A5A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "bagh",
+     "x": 540,
+     "y": 1280,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "punjabi",
+     "x": 60,
+     "y": 1230,
+     "rows": 1,
+     "cols": 8,
+     "spacingX": 130,
+     "scale": 0.45,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "punjabi",
+     "x": 70,
+     "y": 1340,
+     "rows": 1,
+     "cols": 7,
+     "spacingX": 155,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THOUSANDS GATHER",
+     "title": "JALLIANWALA BAGH",
+     "onWord": "Jallianwala",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "Thousands"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "dyer",
+   "narration": "General Dyer blocks the exit, and orders his troops to fire.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#D9E2D0",
+    "ground": "#9A8A5A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "shakeOnWord": "fire."
+   },
+   "objects": [
+    {
+     "kind": "bagh",
+     "x": 540,
+     "y": 1280,
+     "scale": 1.0,
+     "variant": "blocked"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "troop",
+     "x": 560,
+     "y": 1330,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 150,
+     "scale": 0.7,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dyer",
+     "x": 260,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "anger": true,
+       "onWord": "fire."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "GENERAL DYER",
+     "title": "BLOCKS THE EXIT",
+     "onWord": "exit,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "onWord": "blocks"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -8,
+     "onWord": "fire."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "tenmin",
+   "narration": "For ten minutes.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#B8B0A0",
+    "ground": "#7A6A4A",
+    "addDressing": [
+     "smoke-far"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "bagh",
+     "x": 540,
+     "y": 1280,
+     "scale": 1.0,
+     "variant": "blocked"
+    },
+    {
+     "kind": "smoke",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "punjabi",
+     "x": 90,
+     "y": 1340,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 170,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "terrified"
+    }
+   ],
+   "stamp": {
+    "text": "10 MINUTES",
+    "sub": "of firing",
+    "onWord": "ten",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -14,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "minutes."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "killed",
+   "narration": "Hundreds are killed.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#9A9088",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "bagh",
+     "x": 540,
+     "y": 1280,
+     "scale": 1.0
+    },
+    {
+     "kind": "grave",
+     "x": 300,
+     "y": 1320,
+     "scale": 0.5
+    },
+    {
+     "kind": "grave",
+     "x": 540,
+     "y": 1320,
+     "scale": 0.5
+    },
+    {
+     "kind": "grave",
+     "x": 780,
+     "y": 1320,
+     "scale": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "JALLIANWALA BAGH",
+     "title": "HUNDREDS KILLED",
+     "onWord": "Hundreds",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "screenOk": [
+    "JALLIANWALA BAGH"
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "Hundreds"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "odwyer",
+   "narration": "The Governor of Punjab, Michael O'Dwyer, backs the general.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8D8B8",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "letter",
+     "x": 540,
+     "y": 1120,
+     "scale": 0.55,
+     "text": "APPROVED"
+    }
+   ],
+   "characters": [
+    {
+     "who": "odwyer",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "sly",
+       "onWord": "backs"
+      }
+     ]
+    },
+    {
+     "who": "dyer",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "smug"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "GOVERNOR OF PUNJAB",
+     "title": "MICHAEL O'DWYER",
+     "onWord": "Michael",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "backs"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "udham",
+   "narration": "A young orphan named Udham Singh never forgets.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "ground": "#4A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "bagh",
+     "x": 540,
+     "y": 1280,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "udhamYoung",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true,
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "forgets."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A YOUNG ORPHAN",
+     "title": "UDHAM SINGH",
+     "onWord": "Udham",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "never"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "waits",
+   "narration": "For twenty-one years, he waits.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#3A3A4A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 800,
+     "y": 1150,
+     "scale": 0.55
+    },
+    {
+     "kind": "books",
+     "x": 260,
+     "y": 1320,
+     "scale": 0.55
+    }
+   ],
+   "characters": [
+    {
+     "who": "udham",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "stamp": {
+    "text": "21 YEARS",
+    "sub": "he waits",
+    "onWord": "twenty-one",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "twenty-one"
+    },
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "waits."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "caxton",
+   "narration": "March 13th, 1940. Caxton Hall, London. O'Dwyer is giving a speech.",
+   "transition": "whip",
+   "background": {
+    "kind": "interior",
+    "color": "#C9B89A",
+    "ground": "#5A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 760,
+     "y": 1310,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "odwyerOld",
+     "x": 760,
+     "y": 1180,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "smug",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "speech."
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "londoner",
+     "x": 100,
+     "y": 1340,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 160,
+     "scale": 0.62,
+     "facing": "right",
+     "expression": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MARCH 13TH, 1940",
+     "title": "CAXTON HALL, LONDON",
+     "onWord": "Caxton",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -22,
+     "at": 0
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "book",
+   "narration": "Udham walks in with a revolver, hidden inside a book.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#C9B89A",
+    "ground": "#5A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gunbook",
+     "x": 760,
+     "y": 1150,
+     "scale": 1.2,
+     "onWord": "hidden",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "udham",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "revolver,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A REVOLVER",
+     "title": "HIDDEN INSIDE A BOOK",
+     "onWord": "hidden",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "walks"
+    },
+    {
+     "sfx": "tension-drone",
+     "gainDb": -14,
+     "onWord": "revolver,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "fires",
+   "narration": "He fires. O'Dwyer falls dead.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#C9B89A",
+    "ground": "#5A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "fires."
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 760,
+     "y": 1310,
+     "scale": 0.7
+    },
+    {
+     "kind": "smoke",
+     "x": 540,
+     "y": 1100,
+     "scale": 0.6,
+     "onWord": "fires.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "udham",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "angry",
+     "pose": "point"
+    },
+    {
+     "who": "odwyerOld",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "fires."
+      },
+      {
+       "expression": "pain",
+       "onWord": "falls"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HE FIRES",
+    "onWord": "fires.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -6,
+     "onWord": "fires."
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "falls"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "norun",
+   "narration": "Udham does not run.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#C9B89A",
+    "ground": "#5A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "characters": [
+    {
+     "who": "udham",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "arms-crossed",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "run."
+      }
+     ]
+    },
+    {
+     "who": "bobby",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "shocked",
+     "pose": "point"
+    }
+   ],
+   "punch": {
+    "text": "HE DOES NOT RUN",
+    "onWord": "run.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "does"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "trial",
+   "narration": "At his trial, he calls himself Ram Mohammad Singh Azad. Hindu, Muslim, Sikh... and free.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "#D9C9A8",
+    "ground": "#4A2A18"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 780,
+     "y": 1310,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "udham",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "free."
+      }
+     ]
+    },
+    {
+     "who": "judge",
+     "x": 780,
+     "y": 1150,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HE CALLS HIMSELF",
+     "title": "RAM MOHAMMAD SINGH AZAD",
+     "onWord": "Ram",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "HINDU · MUSLIM · SIKH · FREE",
+    "onWord": "free.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "Hindu,"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "Muslim,"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "Sikh..."
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "free."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "hanged",
+   "narration": "On July 31st, 1940, he is hanged in London.",
+   "transition": "ink",
+   "background": {
+    "kind": "cell"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "characters": [
+    {
+     "who": "udham",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "hanged"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "JULY 31ST, 1940",
+     "title": "HANGED IN LONDON",
+     "onWord": "hanged",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "hanged"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "Today, his name is on statues and streets across Punjab.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A8A5A",
+    "addDressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "pedestal",
+     "x": 540,
+     "y": 1320,
+     "scale": 0.9,
+     "text": "UDHAM SINGH"
+    }
+   ],
+   "characters": [
+    {
+     "who": "udham",
+     "x": 540,
+     "y": 1130,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "punjabi",
+     "x": 120,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 620,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "tender"
+    }
+   ],
+   "stamp": {
+    "text": "NEVER FORGOTTEN",
+    "onWord": "statues",
+    "y": 470,
+    "qa": "closing tribute"
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "statues"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

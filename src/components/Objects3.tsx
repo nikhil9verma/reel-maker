@@ -2,6 +2,7 @@ import React from 'react';
 import {random} from 'remotion';
 import {INK, palette} from '../brand/theme';
 import type {SceneObject} from '../lib/types';
+import {renderObject4} from './Objects4';
 
 /**
  * Set pieces added for the six-reel batch of 5 Dec 2026 (Violet Jessop, Wojtek, Dashrath Manjhi,
@@ -704,6 +705,6 @@ export function renderObject3(o: SceneObject, p: {t: number; tt: number; local: 
     case 'shellburst':
       return <ShellBurst t={t} idx={idx} />;
     default:
-      return null;
+      return renderObject4(o, p);
   }
 }

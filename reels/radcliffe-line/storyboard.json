@@ -1,0 +1,918 @@
+{
+ "id": "radcliffe-line",
+ "title": "The Radcliffe Line: Punjab divided in five weeks, 1947",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1947.",
+  "Radcliffe",
+  "first",
+  "draw",
+  "Punjab.",
+  "five",
+  "weeks.",
+  "villages",
+  "half.",
+  "Lahore",
+  "Pakistan.",
+  "fifty",
+  "17th...",
+  "independence.",
+  "wrong",
+  "flee",
+  "dead.",
+  "ten",
+  "killed.",
+  "burns",
+  "fee.",
+  "never"
+ ],
+ "keywordsAlt": [
+  "July",
+  "lawyer",
+  "India,",
+  "border",
+  "deadline:",
+  "maps,",
+  "Amritsar,",
+  "India.",
+  "announced",
+  "Millions",
+  "Trains",
+  "million",
+  "Hundreds",
+  "papers,",
+  "returns"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "lands",
+   "gainDb": -22,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "job",
+   "to": "amritsar",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "announced",
+   "to": "numbers",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "burns",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "radcliffe": {
+   "name": "Cyril Radcliffe",
+   "role": "BRITISH LAWYER",
+   "skin": "#EAC29C",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1A1E26",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#5A3A2A",
+   "height": 1.0
+  },
+  "refugee": {
+   "name": "Refugee",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#2F4A8A",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "refugee2": {
+   "name": "Refugee",
+   "skin": "#C99A70",
+   "outfit": "#2F6B45",
+   "outfitDark": "#1F4B30",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "beard": "none",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "punjabi": {
+   "name": "Refugee",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "sikhFather": {
+   "name": "Sikh father",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "muslimFather": {
+   "name": "Muslim father",
+   "skin": "#C99A70",
+   "outfit": "#2F6B45",
+   "outfitDark": "#1F4B30",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "fez",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "beard": "short",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "July 1947.",
+   "background": {
+    "kind": "sky",
+    "color": "#E2D2B0",
+    "ground": "#B89A6A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "plane",
+     "x": 540,
+     "y": 800,
+     "scale": 0.9
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "INDIA",
+     "title": "JULY 1947",
+     "onWord": "July",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "screenOk": [
+    "INDIA"
+   ],
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -18,
+     "at": 0
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "lands",
+   "narration": "A British lawyer named Cyril Radcliffe lands in India, for the first time in his life.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#E2D2B0",
+    "ground": "#B89A6A",
+    "addDressing": [
+     "palms"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "plane",
+     "x": 820,
+     "y": 1150,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "radcliffe",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "skeptical",
+       "sweat": true,
+       "onWord": "first"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A BRITISH LAWYER",
+     "title": "CYRIL RADCLIFFE",
+     "onWord": "Cyril",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -20,
+     "onWord": "lands"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "first"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "job",
+   "narration": "His job: draw the border between India and Pakistan, right through Punjab.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "punjabmap",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.95,
+     "text": "|",
+     "fireOnWord": "draw"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS JOB",
+     "title": "DRAW THE BORDER",
+     "onWord": "draw",
+     "hold": 2.4,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "draw"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "deadline",
+   "narration": "His deadline: five weeks.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 700,
+     "y": 1310,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "radcliffe",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "scared",
+       "sweat": true,
+       "onWord": "weeks."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "5 WEEKS",
+    "sub": "to divide Punjab",
+    "onWord": "five",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "five"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "weeks."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "maps",
+   "narration": "He has old maps, old census numbers... and no time to visit the villages he is cutting in half.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 620,
+     "y": 1310,
+     "scale": 0.9
+    },
+    {
+     "kind": "books",
+     "x": 620,
+     "y": 1130,
+     "scale": 0.6
+    },
+    {
+     "kind": "letter",
+     "x": 860,
+     "y": 1120,
+     "scale": 0.5,
+     "text": "CENSUS"
+    },
+    {
+     "kind": "hut",
+     "x": 180,
+     "y": 1300,
+     "scale": 0.5,
+     "onWord": "villages",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "radcliffe",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "villages"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "OLD MAPS",
+     "title": "NO TIME TO VISIT",
+     "onWord": "visit",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "maps,"
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "half."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "lahore",
+   "narration": "Lahore goes to Pakistan.",
+   "transition": "whip",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     440,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "punjabmap",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.95,
+     "text": "PAKISTAN|",
+     "fireOnWord": "Lahore"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "Lahore"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "Pakistan."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "amritsar",
+   "narration": "Amritsar, only fifty kilometres away, goes to India.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     560,
+     950
+    ]
+   },
+   "objects": [
+    {
+     "kind": "punjabmap",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.95,
+     "text": "PAKISTAN|INDIA",
+     "variant": "drawn"
+    }
+   ],
+   "stamp": {
+    "text": "50 KM",
+    "sub": "apart",
+    "onWord": "fifty",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "fifty"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "announced",
+   "narration": "The line is announced on August 17th... two days after independence.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 760,
+     "y": 1100,
+     "scale": 0.8,
+     "text": "THE NEW BORDER",
+     "onWord": "announced",
+     "enter": "pop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "punjabi",
+     "x": 80,
+     "y": 1330,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 190,
+     "scale": 0.65,
+     "facing": "right",
+     "expression": "shocked",
+     "march": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "AUGUST 17TH",
+     "title": "TWO DAYS AFTER INDEPENDENCE",
+     "onWord": "August",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "announced"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "two"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "wrong",
+   "narration": "Millions wake up on the wrong side.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "evening"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "characters": [
+    {
+     "who": "sikhFather",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "wrong"
+      }
+     ]
+    },
+    {
+     "who": "muslimFather",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "wrong"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "THE WRONG SIDE",
+    "onWord": "wrong",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "wrong"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "flee",
+   "narration": "Families flee in both directions.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#D9C9B0",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "smoke-far"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "cart",
+     "x": 540,
+     "y": 1240,
+     "scale": 0.6
+    }
+   ],
+   "crowds": [
+    {
+     "who": "refugee",
+     "x": 60,
+     "y": 1340,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 170,
+     "scale": 0.62,
+     "facing": "right",
+     "expression": "terrified",
+     "march": true
+    },
+    {
+     "who": "refugee2",
+     "x": 620,
+     "y": 1340,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 170,
+     "scale": 0.62,
+     "facing": "left",
+     "expression": "terrified",
+     "march": true
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "onWord": "Families"
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "directions."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "trains",
+   "narration": "Trains arrive full of the dead.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#9A9088",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "train",
+     "x": 540,
+     "y": 1240,
+     "scale": 0.9
+    },
+    {
+     "kind": "smoke",
+     "x": 300,
+     "y": 1000,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "train-arrive",
+     "gainDb": -14,
+     "onWord": "Trains"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "dead."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "numbers",
+   "narration": "More than ten million people lose their homes. Hundreds of thousands are killed.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "punjabmap",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.75,
+     "text": "PAKISTAN|INDIA",
+     "variant": "drawn"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "refugee",
+     "x": 80,
+     "y": 1340,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 210,
+     "scale": 0.5,
+     "facing": "right",
+     "expression": "grief",
+     "march": true
+    }
+   ],
+   "stamp": {
+    "text": "TEN MILLION+",
+    "sub": "lose their homes",
+    "onWord": "ten",
+    "y": 470
+   },
+   "labels": [
+    {
+     "kicker": "AND",
+     "title": "HUNDREDS OF THOUSANDS KILLED",
+     "onWord": "Hundreds",
+     "hold": 2.6,
+     "y": 700
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "ten"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "killed."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "burns",
+   "narration": "Radcliffe goes home, burns his papers, and refuses his fee.",
+   "transition": "ink",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "smoke",
+     "x": 760,
+     "y": 1050,
+     "scale": 0.7,
+     "onWord": "burns",
+     "enter": "pop"
+    },
+    {
+     "kind": "letter",
+     "x": 760,
+     "y": 1250,
+     "scale": 0.6,
+     "text": "PAPERS"
+    }
+   ],
+   "characters": [
+    {
+     "who": "radcliffe",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "burns"
+      },
+      {
+       "expression": "exhausted",
+       "onWord": "fee."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HE BURNS HIS PAPERS",
+     "title": "AND REFUSES HIS FEE",
+     "onWord": "refuses",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "burns"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "He never returns to India.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "punjabmap",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.85,
+     "text": "PAKISTAN|INDIA",
+     "variant": "drawn"
+    }
+   ],
+   "punch": {
+    "text": "HE NEVER RETURNS",
+    "onWord": "never",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "India."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

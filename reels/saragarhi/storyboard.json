@@ -1,0 +1,1101 @@
+{
+ "id": "saragarhi",
+ "title": "Saragarhi 1897: twenty-one Sikh soldiers against thousands",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "12th,",
+  "1897.",
+  "Saragarhi,",
+  "twenty-one",
+  "thousands",
+  "cannot",
+  "hold",
+  "does.",
+  "fight.",
+  "Attack",
+  "flashes",
+  "mirror",
+  "breached.",
+  "fall.",
+  "permission",
+  "rifle.",
+  "Twenty-one",
+  "surrendered.",
+  "award",
+  "remembers"
+ ],
+ "keywordsAlt": [
+  "September",
+  "signal",
+  "Sikh",
+  "fighters.",
+  "fort",
+  "Ishar",
+  "beaten",
+  "Gurmukh",
+  "sun.",
+  "One",
+  "post...",
+  "highest",
+  "Regiment",
+  "Saragarhi."
+ ],
+ "score": [
+  {
+   "track": "mountain",
+   "from": "hook",
+   "to": "post",
+   "gainDb": -22,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "inside",
+   "to": "signal",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "battle",
+   "from": "breach",
+   "to": "rifle",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "notone",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "sikh": {
+   "name": "Sikh soldier",
+   "role": "36TH SIKHS",
+   "skin": "#C99A70",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#C9A86A",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "ishar": {
+   "name": "Havildar Ishar Singh",
+   "role": "COMMANDER",
+   "skin": "#C99A70",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#B0303A",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.05
+  },
+  "gurmukh": {
+   "name": "Gurmukh Singh",
+   "role": "SIGNALMAN",
+   "skin": "#C99A70",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#C9A86A",
+   "hair": "none",
+   "beard": "short",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  },
+  "gurmukhRifle": {
+   "name": "Gurmukh Singh",
+   "role": "SIGNALMAN",
+   "skin": "#C99A70",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#C9A86A",
+   "hair": "none",
+   "beard": "short",
+   "hairColor": "#1A1620",
+   "height": 0.95,
+   "prop": "rifle"
+  },
+  "tribal": {
+   "name": "Tribal fighter",
+   "skin": "#C99A70",
+   "outfit": "#5A4A3A",
+   "outfitDark": "#3E3226",
+   "trim": "#8A7A5A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#3A3A3A",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0,
+   "prop": "rifle"
+  },
+  "officer": {
+   "name": "British officer",
+   "skin": "#EAC29C",
+   "outfit": "#8A7A4A",
+   "outfitDark": "#6A5A34",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#C9A86A",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "beard": "mustache",
+   "height": 1.0,
+   "prop": "telescope"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "September 12th, 1897.",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#B89A6A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1060,
+     "scale": 1.0
+    },
+    {
+     "kind": "fortpost",
+     "x": 540,
+     "y": 1290,
+     "scale": 0.9
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SEPTEMBER 12TH",
+     "title": "1897",
+     "onWord": "September",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "at": 0
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "post",
+   "narration": "Saragarhi, a small signal post in the hills of the frontier.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#B89A6A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1060,
+     "scale": 1.0
+    },
+    {
+     "kind": "fortpost",
+     "x": 560,
+     "y": 1290,
+     "scale": 0.85
+    },
+    {
+     "kind": "fortpost",
+     "x": 140,
+     "y": 1150,
+     "scale": 0.3
+    },
+    {
+     "kind": "fortpost",
+     "x": 960,
+     "y": 1150,
+     "scale": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A SMALL SIGNAL POST",
+     "title": "SARAGARHI",
+     "onWord": "Saragarhi,",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "post"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "inside",
+   "narration": "Inside: twenty-one Sikh soldiers.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#B89A6A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "fortpost",
+     "x": 880,
+     "y": 1290,
+     "scale": 0.6
+    }
+   ],
+   "crowds": [
+    {
+     "who": "sikh",
+     "x": 110,
+     "y": 1310,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "characters": [
+    {
+     "who": "ishar",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "stamp": {
+    "text": "21",
+    "sub": "Sikh soldiers",
+    "onWord": "twenty-one",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -16,
+     "onWord": "Inside:"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "twenty-one"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "outside",
+   "narration": "Outside: thousands of tribal fighters.",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#D9C9B0",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "rocks",
+     "smoke-far"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.14,
+    "shakeOnWord": "thousands"
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1060,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "tribal",
+     "x": 60,
+     "y": 1220,
+     "rows": 1,
+     "cols": 8,
+     "spacingX": 140,
+     "scale": 0.45,
+     "facing": "right",
+     "expression": "angry",
+     "march": true
+    },
+    {
+     "who": "tribal",
+     "x": 90,
+     "y": 1330,
+     "rows": 1,
+     "cols": 7,
+     "spacingX": 165,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "angry",
+     "march": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "OUTSIDE",
+     "title": "THOUSANDS OF FIGHTERS",
+     "onWord": "thousands",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -14,
+     "onWord": "Outside:"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "thousands"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "fort",
+   "narration": "The nearest fort can see them... but cannot reach them.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#B89A6A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1060,
+     "scale": 1.0
+    },
+    {
+     "kind": "fortpost",
+     "x": 230,
+     "y": 1250,
+     "scale": 0.55
+    },
+    {
+     "kind": "fortpost",
+     "x": 860,
+     "y": 1250,
+     "scale": 0.55
+    }
+   ],
+   "crowds": [
+    {
+     "who": "tribal",
+     "x": 420,
+     "y": 1320,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 110,
+     "scale": 0.5,
+     "facing": "right",
+     "expression": "angry",
+     "march": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "officer",
+     "x": 140,
+     "y": 1300,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "cannot"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE NEAREST FORT",
+     "title": "CANNOT REACH THEM",
+     "onWord": "cannot",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "see"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "hold",
+   "narration": "Havildar Ishar Singh is told to hold the post. He does.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#B89A6A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     440,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "fortpost",
+     "x": 860,
+     "y": 1290,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "ishar",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "hold"
+      },
+      {
+       "expression": "smug",
+       "onWord": "does."
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "sikh",
+     "x": 650,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 160,
+     "scale": 0.65,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HAVILDAR",
+     "title": "ISHAR SINGH",
+     "onWord": "Ishar",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "HE DOES",
+    "onWord": "does.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "does."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "fight",
+   "narration": "For hours, they fight. Attack after attack is beaten back.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#D9C9B0",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "rocks",
+     "smoke-far"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "Attack"
+   },
+   "objects": [
+    {
+     "kind": "fortpost",
+     "x": 540,
+     "y": 1290,
+     "scale": 0.9
+    },
+    {
+     "kind": "smoke",
+     "x": 220,
+     "y": 1050,
+     "scale": 0.8
+    },
+    {
+     "kind": "shellburst",
+     "x": 880,
+     "y": 1120,
+     "scale": 0.6,
+     "onWord": "Attack"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "tribal",
+     "x": 80,
+     "y": 1340,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 180,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "angry",
+     "march": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FOR HOURS",
+     "title": "ATTACK AFTER ATTACK",
+     "onWord": "Attack",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -12,
+     "onWord": "fight."
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -14,
+     "onWord": "beaten"
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "Attack"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "signal",
+   "narration": "Signalman Gurmukh Singh flashes every moment to the fort, with a mirror and the sun.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "ground": "#B89A6A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "sun",
+     "x": 880,
+     "y": 520,
+     "scale": 0.8
+    },
+    {
+     "kind": "heliograph",
+     "x": 700,
+     "y": 1300,
+     "scale": 1.0,
+     "fireOnWord": "flashes"
+    }
+   ],
+   "characters": [
+    {
+     "who": "gurmukh",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "flashes"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SIGNALMAN",
+     "title": "GURMUKH SINGH",
+     "onWord": "Gurmukh",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -14,
+     "onWord": "flashes"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -14,
+     "onWord": "moment"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -14,
+     "onWord": "mirror"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "breach",
+   "narration": "Then the wall is breached.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#D9C9B0",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "rocks",
+     "smoke-far"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "shakeOnWord": "breached."
+   },
+   "objects": [
+    {
+     "kind": "fortpost",
+     "x": 540,
+     "y": 1290,
+     "scale": 0.95,
+     "fireOnWord": "breached."
+    }
+   ],
+   "crowds": [
+    {
+     "who": "tribal",
+     "x": 80,
+     "y": 1340,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 200,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "angry",
+     "march": true
+    }
+   ],
+   "punch": {
+    "text": "BREACHED",
+    "onWord": "breached.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "breached."
+    },
+    {
+     "sfx": "ice-crack",
+     "gainDb": -14,
+     "onWord": "wall"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "fall",
+   "narration": "One by one, the soldiers fall.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke-far",
+     "embers"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "fortpost",
+     "x": 800,
+     "y": 1290,
+     "scale": 0.6,
+     "variant": "breached"
+    }
+   ],
+   "characters": [
+    {
+     "who": "ishar",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "pain",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "fall."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "One"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -20,
+     "onWord": "fall."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "rifle",
+   "narration": "Gurmukh asks permission to leave his post... and picks up his rifle.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke-far",
+     "embers"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     460,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "heliograph",
+     "x": 800,
+     "y": 1300,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "gurmukhRifle",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "sad",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "picks"
+      },
+      {
+       "expression": "angry",
+       "onWord": "rifle."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HE PICKS UP HIS RIFLE",
+    "onWord": "rifle.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "picks"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "rifle."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "notone",
+   "narration": "Twenty-one soldiers. Not one surrendered.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "fortpost",
+     "x": 540,
+     "y": 1130,
+     "scale": 0.6,
+     "variant": "breached"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "sikh",
+     "x": 90,
+     "y": 1310,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 180,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "determined",
+     "ghost": true
+    }
+   ],
+   "stamp": {
+    "text": "NOT ONE SURRENDERED",
+    "onWord": "surrendered.",
+    "y": 470,
+    "qa": "narration: not one surrendered"
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "surrendered."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "award",
+   "narration": "Every one of them received the highest bravery award an Indian soldier could win.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 540,
+     "y": 1020,
+     "scale": 0.8,
+     "text": "FOR BRAVERY",
+     "onWord": "award",
+     "enter": "pop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "sikh",
+     "x": 150,
+     "y": 1310,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 195,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "determined",
+     "ghost": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "EVERY ONE OF THEM",
+     "title": "THE HIGHEST BRAVERY AWARD",
+     "onWord": "award",
+     "hold": 2.6,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "award"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "end",
+   "narration": "And every September 12th, the Sikh Regiment still remembers Saragarhi.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A7A4A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1060,
+     "scale": 1.0
+    },
+    {
+     "kind": "fortpost",
+     "x": 880,
+     "y": 1250,
+     "scale": 0.45
+    }
+   ],
+   "crowds": [
+    {
+     "who": "sikh",
+     "x": 130,
+     "y": 1310,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 185,
+     "scale": 0.74,
+     "facing": "right",
+     "expression": "tender"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "EVERY SEPTEMBER 12TH",
+     "title": "SARAGARHI DAY",
+     "onWord": "September",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "remembers"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

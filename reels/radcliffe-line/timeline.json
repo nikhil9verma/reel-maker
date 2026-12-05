@@ -1,0 +1,2368 @@
+{
+  "id": "radcliffe-line",
+  "fps": 30,
+  "duration": 54.1,
+  "words": [
+    {
+      "text": "July",
+      "start": 0.15,
+      "end": 0.78
+    },
+    {
+      "text": "1947.",
+      "start": 0.79,
+      "end": 2
+    },
+    {
+      "text": "A",
+      "start": 2.424,
+      "end": 2.649
+    },
+    {
+      "text": "British",
+      "start": 2.659,
+      "end": 3.129
+    },
+    {
+      "text": "lawyer",
+      "start": 3.139,
+      "end": 3.689
+    },
+    {
+      "text": "named",
+      "start": 3.699,
+      "end": 4.009
+    },
+    {
+      "text": "Cyril",
+      "start": 4.019,
+      "end": 4.569
+    },
+    {
+      "text": "Radcliffe",
+      "start": 4.579,
+      "end": 5.459
+    },
+    {
+      "text": "lands",
+      "start": 5.459,
+      "end": 5.769
+    },
+    {
+      "text": "in",
+      "start": 5.779,
+      "end": 6.009
+    },
+    {
+      "text": "India,",
+      "start": 6.019,
+      "end": 6.459
+    },
+    {
+      "text": "for",
+      "start": 6.562,
+      "end": 6.698
+    },
+    {
+      "text": "the",
+      "start": 6.708,
+      "end": 6.838
+    },
+    {
+      "text": "first",
+      "start": 6.948,
+      "end": 7.218
+    },
+    {
+      "text": "time",
+      "start": 7.268,
+      "end": 7.498
+    },
+    {
+      "text": "in",
+      "start": 7.508,
+      "end": 7.818
+    },
+    {
+      "text": "his",
+      "start": 7.828,
+      "end": 8.038
+    },
+    {
+      "text": "life.",
+      "start": 8.228,
+      "end": 8.268
+    },
+    {
+      "text": "His",
+      "start": 8.495,
+      "end": 8.805
+    },
+    {
+      "text": "job:",
+      "start": 8.815,
+      "end": 9.165
+    },
+    {
+      "text": "draw",
+      "start": 9.273,
+      "end": 9.743
+    },
+    {
+      "text": "the",
+      "start": 9.753,
+      "end": 9.983
+    },
+    {
+      "text": "border",
+      "start": 9.993,
+      "end": 10.543
+    },
+    {
+      "text": "between",
+      "start": 10.553,
+      "end": 10.803
+    },
+    {
+      "text": "India",
+      "start": 10.873,
+      "end": 11.343
+    },
+    {
+      "text": "and",
+      "start": 11.353,
+      "end": 11.583
+    },
+    {
+      "text": "Pakistan,",
+      "start": 11.593,
+      "end": 12.343
+    },
+    {
+      "text": "right",
+      "start": 12.554,
+      "end": 12.854
+    },
+    {
+      "text": "through",
+      "start": 12.874,
+      "end": 13.184
+    },
+    {
+      "text": "Punjab.",
+      "start": 13.194,
+      "end": 13.964
+    },
+    {
+      "text": "His",
+      "start": 14.159,
+      "end": 14.389
+    },
+    {
+      "text": "deadline:",
+      "start": 14.399,
+      "end": 14.949
+    },
+    {
+      "text": "five",
+      "start": 15.083,
+      "end": 15.633
+    },
+    {
+      "text": "weeks.",
+      "start": 15.643,
+      "end": 16.093
+    },
+    {
+      "text": "He",
+      "start": 16.247,
+      "end": 16.28
+    },
+    {
+      "text": "has",
+      "start": 16.39,
+      "end": 16.69
+    },
+    {
+      "text": "old",
+      "start": 16.71,
+      "end": 17.02
+    },
+    {
+      "text": "maps,",
+      "start": 17.03,
+      "end": 17.64
+    },
+    {
+      "text": "old",
+      "start": 17.756,
+      "end": 18.076
+    },
+    {
+      "text": "census",
+      "start": 18.076,
+      "end": 18.626
+    },
+    {
+      "text": "numbers...",
+      "start": 18.636,
+      "end": 19.086
+    },
+    {
+      "text": "and",
+      "start": 19.596,
+      "end": 19.756
+    },
+    {
+      "text": "no",
+      "start": 19.756,
+      "end": 19.996
+    },
+    {
+      "text": "time",
+      "start": 19.996,
+      "end": 20.306
+    },
+    {
+      "text": "to",
+      "start": 20.316,
+      "end": 20.466
+    },
+    {
+      "text": "visit",
+      "start": 20.476,
+      "end": 20.846
+    },
+    {
+      "text": "the",
+      "start": 20.876,
+      "end": 20.946
+    },
+    {
+      "text": "villages",
+      "start": 20.956,
+      "end": 21.586
+    },
+    {
+      "text": "he",
+      "start": 21.596,
+      "end": 21.666
+    },
+    {
+      "text": "is",
+      "start": 21.676,
+      "end": 21.806
+    },
+    {
+      "text": "cutting",
+      "start": 21.836,
+      "end": 22.296
+    },
+    {
+      "text": "in",
+      "start": 22.316,
+      "end": 22.546
+    },
+    {
+      "text": "half.",
+      "start": 22.556,
+      "end": 22.846
+    },
+    {
+      "text": "Lahore",
+      "start": 23.024,
+      "end": 23.734
+    },
+    {
+      "text": "goes",
+      "start": 23.744,
+      "end": 23.894
+    },
+    {
+      "text": "to",
+      "start": 23.904,
+      "end": 24.014
+    },
+    {
+      "text": "Pakistan.",
+      "start": 24.064,
+      "end": 24.674
+    },
+    {
+      "text": "Amritsar,",
+      "start": 24.899,
+      "end": 25.807
+    },
+    {
+      "text": "only",
+      "start": 26,
+      "end": 26.23
+    },
+    {
+      "text": "fifty",
+      "start": 26.24,
+      "end": 26.67
+    },
+    {
+      "text": "kilometres",
+      "start": 26.67,
+      "end": 27.305
+    },
+    {
+      "text": "away,",
+      "start": 27.36,
+      "end": 27.63
+    },
+    {
+      "text": "goes",
+      "start": 27.74,
+      "end": 28.032
+    },
+    {
+      "text": "to",
+      "start": 28.042,
+      "end": 28.282
+    },
+    {
+      "text": "India.",
+      "start": 28.282,
+      "end": 28.652
+    },
+    {
+      "text": "The",
+      "start": 28.817,
+      "end": 28.991
+    },
+    {
+      "text": "line",
+      "start": 29.001,
+      "end": 29.311
+    },
+    {
+      "text": "is",
+      "start": 29.321,
+      "end": 29.471
+    },
+    {
+      "text": "announced",
+      "start": 29.481,
+      "end": 30.041
+    },
+    {
+      "text": "on",
+      "start": 30.041,
+      "end": 30.101
+    },
+    {
+      "text": "August",
+      "start": 30.201,
+      "end": 30.671
+    },
+    {
+      "text": "17th...",
+      "start": 30.681,
+      "end": 31.441
+    },
+    {
+      "text": "two",
+      "start": 31.964,
+      "end": 32.274
+    },
+    {
+      "text": "days",
+      "start": 32.284,
+      "end": 32.674
+    },
+    {
+      "text": "after",
+      "start": 32.684,
+      "end": 32.924
+    },
+    {
+      "text": "independence.",
+      "start": 32.924,
+      "end": 33.724
+    },
+    {
+      "text": "Millions",
+      "start": 33.898,
+      "end": 34.698
+    },
+    {
+      "text": "wake",
+      "start": 34.698,
+      "end": 35.018
+    },
+    {
+      "text": "up",
+      "start": 35.018,
+      "end": 35.248
+    },
+    {
+      "text": "on",
+      "start": 35.258,
+      "end": 35.408
+    },
+    {
+      "text": "the",
+      "start": 35.418,
+      "end": 35.568
+    },
+    {
+      "text": "wrong",
+      "start": 35.578,
+      "end": 36.048
+    },
+    {
+      "text": "side.",
+      "start": 36.058,
+      "end": 36.278
+    },
+    {
+      "text": "Families",
+      "start": 36.466,
+      "end": 37.116
+    },
+    {
+      "text": "flee",
+      "start": 37.186,
+      "end": 37.576
+    },
+    {
+      "text": "in",
+      "start": 37.586,
+      "end": 37.786
+    },
+    {
+      "text": "both",
+      "start": 37.826,
+      "end": 38.116
+    },
+    {
+      "text": "directions.",
+      "start": 38.146,
+      "end": 38.806
+    },
+    {
+      "text": "Trains",
+      "start": 39.026,
+      "end": 39.666
+    },
+    {
+      "text": "arrive",
+      "start": 39.666,
+      "end": 40.116
+    },
+    {
+      "text": "full",
+      "start": 40.226,
+      "end": 40.616
+    },
+    {
+      "text": "of",
+      "start": 40.626,
+      "end": 40.776
+    },
+    {
+      "text": "the",
+      "start": 40.786,
+      "end": 41.016
+    },
+    {
+      "text": "dead.",
+      "start": 41.026,
+      "end": 41.256
+    },
+    {
+      "text": "More",
+      "start": 41.432,
+      "end": 41.871
+    },
+    {
+      "text": "than",
+      "start": 41.901,
+      "end": 42.011
+    },
+    {
+      "text": "ten",
+      "start": 42.141,
+      "end": 42.611
+    },
+    {
+      "text": "million",
+      "start": 42.621,
+      "end": 43.261
+    },
+    {
+      "text": "people",
+      "start": 43.261,
+      "end": 43.581
+    },
+    {
+      "text": "lose",
+      "start": 43.661,
+      "end": 44.051
+    },
+    {
+      "text": "their",
+      "start": 44.061,
+      "end": 44.291
+    },
+    {
+      "text": "homes.",
+      "start": 44.301,
+      "end": 44.671
+    },
+    {
+      "text": "Hundreds",
+      "start": 44.893,
+      "end": 45.523
+    },
+    {
+      "text": "of",
+      "start": 45.533,
+      "end": 45.613
+    },
+    {
+      "text": "thousands",
+      "start": 45.773,
+      "end": 46.383
+    },
+    {
+      "text": "are",
+      "start": 46.413,
+      "end": 46.733
+    },
+    {
+      "text": "killed.",
+      "start": 46.733,
+      "end": 47.083
+    },
+    {
+      "text": "Radcliffe",
+      "start": 47.234,
+      "end": 48.051
+    },
+    {
+      "text": "goes",
+      "start": 48.051,
+      "end": 48.281
+    },
+    {
+      "text": "home,",
+      "start": 48.291,
+      "end": 48.521
+    },
+    {
+      "text": "burns",
+      "start": 48.605,
+      "end": 49.053
+    },
+    {
+      "text": "his",
+      "start": 49.063,
+      "end": 49.153
+    },
+    {
+      "text": "papers,",
+      "start": 49.223,
+      "end": 49.693
+    },
+    {
+      "text": "and",
+      "start": 49.789,
+      "end": 49.947
+    },
+    {
+      "text": "refuses",
+      "start": 49.957,
+      "end": 50.587
+    },
+    {
+      "text": "his",
+      "start": 50.597,
+      "end": 50.787
+    },
+    {
+      "text": "fee.",
+      "start": 50.917,
+      "end": 51.167
+    },
+    {
+      "text": "He",
+      "start": 51.352,
+      "end": 51.628
+    },
+    {
+      "text": "never",
+      "start": 51.638,
+      "end": 52.008
+    },
+    {
+      "text": "returns",
+      "start": 52.038,
+      "end": 52.588
+    },
+    {
+      "text": "to",
+      "start": 52.598,
+      "end": 52.688
+    },
+    {
+      "text": "India.",
+      "start": 52.758,
+      "end": 53.188
+    }
+  ],
+  "keywords": [
+    "1947.",
+    "Radcliffe",
+    "first",
+    "draw",
+    "Punjab.",
+    "five",
+    "weeks.",
+    "villages",
+    "half.",
+    "Lahore",
+    "Pakistan.",
+    "fifty",
+    "17th...",
+    "independence.",
+    "wrong",
+    "flee",
+    "dead.",
+    "ten",
+    "killed.",
+    "burns",
+    "fee.",
+    "never"
+  ],
+  "keywordsAlt": [
+    "July",
+    "lawyer",
+    "India,",
+    "border",
+    "deadline:",
+    "maps,",
+    "Amritsar,",
+    "India.",
+    "announced",
+    "Millions",
+    "Trains",
+    "million",
+    "Hundreds",
+    "papers,",
+    "returns"
+  ],
+  "cast": {
+    "radcliffe": {
+      "name": "Cyril Radcliffe",
+      "role": "BRITISH LAWYER",
+      "skin": "#EAC29C",
+      "outfit": "#2A2E3A",
+      "outfitDark": "#1A1E26",
+      "trim": "#F4F1EA",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#5A3A2A",
+      "height": 1
+    },
+    "refugee": {
+      "name": "Refugee",
+      "skin": "#C99A70",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#2F4A8A",
+      "hair": "none",
+      "beard": "long",
+      "hairColor": "#1A1620",
+      "height": 1
+    },
+    "refugee2": {
+      "name": "Refugee",
+      "skin": "#C99A70",
+      "outfit": "#2F6B45",
+      "outfitDark": "#1F4B30",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#F4F1EA",
+      "hair": "none",
+      "beard": "none",
+      "hairColor": "#1A1620",
+      "height": 1
+    },
+    "punjabi": {
+      "name": "Refugee",
+      "skin": "#C99A70",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#E8A030",
+      "hair": "none",
+      "beard": "long",
+      "hairColor": "#1A1620",
+      "height": 1
+    },
+    "sikhFather": {
+      "name": "Sikh father",
+      "skin": "#C99A70",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#E8A030",
+      "hair": "none",
+      "beard": "long",
+      "hairColor": "#1A1620",
+      "height": 1
+    },
+    "muslimFather": {
+      "name": "Muslim father",
+      "skin": "#C99A70",
+      "outfit": "#2F6B45",
+      "outfitDark": "#1F4B30",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "fez",
+      "headgearColor": "#F4F1EA",
+      "hair": "none",
+      "beard": "short",
+      "hairColor": "#1A1620",
+      "height": 1
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "July 1947.",
+      "background": {
+        "kind": "sky",
+        "color": "#E2D2B0",
+        "ground": "#B89A6A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "plane",
+          "x": 540,
+          "y": 800,
+          "scale": 0.9
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "INDIA",
+          "title": "JULY 1947",
+          "onWord": "July",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "screenOk": [
+        "INDIA"
+      ],
+      "sfx": [
+        {
+          "sfx": "plane-drone",
+          "gainDb": -18,
+          "at": 0
+        }
+      ],
+      "delivery": "normal",
+      "start": 0,
+      "end": 2.304,
+      "words": [
+        {
+          "text": "July",
+          "start": 0.15,
+          "end": 0.78
+        },
+        {
+          "text": "1947.",
+          "start": 0.79,
+          "end": 2
+        }
+      ],
+      "t": {
+        "label:0": 0.15
+      }
+    },
+    {
+      "id": "lands",
+      "narration": "A British lawyer named Cyril Radcliffe lands in India, for the first time in his life.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#E2D2B0",
+        "ground": "#B89A6A",
+        "addDressing": [
+          "palms"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "plane",
+          "x": 820,
+          "y": 1150,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "radcliffe",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "skeptical",
+              "sweat": true,
+              "onWord": "first"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "A BRITISH LAWYER",
+          "title": "CYRIL RADCLIFFE",
+          "onWord": "Cyril",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "plane-drone",
+          "gainDb": -20,
+          "onWord": "lands"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -18,
+          "onWord": "first"
+        }
+      ],
+      "delivery": "normal",
+      "start": 2.304,
+      "end": 8.375,
+      "words": [
+        {
+          "text": "A",
+          "start": 2.424,
+          "end": 2.649
+        },
+        {
+          "text": "British",
+          "start": 2.659,
+          "end": 3.129
+        },
+        {
+          "text": "lawyer",
+          "start": 3.139,
+          "end": 3.689
+        },
+        {
+          "text": "named",
+          "start": 3.699,
+          "end": 4.009
+        },
+        {
+          "text": "Cyril",
+          "start": 4.019,
+          "end": 4.569
+        },
+        {
+          "text": "Radcliffe",
+          "start": 4.579,
+          "end": 5.459
+        },
+        {
+          "text": "lands",
+          "start": 5.459,
+          "end": 5.769
+        },
+        {
+          "text": "in",
+          "start": 5.779,
+          "end": 6.009
+        },
+        {
+          "text": "India,",
+          "start": 6.019,
+          "end": 6.459
+        },
+        {
+          "text": "for",
+          "start": 6.562,
+          "end": 6.698
+        },
+        {
+          "text": "the",
+          "start": 6.708,
+          "end": 6.838
+        },
+        {
+          "text": "first",
+          "start": 6.948,
+          "end": 7.218
+        },
+        {
+          "text": "time",
+          "start": 7.268,
+          "end": 7.498
+        },
+        {
+          "text": "in",
+          "start": 7.508,
+          "end": 7.818
+        },
+        {
+          "text": "his",
+          "start": 7.828,
+          "end": 8.038
+        },
+        {
+          "text": "life.",
+          "start": 8.228,
+          "end": 8.268
+        }
+      ],
+      "t": {
+        "label:0": 4.019,
+        "react:0:0": 6.948
+      }
+    },
+    {
+      "id": "job",
+      "narration": "His job: draw the border between India and Pakistan, right through Punjab.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "#E8DCC0",
+        "ground": "#6A4A2A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "punjabmap",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.95,
+          "text": "|",
+          "fireOnWord": "draw"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HIS JOB",
+          "title": "DRAW THE BORDER",
+          "onWord": "draw",
+          "hold": 2.4,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "gainDb": -14,
+          "onWord": "draw"
+        }
+      ],
+      "delivery": "normal",
+      "start": 8.375,
+      "end": 14.039000000000001,
+      "words": [
+        {
+          "text": "His",
+          "start": 8.495,
+          "end": 8.805
+        },
+        {
+          "text": "job:",
+          "start": 8.815,
+          "end": 9.165
+        },
+        {
+          "text": "draw",
+          "start": 9.273,
+          "end": 9.743
+        },
+        {
+          "text": "the",
+          "start": 9.753,
+          "end": 9.983
+        },
+        {
+          "text": "border",
+          "start": 9.993,
+          "end": 10.543
+        },
+        {
+          "text": "between",
+          "start": 10.553,
+          "end": 10.803
+        },
+        {
+          "text": "India",
+          "start": 10.873,
+          "end": 11.343
+        },
+        {
+          "text": "and",
+          "start": 11.353,
+          "end": 11.583
+        },
+        {
+          "text": "Pakistan,",
+          "start": 11.593,
+          "end": 12.343
+        },
+        {
+          "text": "right",
+          "start": 12.554,
+          "end": 12.854
+        },
+        {
+          "text": "through",
+          "start": 12.874,
+          "end": 13.184
+        },
+        {
+          "text": "Punjab.",
+          "start": 13.194,
+          "end": 13.964
+        }
+      ],
+      "t": {
+        "label:0": 9.273,
+        "fire:0": 9.273
+      }
+    },
+    {
+      "id": "deadline",
+      "narration": "His deadline: five weeks.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E8DCC0",
+        "ground": "#6A4A2A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "desk",
+          "x": 700,
+          "y": 1310,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "radcliffe",
+          "x": 360,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "shocked",
+          "react": [
+            {
+              "expression": "scared",
+              "sweat": true,
+              "onWord": "weeks."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "5 WEEKS",
+        "sub": "to divide Punjab",
+        "onWord": "five",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "five"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -16,
+          "onWord": "weeks."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 14.039000000000001,
+      "end": 16.127,
+      "words": [
+        {
+          "text": "His",
+          "start": 14.159,
+          "end": 14.389
+        },
+        {
+          "text": "deadline:",
+          "start": 14.399,
+          "end": 14.949
+        },
+        {
+          "text": "five",
+          "start": 15.083,
+          "end": 15.633
+        },
+        {
+          "text": "weeks.",
+          "start": 15.643,
+          "end": 16.093
+        }
+      ],
+      "t": {
+        "stamp": 15.083,
+        "react:0:0": 15.643
+      }
+    },
+    {
+      "id": "maps",
+      "narration": "He has old maps, old census numbers... and no time to visit the villages he is cutting in half.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E8DCC0",
+        "ground": "#6A4A2A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "desk",
+          "x": 620,
+          "y": 1310,
+          "scale": 0.9
+        },
+        {
+          "kind": "books",
+          "x": 620,
+          "y": 1130,
+          "scale": 0.6
+        },
+        {
+          "kind": "letter",
+          "x": 860,
+          "y": 1120,
+          "scale": 0.5,
+          "text": "CENSUS"
+        },
+        {
+          "kind": "hut",
+          "x": 180,
+          "y": 1300,
+          "scale": 0.5,
+          "onWord": "villages",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "radcliffe",
+          "x": 380,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "skeptical",
+              "onWord": "villages"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "OLD MAPS",
+          "title": "NO TIME TO VISIT",
+          "onWord": "visit",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "gainDb": -16,
+          "onWord": "maps,"
+        },
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -14,
+          "onWord": "half."
+        }
+      ],
+      "delivery": "normal",
+      "start": 16.127,
+      "end": 22.904,
+      "words": [
+        {
+          "text": "He",
+          "start": 16.247,
+          "end": 16.28
+        },
+        {
+          "text": "has",
+          "start": 16.39,
+          "end": 16.69
+        },
+        {
+          "text": "old",
+          "start": 16.71,
+          "end": 17.02
+        },
+        {
+          "text": "maps,",
+          "start": 17.03,
+          "end": 17.64
+        },
+        {
+          "text": "old",
+          "start": 17.756,
+          "end": 18.076
+        },
+        {
+          "text": "census",
+          "start": 18.076,
+          "end": 18.626
+        },
+        {
+          "text": "numbers...",
+          "start": 18.636,
+          "end": 19.086
+        },
+        {
+          "text": "and",
+          "start": 19.596,
+          "end": 19.756
+        },
+        {
+          "text": "no",
+          "start": 19.756,
+          "end": 19.996
+        },
+        {
+          "text": "time",
+          "start": 19.996,
+          "end": 20.306
+        },
+        {
+          "text": "to",
+          "start": 20.316,
+          "end": 20.466
+        },
+        {
+          "text": "visit",
+          "start": 20.476,
+          "end": 20.846
+        },
+        {
+          "text": "the",
+          "start": 20.876,
+          "end": 20.946
+        },
+        {
+          "text": "villages",
+          "start": 20.956,
+          "end": 21.586
+        },
+        {
+          "text": "he",
+          "start": 21.596,
+          "end": 21.666
+        },
+        {
+          "text": "is",
+          "start": 21.676,
+          "end": 21.806
+        },
+        {
+          "text": "cutting",
+          "start": 21.836,
+          "end": 22.296
+        },
+        {
+          "text": "in",
+          "start": 22.316,
+          "end": 22.546
+        },
+        {
+          "text": "half.",
+          "start": 22.556,
+          "end": 22.846
+        }
+      ],
+      "t": {
+        "label:0": 20.476,
+        "react:0:0": 20.956,
+        "obj:3": 20.956
+      }
+    },
+    {
+      "id": "lahore",
+      "narration": "Lahore goes to Pakistan.",
+      "transition": "whip",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          440,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "punjabmap",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.95,
+          "text": "PAKISTAN|",
+          "fireOnWord": "Lahore"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -14,
+          "onWord": "Lahore"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -14,
+          "onWord": "Pakistan."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 22.904,
+      "end": 24.779,
+      "words": [
+        {
+          "text": "Lahore",
+          "start": 23.024,
+          "end": 23.734
+        },
+        {
+          "text": "goes",
+          "start": 23.744,
+          "end": 23.894
+        },
+        {
+          "text": "to",
+          "start": 23.904,
+          "end": 24.014
+        },
+        {
+          "text": "Pakistan.",
+          "start": 24.064,
+          "end": 24.674
+        }
+      ],
+      "t": {
+        "fire:0": 23.024
+      }
+    },
+    {
+      "id": "amritsar",
+      "narration": "Amritsar, only fifty kilometres away, goes to India.",
+      "transition": "cut",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          560,
+          950
+        ]
+      },
+      "objects": [
+        {
+          "kind": "punjabmap",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.95,
+          "text": "PAKISTAN|INDIA",
+          "variant": "drawn"
+        }
+      ],
+      "stamp": {
+        "text": "50 KM",
+        "sub": "apart",
+        "onWord": "fifty",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "fifty"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 24.779,
+      "end": 28.697,
+      "words": [
+        {
+          "text": "Amritsar,",
+          "start": 24.899,
+          "end": 25.807
+        },
+        {
+          "text": "only",
+          "start": 26,
+          "end": 26.23
+        },
+        {
+          "text": "fifty",
+          "start": 26.24,
+          "end": 26.67
+        },
+        {
+          "text": "kilometres",
+          "start": 26.67,
+          "end": 27.305
+        },
+        {
+          "text": "away,",
+          "start": 27.36,
+          "end": 27.63
+        },
+        {
+          "text": "goes",
+          "start": 27.74,
+          "end": 28.032
+        },
+        {
+          "text": "to",
+          "start": 28.042,
+          "end": 28.282
+        },
+        {
+          "text": "India.",
+          "start": 28.282,
+          "end": 28.652
+        }
+      ],
+      "t": {
+        "stamp": 26.24
+      }
+    },
+    {
+      "id": "announced",
+      "narration": "The line is announced on August 17th... two days after independence.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "day"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "letter",
+          "x": 760,
+          "y": 1100,
+          "scale": 0.8,
+          "text": "THE NEW BORDER",
+          "onWord": "announced",
+          "enter": "pop"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "punjabi",
+          "x": 80,
+          "y": 1330,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 190,
+          "scale": 0.65,
+          "facing": "right",
+          "expression": "shocked",
+          "march": true
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "AUGUST 17TH",
+          "title": "TWO DAYS AFTER INDEPENDENCE",
+          "onWord": "August",
+          "hold": 2.8,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -16,
+          "onWord": "announced"
+        },
+        {
+          "sfx": "record-scratch",
+          "gainDb": -16,
+          "onWord": "two"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 28.697,
+      "end": 33.778000000000006,
+      "words": [
+        {
+          "text": "The",
+          "start": 28.817,
+          "end": 28.991
+        },
+        {
+          "text": "line",
+          "start": 29.001,
+          "end": 29.311
+        },
+        {
+          "text": "is",
+          "start": 29.321,
+          "end": 29.471
+        },
+        {
+          "text": "announced",
+          "start": 29.481,
+          "end": 30.041
+        },
+        {
+          "text": "on",
+          "start": 30.041,
+          "end": 30.101
+        },
+        {
+          "text": "August",
+          "start": 30.201,
+          "end": 30.671
+        },
+        {
+          "text": "17th...",
+          "start": 30.681,
+          "end": 31.441
+        },
+        {
+          "text": "two",
+          "start": 31.964,
+          "end": 32.274
+        },
+        {
+          "text": "days",
+          "start": 32.284,
+          "end": 32.674
+        },
+        {
+          "text": "after",
+          "start": 32.684,
+          "end": 32.924
+        },
+        {
+          "text": "independence.",
+          "start": 32.924,
+          "end": 33.724
+        }
+      ],
+      "t": {
+        "label:0": 30.201,
+        "obj:0": 29.481
+      }
+    },
+    {
+      "id": "wrong",
+      "narration": "Millions wake up on the wrong side.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "evening"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "characters": [
+        {
+          "who": "sikhFather",
+          "x": 420,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "shocked",
+          "react": [
+            {
+              "expression": "scared",
+              "onWord": "wrong"
+            }
+          ]
+        },
+        {
+          "who": "muslimFather",
+          "x": 780,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "left",
+          "expression": "shocked",
+          "react": [
+            {
+              "expression": "scared",
+              "onWord": "wrong"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "THE WRONG SIDE",
+        "onWord": "wrong",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "wrong"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 33.778000000000006,
+      "end": 36.346000000000004,
+      "words": [
+        {
+          "text": "Millions",
+          "start": 33.898,
+          "end": 34.698
+        },
+        {
+          "text": "wake",
+          "start": 34.698,
+          "end": 35.018
+        },
+        {
+          "text": "up",
+          "start": 35.018,
+          "end": 35.248
+        },
+        {
+          "text": "on",
+          "start": 35.258,
+          "end": 35.408
+        },
+        {
+          "text": "the",
+          "start": 35.418,
+          "end": 35.568
+        },
+        {
+          "text": "wrong",
+          "start": 35.578,
+          "end": 36.048
+        },
+        {
+          "text": "side.",
+          "start": 36.058,
+          "end": 36.278
+        }
+      ],
+      "t": {
+        "punch": 35.578,
+        "react:0:0": 35.578,
+        "react:1:0": 35.578
+      }
+    },
+    {
+      "id": "flee",
+      "narration": "Families flee in both directions.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#D9C9B0",
+        "ground": "#A88A5A",
+        "addDressing": [
+          "smoke-far"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "cart",
+          "x": 540,
+          "y": 1240,
+          "scale": 0.6
+        }
+      ],
+      "crowds": [
+        {
+          "who": "refugee",
+          "x": 60,
+          "y": 1340,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 170,
+          "scale": 0.62,
+          "facing": "right",
+          "expression": "terrified",
+          "march": true
+        },
+        {
+          "who": "refugee2",
+          "x": 620,
+          "y": 1340,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 170,
+          "scale": 0.62,
+          "facing": "left",
+          "expression": "terrified",
+          "march": true
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -14,
+          "onWord": "Families"
+        },
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -16,
+          "onWord": "directions."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 36.346000000000004,
+      "end": 38.906000000000006,
+      "words": [
+        {
+          "text": "Families",
+          "start": 36.466,
+          "end": 37.116
+        },
+        {
+          "text": "flee",
+          "start": 37.186,
+          "end": 37.576
+        },
+        {
+          "text": "in",
+          "start": 37.586,
+          "end": 37.786
+        },
+        {
+          "text": "both",
+          "start": 37.826,
+          "end": 38.116
+        },
+        {
+          "text": "directions.",
+          "start": 38.146,
+          "end": 38.806
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "trains",
+      "narration": "Trains arrive full of the dead.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#9A9088",
+        "ground": "#5A4A3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "train",
+          "x": 540,
+          "y": 1240,
+          "scale": 0.9
+        },
+        {
+          "kind": "smoke",
+          "x": 300,
+          "y": 1000,
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "train-arrive",
+          "gainDb": -14,
+          "onWord": "Trains"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "dead."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 38.906000000000006,
+      "end": 41.312000000000005,
+      "words": [
+        {
+          "text": "Trains",
+          "start": 39.026,
+          "end": 39.666
+        },
+        {
+          "text": "arrive",
+          "start": 39.666,
+          "end": 40.116
+        },
+        {
+          "text": "full",
+          "start": 40.226,
+          "end": 40.616
+        },
+        {
+          "text": "of",
+          "start": 40.626,
+          "end": 40.776
+        },
+        {
+          "text": "the",
+          "start": 40.786,
+          "end": 41.016
+        },
+        {
+          "text": "dead.",
+          "start": 41.026,
+          "end": 41.256
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "numbers",
+      "narration": "More than ten million people lose their homes. Hundreds of thousands are killed.",
+      "transition": "cut",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "punjabmap",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.75,
+          "text": "PAKISTAN|INDIA",
+          "variant": "drawn"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "refugee",
+          "x": 80,
+          "y": 1340,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 210,
+          "scale": 0.5,
+          "facing": "right",
+          "expression": "grief",
+          "march": true
+        }
+      ],
+      "stamp": {
+        "text": "TEN MILLION+",
+        "sub": "lose their homes",
+        "onWord": "ten",
+        "y": 470
+      },
+      "labels": [
+        {
+          "kicker": "AND",
+          "title": "HUNDREDS OF THOUSANDS KILLED",
+          "onWord": "Hundreds",
+          "hold": 2.6,
+          "y": 700
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "ten"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "killed."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 41.312000000000005,
+      "end": 47.114000000000004,
+      "words": [
+        {
+          "text": "More",
+          "start": 41.432,
+          "end": 41.871
+        },
+        {
+          "text": "than",
+          "start": 41.901,
+          "end": 42.011
+        },
+        {
+          "text": "ten",
+          "start": 42.141,
+          "end": 42.611
+        },
+        {
+          "text": "million",
+          "start": 42.621,
+          "end": 43.261
+        },
+        {
+          "text": "people",
+          "start": 43.261,
+          "end": 43.581
+        },
+        {
+          "text": "lose",
+          "start": 43.661,
+          "end": 44.051
+        },
+        {
+          "text": "their",
+          "start": 44.061,
+          "end": 44.291
+        },
+        {
+          "text": "homes.",
+          "start": 44.301,
+          "end": 44.671
+        },
+        {
+          "text": "Hundreds",
+          "start": 44.893,
+          "end": 45.523
+        },
+        {
+          "text": "of",
+          "start": 45.533,
+          "end": 45.613
+        },
+        {
+          "text": "thousands",
+          "start": 45.773,
+          "end": 46.383
+        },
+        {
+          "text": "are",
+          "start": 46.413,
+          "end": 46.733
+        },
+        {
+          "text": "killed.",
+          "start": 46.733,
+          "end": 47.083
+        }
+      ],
+      "t": {
+        "label:0": 44.893,
+        "stamp": 42.141
+      }
+    },
+    {
+      "id": "burns",
+      "narration": "Radcliffe goes home, burns his papers, and refuses his fee.",
+      "transition": "ink",
+      "background": {
+        "kind": "study"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "smoke",
+          "x": 760,
+          "y": 1050,
+          "scale": 0.7,
+          "onWord": "burns",
+          "enter": "pop"
+        },
+        {
+          "kind": "letter",
+          "x": 760,
+          "y": 1250,
+          "scale": 0.6,
+          "text": "PAPERS"
+        }
+      ],
+      "characters": [
+        {
+          "who": "radcliffe",
+          "x": 380,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "burns"
+            },
+            {
+              "expression": "exhausted",
+              "onWord": "fee."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HE BURNS HIS PAPERS",
+          "title": "AND REFUSES HIS FEE",
+          "onWord": "refuses",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -14,
+          "onWord": "burns"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 47.114000000000004,
+      "end": 51.232,
+      "words": [
+        {
+          "text": "Radcliffe",
+          "start": 47.234,
+          "end": 48.051
+        },
+        {
+          "text": "goes",
+          "start": 48.051,
+          "end": 48.281
+        },
+        {
+          "text": "home,",
+          "start": 48.291,
+          "end": 48.521
+        },
+        {
+          "text": "burns",
+          "start": 48.605,
+          "end": 49.053
+        },
+        {
+          "text": "his",
+          "start": 49.063,
+          "end": 49.153
+        },
+        {
+          "text": "papers,",
+          "start": 49.223,
+          "end": 49.693
+        },
+        {
+          "text": "and",
+          "start": 49.789,
+          "end": 49.947
+        },
+        {
+          "text": "refuses",
+          "start": 49.957,
+          "end": 50.587
+        },
+        {
+          "text": "his",
+          "start": 50.597,
+          "end": 50.787
+        },
+        {
+          "text": "fee.",
+          "start": 50.917,
+          "end": 51.167
+        }
+      ],
+      "t": {
+        "label:0": 49.957,
+        "react:0:0": 48.605,
+        "react:0:1": 50.917,
+        "obj:0": 48.605
+      }
+    },
+    {
+      "id": "end",
+      "narration": "He never returns to India.",
+      "transition": "cut",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "punjabmap",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.85,
+          "text": "PAKISTAN|INDIA",
+          "variant": "drawn"
+        }
+      ],
+      "punch": {
+        "text": "HE NEVER RETURNS",
+        "onWord": "never",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "India."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.232,
+      "end": 54.1,
+      "words": [
+        {
+          "text": "He",
+          "start": 51.352,
+          "end": 51.628
+        },
+        {
+          "text": "never",
+          "start": 51.638,
+          "end": 52.008
+        },
+        {
+          "text": "returns",
+          "start": 52.038,
+          "end": 52.588
+        },
+        {
+          "text": "to",
+          "start": 52.598,
+          "end": 52.688
+        },
+        {
+          "text": "India.",
+          "start": 52.758,
+          "end": 53.188
+        }
+      ],
+      "t": {
+        "punch": 51.638
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "plane-drone",
+      "at": 0,
+      "gainDb": -18
+    },
+    {
+      "file": "plane-drone",
+      "at": 5.459,
+      "gainDb": -20
+    },
+    {
+      "file": "ding",
+      "at": 6.948,
+      "gainDb": -18
+    },
+    {
+      "file": "scribble",
+      "at": 9.273,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 15.083,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 15.643,
+      "gainDb": -16
+    },
+    {
+      "file": "scribble",
+      "at": 17.03,
+      "gainDb": -16
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 22.556,
+      "gainDb": -14
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 23.024,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 24.064,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 26.24,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 29.481,
+      "gainDb": -16
+    },
+    {
+      "file": "record-scratch",
+      "at": 31.964,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 35.578,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps-march",
+      "at": 36.466,
+      "gainDb": -14
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 38.146,
+      "gainDb": -16
+    },
+    {
+      "file": "train-arrive",
+      "at": 39.026,
+      "gainDb": -14
+    },
+    {
+      "file": "heartbeat",
+      "at": 41.026,
+      "gainDb": -10
+    },
+    {
+      "file": "stamp",
+      "at": 42.141,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 46.733,
+      "gainDb": -12
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 48.605,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 52.758,
+      "gainDb": -16
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "wonder",
+      "from": "hook",
+      "to": "lands",
+      "gainDb": -22,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "start": 0,
+      "end": 8.375
+    },
+    {
+      "track": "epic-tension",
+      "from": "job",
+      "to": "amritsar",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 8.375,
+      "end": 28.697
+    },
+    {
+      "track": "requiem",
+      "from": "announced",
+      "to": "numbers",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 28.697,
+      "end": 47.114000000000004
+    },
+    {
+      "track": "somber",
+      "from": "burns",
+      "to": "end",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 47.114000000000004,
+      "end": 54.1
+    }
+  ],
+  "audio": "reels/radcliffe-line/mix.wav",
+  "showSafeArea": false
+}

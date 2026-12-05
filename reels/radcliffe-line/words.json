@@ -1,0 +1,612 @@
+[
+{
+"text": "July",
+"start": 0.15,
+"end": 0.78
+},
+{
+"text": "1947.",
+"start": 0.79,
+"end": 2.0
+},
+{
+"text": "A",
+"start": 2.424,
+"end": 2.649
+},
+{
+"text": "British",
+"start": 2.659,
+"end": 3.129
+},
+{
+"text": "lawyer",
+"start": 3.139,
+"end": 3.689
+},
+{
+"text": "named",
+"start": 3.699,
+"end": 4.009
+},
+{
+"text": "Cyril",
+"start": 4.019,
+"end": 4.569
+},
+{
+"text": "Radcliffe",
+"start": 4.579,
+"end": 5.459
+},
+{
+"text": "lands",
+"start": 5.459,
+"end": 5.769
+},
+{
+"text": "in",
+"start": 5.779,
+"end": 6.009
+},
+{
+"text": "India,",
+"start": 6.019,
+"end": 6.459
+},
+{
+"text": "for",
+"start": 6.562,
+"end": 6.698
+},
+{
+"text": "the",
+"start": 6.708,
+"end": 6.838
+},
+{
+"text": "first",
+"start": 6.948,
+"end": 7.218
+},
+{
+"text": "time",
+"start": 7.268,
+"end": 7.498
+},
+{
+"text": "in",
+"start": 7.508,
+"end": 7.818
+},
+{
+"text": "his",
+"start": 7.828,
+"end": 8.038
+},
+{
+"text": "life.",
+"start": 8.228,
+"end": 8.268
+},
+{
+"text": "His",
+"start": 8.495,
+"end": 8.805
+},
+{
+"text": "job:",
+"start": 8.815,
+"end": 9.165
+},
+{
+"text": "draw",
+"start": 9.273,
+"end": 9.743
+},
+{
+"text": "the",
+"start": 9.753,
+"end": 9.983
+},
+{
+"text": "border",
+"start": 9.993,
+"end": 10.543
+},
+{
+"text": "between",
+"start": 10.553,
+"end": 10.803
+},
+{
+"text": "India",
+"start": 10.873,
+"end": 11.343
+},
+{
+"text": "and",
+"start": 11.353,
+"end": 11.583
+},
+{
+"text": "Pakistan,",
+"start": 11.593,
+"end": 12.343
+},
+{
+"text": "right",
+"start": 12.554,
+"end": 12.854
+},
+{
+"text": "through",
+"start": 12.874,
+"end": 13.184
+},
+{
+"text": "Punjab.",
+"start": 13.194,
+"end": 13.964
+},
+{
+"text": "His",
+"start": 14.159,
+"end": 14.389
+},
+{
+"text": "deadline:",
+"start": 14.399,
+"end": 14.949
+},
+{
+"text": "five",
+"start": 15.083,
+"end": 15.633
+},
+{
+"text": "weeks.",
+"start": 15.643,
+"end": 16.093
+},
+{
+"text": "He",
+"start": 16.247,
+"end": 16.28
+},
+{
+"text": "has",
+"start": 16.39,
+"end": 16.69
+},
+{
+"text": "old",
+"start": 16.71,
+"end": 17.02
+},
+{
+"text": "maps,",
+"start": 17.03,
+"end": 17.64
+},
+{
+"text": "old",
+"start": 17.756,
+"end": 18.076
+},
+{
+"text": "census",
+"start": 18.076,
+"end": 18.626
+},
+{
+"text": "numbers...",
+"start": 18.636,
+"end": 19.086
+},
+{
+"text": "and",
+"start": 19.596,
+"end": 19.756
+},
+{
+"text": "no",
+"start": 19.756,
+"end": 19.996
+},
+{
+"text": "time",
+"start": 19.996,
+"end": 20.306
+},
+{
+"text": "to",
+"start": 20.316,
+"end": 20.466
+},
+{
+"text": "visit",
+"start": 20.476,
+"end": 20.846
+},
+{
+"text": "the",
+"start": 20.876,
+"end": 20.946
+},
+{
+"text": "villages",
+"start": 20.956,
+"end": 21.586
+},
+{
+"text": "he",
+"start": 21.596,
+"end": 21.666
+},
+{
+"text": "is",
+"start": 21.676,
+"end": 21.806
+},
+{
+"text": "cutting",
+"start": 21.836,
+"end": 22.296
+},
+{
+"text": "in",
+"start": 22.316,
+"end": 22.546
+},
+{
+"text": "half.",
+"start": 22.556,
+"end": 22.846
+},
+{
+"text": "Lahore",
+"start": 23.024,
+"end": 23.734
+},
+{
+"text": "goes",
+"start": 23.744,
+"end": 23.894
+},
+{
+"text": "to",
+"start": 23.904,
+"end": 24.014
+},
+{
+"text": "Pakistan.",
+"start": 24.064,
+"end": 24.674
+},
+{
+"text": "Amritsar,",
+"start": 24.899,
+"end": 25.807
+},
+{
+"text": "only",
+"start": 26.0,
+"end": 26.23
+},
+{
+"text": "fifty",
+"start": 26.24,
+"end": 26.67
+},
+{
+"text": "kilometres",
+"start": 26.67,
+"end": 27.305
+},
+{
+"text": "away,",
+"start": 27.36,
+"end": 27.63
+},
+{
+"text": "goes",
+"start": 27.74,
+"end": 28.032
+},
+{
+"text": "to",
+"start": 28.042,
+"end": 28.282
+},
+{
+"text": "India.",
+"start": 28.282,
+"end": 28.652
+},
+{
+"text": "The",
+"start": 28.817,
+"end": 28.991
+},
+{
+"text": "line",
+"start": 29.001,
+"end": 29.311
+},
+{
+"text": "is",
+"start": 29.321,
+"end": 29.471
+},
+{
+"text": "announced",
+"start": 29.481,
+"end": 30.041
+},
+{
+"text": "on",
+"start": 30.041,
+"end": 30.101
+},
+{
+"text": "August",
+"start": 30.201,
+"end": 30.671
+},
+{
+"text": "17th...",
+"start": 30.681,
+"end": 31.441
+},
+{
+"text": "two",
+"start": 31.964,
+"end": 32.274
+},
+{
+"text": "days",
+"start": 32.284,
+"end": 32.674
+},
+{
+"text": "after",
+"start": 32.684,
+"end": 32.924
+},
+{
+"text": "independence.",
+"start": 32.924,
+"end": 33.724
+},
+{
+"text": "Millions",
+"start": 33.898,
+"end": 34.698
+},
+{
+"text": "wake",
+"start": 34.698,
+"end": 35.018
+},
+{
+"text": "up",
+"start": 35.018,
+"end": 35.248
+},
+{
+"text": "on",
+"start": 35.258,
+"end": 35.408
+},
+{
+"text": "the",
+"start": 35.418,
+"end": 35.568
+},
+{
+"text": "wrong",
+"start": 35.578,
+"end": 36.048
+},
+{
+"text": "side.",
+"start": 36.058,
+"end": 36.278
+},
+{
+"text": "Families",
+"start": 36.466,
+"end": 37.116
+},
+{
+"text": "flee",
+"start": 37.186,
+"end": 37.576
+},
+{
+"text": "in",
+"start": 37.586,
+"end": 37.786
+},
+{
+"text": "both",
+"start": 37.826,
+"end": 38.116
+},
+{
+"text": "directions.",
+"start": 38.146,
+"end": 38.806
+},
+{
+"text": "Trains",
+"start": 39.026,
+"end": 39.666
+},
+{
+"text": "arrive",
+"start": 39.666,
+"end": 40.116
+},
+{
+"text": "full",
+"start": 40.226,
+"end": 40.616
+},
+{
+"text": "of",
+"start": 40.626,
+"end": 40.776
+},
+{
+"text": "the",
+"start": 40.786,
+"end": 41.016
+},
+{
+"text": "dead.",
+"start": 41.026,
+"end": 41.256
+},
+{
+"text": "More",
+"start": 41.432,
+"end": 41.871
+},
+{
+"text": "than",
+"start": 41.901,
+"end": 42.011
+},
+{
+"text": "ten",
+"start": 42.141,
+"end": 42.611
+},
+{
+"text": "million",
+"start": 42.621,
+"end": 43.261
+},
+{
+"text": "people",
+"start": 43.261,
+"end": 43.581
+},
+{
+"text": "lose",
+"start": 43.661,
+"end": 44.051
+},
+{
+"text": "their",
+"start": 44.061,
+"end": 44.291
+},
+{
+"text": "homes.",
+"start": 44.301,
+"end": 44.671
+},
+{
+"text": "Hundreds",
+"start": 44.893,
+"end": 45.523
+},
+{
+"text": "of",
+"start": 45.533,
+"end": 45.613
+},
+{
+"text": "thousands",
+"start": 45.773,
+"end": 46.383
+},
+{
+"text": "are",
+"start": 46.413,
+"end": 46.733
+},
+{
+"text": "killed.",
+"start": 46.733,
+"end": 47.083
+},
+{
+"text": "Radcliffe",
+"start": 47.234,
+"end": 48.051
+},
+{
+"text": "goes",
+"start": 48.051,
+"end": 48.281
+},
+{
+"text": "home,",
+"start": 48.291,
+"end": 48.521
+},
+{
+"text": "burns",
+"start": 48.605,
+"end": 49.053
+},
+{
+"text": "his",
+"start": 49.063,
+"end": 49.153
+},
+{
+"text": "papers,",
+"start": 49.223,
+"end": 49.693
+},
+{
+"text": "and",
+"start": 49.789,
+"end": 49.947
+},
+{
+"text": "refuses",
+"start": 49.957,
+"end": 50.587
+},
+{
+"text": "his",
+"start": 50.597,
+"end": 50.787
+},
+{
+"text": "fee.",
+"start": 50.917,
+"end": 51.167
+},
+{
+"text": "He",
+"start": 51.352,
+"end": 51.628
+},
+{
+"text": "never",
+"start": 51.638,
+"end": 52.008
+},
+{
+"text": "returns",
+"start": 52.038,
+"end": 52.588
+},
+{
+"text": "to",
+"start": 52.598,
+"end": 52.688
+},
+{
+"text": "India.",
+"start": 52.758,
+"end": 53.188
+}
+]

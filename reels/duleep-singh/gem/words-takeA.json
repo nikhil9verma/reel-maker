@@ -1,0 +1,616 @@
+{
+ "words": [
+  {
+   "text": "Lahore,",
+   "start": 0.24,
+   "end": 1.22
+  },
+  {
+   "text": "1843.",
+   "start": 1.76,
+   "end": 2.91
+  },
+  {
+   "text": "A",
+   "start": 4.24,
+   "end": 4.48
+  },
+  {
+   "text": "five-year-old",
+   "start": 4.48,
+   "end": 5.67
+  },
+  {
+   "text": "boy",
+   "start": 5.68,
+   "end": 6.07
+  },
+  {
+   "text": "becomes",
+   "start": 6.08,
+   "end": 6.63
+  },
+  {
+   "text": "Maharaja",
+   "start": 6.64,
+   "end": 7.66
+  },
+  {
+   "text": "of",
+   "start": 7.68,
+   "end": 7.82
+  },
+  {
+   "text": "Punjab.",
+   "start": 7.84,
+   "end": 8.67
+  },
+  {
+   "text": "Duleep",
+   "start": 8.67,
+   "end": 10.221
+  },
+  {
+   "text": "Singh.",
+   "start": 10.355,
+   "end": 11.648
+  },
+  {
+   "text": "Six",
+   "start": 11.76,
+   "end": 12.31
+  },
+  {
+   "text": "years",
+   "start": 12.32,
+   "end": 12.55
+  },
+  {
+   "text": "later,",
+   "start": 12.56,
+   "end": 12.86
+  },
+  {
+   "text": "the",
+   "start": 13.28,
+   "end": 13.51
+  },
+  {
+   "text": "British",
+   "start": 13.52,
+   "end": 14.05
+  },
+  {
+   "text": "win",
+   "start": 14.08,
+   "end": 14.47
+  },
+  {
+   "text": "the",
+   "start": 14.48,
+   "end": 14.71
+  },
+  {
+   "text": "war.",
+   "start": 14.72,
+   "end": 15.0
+  },
+  {
+   "text": "At",
+   "start": 16.0,
+   "end": 16.25
+  },
+  {
+   "text": "ten,",
+   "start": 16.32,
+   "end": 16.71
+  },
+  {
+   "text": "he",
+   "start": 17.2,
+   "end": 17.44
+  },
+  {
+   "text": "signs",
+   "start": 17.44,
+   "end": 18.0
+  },
+  {
+   "text": "away",
+   "start": 18.0,
+   "end": 18.31
+  },
+  {
+   "text": "his",
+   "start": 18.32,
+   "end": 18.55
+  },
+  {
+   "text": "kingdom...",
+   "start": 18.56,
+   "end": 18.94
+  },
+  {
+   "text": "and",
+   "start": 19.76,
+   "end": 20.07
+  },
+  {
+   "text": "the",
+   "start": 20.08,
+   "end": 20.23
+  },
+  {
+   "text": "Koh-i-Noor",
+   "start": 20.23,
+   "end": 21.27
+  },
+  {
+   "text": "diamond.",
+   "start": 21.36,
+   "end": 21.78
+  },
+  {
+   "text": "They",
+   "start": 23.92,
+   "end": 24.15
+  },
+  {
+   "text": "take",
+   "start": 24.16,
+   "end": 24.42
+  },
+  {
+   "text": "his",
+   "start": 24.48,
+   "end": 24.71
+  },
+  {
+   "text": "mother,",
+   "start": 24.72,
+   "end": 25.05
+  },
+  {
+   "text": "Rani",
+   "start": 25.68,
+   "end": 26.23
+  },
+  {
+   "text": "Jindan,",
+   "start": 26.24,
+   "end": 26.71
+  },
+  {
+   "text": "away",
+   "start": 27.44,
+   "end": 28.21
+  },
+  {
+   "text": "from",
+   "start": 28.24,
+   "end": 28.29
+  },
+  {
+   "text": "him.",
+   "start": 28.48,
+   "end": 28.52
+  },
+  {
+   "text": "The",
+   "start": 29.84,
+   "end": 30.07
+  },
+  {
+   "text": "boy",
+   "start": 30.08,
+   "end": 30.39
+  },
+  {
+   "text": "is",
+   "start": 30.4,
+   "end": 30.63
+  },
+  {
+   "text": "raised",
+   "start": 30.64,
+   "end": 31.01
+  },
+  {
+   "text": "by",
+   "start": 31.04,
+   "end": 31.19
+  },
+  {
+   "text": "a",
+   "start": 31.2,
+   "end": 31.33
+  },
+  {
+   "text": "British",
+   "start": 31.36,
+   "end": 31.84
+  },
+  {
+   "text": "guardian,",
+   "start": 31.84,
+   "end": 32.34
+  },
+  {
+   "text": "and",
+   "start": 33.04,
+   "end": 33.27
+  },
+  {
+   "text": "sent",
+   "start": 33.28,
+   "end": 33.59
+  },
+  {
+   "text": "to",
+   "start": 33.6,
+   "end": 33.84
+  },
+  {
+   "text": "England.",
+   "start": 33.84,
+   "end": 34.29
+  },
+  {
+   "text": "In",
+   "start": 36.0,
+   "end": 36.23
+  },
+  {
+   "text": "1854,",
+   "start": 36.24,
+   "end": 37.09
+  },
+  {
+   "text": "Queen",
+   "start": 37.68,
+   "end": 38.07
+  },
+  {
+   "text": "Victoria",
+   "start": 38.08,
+   "end": 38.79
+  },
+  {
+   "text": "shows",
+   "start": 38.8,
+   "end": 39.11
+  },
+  {
+   "text": "him",
+   "start": 39.12,
+   "end": 39.27
+  },
+  {
+   "text": "the",
+   "start": 39.28,
+   "end": 39.42
+  },
+  {
+   "text": "diamond,",
+   "start": 39.44,
+   "end": 39.89
+  },
+  {
+   "text": "cut",
+   "start": 40.64,
+   "end": 41.04
+  },
+  {
+   "text": "smaller",
+   "start": 41.04,
+   "end": 41.79
+  },
+  {
+   "text": "now.",
+   "start": 41.84,
+   "end": 41.89
+  },
+  {
+   "text": "He",
+   "start": 43.12,
+   "end": 43.36
+  },
+  {
+   "text": "holds",
+   "start": 43.36,
+   "end": 44.05
+  },
+  {
+   "text": "it...",
+   "start": 44.24,
+   "end": 44.28
+  },
+  {
+   "text": "and",
+   "start": 45.84,
+   "end": 46.07
+  },
+  {
+   "text": "hands",
+   "start": 46.08,
+   "end": 46.55
+  },
+  {
+   "text": "it",
+   "start": 46.56,
+   "end": 46.83
+  },
+  {
+   "text": "back",
+   "start": 46.88,
+   "end": 47.2
+  },
+  {
+   "text": "to",
+   "start": 47.2,
+   "end": 47.34
+  },
+  {
+   "text": "her.",
+   "start": 47.52,
+   "end": 47.57
+  },
+  {
+   "text": "For",
+   "start": 49.44,
+   "end": 49.68
+  },
+  {
+   "text": "thirteen",
+   "start": 49.68,
+   "end": 50.71
+  },
+  {
+   "text": "years,",
+   "start": 50.72,
+   "end": 51.07
+  },
+  {
+   "text": "he",
+   "start": 51.36,
+   "end": 51.56
+  },
+  {
+   "text": "does",
+   "start": 51.68,
+   "end": 52.0
+  },
+  {
+   "text": "not",
+   "start": 52.0,
+   "end": 52.17
+  },
+  {
+   "text": "see",
+   "start": 52.24,
+   "end": 52.55
+  },
+  {
+   "text": "his",
+   "start": 52.56,
+   "end": 53.01
+  },
+  {
+   "text": "mother.",
+   "start": 53.04,
+   "end": 53.2
+  },
+  {
+   "text": "When",
+   "start": 54.96,
+   "end": 55.27
+  },
+  {
+   "text": "they",
+   "start": 55.28,
+   "end": 55.41
+  },
+  {
+   "text": "finally",
+   "start": 55.44,
+   "end": 55.91
+  },
+  {
+   "text": "meet,",
+   "start": 55.92,
+   "end": 56.21
+  },
+  {
+   "text": "she",
+   "start": 56.8,
+   "end": 57.03
+  },
+  {
+   "text": "is",
+   "start": 57.04,
+   "end": 57.27
+  },
+  {
+   "text": "nearly",
+   "start": 57.28,
+   "end": 57.84
+  },
+  {
+   "text": "blind.",
+   "start": 57.84,
+   "end": 58.35
+  },
+  {
+   "text": "And",
+   "start": 59.92,
+   "end": 60.07
+  },
+  {
+   "text": "she",
+   "start": 60.08,
+   "end": 60.21
+  },
+  {
+   "text": "tells",
+   "start": 60.32,
+   "end": 60.71
+  },
+  {
+   "text": "him",
+   "start": 60.72,
+   "end": 60.95
+  },
+  {
+   "text": "who",
+   "start": 60.96,
+   "end": 61.27
+  },
+  {
+   "text": "he",
+   "start": 61.28,
+   "end": 61.59
+  },
+  {
+   "text": "really",
+   "start": 61.6,
+   "end": 62.07
+  },
+  {
+   "text": "is.",
+   "start": 62.16,
+   "end": 62.37
+  },
+  {
+   "text": "In",
+   "start": 64.64,
+   "end": 64.87
+  },
+  {
+   "text": "1886,",
+   "start": 64.88,
+   "end": 65.91
+  },
+  {
+   "text": "he",
+   "start": 66.24,
+   "end": 66.47
+  },
+  {
+   "text": "sails",
+   "start": 66.48,
+   "end": 66.84
+  },
+  {
+   "text": "for",
+   "start": 66.88,
+   "end": 67.11
+  },
+  {
+   "text": "Punjab.",
+   "start": 67.12,
+   "end": 67.86
+  },
+  {
+   "text": "The",
+   "start": 69.04,
+   "end": 69.27
+  },
+  {
+   "text": "British",
+   "start": 69.28,
+   "end": 69.76
+  },
+  {
+   "text": "stop",
+   "start": 69.76,
+   "end": 70.08
+  },
+  {
+   "text": "him",
+   "start": 70.08,
+   "end": 70.31
+  },
+  {
+   "text": "on",
+   "start": 70.32,
+   "end": 70.47
+  },
+  {
+   "text": "the",
+   "start": 70.48,
+   "end": 70.73
+  },
+  {
+   "text": "way.",
+   "start": 70.8,
+   "end": 70.84
+  },
+  {
+   "text": "He",
+   "start": 73.04,
+   "end": 73.24
+  },
+  {
+   "text": "dies",
+   "start": 73.28,
+   "end": 73.76
+  },
+  {
+   "text": "in",
+   "start": 73.76,
+   "end": 73.84
+  },
+  {
+   "text": "Paris...",
+   "start": 74.0,
+   "end": 74.5
+  },
+  {
+   "text": "the",
+   "start": 75.44,
+   "end": 75.75
+  },
+  {
+   "text": "last",
+   "start": 75.76,
+   "end": 76.23
+  },
+  {
+   "text": "Maharaja",
+   "start": 76.24,
+   "end": 77.14
+  },
+  {
+   "text": "of",
+   "start": 77.2,
+   "end": 77.24
+  },
+  {
+   "text": "Punjab,",
+   "start": 77.28,
+   "end": 78.08
+  },
+  {
+   "text": "who",
+   "start": 80.24,
+   "end": 80.45
+  },
+  {
+   "text": "never",
+   "start": 80.48,
+   "end": 80.95
+  },
+  {
+   "text": "came",
+   "start": 80.96,
+   "end": 81.27
+  },
+  {
+   "text": "home.",
+   "start": 81.28,
+   "end": 81.69
+  }
+ ],
+ "heard": "Lahore, 1843. A five-year-old boy becomes Maharaja of Punjab, Dilip Sing. Six years later, the British win the war. At ten, he signs away his kingdom and the Kohi Noor Diamond. They take his mother, Rani Jindan, away from him. The boy is raised by a British guardian and sent to England. In 1854, Queen Victoria shows him the diamond, cut smaller now. He holds it and hands it back to her. For thirteen years, he does not see his mother. When they finally meet, she is nearly blind and she tells him who he really is. In 1886, he sails for Punjab. The British stop him on the way. He dies in Paris, the last Maharaja of Punjab, who never came home.",
+ "missed": 3
+}
