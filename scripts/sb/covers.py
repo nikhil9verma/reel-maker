@@ -31,3 +31,4 @@ cover('udham-singh',dict(kind='interior',color='#C9B89A',ground='#5A3A2A'),[O('g
 cover('bhagat-singh',dict(kind='interior',color='#E8DCC0',ground='#6A3E24'),[O('leaflets',540,1300,scale=1.1)],[C('bhagat',540,1840,1.4,'right','determined')],'Inquilab|Zindabad','Bhagat Singh · hanged at 23')
 cover('radcliffe-line',dict(kind='parchment'),[O('punjabmap',540,1880,scale=0.95,variant='drawn',text='PAKISTAN|INDIA')],[],'One line.|Five weeks.','The Radcliffe Line · Punjab 1947')
 print('ok')
+cover('ambedkar',dict(kind='sunset',ground='#9A7A4A'),[O('watertap',820,1840,scale=1.0)],[C('amb',420,1840,1.4,'right','determined')],'Not allowed|to touch water','Ambedkar · architect of the Constitution')

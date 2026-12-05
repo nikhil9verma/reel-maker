@@ -1,0 +1,677 @@
+[
+{
+"text": "As",
+"start": 0.15,
+"end": 0.38
+},
+{
+"text": "a",
+"start": 0.39,
+"end": 0.7
+},
+{
+"text": "boy,",
+"start": 0.71,
+"end": 1.15
+},
+{
+"text": "he",
+"start": 1.394,
+"end": 1.664
+},
+{
+"text": "could",
+"start": 1.714,
+"end": 2.024
+},
+{
+"text": "not",
+"start": 2.034,
+"end": 2.224
+},
+{
+"text": "touch",
+"start": 2.354,
+"end": 2.824
+},
+{
+"text": "his",
+"start": 2.834,
+"end": 3.144
+},
+{
+"text": "school's",
+"start": 3.154,
+"end": 3.704
+},
+{
+"text": "water",
+"start": 3.714,
+"end": 4.114
+},
+{
+"text": "tap.",
+"start": 4.114,
+"end": 4.494
+},
+{
+"text": "He",
+"start": 4.663,
+"end": 4.874
+},
+{
+"text": "grew",
+"start": 4.884,
+"end": 5.434
+},
+{
+"text": "up",
+"start": 5.444,
+"end": 5.494
+},
+{
+"text": "to",
+"start": 5.581,
+"end": 5.684
+},
+{
+"text": "draft",
+"start": 5.694,
+"end": 6.334
+},
+{
+"text": "India's",
+"start": 6.414,
+"end": 7.044
+},
+{
+"text": "Constitution.",
+"start": 7.054,
+"end": 7.874
+},
+{
+"text": "A",
+"start": 8.361,
+"end": 8.601
+},
+{
+"text": "school",
+"start": 8.601,
+"end": 8.991
+},
+{
+"text": "in",
+"start": 9.001,
+"end": 9.231
+},
+{
+"text": "Satara,",
+"start": 9.231,
+"end": 10.085
+},
+{
+"text": "Maharashtra.",
+"start": 10.085,
+"end": 10.91
+},
+{
+"text": "Bhimrao",
+"start": 10.91,
+"end": 12.029
+},
+{
+"text": "sits",
+"start": 12.151,
+"end": 12.441
+},
+{
+"text": "on",
+"start": 12.471,
+"end": 12.621
+},
+{
+"text": "a",
+"start": 12.631,
+"end": 12.781
+},
+{
+"text": "sack",
+"start": 12.791,
+"end": 13.201
+},
+{
+"text": "he",
+"start": 13.271,
+"end": 13.421
+},
+{
+"text": "brings",
+"start": 13.431,
+"end": 13.821
+},
+{
+"text": "from",
+"start": 13.831,
+"end": 14.061
+},
+{
+"text": "home,",
+"start": 14.071,
+"end": 14.361
+},
+{
+"text": "at",
+"start": 14.486,
+"end": 14.608
+},
+{
+"text": "the",
+"start": 14.618,
+"end": 14.778
+},
+{
+"text": "back",
+"start": 14.778,
+"end": 14.918
+},
+{
+"text": "of",
+"start": 14.938,
+"end": 15.178
+},
+{
+"text": "the",
+"start": 15.178,
+"end": 15.408
+},
+{
+"text": "class.",
+"start": 15.418,
+"end": 15.668
+},
+{
+"text": "When",
+"start": 15.834,
+"end": 16.012
+},
+{
+"text": "he",
+"start": 16.022,
+"end": 16.172
+},
+{
+"text": "is",
+"start": 16.182,
+"end": 16.322
+},
+{
+"text": "thirsty,",
+"start": 16.342,
+"end": 16.812
+},
+{
+"text": "he",
+"start": 16.901,
+"end": 17.029
+},
+{
+"text": "waits",
+"start": 17.029,
+"end": 17.419
+},
+{
+"text": "for",
+"start": 17.509,
+"end": 17.599
+},
+{
+"text": "the",
+"start": 17.669,
+"end": 17.799
+},
+{
+"text": "peon",
+"start": 17.829,
+"end": 18.459
+},
+{
+"text": "to",
+"start": 18.469,
+"end": 18.509
+},
+{
+"text": "pour",
+"start": 18.629,
+"end": 19.029
+},
+{
+"text": "water",
+"start": 19.029,
+"end": 19.419
+},
+{
+"text": "into",
+"start": 19.429,
+"end": 19.739
+},
+{
+"text": "his",
+"start": 19.749,
+"end": 19.989
+},
+{
+"text": "hands.",
+"start": 20.069,
+"end": 20.319
+},
+{
+"text": "No",
+"start": 20.483,
+"end": 20.771
+},
+{
+"text": "peon...",
+"start": 20.781,
+"end": 21.321
+},
+{
+"text": "no",
+"start": 21.862,
+"end": 22.182
+},
+{
+"text": "water.",
+"start": 22.182,
+"end": 22.412
+},
+{
+"text": "But",
+"start": 22.624,
+"end": 22.827
+},
+{
+"text": "Bhimrao",
+"start": 22.827,
+"end": 23.737
+},
+{
+"text": "has",
+"start": 23.82,
+"end": 24.09
+},
+{
+"text": "books.",
+"start": 24.14,
+"end": 24.68
+},
+{
+"text": "New",
+"start": 25.037,
+"end": 25.347
+},
+{
+"text": "York.",
+"start": 25.357,
+"end": 25.757
+},
+{
+"text": "London.",
+"start": 26.06,
+"end": 26.62
+},
+{
+"text": "Two",
+"start": 27.1,
+"end": 27.41
+},
+{
+"text": "doctorates.",
+"start": 27.42,
+"end": 28.23
+},
+{
+"text": "Back",
+"start": 28.393,
+"end": 28.826
+},
+{
+"text": "home,",
+"start": 28.836,
+"end": 29.046
+},
+{
+"text": "he",
+"start": 29.191,
+"end": 29.392
+},
+{
+"text": "is",
+"start": 29.402,
+"end": 29.632
+},
+{
+"text": "still",
+"start": 29.642,
+"end": 29.872
+},
+{
+"text": "treated",
+"start": 29.882,
+"end": 30.462
+},
+{
+"text": "as",
+"start": 30.522,
+"end": 30.662
+},
+{
+"text": "untouchable.",
+"start": 30.762,
+"end": 31.522
+},
+{
+"text": "So",
+"start": 31.978,
+"end": 32.208
+},
+{
+"text": "in",
+"start": 32.218,
+"end": 32.368
+},
+{
+"text": "1927,",
+"start": 32.378,
+"end": 33.428
+},
+{
+"text": "at",
+"start": 33.738,
+"end": 33.888
+},
+{
+"text": "Mahad,",
+"start": 33.898,
+"end": 34.588
+},
+{
+"text": "he",
+"start": 34.827,
+"end": 34.977
+},
+{
+"text": "leads",
+"start": 34.987,
+"end": 35.367
+},
+{
+"text": "thousands",
+"start": 35.467,
+"end": 36.097
+},
+{
+"text": "to",
+"start": 36.107,
+"end": 36.257
+},
+{
+"text": "a",
+"start": 36.267,
+"end": 36.357
+},
+{
+"text": "public",
+"start": 36.427,
+"end": 36.887
+},
+{
+"text": "water",
+"start": 36.907,
+"end": 37.387
+},
+{
+"text": "tank...",
+"start": 37.387,
+"end": 37.617
+},
+{
+"text": "and",
+"start": 38.03,
+"end": 38.26
+},
+{
+"text": "drinks.",
+"start": 38.27,
+"end": 38.93
+},
+{
+"text": "In",
+"start": 39.233,
+"end": 39.463
+},
+{
+"text": "1947,",
+"start": 39.473,
+"end": 40.593
+},
+{
+"text": "free",
+"start": 41.007,
+"end": 41.577
+},
+{
+"text": "India",
+"start": 41.647,
+"end": 42.097
+},
+{
+"text": "asks",
+"start": 42.127,
+"end": 42.517
+},
+{
+"text": "him",
+"start": 42.527,
+"end": 42.747
+},
+{
+"text": "to",
+"start": 42.767,
+"end": 42.917
+},
+{
+"text": "lead",
+"start": 42.927,
+"end": 43.317
+},
+{
+"text": "the",
+"start": 43.327,
+"end": 43.477
+},
+{
+"text": "writing",
+"start": 43.487,
+"end": 43.937
+},
+{
+"text": "of",
+"start": 43.967,
+"end": 44.117
+},
+{
+"text": "its",
+"start": 44.127,
+"end": 44.217
+},
+{
+"text": "Constitution.",
+"start": 44.287,
+"end": 45.137
+},
+{
+"text": "Article",
+"start": 45.437,
+"end": 45.976
+},
+{
+"text": "17:",
+"start": 45.986,
+"end": 46.466
+},
+{
+"text": "untouchability",
+"start": 46.764,
+"end": 47.666
+},
+{
+"text": "is",
+"start": 47.948,
+"end": 48.134
+},
+{
+"text": "abolished.",
+"start": 48.174,
+"end": 48.964
+},
+{
+"text": "The",
+"start": 49.143,
+"end": 49.373
+},
+{
+"text": "boy",
+"start": 49.383,
+"end": 49.773
+},
+{
+"text": "who",
+"start": 49.783,
+"end": 49.933
+},
+{
+"text": "could",
+"start": 50.023,
+"end": 50.413
+},
+{
+"text": "not",
+"start": 50.423,
+"end": 50.513
+},
+{
+"text": "touch",
+"start": 50.583,
+"end": 51.023
+},
+{
+"text": "the",
+"start": 51.063,
+"end": 51.373
+},
+{
+"text": "water...",
+"start": 51.383,
+"end": 51.573
+},
+{
+"text": "gave",
+"start": 51.937,
+"end": 52.377
+},
+{
+"text": "every",
+"start": 52.463,
+"end": 52.93
+},
+{
+"text": "Indian",
+"start": 52.94,
+"end": 53.38
+},
+{
+"text": "the",
+"start": 53.58,
+"end": 53.9
+},
+{
+"text": "right",
+"start": 53.9,
+"end": 54.29
+},
+{
+"text": "to",
+"start": 54.3,
+"end": 54.53
+},
+{
+"text": "it.",
+"start": 54.62,
+"end": 54.66
+},
+{
+"text": "He",
+"start": 54.693,
+"end": 54.896
+},
+{
+"text": "died",
+"start": 54.906,
+"end": 55.416
+},
+{
+"text": "on",
+"start": 55.546,
+"end": 55.856
+},
+{
+"text": "this",
+"start": 55.866,
+"end": 56.146
+},
+{
+"text": "day,",
+"start": 56.186,
+"end": 56.226
+},
+{
+"text": "6",
+"start": 56.226,
+"end": 57.02
+},
+{
+"text": "December",
+"start": 57.138,
+"end": 57.558
+},
+{
+"text": "1956.",
+"start": 57.709,
+"end": 58.762
+},
+{
+"text": "India",
+"start": 59.198,
+"end": 59.768
+},
+{
+"text": "still",
+"start": 59.952,
+"end": 60.392
+},
+{
+"text": "calls",
+"start": 60.432,
+"end": 60.992
+},
+{
+"text": "him",
+"start": 60.992,
+"end": 61.112
+},
+{
+"text": "Babasaheb.",
+"start": 61.112,
+"end": 62.354
+}
+]

@@ -1,6 +1,7 @@
 import React from 'react';
 import {INK, palette} from '../brand/theme';
 import type {SceneObject} from '../lib/types';
+import {renderObject5} from './Objects5';
 
 /**
  * Set pieces for the Punjab history batch (5 Dec 2026): Duleep Singh, Saragarhi, Komagata Maru,
@@ -220,6 +221,6 @@ export function renderObject4(o: SceneObject, p: {t: number; fire?: number}): Re
     case 'gunbook':
       return <GunBook />;
     default:
-      return null;
+      return renderObject5(o, p);
   }
 }

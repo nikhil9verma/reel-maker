@@ -1,0 +1,681 @@
+{
+ "words": [
+  {
+   "text": "As",
+   "start": 0.16,
+   "end": 0.39
+  },
+  {
+   "text": "a",
+   "start": 0.4,
+   "end": 0.71
+  },
+  {
+   "text": "boy,",
+   "start": 0.72,
+   "end": 0.93
+  },
+  {
+   "text": "he",
+   "start": 1.44,
+   "end": 1.75
+  },
+  {
+   "text": "could",
+   "start": 1.76,
+   "end": 2.07
+  },
+  {
+   "text": "not",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "text": "touch",
+   "start": 2.32,
+   "end": 2.86
+  },
+  {
+   "text": "his",
+   "start": 2.88,
+   "end": 3.11
+  },
+  {
+   "text": "school's",
+   "start": 3.12,
+   "end": 3.83
+  },
+  {
+   "text": "water",
+   "start": 3.84,
+   "end": 4.17
+  },
+  {
+   "text": "tap.",
+   "start": 4.24,
+   "end": 4.61
+  },
+  {
+   "text": "He",
+   "start": 5.36,
+   "end": 5.59
+  },
+  {
+   "text": "grew",
+   "start": 5.6,
+   "end": 6.07
+  },
+  {
+   "text": "up",
+   "start": 6.08,
+   "end": 6.28
+  },
+  {
+   "text": "to",
+   "start": 6.32,
+   "end": 6.55
+  },
+  {
+   "text": "draft",
+   "start": 6.56,
+   "end": 7.18
+  },
+  {
+   "text": "India's",
+   "start": 7.28,
+   "end": 7.96
+  },
+  {
+   "text": "Constitution.",
+   "start": 8.08,
+   "end": 9.12
+  },
+  {
+   "text": "A",
+   "start": 10.4,
+   "end": 10.63
+  },
+  {
+   "text": "school",
+   "start": 10.64,
+   "end": 11.03
+  },
+  {
+   "text": "in",
+   "start": 11.04,
+   "end": 11.27
+  },
+  {
+   "text": "Satara,",
+   "start": 11.27,
+   "end": 12.089
+  },
+  {
+   "text": "Maharashtra.",
+   "start": 12.16,
+   "end": 13.06
+  },
+  {
+   "text": "Bhimrao",
+   "start": 13.06,
+   "end": 14.587
+  },
+  {
+   "text": "sits",
+   "start": 14.72,
+   "end": 14.96
+  },
+  {
+   "text": "on",
+   "start": 14.96,
+   "end": 15.11
+  },
+  {
+   "text": "a",
+   "start": 15.12,
+   "end": 15.27
+  },
+  {
+   "text": "sack",
+   "start": 15.28,
+   "end": 15.67
+  },
+  {
+   "text": "he",
+   "start": 15.68,
+   "end": 15.83
+  },
+  {
+   "text": "brings",
+   "start": 15.84,
+   "end": 16.14
+  },
+  {
+   "text": "from",
+   "start": 16.16,
+   "end": 16.47
+  },
+  {
+   "text": "home,",
+   "start": 16.48,
+   "end": 16.63
+  },
+  {
+   "text": "at",
+   "start": 16.96,
+   "end": 17.16
+  },
+  {
+   "text": "the",
+   "start": 17.2,
+   "end": 17.34
+  },
+  {
+   "text": "back",
+   "start": 17.36,
+   "end": 17.55
+  },
+  {
+   "text": "of",
+   "start": 17.6,
+   "end": 17.81
+  },
+  {
+   "text": "the",
+   "start": 17.84,
+   "end": 18.31
+  },
+  {
+   "text": "class.",
+   "start": 18.32,
+   "end": 18.45
+  },
+  {
+   "text": "When",
+   "start": 19.36,
+   "end": 19.76
+  },
+  {
+   "text": "he",
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "text": "is",
+   "start": 19.92,
+   "end": 20.1
+  },
+  {
+   "text": "thirsty,",
+   "start": 20.16,
+   "end": 21.03
+  },
+  {
+   "text": "he",
+   "start": 21.04,
+   "end": 21.19
+  },
+  {
+   "text": "waits",
+   "start": 21.2,
+   "end": 21.6
+  },
+  {
+   "text": "for",
+   "start": 21.6,
+   "end": 21.76
+  },
+  {
+   "text": "the",
+   "start": 21.76,
+   "end": 21.89
+  },
+  {
+   "text": "peon",
+   "start": 21.92,
+   "end": 22.63
+  },
+  {
+   "text": "to",
+   "start": 22.64,
+   "end": 22.7
+  },
+  {
+   "text": "pour",
+   "start": 22.8,
+   "end": 23.19
+  },
+  {
+   "text": "water",
+   "start": 23.2,
+   "end": 23.76
+  },
+  {
+   "text": "into",
+   "start": 23.76,
+   "end": 24.07
+  },
+  {
+   "text": "his",
+   "start": 24.08,
+   "end": 24.39
+  },
+  {
+   "text": "hands.",
+   "start": 24.4,
+   "end": 24.81
+  },
+  {
+   "text": "No",
+   "start": 25.68,
+   "end": 25.92
+  },
+  {
+   "text": "peon...",
+   "start": 25.92,
+   "end": 26.51
+  },
+  {
+   "text": "no",
+   "start": 27.36,
+   "end": 27.68
+  },
+  {
+   "text": "water.",
+   "start": 27.68,
+   "end": 27.95
+  },
+  {
+   "text": "But",
+   "start": 29.28,
+   "end": 29.43
+  },
+  {
+   "text": "Bhimrao",
+   "start": 29.43,
+   "end": 30.396
+  },
+  {
+   "text": "has",
+   "start": 30.48,
+   "end": 30.71
+  },
+  {
+   "text": "books.",
+   "start": 30.8,
+   "end": 31.33
+  },
+  {
+   "text": "New",
+   "start": 31.92,
+   "end": 32.23
+  },
+  {
+   "text": "York.",
+   "start": 32.24,
+   "end": 33.04
+  },
+  {
+   "text": "London.",
+   "start": 33.04,
+   "end": 34.01
+  },
+  {
+   "text": "Two",
+   "start": 34.08,
+   "end": 34.39
+  },
+  {
+   "text": "doctorates.",
+   "start": 34.4,
+   "end": 35.33
+  },
+  {
+   "text": "Back",
+   "start": 36.24,
+   "end": 36.71
+  },
+  {
+   "text": "home,",
+   "start": 36.72,
+   "end": 36.92
+  },
+  {
+   "text": "he",
+   "start": 37.6,
+   "end": 37.84
+  },
+  {
+   "text": "is",
+   "start": 37.84,
+   "end": 38.07
+  },
+  {
+   "text": "still",
+   "start": 38.08,
+   "end": 38.39
+  },
+  {
+   "text": "treated",
+   "start": 38.4,
+   "end": 38.94
+  },
+  {
+   "text": "as",
+   "start": 39.04,
+   "end": 39.24
+  },
+  {
+   "text": "untouchable.",
+   "start": 39.28,
+   "end": 40.09
+  },
+  {
+   "text": "So",
+   "start": 41.36,
+   "end": 41.59
+  },
+  {
+   "text": "in",
+   "start": 41.6,
+   "end": 41.84
+  },
+  {
+   "text": "1927,",
+   "start": 41.84,
+   "end": 42.94
+  },
+  {
+   "text": "at",
+   "start": 43.28,
+   "end": 43.51
+  },
+  {
+   "text": "Mahad,",
+   "start": 43.52,
+   "end": 44.18
+  },
+  {
+   "text": "he",
+   "start": 44.56,
+   "end": 44.71
+  },
+  {
+   "text": "leads",
+   "start": 44.72,
+   "end": 45.16
+  },
+  {
+   "text": "thousands",
+   "start": 45.2,
+   "end": 45.7
+  },
+  {
+   "text": "to",
+   "start": 45.84,
+   "end": 46.07
+  },
+  {
+   "text": "a",
+   "start": 46.08,
+   "end": 46.16
+  },
+  {
+   "text": "public",
+   "start": 46.24,
+   "end": 46.71
+  },
+  {
+   "text": "water",
+   "start": 46.72,
+   "end": 47.2
+  },
+  {
+   "text": "tank...",
+   "start": 47.2,
+   "end": 47.44
+  },
+  {
+   "text": "and",
+   "start": 48.16,
+   "end": 48.57
+  },
+  {
+   "text": "drinks.",
+   "start": 48.64,
+   "end": 49.31
+  },
+  {
+   "text": "In",
+   "start": 50.4,
+   "end": 50.63
+  },
+  {
+   "text": "1947,",
+   "start": 50.64,
+   "end": 51.81
+  },
+  {
+   "text": "free",
+   "start": 52.4,
+   "end": 52.87
+  },
+  {
+   "text": "India",
+   "start": 52.96,
+   "end": 53.45
+  },
+  {
+   "text": "asks",
+   "start": 53.6,
+   "end": 54.0
+  },
+  {
+   "text": "him",
+   "start": 54.0,
+   "end": 54.23
+  },
+  {
+   "text": "to",
+   "start": 54.24,
+   "end": 54.39
+  },
+  {
+   "text": "lead",
+   "start": 54.39,
+   "end": 54.767
+  },
+  {
+   "text": "the",
+   "start": 54.8,
+   "end": 54.95
+  },
+  {
+   "text": "writing",
+   "start": 54.96,
+   "end": 55.4
+  },
+  {
+   "text": "of",
+   "start": 55.52,
+   "end": 55.67
+  },
+  {
+   "text": "its",
+   "start": 55.68,
+   "end": 55.91
+  },
+  {
+   "text": "Constitution.",
+   "start": 55.92,
+   "end": 56.68
+  },
+  {
+   "text": "Article",
+   "start": 57.68,
+   "end": 58.39
+  },
+  {
+   "text": "17:",
+   "start": 58.4,
+   "end": 58.9
+  },
+  {
+   "text": "untouchability",
+   "start": 59.76,
+   "end": 60.84
+  },
+  {
+   "text": "is",
+   "start": 61.12,
+   "end": 61.43
+  },
+  {
+   "text": "abolished.",
+   "start": 61.44,
+   "end": 62.2
+  },
+  {
+   "text": "The",
+   "start": 63.28,
+   "end": 63.52
+  },
+  {
+   "text": "boy",
+   "start": 63.52,
+   "end": 63.91
+  },
+  {
+   "text": "who",
+   "start": 63.92,
+   "end": 64.1
+  },
+  {
+   "text": "could",
+   "start": 64.16,
+   "end": 64.55
+  },
+  {
+   "text": "not",
+   "start": 64.56,
+   "end": 64.66
+  },
+  {
+   "text": "touch",
+   "start": 64.72,
+   "end": 65.19
+  },
+  {
+   "text": "the",
+   "start": 65.2,
+   "end": 65.43
+  },
+  {
+   "text": "water...",
+   "start": 65.44,
+   "end": 65.66
+  },
+  {
+   "text": "gave",
+   "start": 66.64,
+   "end": 67.36
+  },
+  {
+   "text": "every",
+   "start": 67.36,
+   "end": 67.68
+  },
+  {
+   "text": "Indian",
+   "start": 67.68,
+   "end": 68.09
+  },
+  {
+   "text": "the",
+   "start": 68.4,
+   "end": 68.79
+  },
+  {
+   "text": "right",
+   "start": 68.8,
+   "end": 69.04
+  },
+  {
+   "text": "to",
+   "start": 69.04,
+   "end": 69.35
+  },
+  {
+   "text": "it.",
+   "start": 69.6,
+   "end": 69.64
+  },
+  {
+   "text": "He",
+   "start": 70.56,
+   "end": 70.79
+  },
+  {
+   "text": "died",
+   "start": 70.8,
+   "end": 71.43
+  },
+  {
+   "text": "on",
+   "start": 71.44,
+   "end": 71.76
+  },
+  {
+   "text": "this",
+   "start": 71.76,
+   "end": 72.08
+  },
+  {
+   "text": "day,",
+   "start": 72.08,
+   "end": 72.13
+  },
+  {
+   "text": "6",
+   "start": 72.13,
+   "end": 73.556
+  },
+  {
+   "text": "December",
+   "start": 73.68,
+   "end": 74.08
+  },
+  {
+   "text": "1956.",
+   "start": 74.48,
+   "end": 75.31
+  },
+  {
+   "text": "India",
+   "start": 77.04,
+   "end": 77.75
+  },
+  {
+   "text": "still",
+   "start": 77.76,
+   "end": 78.08
+  },
+  {
+   "text": "calls",
+   "start": 78.08,
+   "end": 78.57
+  },
+  {
+   "text": "him",
+   "start": 78.64,
+   "end": 78.68
+  },
+  {
+   "text": "Babasaheb.",
+   "start": 78.68,
+   "end": 80.023
+  }
+ ],
+ "heard": "As a boy, he could not touch his school's water tap. He grew up to draft India's constitution. A school in Sitara, Maharashtra. Bimrao sits on a sack he brings from home at the back of the class. When he is thirsty, he waits for the peon to pour water into his hands. No peon, no water. But Bimrao has books, New York, London, two doctorates. Back home, he is still treated as untouchable. So in 1927, at Mahad, he leads thousands to a public water tank and drinks. In 1947, Free India asks him to leave the writing of its constitution. Article 17, untouchability is abolished. The boy who could not touch the water gave every Indian the right to it. He died on this day, 6th December, 1956. India still calls him Baba Saib.",
+ "missed": 6
+}

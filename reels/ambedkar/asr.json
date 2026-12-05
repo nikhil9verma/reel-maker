@@ -1,0 +1,692 @@
+[
+ {
+  "text": "As",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "text": "a",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "text": "boy,",
+  "start": 0.64,
+  "end": 1.28
+ },
+ {
+  "text": "he",
+  "start": 1.28,
+  "end": 1.52
+ },
+ {
+  "text": "could",
+  "start": 1.52,
+  "end": 1.84
+ },
+ {
+  "text": "not",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "text": "touch",
+  "start": 2.08,
+  "end": 2.64
+ },
+ {
+  "text": "his",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "text": "school's",
+  "start": 2.88,
+  "end": 3.36
+ },
+ {
+  "text": "water",
+  "start": 3.36,
+  "end": 3.68
+ },
+ {
+  "text": "tap.",
+  "start": 3.68,
+  "end": 4.4
+ },
+ {
+  "text": "He",
+  "start": 4.4,
+  "end": 4.48
+ },
+ {
+  "text": "grew",
+  "start": 4.48,
+  "end": 4.88
+ },
+ {
+  "text": "up",
+  "start": 4.88,
+  "end": 5.04
+ },
+ {
+  "text": "to",
+  "start": 5.04,
+  "end": 5.28
+ },
+ {
+  "text": "draft",
+  "start": 5.28,
+  "end": 5.76
+ },
+ {
+  "text": "India's",
+  "start": 5.76,
+  "end": 6.4
+ },
+ {
+  "text": "constitution.",
+  "start": 6.4,
+  "end": 7.3
+ },
+ {
+  "text": "A",
+  "start": 7.6,
+  "end": 7.84
+ },
+ {
+  "text": "school",
+  "start": 7.84,
+  "end": 8.16
+ },
+ {
+  "text": "in",
+  "start": 8.16,
+  "end": 8.4
+ },
+ {
+  "text": "Sitara,",
+  "start": 8.4,
+  "end": 9.2
+ },
+ {
+  "text": "Maharashtra.",
+  "start": 9.2,
+  "end": 10.1
+ },
+ {
+  "text": "Bimrao",
+  "start": 10.24,
+  "end": 11.12
+ },
+ {
+  "text": "sits",
+  "start": 11.12,
+  "end": 11.36
+ },
+ {
+  "text": "on",
+  "start": 11.36,
+  "end": 11.52
+ },
+ {
+  "text": "a",
+  "start": 11.52,
+  "end": 11.68
+ },
+ {
+  "text": "sack",
+  "start": 11.68,
+  "end": 12.08
+ },
+ {
+  "text": "he",
+  "start": 12.08,
+  "end": 12.24
+ },
+ {
+  "text": "brings",
+  "start": 12.24,
+  "end": 12.56
+ },
+ {
+  "text": "from",
+  "start": 12.56,
+  "end": 12.8
+ },
+ {
+  "text": "home",
+  "start": 12.8,
+  "end": 13.12
+ },
+ {
+  "text": "at",
+  "start": 13.12,
+  "end": 13.28
+ },
+ {
+  "text": "the",
+  "start": 13.28,
+  "end": 13.44
+ },
+ {
+  "text": "back",
+  "start": 13.44,
+  "end": 13.6
+ },
+ {
+  "text": "of",
+  "start": 13.6,
+  "end": 13.68
+ },
+ {
+  "text": "the",
+  "start": 13.68,
+  "end": 13.84
+ },
+ {
+  "text": "class.",
+  "start": 13.84,
+  "end": 14.4
+ },
+ {
+  "text": "When",
+  "start": 14.4,
+  "end": 14.64
+ },
+ {
+  "text": "he",
+  "start": 14.64,
+  "end": 14.72
+ },
+ {
+  "text": "is",
+  "start": 14.72,
+  "end": 14.88
+ },
+ {
+  "text": "thirsty,",
+  "start": 14.88,
+  "end": 15.44
+ },
+ {
+  "text": "he",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "text": "waits",
+  "start": 15.6,
+  "end": 15.92
+ },
+ {
+  "text": "for",
+  "start": 15.92,
+  "end": 16.08
+ },
+ {
+  "text": "the",
+  "start": 16.08,
+  "end": 16.24
+ },
+ {
+  "text": "peon",
+  "start": 16.24,
+  "end": 16.8
+ },
+ {
+  "text": "to",
+  "start": 16.8,
+  "end": 16.96
+ },
+ {
+  "text": "pour",
+  "start": 16.96,
+  "end": 17.28
+ },
+ {
+  "text": "water",
+  "start": 17.28,
+  "end": 17.6
+ },
+ {
+  "text": "into",
+  "start": 17.6,
+  "end": 17.84
+ },
+ {
+  "text": "his",
+  "start": 17.84,
+  "end": 18.08
+ },
+ {
+  "text": "hands.",
+  "start": 18.08,
+  "end": 18.64
+ },
+ {
+  "text": "No",
+  "start": 18.64,
+  "end": 18.88
+ },
+ {
+  "text": "peon?",
+  "start": 18.88,
+  "end": 19.78
+ },
+ {
+  "text": "No",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "text": "water.",
+  "start": 20.08,
+  "end": 20.64
+ },
+ {
+  "text": "But",
+  "start": 20.64,
+  "end": 20.8
+ },
+ {
+  "text": "Bimrao",
+  "start": 20.8,
+  "end": 21.68
+ },
+ {
+  "text": "has",
+  "start": 21.68,
+  "end": 21.92
+ },
+ {
+  "text": "books.",
+  "start": 21.92,
+  "end": 22.8
+ },
+ {
+  "text": "New",
+  "start": 22.8,
+  "end": 23.12
+ },
+ {
+  "text": "York,",
+  "start": 23.12,
+  "end": 23.76
+ },
+ {
+  "text": "London,",
+  "start": 23.76,
+  "end": 24.64
+ },
+ {
+  "text": "two",
+  "start": 24.64,
+  "end": 24.96
+ },
+ {
+  "text": "doctorates.",
+  "start": 24.96,
+  "end": 25.86
+ },
+ {
+  "text": "Back",
+  "start": 25.92,
+  "end": 26.16
+ },
+ {
+  "text": "home,",
+  "start": 26.16,
+  "end": 26.56
+ },
+ {
+  "text": "he",
+  "start": 26.56,
+  "end": 26.8
+ },
+ {
+  "text": "is",
+  "start": 26.8,
+  "end": 26.96
+ },
+ {
+  "text": "still",
+  "start": 26.96,
+  "end": 27.2
+ },
+ {
+  "text": "treated",
+  "start": 27.2,
+  "end": 27.68
+ },
+ {
+  "text": "as",
+  "start": 27.68,
+  "end": 27.92
+ },
+ {
+  "text": "untouchable.",
+  "start": 27.92,
+  "end": 28.82
+ },
+ {
+  "text": "So",
+  "start": 29.12,
+  "end": 29.28
+ },
+ {
+  "text": "in",
+  "start": 29.28,
+  "end": 29.52
+ },
+ {
+  "text": "1927,",
+  "start": 29.52,
+  "end": 30.42
+ },
+ {
+  "text": "at",
+  "start": 30.64,
+  "end": 30.88
+ },
+ {
+  "text": "Mahad,",
+  "start": 30.88,
+  "end": 31.68
+ },
+ {
+  "text": "he",
+  "start": 31.68,
+  "end": 31.84
+ },
+ {
+  "text": "leads",
+  "start": 31.84,
+  "end": 32.24
+ },
+ {
+  "text": "thousands",
+  "start": 32.24,
+  "end": 32.8
+ },
+ {
+  "text": "to",
+  "start": 32.8,
+  "end": 33.04
+ },
+ {
+  "text": "a",
+  "start": 33.04,
+  "end": 33.12
+ },
+ {
+  "text": "public",
+  "start": 33.12,
+  "end": 33.52
+ },
+ {
+  "text": "water",
+  "start": 33.52,
+  "end": 33.92
+ },
+ {
+  "text": "tank",
+  "start": 33.92,
+  "end": 34.56
+ },
+ {
+  "text": "and",
+  "start": 34.56,
+  "end": 34.8
+ },
+ {
+  "text": "drinks.",
+  "start": 34.8,
+  "end": 35.7
+ },
+ {
+  "text": "In",
+  "start": 35.76,
+  "end": 35.92
+ },
+ {
+  "text": "1947,",
+  "start": 35.92,
+  "end": 36.82
+ },
+ {
+  "text": "Free",
+  "start": 37.36,
+  "end": 37.84
+ },
+ {
+  "text": "India",
+  "start": 37.84,
+  "end": 38.32
+ },
+ {
+  "text": "asks",
+  "start": 38.32,
+  "end": 38.72
+ },
+ {
+  "text": "him",
+  "start": 38.72,
+  "end": 38.88
+ },
+ {
+  "text": "to",
+  "start": 38.88,
+  "end": 39.04
+ },
+ {
+  "text": "lead",
+  "start": 39.04,
+  "end": 39.36
+ },
+ {
+  "text": "the",
+  "start": 39.36,
+  "end": 39.52
+ },
+ {
+  "text": "writing",
+  "start": 39.52,
+  "end": 39.92
+ },
+ {
+  "text": "of",
+  "start": 39.92,
+  "end": 40.08
+ },
+ {
+  "text": "its",
+  "start": 40.08,
+  "end": 40.24
+ },
+ {
+  "text": "constitution.",
+  "start": 40.24,
+  "end": 41.14
+ },
+ {
+  "text": "Article",
+  "start": 41.36,
+  "end": 41.84
+ },
+ {
+  "text": "17,",
+  "start": 41.84,
+  "end": 42.56
+ },
+ {
+  "text": "untouchability",
+  "start": 42.56,
+  "end": 43.46
+ },
+ {
+  "text": "is",
+  "start": 43.6,
+  "end": 43.84
+ },
+ {
+  "text": "abolished.",
+  "start": 43.84,
+  "end": 44.74
+ },
+ {
+  "text": "The",
+  "start": 44.8,
+  "end": 44.96
+ },
+ {
+  "text": "boy",
+  "start": 44.96,
+  "end": 45.28
+ },
+ {
+  "text": "who",
+  "start": 45.28,
+  "end": 45.52
+ },
+ {
+  "text": "could",
+  "start": 45.52,
+  "end": 45.76
+ },
+ {
+  "text": "not",
+  "start": 45.76,
+  "end": 46.0
+ },
+ {
+  "text": "touch",
+  "start": 46.0,
+  "end": 46.4
+ },
+ {
+  "text": "the",
+  "start": 46.4,
+  "end": 46.64
+ },
+ {
+  "text": "water",
+  "start": 46.64,
+  "end": 47.28
+ },
+ {
+  "text": "gave",
+  "start": 47.28,
+  "end": 47.76
+ },
+ {
+  "text": "every",
+  "start": 47.76,
+  "end": 48.08
+ },
+ {
+  "text": "Indian",
+  "start": 48.08,
+  "end": 48.72
+ },
+ {
+  "text": "the",
+  "start": 48.72,
+  "end": 48.96
+ },
+ {
+  "text": "right",
+  "start": 48.96,
+  "end": 49.2
+ },
+ {
+  "text": "to",
+  "start": 49.2,
+  "end": 49.36
+ },
+ {
+  "text": "it.",
+  "start": 49.36,
+  "end": 49.84
+ },
+ {
+  "text": "He",
+  "start": 49.84,
+  "end": 50.0
+ },
+ {
+  "text": "died",
+  "start": 50.0,
+  "end": 50.4
+ },
+ {
+  "text": "on",
+  "start": 50.4,
+  "end": 50.64
+ },
+ {
+  "text": "this",
+  "start": 50.64,
+  "end": 50.88
+ },
+ {
+  "text": "day,",
+  "start": 50.88,
+  "end": 51.28
+ },
+ {
+  "text": "the",
+  "start": 51.28,
+  "end": 51.44
+ },
+ {
+  "text": "6th",
+  "start": 51.44,
+  "end": 51.84
+ },
+ {
+  "text": "of",
+  "start": 51.84,
+  "end": 51.92
+ },
+ {
+  "text": "December,",
+  "start": 51.92,
+  "end": 52.56
+ },
+ {
+  "text": "1956.",
+  "start": 52.56,
+  "end": 53.46
+ },
+ {
+  "text": "India",
+  "start": 53.92,
+  "end": 54.64
+ },
+ {
+  "text": "still",
+  "start": 54.64,
+  "end": 54.88
+ },
+ {
+  "text": "calls",
+  "start": 54.88,
+  "end": 55.44
+ },
+ {
+  "text": "him",
+  "start": 55.44,
+  "end": 55.92
+ },
+ {
+  "text": "Baba",
+  "start": 55.92,
+  "end": 56.48
+ },
+ {
+  "text": "Sayyib.",
+  "start": 56.48,
+  "end": 57.13
+ }
+]

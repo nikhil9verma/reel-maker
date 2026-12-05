@@ -569,6 +569,14 @@ function PropItem({prop, hand, t}: {prop: CharacterSpec['prop']; hand: [number, 
           <circle cx={x + 6} cy={y - 26} r={40 + Math.sin(t * 5) * 4} fill={palette.gold} opacity={0.2} strokeWidth={0} />
         </g>
       );
+    case 'book':
+      return (
+        <g {...s}>
+          <rect x={x - 22} y={y - 64} width={58} height={76} rx={4} fill="#1F2E5A" />
+          <rect x={x - 14} y={y - 54} width={42} height={56} rx={2} fill="none" stroke={palette.gold} strokeWidth={3} />
+          <circle cx={x + 7} cy={y - 34} r={8} fill="none" stroke={palette.gold} strokeWidth={3} />
+        </g>
+      );
     case 'scroll':
       return (
         <g {...s}>
@@ -857,6 +865,13 @@ export const Pawn: React.FC<PawnProps> = ({
           <g transform={`translate(${fx} 0)`}>
             <Eye cx={78} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browL} browY={face.browY} side={-1} style={face.eyes} />
             <Eye cx={122} cy={92} lid={lid} pupil={face.pupil} look={look} lookY={face.lookY ?? 0} iris={spec.eyeColor ?? '#5B8DEF'} browAngle={face.browR} browY={face.browYR ?? face.browY} side={1} style={face.eyes} />
+            {spec.glasses && (
+              <g fill="none" stroke={INK} strokeWidth={4}>
+                <circle cx={78} cy={94} r={21} />
+                <circle cx={122} cy={94} r={21} />
+                <path d="M 99 92 Q 100 86 101 92 M 57 90 L 44 84 M 143 90 L 156 84" />
+              </g>
+            )}
             {emu ? (
               <g stroke={INK} strokeWidth={OUT} strokeLinejoin="round">
                 <path d="M 86 108 Q 100 100 118 106 L 150 116 Q 120 128 88 120 Z" fill="#3A3A3A" />

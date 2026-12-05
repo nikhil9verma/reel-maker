@@ -1,0 +1,3246 @@
+{
+  "id": "ambedkar",
+  "fps": 30,
+  "duration": 57.6,
+  "words": [
+    {
+      "text": "As",
+      "start": 0.136,
+      "end": 0.345
+    },
+    {
+      "text": "a",
+      "start": 0.355,
+      "end": 0.636
+    },
+    {
+      "text": "boy,",
+      "start": 0.645,
+      "end": 1.045
+    },
+    {
+      "text": "he",
+      "start": 1.267,
+      "end": 1.513
+    },
+    {
+      "text": "could",
+      "start": 1.558,
+      "end": 1.84
+    },
+    {
+      "text": "not",
+      "start": 1.849,
+      "end": 2.022
+    },
+    {
+      "text": "touch",
+      "start": 2.14,
+      "end": 2.567
+    },
+    {
+      "text": "his",
+      "start": 2.576,
+      "end": 2.858
+    },
+    {
+      "text": "school's",
+      "start": 2.867,
+      "end": 3.367
+    },
+    {
+      "text": "water",
+      "start": 3.376,
+      "end": 3.74
+    },
+    {
+      "text": "tap.",
+      "start": 3.74,
+      "end": 4.085
+    },
+    {
+      "text": "He",
+      "start": 4.239,
+      "end": 4.431
+    },
+    {
+      "text": "grew",
+      "start": 4.44,
+      "end": 4.94
+    },
+    {
+      "text": "up",
+      "start": 4.949,
+      "end": 4.995
+    },
+    {
+      "text": "to",
+      "start": 5.074,
+      "end": 5.167
+    },
+    {
+      "text": "draft",
+      "start": 5.176,
+      "end": 5.758
+    },
+    {
+      "text": "India's",
+      "start": 5.831,
+      "end": 6.404
+    },
+    {
+      "text": "Constitution.",
+      "start": 6.413,
+      "end": 7.158
+    },
+    {
+      "text": "A",
+      "start": 7.601,
+      "end": 7.819
+    },
+    {
+      "text": "school",
+      "start": 7.819,
+      "end": 8.174
+    },
+    {
+      "text": "in",
+      "start": 8.183,
+      "end": 8.392
+    },
+    {
+      "text": "Satara,",
+      "start": 8.392,
+      "end": 9.168
+    },
+    {
+      "text": "Maharashtra.",
+      "start": 9.168,
+      "end": 9.918
+    },
+    {
+      "text": "Bhimrao",
+      "start": 9.918,
+      "end": 10.935
+    },
+    {
+      "text": "sits",
+      "start": 11.046,
+      "end": 11.31
+    },
+    {
+      "text": "on",
+      "start": 11.337,
+      "end": 11.474
+    },
+    {
+      "text": "a",
+      "start": 11.483,
+      "end": 11.619
+    },
+    {
+      "text": "sack",
+      "start": 11.628,
+      "end": 12.001
+    },
+    {
+      "text": "he",
+      "start": 12.065,
+      "end": 12.201
+    },
+    {
+      "text": "brings",
+      "start": 12.21,
+      "end": 12.565
+    },
+    {
+      "text": "from",
+      "start": 12.574,
+      "end": 12.783
+    },
+    {
+      "text": "home,",
+      "start": 12.792,
+      "end": 13.055
+    },
+    {
+      "text": "at",
+      "start": 13.169,
+      "end": 13.28
+    },
+    {
+      "text": "the",
+      "start": 13.289,
+      "end": 13.435
+    },
+    {
+      "text": "back",
+      "start": 13.435,
+      "end": 13.562
+    },
+    {
+      "text": "of",
+      "start": 13.58,
+      "end": 13.798
+    },
+    {
+      "text": "the",
+      "start": 13.798,
+      "end": 14.007
+    },
+    {
+      "text": "class.",
+      "start": 14.016,
+      "end": 14.244
+    },
+    {
+      "text": "When",
+      "start": 14.395,
+      "end": 14.556
+    },
+    {
+      "text": "he",
+      "start": 14.565,
+      "end": 14.702
+    },
+    {
+      "text": "is",
+      "start": 14.711,
+      "end": 14.838
+    },
+    {
+      "text": "thirsty,",
+      "start": 14.856,
+      "end": 15.284
+    },
+    {
+      "text": "he",
+      "start": 15.365,
+      "end": 15.481
+    },
+    {
+      "text": "waits",
+      "start": 15.481,
+      "end": 15.835
+    },
+    {
+      "text": "for",
+      "start": 15.917,
+      "end": 15.999
+    },
+    {
+      "text": "the",
+      "start": 16.063,
+      "end": 16.181
+    },
+    {
+      "text": "peon",
+      "start": 16.208,
+      "end": 16.781
+    },
+    {
+      "text": "to",
+      "start": 16.79,
+      "end": 16.826
+    },
+    {
+      "text": "pour",
+      "start": 16.935,
+      "end": 17.299
+    },
+    {
+      "text": "water",
+      "start": 17.299,
+      "end": 17.654
+    },
+    {
+      "text": "into",
+      "start": 17.663,
+      "end": 17.945
+    },
+    {
+      "text": "his",
+      "start": 17.954,
+      "end": 18.172
+    },
+    {
+      "text": "hands.",
+      "start": 18.245,
+      "end": 18.472
+    },
+    {
+      "text": "No",
+      "start": 18.621,
+      "end": 18.883
+    },
+    {
+      "text": "peon...",
+      "start": 18.892,
+      "end": 19.383
+    },
+    {
+      "text": "no",
+      "start": 19.875,
+      "end": 20.165
+    },
+    {
+      "text": "water.",
+      "start": 20.165,
+      "end": 20.375
+    },
+    {
+      "text": "But",
+      "start": 20.567,
+      "end": 20.752
+    },
+    {
+      "text": "Bhimrao",
+      "start": 20.752,
+      "end": 21.579
+    },
+    {
+      "text": "has",
+      "start": 21.655,
+      "end": 21.9
+    },
+    {
+      "text": "books.",
+      "start": 21.945,
+      "end": 22.436
+    },
+    {
+      "text": "New",
+      "start": 22.761,
+      "end": 23.043
+    },
+    {
+      "text": "York.",
+      "start": 23.052,
+      "end": 23.415
+    },
+    {
+      "text": "London.",
+      "start": 23.691,
+      "end": 24.2
+    },
+    {
+      "text": "Two",
+      "start": 24.636,
+      "end": 24.918
+    },
+    {
+      "text": "doctorates.",
+      "start": 24.927,
+      "end": 25.664
+    },
+    {
+      "text": "Back",
+      "start": 25.812,
+      "end": 26.205
+    },
+    {
+      "text": "home,",
+      "start": 26.215,
+      "end": 26.405
+    },
+    {
+      "text": "he",
+      "start": 26.537,
+      "end": 26.72
+    },
+    {
+      "text": "is",
+      "start": 26.729,
+      "end": 26.938
+    },
+    {
+      "text": "still",
+      "start": 26.947,
+      "end": 27.156
+    },
+    {
+      "text": "treated",
+      "start": 27.165,
+      "end": 27.693
+    },
+    {
+      "text": "as",
+      "start": 27.747,
+      "end": 27.875
+    },
+    {
+      "text": "untouchable.",
+      "start": 27.965,
+      "end": 28.656
+    },
+    {
+      "text": "So",
+      "start": 29.071,
+      "end": 29.28
+    },
+    {
+      "text": "in",
+      "start": 29.289,
+      "end": 29.425
+    },
+    {
+      "text": "1927,",
+      "start": 29.435,
+      "end": 30.389
+    },
+    {
+      "text": "at",
+      "start": 30.671,
+      "end": 30.807
+    },
+    {
+      "text": "Mahad,",
+      "start": 30.816,
+      "end": 31.444
+    },
+    {
+      "text": "he",
+      "start": 31.661,
+      "end": 31.797
+    },
+    {
+      "text": "leads",
+      "start": 31.806,
+      "end": 32.152
+    },
+    {
+      "text": "thousands",
+      "start": 32.243,
+      "end": 32.815
+    },
+    {
+      "text": "to",
+      "start": 32.825,
+      "end": 32.961
+    },
+    {
+      "text": "a",
+      "start": 32.97,
+      "end": 33.052
+    },
+    {
+      "text": "public",
+      "start": 33.115,
+      "end": 33.534
+    },
+    {
+      "text": "water",
+      "start": 33.552,
+      "end": 33.988
+    },
+    {
+      "text": "tank...",
+      "start": 33.988,
+      "end": 34.197
+    },
+    {
+      "text": "and",
+      "start": 34.573,
+      "end": 34.782
+    },
+    {
+      "text": "drinks.",
+      "start": 34.791,
+      "end": 35.391
+    },
+    {
+      "text": "In",
+      "start": 35.666,
+      "end": 35.875
+    },
+    {
+      "text": "1947,",
+      "start": 35.885,
+      "end": 36.903
+    },
+    {
+      "text": "free",
+      "start": 37.279,
+      "end": 37.797
+    },
+    {
+      "text": "India",
+      "start": 37.861,
+      "end": 38.27
+    },
+    {
+      "text": "asks",
+      "start": 38.297,
+      "end": 38.652
+    },
+    {
+      "text": "him",
+      "start": 38.661,
+      "end": 38.861
+    },
+    {
+      "text": "to",
+      "start": 38.879,
+      "end": 39.015
+    },
+    {
+      "text": "lead",
+      "start": 39.025,
+      "end": 39.379
+    },
+    {
+      "text": "the",
+      "start": 39.388,
+      "end": 39.525
+    },
+    {
+      "text": "writing",
+      "start": 39.534,
+      "end": 39.943
+    },
+    {
+      "text": "of",
+      "start": 39.97,
+      "end": 40.106
+    },
+    {
+      "text": "its",
+      "start": 40.115,
+      "end": 40.197
+    },
+    {
+      "text": "Constitution.",
+      "start": 40.261,
+      "end": 41.034
+    },
+    {
+      "text": "Article",
+      "start": 41.306,
+      "end": 41.796
+    },
+    {
+      "text": "17:",
+      "start": 41.805,
+      "end": 42.242
+    },
+    {
+      "text": "untouchability",
+      "start": 42.513,
+      "end": 43.333
+    },
+    {
+      "text": "is",
+      "start": 43.589,
+      "end": 43.758
+    },
+    {
+      "text": "abolished.",
+      "start": 43.795,
+      "end": 44.513
+    },
+    {
+      "text": "The",
+      "start": 44.675,
+      "end": 44.885
+    },
+    {
+      "text": "boy",
+      "start": 44.894,
+      "end": 45.248
+    },
+    {
+      "text": "who",
+      "start": 45.257,
+      "end": 45.394
+    },
+    {
+      "text": "could",
+      "start": 45.475,
+      "end": 45.83
+    },
+    {
+      "text": "not",
+      "start": 45.839,
+      "end": 45.921
+    },
+    {
+      "text": "touch",
+      "start": 45.985,
+      "end": 46.385
+    },
+    {
+      "text": "the",
+      "start": 46.421,
+      "end": 46.703
+    },
+    {
+      "text": "water...",
+      "start": 46.712,
+      "end": 46.885
+    },
+    {
+      "text": "gave",
+      "start": 47.215,
+      "end": 47.615
+    },
+    {
+      "text": "every",
+      "start": 47.694,
+      "end": 48.118
+    },
+    {
+      "text": "Indian",
+      "start": 48.127,
+      "end": 48.527
+    },
+    {
+      "text": "the",
+      "start": 48.709,
+      "end": 49
+    },
+    {
+      "text": "right",
+      "start": 49,
+      "end": 49.355
+    },
+    {
+      "text": "to",
+      "start": 49.364,
+      "end": 49.573
+    },
+    {
+      "text": "it.",
+      "start": 49.655,
+      "end": 49.691
+    },
+    {
+      "text": "He",
+      "start": 49.721,
+      "end": 49.905
+    },
+    {
+      "text": "died",
+      "start": 49.915,
+      "end": 50.378
+    },
+    {
+      "text": "on",
+      "start": 50.496,
+      "end": 50.778
+    },
+    {
+      "text": "this",
+      "start": 50.787,
+      "end": 51.042
+    },
+    {
+      "text": "day,",
+      "start": 51.078,
+      "end": 51.115
+    },
+    {
+      "text": "6",
+      "start": 51.115,
+      "end": 51.836
+    },
+    {
+      "text": "December",
+      "start": 51.944,
+      "end": 52.325
+    },
+    {
+      "text": "1956.",
+      "start": 52.463,
+      "end": 53.42
+    },
+    {
+      "text": "India",
+      "start": 53.816,
+      "end": 54.335
+    },
+    {
+      "text": "still",
+      "start": 54.502,
+      "end": 54.902
+    },
+    {
+      "text": "calls",
+      "start": 54.938,
+      "end": 55.447
+    },
+    {
+      "text": "him",
+      "start": 55.447,
+      "end": 55.556
+    },
+    {
+      "text": "Babasaheb.",
+      "start": 55.556,
+      "end": 56.685
+    }
+  ],
+  "keywords": [
+    "touch",
+    "tap.",
+    "Constitution.",
+    "Satara,",
+    "sack",
+    "thirsty,",
+    "peon",
+    "water.",
+    "books.",
+    "Two",
+    "doctorates.",
+    "untouchable.",
+    "1927,",
+    "thousands",
+    "drinks.",
+    "1947,",
+    "17:",
+    "abolished.",
+    "every",
+    "right",
+    "December",
+    "Babasaheb."
+  ],
+  "keywordsAlt": [
+    "boy,",
+    "grew",
+    "draft",
+    "Maharashtra.",
+    "Bhimrao",
+    "home,",
+    "pour",
+    "hands.",
+    "New",
+    "York.",
+    "London.",
+    "Back",
+    "Mahad,",
+    "tank...",
+    "free",
+    "lead",
+    "Article",
+    "untouchability",
+    "Indian",
+    "died",
+    "1956."
+  ],
+  "cast": {
+    "amb": {
+      "name": "Dr B. R. Ambedkar",
+      "role": "BABASAHEB",
+      "skin": "#8E5E3E",
+      "outfit": "#2F4FA0",
+      "outfitDark": "#1F2E5A",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#141218",
+      "beard": "none",
+      "height": 1.05,
+      "girth": 1.08,
+      "glasses": true,
+      "prop": "book"
+    },
+    "amb2": {
+      "name": "Dr B. R. Ambedkar",
+      "role": "BABASAHEB",
+      "skin": "#8E5E3E",
+      "outfit": "#2F4FA0",
+      "outfitDark": "#1F2E5A",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#141218",
+      "beard": "none",
+      "height": 1.05,
+      "girth": 1.08,
+      "glasses": true,
+      "prop": "none"
+    },
+    "ambYoung": {
+      "name": "Dr B. R. Ambedkar",
+      "role": "THE SCHOLAR",
+      "skin": "#8E5E3E",
+      "outfit": "#3A3E4A",
+      "outfitDark": "#22252E",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#141218",
+      "beard": "none",
+      "height": 1.05,
+      "girth": 1.08,
+      "glasses": true,
+      "prop": "book"
+    },
+    "bhim": {
+      "name": "Bhimrao",
+      "role": "AGE ~8",
+      "skin": "#8E5E3E",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#B0303A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#141218",
+      "beard": "none",
+      "height": 0.78
+    },
+    "bhimTeen": {
+      "name": "Bhimrao",
+      "role": "THE STUDENT",
+      "skin": "#8E5E3E",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#B0303A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#141218",
+      "beard": "none",
+      "height": 0.92
+    },
+    "peon": {
+      "name": "School peon",
+      "skin": "#A8724A",
+      "outfit": "#E8DCC0",
+      "outfitDark": "#C9B89A",
+      "trim": "#6A4A2A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#F4F1EA",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1.05
+    },
+    "kid1": {
+      "name": "Classmate",
+      "skin": "#B07A52",
+      "outfit": "#E8DCC0",
+      "outfitDark": "#9A9A90",
+      "trim": "#F2C14E",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#E8A030",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.78
+    },
+    "kid2": {
+      "name": "Classmate",
+      "skin": "#C99A70",
+      "outfit": "#DCE6EE",
+      "outfitDark": "#9A9A90",
+      "trim": "#F2C14E",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "headgearColor": "#E8DFC8",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.78
+    },
+    "kid3": {
+      "name": "Classmate",
+      "skin": "#A8724A",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#9A9A90",
+      "trim": "#F2C14E",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "headgearColor": "#E8DFC8",
+      "hair": "curly",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.78
+    },
+    "clerk": {
+      "name": "Clerk",
+      "skin": "#C99A70",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C9A23A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#E8DFC8",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1
+    },
+    "clerk2": {
+      "name": "Clerk",
+      "skin": "#B07A52",
+      "outfit": "#DCD2B8",
+      "outfitDark": "#B8AE94",
+      "trim": "#6A4A2A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#C9C3B4",
+      "beard": "none",
+      "height": 0.95
+    },
+    "marcher": {
+      "name": "Satyagrahi",
+      "skin": "#8E5E3E",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#2F4FA0",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#F4F1EA",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "tap",
+      "narration": "As a boy, he could not touch his school's water tap.",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D9B8",
+        "ground": "#8A6A44"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          600,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "watertap",
+          "x": 760,
+          "y": 1310,
+          "scale": 1.1,
+          "fireOnWord": "not"
+        }
+      ],
+      "characters": [
+        {
+          "who": "bhim",
+          "x": 420,
+          "y": 1310,
+          "scale": 1,
+          "facing": "right",
+          "expression": "hopeful",
+          "pose": "point",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "not"
+            },
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "tap."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "AS A BOY",
+          "title": "HE COULD NOT TOUCH THE WATER",
+          "onWord": "touch",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "water-splash",
+          "gainDb": -24,
+          "at": 0.1
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "not"
+        }
+      ],
+      "delivery": "normal",
+      "start": 0,
+      "end": 4.119,
+      "words": [
+        {
+          "text": "As",
+          "start": 0.136,
+          "end": 0.345
+        },
+        {
+          "text": "a",
+          "start": 0.355,
+          "end": 0.636
+        },
+        {
+          "text": "boy,",
+          "start": 0.645,
+          "end": 1.045
+        },
+        {
+          "text": "he",
+          "start": 1.267,
+          "end": 1.513
+        },
+        {
+          "text": "could",
+          "start": 1.558,
+          "end": 1.84
+        },
+        {
+          "text": "not",
+          "start": 1.849,
+          "end": 2.022
+        },
+        {
+          "text": "touch",
+          "start": 2.14,
+          "end": 2.567
+        },
+        {
+          "text": "his",
+          "start": 2.576,
+          "end": 2.858
+        },
+        {
+          "text": "school's",
+          "start": 2.867,
+          "end": 3.367
+        },
+        {
+          "text": "water",
+          "start": 3.376,
+          "end": 3.74
+        },
+        {
+          "text": "tap.",
+          "start": 3.74,
+          "end": 4.085
+        }
+      ],
+      "t": {
+        "label:0": 2.14,
+        "react:0:0": 1.849,
+        "react:0:1": 3.74,
+        "fire:0": 1.849
+      }
+    },
+    {
+      "id": "grew",
+      "narration": "He grew up to draft India's Constitution.",
+      "transition": "whip",
+      "background": {
+        "kind": "interior",
+        "color": "#E8DCC0",
+        "ground": "#6A3E24"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "x": 870,
+          "y": 1060,
+          "scale": 1,
+          "variant": "india"
+        },
+        {
+          "kind": "constitution",
+          "x": 300,
+          "y": 1300,
+          "scale": 0.75,
+          "fireOnWord": "Constitution.",
+          "enter": "pop",
+          "onWord": "draft"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amb",
+          "x": 620,
+          "y": 1310,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "smug",
+              "onWord": "Constitution."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DR B. R. AMBEDKAR",
+          "title": "HE GREW UP TO DRAFT IT",
+          "onWord": "grew",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "gainDb": -14,
+          "onWord": "grew"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -14,
+          "onWord": "Constitution."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 4.119,
+      "end": 7.481,
+      "words": [
+        {
+          "text": "He",
+          "start": 4.239,
+          "end": 4.431
+        },
+        {
+          "text": "grew",
+          "start": 4.44,
+          "end": 4.94
+        },
+        {
+          "text": "up",
+          "start": 4.949,
+          "end": 4.995
+        },
+        {
+          "text": "to",
+          "start": 5.074,
+          "end": 5.167
+        },
+        {
+          "text": "draft",
+          "start": 5.176,
+          "end": 5.758
+        },
+        {
+          "text": "India's",
+          "start": 5.831,
+          "end": 6.404
+        },
+        {
+          "text": "Constitution.",
+          "start": 6.413,
+          "end": 7.158
+        }
+      ],
+      "t": {
+        "label:0": 4.44,
+        "react:0:0": 6.413,
+        "obj:1": 5.176,
+        "fire:1": 6.413
+      }
+    },
+    {
+      "id": "satara",
+      "narration": "A school in Satara, Maharashtra.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D9B8",
+        "ground": "#8A6A44"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "blackboard",
+          "x": 540,
+          "y": 1020,
+          "scale": 1,
+          "text": "A  B  C|ka  kha  ga"
+        },
+        {
+          "kind": "desk",
+          "x": 250,
+          "y": 1320,
+          "scale": 0.6
+        },
+        {
+          "kind": "desk",
+          "x": 820,
+          "y": 1320,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "kid1",
+          "x": 250,
+          "y": 1250,
+          "scale": 0.78,
+          "facing": "left",
+          "expression": "happy"
+        },
+        {
+          "who": "kid2",
+          "x": 470,
+          "y": 1250,
+          "scale": 0.74,
+          "facing": "left",
+          "expression": "happy"
+        },
+        {
+          "who": "kid3",
+          "x": 690,
+          "y": 1250,
+          "scale": 0.78,
+          "facing": "left",
+          "expression": "happy"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "MAHARASHTRA",
+          "title": "SATARA",
+          "onWord": "Satara,",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -24,
+          "at": 0
+        },
+        {
+          "sfx": "scribble",
+          "gainDb": -18,
+          "onWord": "school"
+        }
+      ],
+      "delivery": "light",
+      "start": 7.481,
+      "end": 9.798,
+      "words": [
+        {
+          "text": "A",
+          "start": 7.601,
+          "end": 7.819
+        },
+        {
+          "text": "school",
+          "start": 7.819,
+          "end": 8.174
+        },
+        {
+          "text": "in",
+          "start": 8.183,
+          "end": 8.392
+        },
+        {
+          "text": "Satara,",
+          "start": 8.392,
+          "end": 9.168
+        },
+        {
+          "text": "Maharashtra.",
+          "start": 9.168,
+          "end": 9.918
+        }
+      ],
+      "t": {
+        "label:0": 8.392
+      }
+    },
+    {
+      "id": "sack",
+      "narration": "Bhimrao sits on a sack he brings from home, at the back of the class.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D9B8",
+        "ground": "#8A6A44"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "blackboard",
+          "x": 300,
+          "y": 960,
+          "scale": 0.7,
+          "text": "A  B  C"
+        },
+        {
+          "kind": "desk",
+          "x": 300,
+          "y": 1240,
+          "scale": 0.5
+        },
+        {
+          "kind": "sack",
+          "x": 820,
+          "y": 1330,
+          "scale": 0.9,
+          "onWord": "sack",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kid1",
+          "x": 220,
+          "y": 1210,
+          "scale": 0.7,
+          "facing": "left",
+          "expression": "neutral"
+        },
+        {
+          "who": "kid2",
+          "x": 400,
+          "y": 1210,
+          "scale": 0.66,
+          "facing": "left",
+          "expression": "skeptical"
+        },
+        {
+          "who": "bhim",
+          "x": 820,
+          "y": 1310,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "tender",
+              "pop": false,
+              "onWord": "home,"
+            },
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "back"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "MEET",
+          "title": "BHIMRAO",
+          "onWord": "Bhimrao",
+          "hold": 2.2,
+          "y": 370
+        },
+        {
+          "kicker": "HIS SEAT",
+          "title": "A SACK FROM HOME",
+          "onWord": "sack",
+          "hold": 2.2,
+          "y": 520
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -18,
+          "onWord": "sits"
+        },
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -16,
+          "onWord": "sack"
+        }
+      ],
+      "delivery": "normal",
+      "start": 9.798,
+      "end": 14.275,
+      "words": [
+        {
+          "text": "Bhimrao",
+          "start": 9.918,
+          "end": 10.935
+        },
+        {
+          "text": "sits",
+          "start": 11.046,
+          "end": 11.31
+        },
+        {
+          "text": "on",
+          "start": 11.337,
+          "end": 11.474
+        },
+        {
+          "text": "a",
+          "start": 11.483,
+          "end": 11.619
+        },
+        {
+          "text": "sack",
+          "start": 11.628,
+          "end": 12.001
+        },
+        {
+          "text": "he",
+          "start": 12.065,
+          "end": 12.201
+        },
+        {
+          "text": "brings",
+          "start": 12.21,
+          "end": 12.565
+        },
+        {
+          "text": "from",
+          "start": 12.574,
+          "end": 12.783
+        },
+        {
+          "text": "home,",
+          "start": 12.792,
+          "end": 13.055
+        },
+        {
+          "text": "at",
+          "start": 13.169,
+          "end": 13.28
+        },
+        {
+          "text": "the",
+          "start": 13.289,
+          "end": 13.435
+        },
+        {
+          "text": "back",
+          "start": 13.435,
+          "end": 13.562
+        },
+        {
+          "text": "of",
+          "start": 13.58,
+          "end": 13.798
+        },
+        {
+          "text": "the",
+          "start": 13.798,
+          "end": 14.007
+        },
+        {
+          "text": "class.",
+          "start": 14.016,
+          "end": 14.244
+        }
+      ],
+      "t": {
+        "label:0": 9.918,
+        "label:1": 11.628,
+        "react:2:0": 12.792,
+        "react:2:1": 13.435,
+        "obj:2": 11.628
+      }
+    },
+    {
+      "id": "thirst",
+      "narration": "When he is thirsty, he waits for the peon to pour water into his hands.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D9B8",
+        "ground": "#8A6A44"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "pour",
+          "x": 500,
+          "y": 1200,
+          "scale": 0.55,
+          "onWord": "pour",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "bhim",
+          "x": 430,
+          "y": 1310,
+          "scale": 1,
+          "facing": "right",
+          "expression": "exhausted",
+          "sweat": true,
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "peon"
+            },
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "hands."
+            }
+          ]
+        },
+        {
+          "who": "peon",
+          "x": 760,
+          "y": 1310,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "skeptical",
+          "pose": "arms-up",
+          "onWord": "peon",
+          "enter": "slide-right"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE SCHOOL PEON",
+          "title": "POURS THE WATER",
+          "onWord": "pour",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footstep",
+          "gainDb": -16,
+          "onWord": "peon"
+        },
+        {
+          "sfx": "water-splash",
+          "gainDb": -12,
+          "onWord": "pour"
+        }
+      ],
+      "delivery": "normal",
+      "start": 14.275,
+      "end": 18.500999999999998,
+      "words": [
+        {
+          "text": "When",
+          "start": 14.395,
+          "end": 14.556
+        },
+        {
+          "text": "he",
+          "start": 14.565,
+          "end": 14.702
+        },
+        {
+          "text": "is",
+          "start": 14.711,
+          "end": 14.838
+        },
+        {
+          "text": "thirsty,",
+          "start": 14.856,
+          "end": 15.284
+        },
+        {
+          "text": "he",
+          "start": 15.365,
+          "end": 15.481
+        },
+        {
+          "text": "waits",
+          "start": 15.481,
+          "end": 15.835
+        },
+        {
+          "text": "for",
+          "start": 15.917,
+          "end": 15.999
+        },
+        {
+          "text": "the",
+          "start": 16.063,
+          "end": 16.181
+        },
+        {
+          "text": "peon",
+          "start": 16.208,
+          "end": 16.781
+        },
+        {
+          "text": "to",
+          "start": 16.79,
+          "end": 16.826
+        },
+        {
+          "text": "pour",
+          "start": 16.935,
+          "end": 17.299
+        },
+        {
+          "text": "water",
+          "start": 17.299,
+          "end": 17.654
+        },
+        {
+          "text": "into",
+          "start": 17.663,
+          "end": 17.945
+        },
+        {
+          "text": "his",
+          "start": 17.954,
+          "end": 18.172
+        },
+        {
+          "text": "hands.",
+          "start": 18.245,
+          "end": 18.472
+        }
+      ],
+      "t": {
+        "label:0": 16.935,
+        "react:0:0": 16.208,
+        "react:0:1": 18.245,
+        "char:1": 16.208,
+        "obj:0": 16.935
+      }
+    },
+    {
+      "id": "nopeon",
+      "narration": "No peon... no water.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D9B8",
+        "ground": "#8A6A44"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          430,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "pour",
+          "x": 500,
+          "y": 1200,
+          "scale": 0.55,
+          "fireOnWord": "peon..."
+        }
+      ],
+      "characters": [
+        {
+          "who": "bhim",
+          "x": 430,
+          "y": 1310,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "sad",
+              "onWord": "peon..."
+            },
+            {
+              "expression": "grief",
+              "pop": false,
+              "onWord": "water."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "NO PEON, NO WATER",
+        "onWord": "water.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "peon..."
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -20,
+          "onWord": "water."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 18.500999999999998,
+      "end": 20.447,
+      "words": [
+        {
+          "text": "No",
+          "start": 18.621,
+          "end": 18.883
+        },
+        {
+          "text": "peon...",
+          "start": 18.892,
+          "end": 19.383
+        },
+        {
+          "text": "no",
+          "start": 19.875,
+          "end": 20.165
+        },
+        {
+          "text": "water.",
+          "start": 20.165,
+          "end": 20.375
+        }
+      ],
+      "t": {
+        "punch": 20.165,
+        "react:0:0": 18.892,
+        "react:0:1": 20.165,
+        "fire:0": 18.892
+      }
+    },
+    {
+      "id": "books",
+      "narration": "But Bhimrao has books.",
+      "transition": "whip",
+      "background": {
+        "kind": "study"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "books",
+          "x": 820,
+          "y": 1320,
+          "scale": 0.7
+        },
+        {
+          "kind": "storybook",
+          "x": 360,
+          "y": 1180,
+          "scale": 0.6,
+          "onWord": "books.",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "bhimTeen",
+          "x": 540,
+          "y": 1310,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "books."
+            },
+            {
+              "expression": "determined",
+              "pop": false,
+              "onWord": "books.",
+              "at": 1
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "BUT",
+          "title": "HE HAS BOOKS",
+          "onWord": "books.",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "gainDb": -16,
+          "onWord": "But"
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -14,
+          "onWord": "books."
+        }
+      ],
+      "delivery": "light",
+      "start": 20.447,
+      "end": 22.641,
+      "words": [
+        {
+          "text": "But",
+          "start": 20.567,
+          "end": 20.752
+        },
+        {
+          "text": "Bhimrao",
+          "start": 20.752,
+          "end": 21.579
+        },
+        {
+          "text": "has",
+          "start": 21.655,
+          "end": 21.9
+        },
+        {
+          "text": "books.",
+          "start": 21.945,
+          "end": 22.436
+        }
+      ],
+      "t": {
+        "label:0": 21.945,
+        "react:0:0": 21.945,
+        "react:0:1": 21.945,
+        "obj:1": 21.945
+      }
+    },
+    {
+      "id": "degrees",
+      "narration": "New York. London. Two doctorates.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "addDressing": [
+          "skyline"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "degrees",
+          "x": 540,
+          "y": 1000,
+          "scale": 1,
+          "text": "|",
+          "onWord": "Two",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "ambYoung",
+          "x": 540,
+          "y": 1310,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "smug",
+              "onWord": "Two"
+            },
+            {
+              "expression": "happy",
+              "pop": false,
+              "onWord": "doctorates."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "COLUMBIA UNIVERSITY",
+          "title": "NEW YORK",
+          "onWord": "New",
+          "hold": 1.3,
+          "y": 370
+        },
+        {
+          "kicker": "THE LSE",
+          "title": "LONDON",
+          "onWord": "London.",
+          "hold": 0.9,
+          "y": 370
+        }
+      ],
+      "stamp": {
+        "text": "2 DOCTORATES",
+        "onWord": "doctorates.",
+        "y": 600
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -16,
+          "onWord": "New"
+        },
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -16,
+          "onWord": "London."
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "doctorates."
+        }
+      ],
+      "delivery": "action",
+      "start": 22.641,
+      "end": 25.692,
+      "words": [
+        {
+          "text": "New",
+          "start": 22.761,
+          "end": 23.043
+        },
+        {
+          "text": "York.",
+          "start": 23.052,
+          "end": 23.415
+        },
+        {
+          "text": "London.",
+          "start": 23.691,
+          "end": 24.2
+        },
+        {
+          "text": "Two",
+          "start": 24.636,
+          "end": 24.918
+        },
+        {
+          "text": "doctorates.",
+          "start": 24.927,
+          "end": 25.664
+        }
+      ],
+      "t": {
+        "label:0": 22.761,
+        "label:1": 23.691,
+        "stamp": 24.927,
+        "react:0:0": 24.636,
+        "react:0:1": 24.927,
+        "obj:0": 24.636
+      }
+    },
+    {
+      "id": "untouch",
+      "narration": "Back home, he is still treated as untouchable.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "#D9C9A8",
+        "ground": "#5A3A2A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "desk",
+          "x": 940,
+          "y": 1320,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "ambYoung",
+          "x": 360,
+          "y": 1310,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "treated"
+            },
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "untouchable."
+            }
+          ]
+        },
+        {
+          "who": "clerk",
+          "x": 700,
+          "y": 1310,
+          "scale": 1,
+          "facing": "left",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "arms-crossed",
+              "onWord": "treated"
+            }
+          ]
+        },
+        {
+          "who": "clerk2",
+          "x": 900,
+          "y": 1250,
+          "scale": 0.85,
+          "facing": "left",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "smug",
+              "onWord": "untouchable."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "UNTOUCHABLE",
+        "onWord": "untouchable.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -18,
+          "onWord": "still"
+        },
+        {
+          "sfx": "record-scratch",
+          "gainDb": -18,
+          "onWord": "untouchable."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 25.692,
+      "end": 28.951,
+      "words": [
+        {
+          "text": "Back",
+          "start": 25.812,
+          "end": 26.205
+        },
+        {
+          "text": "home,",
+          "start": 26.215,
+          "end": 26.405
+        },
+        {
+          "text": "he",
+          "start": 26.537,
+          "end": 26.72
+        },
+        {
+          "text": "is",
+          "start": 26.729,
+          "end": 26.938
+        },
+        {
+          "text": "still",
+          "start": 26.947,
+          "end": 27.156
+        },
+        {
+          "text": "treated",
+          "start": 27.165,
+          "end": 27.693
+        },
+        {
+          "text": "as",
+          "start": 27.747,
+          "end": 27.875
+        },
+        {
+          "text": "untouchable.",
+          "start": 27.965,
+          "end": 28.656
+        }
+      ],
+      "t": {
+        "punch": 27.965,
+        "react:0:0": 27.165,
+        "react:0:1": 27.965,
+        "react:1:0": 27.165,
+        "react:2:0": 27.965
+      }
+    },
+    {
+      "id": "mahad",
+      "narration": "So in 1927, at Mahad, he leads thousands to a public water tank...",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE6EE",
+        "ground": "#C9A66A",
+        "addDressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "tank",
+          "x": 540,
+          "y": 1500,
+          "scale": 1,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "amb2",
+          "x": 300,
+          "y": 1240,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "determined",
+          "walk": true
+        }
+      ],
+      "crowds": [
+        {
+          "who": "marcher",
+          "x": 80,
+          "y": 1180,
+          "rows": 2,
+          "cols": 4,
+          "spacingX": 130,
+          "spacingY": 40,
+          "scale": 0.6,
+          "facing": "right",
+          "march": true,
+          "expression": "determined"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "MAHAD, 1927",
+          "title": "A PUBLIC WATER TANK",
+          "onWord": "tank...",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -14,
+          "at": 0
+        },
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -18,
+          "onWord": "thousands"
+        }
+      ],
+      "delivery": "tense",
+      "start": 28.951,
+      "end": 34.453,
+      "words": [
+        {
+          "text": "So",
+          "start": 29.071,
+          "end": 29.28
+        },
+        {
+          "text": "in",
+          "start": 29.289,
+          "end": 29.425
+        },
+        {
+          "text": "1927,",
+          "start": 29.435,
+          "end": 30.389
+        },
+        {
+          "text": "at",
+          "start": 30.671,
+          "end": 30.807
+        },
+        {
+          "text": "Mahad,",
+          "start": 30.816,
+          "end": 31.444
+        },
+        {
+          "text": "he",
+          "start": 31.661,
+          "end": 31.797
+        },
+        {
+          "text": "leads",
+          "start": 31.806,
+          "end": 32.152
+        },
+        {
+          "text": "thousands",
+          "start": 32.243,
+          "end": 32.815
+        },
+        {
+          "text": "to",
+          "start": 32.825,
+          "end": 32.961
+        },
+        {
+          "text": "a",
+          "start": 32.97,
+          "end": 33.052
+        },
+        {
+          "text": "public",
+          "start": 33.115,
+          "end": 33.534
+        },
+        {
+          "text": "water",
+          "start": 33.552,
+          "end": 33.988
+        },
+        {
+          "text": "tank...",
+          "start": 33.988,
+          "end": 34.197
+        }
+      ],
+      "t": {
+        "label:0": 33.988
+      }
+    },
+    {
+      "id": "drinks",
+      "narration": "and drinks.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE6EE",
+        "ground": "#C9A66A",
+        "addDressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "tank",
+          "x": 540,
+          "y": 1560,
+          "scale": 1,
+          "fireOnWord": "drinks.",
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "amb2",
+          "x": 540,
+          "y": 1290,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "relieved",
+              "onWord": "drinks."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "HE DRINKS",
+        "onWord": "drinks.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "water-splash",
+          "gainDb": -8,
+          "onWord": "drinks."
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -14,
+          "onWord": "drinks."
+        }
+      ],
+      "delivery": "punchline",
+      "pauseAfter": 0.2,
+      "start": 34.453,
+      "end": 35.546,
+      "words": [
+        {
+          "text": "and",
+          "start": 34.573,
+          "end": 34.782
+        },
+        {
+          "text": "drinks.",
+          "start": 34.791,
+          "end": 35.391
+        }
+      ],
+      "t": {
+        "punch": 34.791,
+        "react:0:0": 34.791,
+        "fire:0": 34.791
+      }
+    },
+    {
+      "id": "y1947",
+      "narration": "In 1947, free India asks him to lead the writing of its Constitution.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "#E8DCC0",
+        "ground": "#6A3E24"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "chamber",
+          "x": 540,
+          "y": 1320,
+          "scale": 1,
+          "variant": "full"
+        },
+        {
+          "kind": "flag",
+          "x": 900,
+          "y": 900,
+          "scale": 0.8,
+          "variant": "india"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amb",
+          "x": 540,
+          "y": 1310,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "lead"
+            },
+            {
+              "expression": "smug",
+              "pop": false,
+              "onWord": "Constitution."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "1947 · FREE INDIA",
+          "title": "HE LEADS THE WRITING",
+          "onWord": "lead",
+          "hold": 2.8,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -18,
+          "onWord": "free"
+        },
+        {
+          "sfx": "scribble",
+          "gainDb": -16,
+          "onWord": "writing"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 35.546,
+      "end": 41.186,
+      "words": [
+        {
+          "text": "In",
+          "start": 35.666,
+          "end": 35.875
+        },
+        {
+          "text": "1947,",
+          "start": 35.885,
+          "end": 36.903
+        },
+        {
+          "text": "free",
+          "start": 37.279,
+          "end": 37.797
+        },
+        {
+          "text": "India",
+          "start": 37.861,
+          "end": 38.27
+        },
+        {
+          "text": "asks",
+          "start": 38.297,
+          "end": 38.652
+        },
+        {
+          "text": "him",
+          "start": 38.661,
+          "end": 38.861
+        },
+        {
+          "text": "to",
+          "start": 38.879,
+          "end": 39.015
+        },
+        {
+          "text": "lead",
+          "start": 39.025,
+          "end": 39.379
+        },
+        {
+          "text": "the",
+          "start": 39.388,
+          "end": 39.525
+        },
+        {
+          "text": "writing",
+          "start": 39.534,
+          "end": 39.943
+        },
+        {
+          "text": "of",
+          "start": 39.97,
+          "end": 40.106
+        },
+        {
+          "text": "its",
+          "start": 40.115,
+          "end": 40.197
+        },
+        {
+          "text": "Constitution.",
+          "start": 40.261,
+          "end": 41.034
+        }
+      ],
+      "t": {
+        "label:0": 39.025,
+        "react:0:0": 39.025,
+        "react:0:1": 40.261
+      }
+    },
+    {
+      "id": "art17",
+      "narration": "Article 17: untouchability is abolished.",
+      "transition": "whip",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "constitution",
+          "x": 540,
+          "y": 1360,
+          "scale": 1.4,
+          "variant": "open",
+          "text": "ARTICLE 17|Untouchability is abolished",
+          "fireOnWord": "abolished."
+        },
+        {
+          "kind": "chains",
+          "x": 200,
+          "y": 1500,
+          "scale": 0.7,
+          "behind": false,
+          "onWord": "abolished.",
+          "enter": "pop"
+        }
+      ],
+      "stamp": {
+        "text": "ABOLISHED",
+        "sub": "Article 17",
+        "onWord": "abolished.",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "gainDb": -16,
+          "onWord": "Article"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -8,
+          "onWord": "abolished."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 41.186,
+      "end": 44.555,
+      "words": [
+        {
+          "text": "Article",
+          "start": 41.306,
+          "end": 41.796
+        },
+        {
+          "text": "17:",
+          "start": 41.805,
+          "end": 42.242
+        },
+        {
+          "text": "untouchability",
+          "start": 42.513,
+          "end": 43.333
+        },
+        {
+          "text": "is",
+          "start": 43.589,
+          "end": 43.758
+        },
+        {
+          "text": "abolished.",
+          "start": 43.795,
+          "end": 44.513
+        }
+      ],
+      "t": {
+        "stamp": 43.795,
+        "fire:0": 43.795,
+        "obj:1": 43.795
+      }
+    },
+    {
+      "id": "boy2",
+      "narration": "The boy who could not touch the water...",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E8D9B8",
+        "ground": "#8A6A44"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "watertap",
+          "x": 760,
+          "y": 1310,
+          "scale": 1.1
+        }
+      ],
+      "characters": [
+        {
+          "who": "bhim",
+          "x": 420,
+          "y": 1310,
+          "scale": 1,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "hopeful",
+              "pop": false,
+              "onWord": "water..."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "water-splash",
+          "gainDb": -22,
+          "onWord": "touch"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 44.555,
+      "end": 47.095000000000006,
+      "words": [
+        {
+          "text": "The",
+          "start": 44.675,
+          "end": 44.885
+        },
+        {
+          "text": "boy",
+          "start": 44.894,
+          "end": 45.248
+        },
+        {
+          "text": "who",
+          "start": 45.257,
+          "end": 45.394
+        },
+        {
+          "text": "could",
+          "start": 45.475,
+          "end": 45.83
+        },
+        {
+          "text": "not",
+          "start": 45.839,
+          "end": 45.921
+        },
+        {
+          "text": "touch",
+          "start": 45.985,
+          "end": 46.385
+        },
+        {
+          "text": "the",
+          "start": 46.421,
+          "end": 46.703
+        },
+        {
+          "text": "water...",
+          "start": 46.712,
+          "end": 46.885
+        }
+      ],
+      "t": {
+        "react:0:0": 46.712
+      }
+    },
+    {
+      "id": "right",
+      "narration": "gave every Indian the right to it.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#9A7A4A",
+        "addDressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "watertap",
+          "x": 540,
+          "y": 1310,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "amb",
+          "x": 220,
+          "y": 1310,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "tender",
+          "react": [
+            {
+              "expression": "happy",
+              "pop": false,
+              "onWord": "right"
+            }
+          ]
+        },
+        {
+          "who": "kid1",
+          "x": 740,
+          "y": 1300,
+          "scale": 0.75,
+          "facing": "left",
+          "expression": "happy"
+        },
+        {
+          "who": "kid3",
+          "x": 900,
+          "y": 1300,
+          "scale": 0.75,
+          "facing": "left",
+          "expression": "relieved"
+        },
+        {
+          "who": "kid2",
+          "x": 380,
+          "y": 1300,
+          "scale": 0.7,
+          "facing": "right",
+          "expression": "happy"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "FOR EVERY INDIAN",
+          "title": "THE RIGHT TO WATER",
+          "onWord": "every",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "right"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 47.095000000000006,
+      "end": 49.601,
+      "words": [
+        {
+          "text": "gave",
+          "start": 47.215,
+          "end": 47.615
+        },
+        {
+          "text": "every",
+          "start": 47.694,
+          "end": 48.118
+        },
+        {
+          "text": "Indian",
+          "start": 48.127,
+          "end": 48.527
+        },
+        {
+          "text": "the",
+          "start": 48.709,
+          "end": 49
+        },
+        {
+          "text": "right",
+          "start": 49,
+          "end": 49.355
+        },
+        {
+          "text": "to",
+          "start": 49.364,
+          "end": 49.573
+        },
+        {
+          "text": "it.",
+          "start": 49.655,
+          "end": 49.691
+        }
+      ],
+      "t": {
+        "label:0": 47.694,
+        "react:0:0": 49
+      }
+    },
+    {
+      "id": "died",
+      "narration": "He died on this day, 6 December 1956.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#9A7A4A",
+        "addDressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "pedestal",
+          "x": 540,
+          "y": 1320,
+          "scale": 0.9,
+          "text": "DR B. R. AMBEDKAR"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amb",
+          "x": 540,
+          "y": 1130,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "sad",
+          "pose": "point"
+        }
+      ],
+      "stamp": {
+        "text": "6 DECEMBER 1956",
+        "onWord": "December",
+        "y": 450
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "December"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -18,
+          "onWord": "day,"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 49.601,
+      "end": 53.696000000000005,
+      "words": [
+        {
+          "text": "He",
+          "start": 49.721,
+          "end": 49.905
+        },
+        {
+          "text": "died",
+          "start": 49.915,
+          "end": 50.378
+        },
+        {
+          "text": "on",
+          "start": 50.496,
+          "end": 50.778
+        },
+        {
+          "text": "this",
+          "start": 50.787,
+          "end": 51.042
+        },
+        {
+          "text": "day,",
+          "start": 51.078,
+          "end": 51.115
+        },
+        {
+          "text": "6",
+          "start": 51.115,
+          "end": 51.836
+        },
+        {
+          "text": "December",
+          "start": 51.944,
+          "end": 52.325
+        },
+        {
+          "text": "1956.",
+          "start": 52.463,
+          "end": 53.42
+        }
+      ],
+      "t": {
+        "stamp": 51.944
+      }
+    },
+    {
+      "id": "end",
+      "narration": "India still calls him Babasaheb.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#9A7A4A",
+        "addDressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "pedestal",
+          "x": 540,
+          "y": 1320,
+          "scale": 0.9,
+          "text": "DR B. R. AMBEDKAR"
+        },
+        {
+          "kind": "flag",
+          "x": 180,
+          "y": 1100,
+          "scale": 0.8,
+          "variant": "india"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amb",
+          "x": 540,
+          "y": 1130,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "tender",
+          "pose": "point"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "marcher",
+          "x": 760,
+          "y": 1360,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 110,
+          "scale": 0.55,
+          "facing": "left",
+          "expression": "tender"
+        }
+      ],
+      "punch": {
+        "text": "BABASAHEB",
+        "onWord": "Babasaheb.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -20,
+          "onWord": "Babasaheb."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 53.696000000000005,
+      "end": 57.6,
+      "words": [
+        {
+          "text": "India",
+          "start": 53.816,
+          "end": 54.335
+        },
+        {
+          "text": "still",
+          "start": 54.502,
+          "end": 54.902
+        },
+        {
+          "text": "calls",
+          "start": 54.938,
+          "end": 55.447
+        },
+        {
+          "text": "him",
+          "start": 55.447,
+          "end": 55.556
+        },
+        {
+          "text": "Babasaheb.",
+          "start": 55.556,
+          "end": 56.685
+        }
+      ],
+      "t": {
+        "punch": 55.556
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "water-splash",
+      "at": 0.1,
+      "gainDb": -24
+    },
+    {
+      "file": "stamp",
+      "at": 1.849,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh",
+      "at": 4.44,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 6.413,
+      "gainDb": -14
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 7.481,
+      "gainDb": -24
+    },
+    {
+      "file": "scribble",
+      "at": 7.819,
+      "gainDb": -18
+    },
+    {
+      "file": "thud",
+      "at": 11.046,
+      "gainDb": -18
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 11.628,
+      "gainDb": -16
+    },
+    {
+      "file": "footstep",
+      "at": 16.208,
+      "gainDb": -16
+    },
+    {
+      "file": "water-splash",
+      "at": 16.935,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 18.892,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 20.165,
+      "gainDb": -20
+    },
+    {
+      "file": "riser-short",
+      "at": 20.567,
+      "gainDb": -16
+    },
+    {
+      "file": "pop",
+      "at": 21.945,
+      "gainDb": -14
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 22.761,
+      "gainDb": -16
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 23.691,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 24.927,
+      "gainDb": -10
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 26.947,
+      "gainDb": -18
+    },
+    {
+      "file": "record-scratch",
+      "at": 27.965,
+      "gainDb": -18
+    },
+    {
+      "file": "footsteps-march",
+      "at": 28.951,
+      "gainDb": -14
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 32.243,
+      "gainDb": -18
+    },
+    {
+      "file": "water-splash",
+      "at": 34.791,
+      "gainDb": -8
+    },
+    {
+      "file": "impact-boom",
+      "at": 34.791,
+      "gainDb": -14
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 37.279,
+      "gainDb": -18
+    },
+    {
+      "file": "scribble",
+      "at": 39.534,
+      "gainDb": -16
+    },
+    {
+      "file": "scribble",
+      "at": 41.306,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 43.795,
+      "gainDb": -8
+    },
+    {
+      "file": "water-splash",
+      "at": 45.985,
+      "gainDb": -22
+    },
+    {
+      "file": "ding",
+      "at": 49,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 51.078,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 51.944,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 55.556,
+      "gainDb": -20
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "tender",
+      "from": "tap",
+      "to": "sack",
+      "gainDb": -22,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "start": 0,
+      "end": 14.275
+    },
+    {
+      "track": "somber",
+      "from": "thirst",
+      "to": "nopeon",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 14.275,
+      "end": 20.447
+    },
+    {
+      "track": "wonder",
+      "from": "books",
+      "to": "degrees",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 20.447,
+      "end": 25.692
+    },
+    {
+      "track": "somber",
+      "from": "untouch",
+      "to": "untouch",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 25.692,
+      "end": 28.951
+    },
+    {
+      "track": "epic-tension",
+      "from": "mahad",
+      "to": "drinks",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6,
+      "start": 28.951,
+      "end": 35.546
+    },
+    {
+      "track": "triumph",
+      "from": "y1947",
+      "to": "art17",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 35.546,
+      "end": 44.555
+    },
+    {
+      "track": "tender",
+      "from": "boy2",
+      "to": "right",
+      "gainDb": -20,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "start": 44.555,
+      "end": 49.601
+    },
+    {
+      "track": "requiem",
+      "from": "died",
+      "to": "end",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 49.601,
+      "end": 57.6
+    }
+  ],
+  "audio": "reels/ambedkar/mix.wav",
+  "showSafeArea": false
+}
