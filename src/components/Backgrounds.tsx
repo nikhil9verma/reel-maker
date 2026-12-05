@@ -416,8 +416,8 @@ const Office: React.FC<{t: number; cal?: string}> = ({t, cal}) => (
       {/* calendar */}
       <rect x={860} y={420} width={150} height={190} fill="#FBF6EA" stroke={INK} strokeWidth={5} />
       <rect x={860} y={420} width={150} height={46} fill="#D7372B" stroke={INK} strokeWidth={5} />
-      <text x={935} y={560} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={84} fill={INK} textAnchor="middle">{cal ? cal.split('|')[1] : '9'}</text>
-      <text x={935} y={456} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={30} fill="#FFFFFF" textAnchor="middle">{cal ? cal.split('|')[0] : 'AUG'}</text>
+      <text x={935} y={560} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={84} fill={INK} textAnchor="middle">{cal ? cal.split('|')[1] : ''}</text>
+      <text x={935} y={456} fontFamily={'"Lilita One", "Arial Black", sans-serif'} fontSize={30} fill="#FFFFFF" textAnchor="middle">{cal ? cal.split('|')[0] : ''}</text>
       {/* floor */}
       <rect x={0} y={1300} width={1080} height={620} fill="#6E4A32" stroke={INK} strokeWidth={6} />
       {Array.from({length: 8}, (_, i) => (

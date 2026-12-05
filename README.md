@@ -39,6 +39,8 @@ chrome-headless-shell binary (the render script finds the Playwright one automat
 | `npm run render -- <id> --safe` | Draws the Instagram UI zones and 4:5 / 1:1 crops on top, for checking layout |
 | `npm run sfx` | Re-synthesise the in-house SFX and music library |
 | `node scripts/elevenlabs_audio.mjs` | Generate the ElevenLabs SFX/music listed in `audio-library/elevenlabs-manifest.json` |
+| `npm run qa -- <id>` | Sync QA: every date / number / month on screen must be said at that moment; lines that name a thing must show it; sparse scenes warn (`--strict`, `--static`). Runs automatically in `save()` and `render` |
+| `python3 scripts/asr_check.py <id> [audio]` | Speech-to-text of the real narration → `reels/<id>/asr.json`, so QA catches a take that misreads a number |
 | `npm run studio` | Remotion Studio for live preview (default props: the test reel) |
 | `npx remotion still src/index.ts CharacterSheet out/sheet.png --props='{"spec":{...}}'` | Character reference sheet |
 | `npm run test-render` | Pipeline self-test with an offline espeak voice (no API calls) |
@@ -56,6 +58,8 @@ See `reels/_test/storyboard.json` for a working example and `src/lib/types.ts` f
 - Per scene: `background`, `camera` (push-in, pull-out, pan, rise, drift, shake on a word), `characters` (expression, pose, entrance, mid-scene `react`, lip-flap with `talking`), `crowds`, `labels` (tape labels), `stamp` (the signature date stamp), `punch` (big word), `map` (land shapes, self-drawing routes, markers), `impactOnWord`, `transition` (cut, ink, whip, flash), `sfx`.
 - Automatic SFX: transitions get whooshes, stamps get the stamp hit, punches pop, impacts boom, labels/routes/markers/reactions get small cues. Set `"autoSfx": false` to turn off.
 - `keywords` / `keywordsAlt` are highlighted in captions (accent orange / teal).
+- **Set dressing** (`background.addDressing` / `background.dressing`, packs in `src/brand/dressing.json`, preview in `docs/dressing-packs.jpg`): horizon trees, grass, rocks, birds, poles, skyline, dunes, palms, distant smoke, ice floes, frames/clock/lamp/papers, ferns, vines, rain, snow, fog, fireflies, motes, embers, bubbles, sandbags, barbed wire, wave crests, rubble. Every background kind has defaults.
+- **On-screen facts come from the narration** (docs/STYLE-GUIDE.md section 15): a date, number or month on screen must be spoken while it shows. Add `"qa": "reason"` to an element only for a deliberate exception.
 
 ## Audio
 

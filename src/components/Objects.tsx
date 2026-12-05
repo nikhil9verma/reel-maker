@@ -1438,7 +1438,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       body = <Lander t={t} fire={fire} />;
       break;
     case 'newspaper':
-      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : o.variant === 'news' ? <Telegram text={o.text} header="NEWS · 2002" /> : o.variant?.startsWith('header:') ? <Telegram text={o.text} header={o.variant.slice(7)} /> : <Newspaper text={o.text} />;
+      body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : o.variant === 'news' ? <Telegram text={o.text} header="NEWS" /> : o.variant?.startsWith('header:') ? <Telegram text={o.text} header={o.variant.slice(7)} /> : <Newspaper text={o.text} />;
       break;
     case 'planet':
       body = <Planet t={tt} />;

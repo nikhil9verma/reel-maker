@@ -243,7 +243,16 @@ export interface Background {
   ground?: string;
   /** For kind=image: drawn background to use if the image could not be generated. */
   fallback?: Exclude<BackgroundKind, 'image'>;
+  /** Set dressing packs (src/brand/dressing.json): replaces the kind's defaults; 'none' = bare. */
+  dressing?: DressingPack[] | 'none';
+  /** Extra set dressing on top of the kind's defaults. */
+  addDressing?: DressingPack[];
 }
+
+export type DressingPack =
+  | 'trees' | 'palms' | 'canopy' | 'grass' | 'rocks' | 'poles' | 'skyline' | 'dunes' | 'smoke-far' | 'ice-floes'
+  | 'frames' | 'lamp' | 'papers' | 'seaweed' | 'ink-vignette' | 'debris-light' | 'birds' | 'gulls'
+  | 'ferns' | 'vines' | 'rain' | 'snowfall' | 'fog' | 'fireflies' | 'motes' | 'embers' | 'bubbles' | 'sandbags' | 'barbed' | 'waves-fg' | 'debris';
 
 export type CameraMove = 'static' | 'push-in' | 'pull-out' | 'pan-left' | 'pan-right' | 'rise' | 'drift';
 

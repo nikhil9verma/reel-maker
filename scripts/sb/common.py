@@ -41,6 +41,11 @@ def save(sb):
     check(sb)
     json.dump(sb,open(f"reels/{sb['id']}/storyboard.json",'w'),indent=1,ensure_ascii=False)
     print('saved',sb['id'],len(sb['scenes']),'scenes')
+    # sync QA: every date / number / month on screen must be in the narration of that moment
+    import subprocess, os
+    if os.environ.get('QA') != '0':
+        r = subprocess.run(['node','scripts/qa_sync.mjs',sb['id']])
+        if r.returncode: raise SystemExit('qa_sync failed: fix the FAIL lines above (or add "qa": "reason" to a deliberate element); QA=0 skips')
 
 # ---- on-screen facts must match the narration (added 2026-12-05) ----
 import re as _re
