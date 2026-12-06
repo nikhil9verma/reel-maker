@@ -12,3 +12,6 @@ Budget: at most 5% of the rules and context per week, measured as bytes added or
   - 16.6 test a concrete comment prompt (0–1 comments on every reel). Test only.
 - Repo nikhil9verma/reel-maker: docs/PERFORMANCE.md mirrors section 16.
 - Next week: check whether 16.1 holds once posting time is controlled; review 16.6 test results; revert any rule the data contradicts.
+
+## 2026-12-06 (week 2): 0% used
+- No changes. Buffer metrics had not refreshed since 2026-12-05 10:16 UTC and nothing new was posted, so there was no new evidence. Report: performance/2026-12-06-week2.md.
