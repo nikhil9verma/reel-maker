@@ -1,0 +1,622 @@
+[
+ {
+  "text": "His",
+  "start": 0.16,
+  "end": 0.56
+ },
+ {
+  "text": "hand",
+  "start": 0.56,
+  "end": 0.96
+ },
+ {
+  "text": "was",
+  "start": 0.96,
+  "end": 1.2
+ },
+ {
+  "text": "in",
+  "start": 1.2,
+  "end": 1.36
+ },
+ {
+  "text": "a",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "text": "plaster",
+  "start": 1.52,
+  "end": 2.24
+ },
+ {
+  "text": "cast.",
+  "start": 2.24,
+  "end": 3.04
+ },
+ {
+  "text": "He",
+  "start": 3.04,
+  "end": 3.2
+ },
+ {
+  "text": "went",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "text": "to",
+  "start": 3.52,
+  "end": 3.76
+ },
+ {
+  "text": "war",
+  "start": 3.76,
+  "end": 4.24
+ },
+ {
+  "text": "anyway.",
+  "start": 4.24,
+  "end": 5.14
+ },
+ {
+  "text": "October",
+  "start": 5.28,
+  "end": 5.92
+ },
+ {
+  "text": "1947,",
+  "start": 5.92,
+  "end": 6.82
+ },
+ {
+  "text": "raiders",
+  "start": 7.6,
+  "end": 8.16
+ },
+ {
+  "text": "from",
+  "start": 8.16,
+  "end": 8.4
+ },
+ {
+  "text": "Pakistan",
+  "start": 8.4,
+  "end": 9.28
+ },
+ {
+  "text": "pour",
+  "start": 9.28,
+  "end": 9.76
+ },
+ {
+  "text": "into",
+  "start": 9.76,
+  "end": 10.0
+ },
+ {
+  "text": "Kashmir.",
+  "start": 10.0,
+  "end": 10.9
+ },
+ {
+  "text": "Major",
+  "start": 11.12,
+  "end": 11.68
+ },
+ {
+  "text": "Somnath",
+  "start": 11.68,
+  "end": 12.48
+ },
+ {
+  "text": "Sharma,",
+  "start": 12.48,
+  "end": 13.2
+ },
+ {
+  "text": "24,",
+  "start": 13.2,
+  "end": 14.08
+ },
+ {
+  "text": "has",
+  "start": 14.08,
+  "end": 14.24
+ },
+ {
+  "text": "a",
+  "start": 14.24,
+  "end": 14.4
+ },
+ {
+  "text": "broken",
+  "start": 14.4,
+  "end": 14.96
+ },
+ {
+  "text": "hand",
+  "start": 14.96,
+  "end": 15.28
+ },
+ {
+  "text": "from",
+  "start": 15.28,
+  "end": 15.52
+ },
+ {
+  "text": "hockey.",
+  "start": 15.52,
+  "end": 16.32
+ },
+ {
+  "text": "He",
+  "start": 16.32,
+  "end": 16.48
+ },
+ {
+  "text": "is",
+  "start": 16.48,
+  "end": 16.64
+ },
+ {
+  "text": "told",
+  "start": 16.64,
+  "end": 16.96
+ },
+ {
+  "text": "to",
+  "start": 16.96,
+  "end": 17.2
+ },
+ {
+  "text": "stay",
+  "start": 17.2,
+  "end": 17.6
+ },
+ {
+  "text": "behind.",
+  "start": 17.6,
+  "end": 18.48
+ },
+ {
+  "text": "He",
+  "start": 18.48,
+  "end": 18.64
+ },
+ {
+  "text": "refuses.",
+  "start": 18.64,
+  "end": 19.54
+ },
+ {
+  "text": "November",
+  "start": 19.84,
+  "end": 20.48
+ },
+ {
+  "text": "3rd,",
+  "start": 20.48,
+  "end": 21.04
+ },
+ {
+  "text": "Badgam.",
+  "start": 21.04,
+  "end": 21.94
+ },
+ {
+  "text": "700",
+  "start": 22.24,
+  "end": 23.14
+ },
+ {
+  "text": "raiders",
+  "start": 23.2,
+  "end": 23.92
+ },
+ {
+  "text": "surround",
+  "start": 23.92,
+  "end": 24.4
+ },
+ {
+  "text": "his",
+  "start": 24.4,
+  "end": 24.64
+ },
+ {
+  "text": "company.",
+  "start": 24.64,
+  "end": 25.52
+ },
+ {
+  "text": "Seven",
+  "start": 25.52,
+  "end": 26.0
+ },
+ {
+  "text": "to",
+  "start": 26.0,
+  "end": 26.4
+ },
+ {
+  "text": "one.",
+  "start": 26.4,
+  "end": 27.12
+ },
+ {
+  "text": "Under",
+  "start": 27.12,
+  "end": 27.44
+ },
+ {
+  "text": "mortar",
+  "start": 27.44,
+  "end": 28.0
+ },
+ {
+  "text": "fire,",
+  "start": 28.0,
+  "end": 28.56
+ },
+ {
+  "text": "he",
+  "start": 28.56,
+  "end": 28.72
+ },
+ {
+  "text": "loads",
+  "start": 28.72,
+  "end": 29.12
+ },
+ {
+  "text": "magazines",
+  "start": 29.12,
+  "end": 29.92
+ },
+ {
+  "text": "with",
+  "start": 29.92,
+  "end": 30.16
+ },
+ {
+  "text": "one",
+  "start": 30.16,
+  "end": 30.48
+ },
+ {
+  "text": "hand",
+  "start": 30.48,
+  "end": 31.04
+ },
+ {
+  "text": "and",
+  "start": 31.04,
+  "end": 31.28
+ },
+ {
+  "text": "runs",
+  "start": 31.28,
+  "end": 31.76
+ },
+ {
+  "text": "from",
+  "start": 31.76,
+  "end": 32.0
+ },
+ {
+  "text": "trench",
+  "start": 32.0,
+  "end": 32.48
+ },
+ {
+  "text": "to",
+  "start": 32.48,
+  "end": 32.64
+ },
+ {
+  "text": "trench.",
+  "start": 32.64,
+  "end": 33.36
+ },
+ {
+  "text": "His",
+  "start": 33.36,
+  "end": 33.68
+ },
+ {
+  "text": "last",
+  "start": 33.68,
+  "end": 33.92
+ },
+ {
+  "text": "radio",
+  "start": 33.92,
+  "end": 34.56
+ },
+ {
+  "text": "message.",
+  "start": 34.56,
+  "end": 35.44
+ },
+ {
+  "text": "The",
+  "start": 35.44,
+  "end": 35.6
+ },
+ {
+  "text": "enemy",
+  "start": 35.6,
+  "end": 36.24
+ },
+ {
+  "text": "are",
+  "start": 36.24,
+  "end": 36.48
+ },
+ {
+  "text": "only",
+  "start": 36.48,
+  "end": 36.72
+ },
+ {
+  "text": "50",
+  "start": 36.72,
+  "end": 37.36
+ },
+ {
+  "text": "yards",
+  "start": 37.36,
+  "end": 37.84
+ },
+ {
+  "text": "from",
+  "start": 37.84,
+  "end": 38.08
+ },
+ {
+  "text": "us.",
+  "start": 38.08,
+  "end": 38.64
+ },
+ {
+  "text": "I",
+  "start": 38.64,
+  "end": 38.88
+ },
+ {
+  "text": "shall",
+  "start": 38.88,
+  "end": 39.2
+ },
+ {
+  "text": "not",
+  "start": 39.2,
+  "end": 39.44
+ },
+ {
+  "text": "withdraw",
+  "start": 39.44,
+  "end": 40.08
+ },
+ {
+  "text": "an",
+  "start": 40.08,
+  "end": 40.32
+ },
+ {
+  "text": "inch,",
+  "start": 40.32,
+  "end": 40.96
+ },
+ {
+  "text": "but",
+  "start": 40.96,
+  "end": 41.12
+ },
+ {
+  "text": "will",
+  "start": 41.12,
+  "end": 41.44
+ },
+ {
+  "text": "fight",
+  "start": 41.44,
+  "end": 41.76
+ },
+ {
+  "text": "to",
+  "start": 41.76,
+  "end": 42.0
+ },
+ {
+  "text": "our",
+  "start": 42.0,
+  "end": 42.32
+ },
+ {
+  "text": "last",
+  "start": 42.32,
+  "end": 42.64
+ },
+ {
+  "text": "man",
+  "start": 42.64,
+  "end": 42.96
+ },
+ {
+  "text": "and",
+  "start": 42.96,
+  "end": 43.28
+ },
+ {
+  "text": "our",
+  "start": 43.28,
+  "end": 43.52
+ },
+ {
+  "text": "last",
+  "start": 43.52,
+  "end": 43.84
+ },
+ {
+  "text": "round.",
+  "start": 43.84,
+  "end": 44.72
+ },
+ {
+  "text": "Then",
+  "start": 44.72,
+  "end": 45.12
+ },
+ {
+  "text": "a",
+  "start": 45.12,
+  "end": 45.36
+ },
+ {
+  "text": "mortar",
+  "start": 45.36,
+  "end": 45.92
+ },
+ {
+  "text": "shell",
+  "start": 45.92,
+  "end": 46.32
+ },
+ {
+  "text": "hits",
+  "start": 46.32,
+  "end": 46.72
+ },
+ {
+  "text": "the",
+  "start": 46.72,
+  "end": 46.88
+ },
+ {
+  "text": "ammunition",
+  "start": 46.88,
+  "end": 47.76
+ },
+ {
+  "text": "beside",
+  "start": 47.76,
+  "end": 48.24
+ },
+ {
+  "text": "him.",
+  "start": 48.24,
+  "end": 48.8
+ },
+ {
+  "text": "His",
+  "start": 48.8,
+  "end": 49.04
+ },
+ {
+  "text": "men",
+  "start": 49.04,
+  "end": 49.44
+ },
+ {
+  "text": "hold",
+  "start": 49.44,
+  "end": 49.84
+ },
+ {
+  "text": "for",
+  "start": 49.84,
+  "end": 50.08
+ },
+ {
+  "text": "six",
+  "start": 50.08,
+  "end": 50.48
+ },
+ {
+  "text": "hours.",
+  "start": 50.48,
+  "end": 51.28
+ },
+ {
+  "text": "Help",
+  "start": 51.28,
+  "end": 51.68
+ },
+ {
+  "text": "arrives.",
+  "start": 51.68,
+  "end": 52.56
+ },
+ {
+  "text": "Srinagar",
+  "start": 52.56,
+  "end": 53.46
+ },
+ {
+  "text": "is",
+  "start": 53.6,
+  "end": 53.76
+ },
+ {
+  "text": "saved.",
+  "start": 53.76,
+  "end": 54.56
+ },
+ {
+  "text": "He",
+  "start": 54.56,
+  "end": 54.8
+ },
+ {
+  "text": "becomes",
+  "start": 54.8,
+  "end": 55.36
+ },
+ {
+  "text": "the",
+  "start": 55.36,
+  "end": 55.68
+ },
+ {
+  "text": "first",
+  "start": 55.68,
+  "end": 56.0
+ },
+ {
+  "text": "ever",
+  "start": 56.0,
+  "end": 56.32
+ },
+ {
+  "text": "winner",
+  "start": 56.32,
+  "end": 56.8
+ },
+ {
+  "text": "of",
+  "start": 56.8,
+  "end": 56.96
+ },
+ {
+  "text": "the",
+  "start": 56.96,
+  "end": 57.12
+ },
+ {
+  "text": "Param",
+  "start": 57.12,
+  "end": 57.76
+ },
+ {
+  "text": "Vir",
+  "start": 57.76,
+  "end": 58.16
+ },
+ {
+  "text": "Chakra.",
+  "start": 58.16,
+  "end": 58.97
+ }
+]

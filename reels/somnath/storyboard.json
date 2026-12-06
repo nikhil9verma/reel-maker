@@ -1,0 +1,1256 @@
+{
+ "id": "somnath",
+ "title": "Major Somnath Sharma: plaster cast, Badgam 1947, the first Param Vir Chakra",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "plaster",
+  "war",
+  "anyway.",
+  "1947.",
+  "Raiders",
+  "Somnath",
+  "twenty-four,",
+  "hockey.",
+  "refuses.",
+  "Badgam.",
+  "hundred",
+  "Seven",
+  "fire,",
+  "one",
+  "last",
+  "fifty",
+  "inch,",
+  "round.",
+  "hits",
+  "six",
+  "saved.",
+  "first",
+  "Param"
+ ],
+ "keywordsAlt": [
+  "cast.",
+  "October",
+  "Kashmir.",
+  "broken",
+  "stay",
+  "November",
+  "surround",
+  "mortar",
+  "magazines",
+  "trench.",
+  "radio",
+  "enemy",
+  "man",
+  "shell",
+  "hours.",
+  "Srinagar",
+  "Vir",
+  "Chakra."
+ ],
+ "score": [
+  {
+   "track": "mountain",
+   "from": "hook",
+   "to": "anyway",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "epic-tension",
+   "from": "raiders",
+   "to": "refuses",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "battle",
+   "from": "badgam",
+   "to": "mortar",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "radio",
+   "to": "shell",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "hold",
+   "to": "saved",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "major": {
+   "name": "Maj. Somnath Sharma",
+   "role": "D COMPANY, KUMAON",
+   "skin": "#D9A878",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#4F4E32",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 1.06
+  },
+  "officer": {
+   "name": "Commanding officer",
+   "skin": "#C9946A",
+   "outfit": "#7E7A52",
+   "outfitDark": "#56532F",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#5A5636",
+   "hair": "short",
+   "hairColor": "#6A6A70",
+   "beard": "mustache",
+   "height": 1.08,
+   "girth": 1.08
+  },
+  "jawan": {
+   "name": "Kumaoni soldier",
+   "skin": "#B98058",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#4A4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#55553A",
+   "height": 0.96,
+   "prop": "rifle"
+  },
+  "jawan2": {
+   "name": "Kumaoni soldier",
+   "skin": "#C99A70",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#4A4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#55553A",
+   "height": 0.96,
+   "prop": "rifle",
+   "beard": "mustache"
+  },
+  "raider": {
+   "name": "Raider",
+   "skin": "#D9B08A",
+   "outfit": "#8A8070",
+   "outfitDark": "#5E5A44",
+   "trim": "#5E5A44",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#5A5A5A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 0.95,
+   "prop": "rifle"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "His hand was in a plaster cast.",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "plaster",
+     "x": 740,
+     "y": 1130,
+     "scale": 1.35,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 420,
+     "y": 1310,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "pain",
+     "react": [
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "cast."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A BROKEN HAND",
+     "title": "IN A PLASTER CAST",
+     "onWord": "plaster",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "plaster"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "anyway",
+   "narration": "He went to war anyway.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "crates",
+     "x": 820,
+     "y": 1310,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 520,
+     "y": 1310,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "walk": true,
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "anyway."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HE WENT ANYWAY",
+    "onWord": "anyway.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "anyway."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "raiders",
+   "narration": "October 1947. Raiders from Pakistan pour into Kashmir.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "raider",
+     "x": 120,
+     "y": 1300,
+     "rows": 2,
+     "cols": 5,
+     "spacingX": 170,
+     "spacingY": 50,
+     "scale": 0.65,
+     "facing": "right",
+     "march": true,
+     "expression": "angry"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "OCTOBER 1947",
+     "title": "RAIDERS POUR INTO KASHMIR",
+     "onWord": "Raiders",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "at": 0
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -20,
+     "onWord": "Kashmir."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "hockey",
+   "narration": "Major Somnath Sharma, twenty-four, has a broken hand from hockey.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#D9CFB0",
+    "ground": "#6A5A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     500,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "hockey",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.9,
+     "onWord": "hockey.",
+     "enter": "pop"
+    },
+    {
+     "kind": "plaster",
+     "x": 250,
+     "y": 1000,
+     "scale": 0.9,
+     "onWord": "broken",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 520,
+     "y": 1310,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "broken"
+      },
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "hockey."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "KUMAON REGIMENT",
+     "title": "MAJ. SOMNATH SHARMA",
+     "onWord": "Somnath",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "AGE 24",
+    "onWord": "twenty-four,",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "twenty-four,"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "hockey."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "stay",
+   "narration": "He is told to stay behind.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#D9CFB0",
+    "ground": "#6A5A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "officer",
+     "x": 760,
+     "y": 1310,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "stay"
+      }
+     ]
+    },
+    {
+     "who": "major",
+     "x": 360,
+     "y": 1310,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "behind."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -18,
+     "onWord": "behind."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "refuses",
+   "narration": "He refuses.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#D9CFB0",
+    "ground": "#6A5A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     420,
+     1050
+    ]
+   },
+   "characters": [
+    {
+     "who": "major",
+     "x": 420,
+     "y": 1310,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "arms-crossed",
+       "onWord": "refuses."
+      }
+     ]
+    },
+    {
+     "who": "officer",
+     "x": 860,
+     "y": 1310,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "refuses."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HE REFUSES",
+    "onWord": "refuses.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -18,
+     "onWord": "refuses."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "badgam",
+   "narration": "November 3rd, Badgam. Seven hundred raiders surround his company.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1420,
+     "scale": 1.3,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "jawan",
+     "x": 420,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "surround"
+      }
+     ]
+    },
+    {
+     "who": "jawan2",
+     "x": 660,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "surround"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "raider",
+     "x": 60,
+     "y": 1180,
+     "rows": 1,
+     "cols": 8,
+     "spacingX": 140,
+     "scale": 0.5,
+     "facing": "right",
+     "march": true,
+     "expression": "angry"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "NOVEMBER 3RD",
+     "title": "BADGAM",
+     "onWord": "Badgam.",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "700 RAIDERS",
+    "onWord": "hundred",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "raiders"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "hundred"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "ratio",
+   "narration": "Seven to one.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16
+   },
+   "objects": [
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1420,
+     "scale": 1.3,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "scared",
+       "pop": false,
+       "onWord": "one."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "7 TO 1",
+    "onWord": "Seven",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "Seven"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "mortar",
+   "narration": "Under mortar fire, he loads magazines with one hand, and runs from trench to trench.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08,
+    "shakeOnWord": "fire,"
+   },
+   "objects": [
+    {
+     "kind": "trench",
+     "x": 230,
+     "y": 1420,
+     "scale": 1.0,
+     "behind": false
+    },
+    {
+     "kind": "trench",
+     "x": 870,
+     "y": 1420,
+     "scale": 1.0,
+     "behind": false
+    },
+    {
+     "kind": "crates",
+     "x": 300,
+     "y": 1300,
+     "scale": 0.6
+    },
+    {
+     "kind": "burst",
+     "x": 780,
+     "y": 1100,
+     "scale": 0.8,
+     "fireOnWord": "fire,"
+    },
+    {
+     "kind": "burst",
+     "x": 200,
+     "y": 1050,
+     "scale": 0.6,
+     "fireOnWord": "runs"
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "walk": true,
+     "sweat": true,
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "runs"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "WITH ONE HAND",
+     "title": "HE LOADS MAGAZINES",
+     "onWord": "magazines",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "shell",
+     "gainDb": -10,
+     "onWord": "fire,"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -18,
+     "onWord": "loads"
+    },
+    {
+     "sfx": "shell",
+     "gainDb": -12,
+     "onWord": "runs"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "radio",
+   "narration": "His last radio message: The enemy are only fifty yards from us.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     500,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "radio",
+     "x": 780,
+     "y": 1320,
+     "scale": 0.9,
+     "variant": "on"
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1440,
+     "scale": 1.3,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 460,
+     "y": 1310,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "talking": true,
+     "sweat": true,
+     "react": [
+      {
+       "expression": "pain",
+       "onWord": "enemy"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS LAST MESSAGE",
+     "title": "ONLY 50 YARDS",
+     "onWord": "fifty",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "radio-static",
+     "gainDb": -14,
+     "onWord": "radio"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -20,
+     "onWord": "enemy"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "inch",
+   "narration": "I shall not withdraw an inch, but will fight to our last man and our last round.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "radio",
+     "x": 780,
+     "y": 1320,
+     "scale": 0.9,
+     "variant": "on"
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1440,
+     "scale": 1.3,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 460,
+     "y": 1310,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "determined",
+     "talking": true,
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "fight"
+      },
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "round."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "NOT AN INCH",
+    "onWord": "inch,",
+    "y": 470
+   },
+   "labels": [
+    {
+     "kicker": "TO OUR LAST MAN",
+     "title": "AND OUR LAST ROUND",
+     "onWord": "last",
+     "hold": 2.8,
+     "y": 620
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "radio-static",
+     "gainDb": -18,
+     "onWord": "inch,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "round."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "shell",
+   "narration": "Then a mortar shell hits the ammunition beside him.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "hits"
+   },
+   "objects": [
+    {
+     "kind": "crates",
+     "x": 640,
+     "y": 1320,
+     "scale": 0.7
+    },
+    {
+     "kind": "burst",
+     "x": 640,
+     "y": 1250,
+     "scale": 1.3,
+     "fireOnWord": "hits",
+     "behind": false
+    }
+   ],
+   "impactOnWord": "hits",
+   "whiteoutOnWord": "beside",
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "shell"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -6,
+     "onWord": "hits"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "hold",
+   "narration": "His men hold for six hours.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A7A4A",
+    "addDressing": [
+     "rocks",
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1420,
+     "scale": 1.4,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "jawan",
+     "x": 360,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true,
+     "react": [
+      {
+       "expression": "angry",
+       "pop": false,
+       "onWord": "hold"
+      }
+     ]
+    },
+    {
+     "who": "jawan2",
+     "x": 560,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "angry"
+    },
+    {
+     "who": "jawan",
+     "x": 760,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "stamp": {
+    "text": "6 HOURS",
+    "onWord": "six",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -18,
+     "onWord": "hold"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "hours."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "saved",
+   "narration": "Help arrives. Srinagar is saved.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#A88A5A",
+    "addDressing": [
+     "rocks"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "flag",
+     "x": 880,
+     "y": 1080,
+     "scale": 0.9,
+     "variant": "india"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "jawan",
+     "x": 120,
+     "y": 1310,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 170,
+     "scale": 0.75,
+     "facing": "right",
+     "march": true,
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "REINFORCEMENTS",
+     "title": "SRINAGAR IS SAVED",
+     "onWord": "Srinagar",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -16,
+     "onWord": "Help"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -18,
+     "onWord": "saved."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "end",
+   "narration": "He becomes the first ever winner of the Param Vir Chakra.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A7A4A",
+    "addDressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "pvc",
+     "x": 600,
+     "y": 1260,
+     "scale": 1.1,
+     "fireOnWord": "Param",
+     "onWord": "first",
+     "enter": "pop"
+    },
+    {
+     "kind": "plaster",
+     "x": 230,
+     "y": 1060,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "major",
+     "x": 230,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "determined",
+     "ghost": true,
+     "onWord": "winner",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE MAN WITH A HAND IN PLASTER",
+     "title": "FIRST PARAM VIR CHAKRA",
+     "onWord": "Param",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "first"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Param"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

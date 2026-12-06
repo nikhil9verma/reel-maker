@@ -22,6 +22,9 @@ export const BOX5: Record<string, [number, number]> = {
   tank: [1080, 440],
   constitution: [420, 480],
   degrees: [560, 300],
+  plaster: [340, 300],
+  hockey: [120, 420],
+  pvc: [300, 520],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -172,6 +175,50 @@ const Degrees: React.FC<{t: number; text?: string}> = ({t, text}) => {
   );
 };
 
+
+/** A forearm in a white plaster cast with a sling (Somnath Sharma's broken hand). Box 340 x 300. */
+const Plaster: React.FC<{t: number}> = ({t}) => (
+  <g transform={`rotate(${Math.sin(t * 2) * 2} 170 150)`}>
+    <path d="M 20 40 Q 170 300 320 40" fill="none" stroke="#C9C3B4" strokeWidth={26} strokeLinecap="round" />
+    <path d="M 20 40 Q 170 300 320 40" fill="none" stroke={INK} strokeWidth={4} strokeDasharray="2 0" opacity={0.0} />
+    <rect x={70} y={120} width={190} height={74} rx={30} fill="#F4F1EA" {...S} />
+    {[110, 150, 190, 230].map((x) => <path key={x} d={`M ${x} 126 l -10 62`} stroke="#D8D2C2" strokeWidth={4} />)}
+    <ellipse cx={278} cy={156} rx={30} ry={26} fill="#B98058" {...S} />
+    <path d="M 290 136 q 18 -6 22 8 M 296 156 q 18 -2 18 12" fill="none" stroke={INK} strokeWidth={5} />
+  </g>
+);
+
+/** Field hockey stick standing upright. Box 120 x 420. */
+const Hockey: React.FC = () => (
+  <g>
+    <rect x={50} y={10} width={20} height={340} rx={6} fill="#C9A23A" {...S} />
+    <rect x={50} y={10} width={20} height={90} rx={6} fill="#2B2B33" stroke={INK} strokeWidth={4} />
+    <path d="M 50 340 Q 40 410 100 405 Q 112 380 70 350 Z" fill="#C9A23A" {...S} />
+  </g>
+);
+
+/** Param Vir Chakra: bronze disc with four vajras round a central emblem, purple ribbon. fire = shine. Box 300 x 520. */
+const Pvc: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const g = fire !== undefined && t >= fire ? clamp((t - fire) / 0.6) : 0;
+  return (
+    <g>
+      {g > 0 && <circle cx={150} cy={360} r={150 + Math.sin(t * 3) * 8} fill={palette.gold} opacity={0.3 * g} />}
+      <path d="M 70 10 L 230 10 L 210 200 L 90 200 Z" fill="#6B3FA0" {...S} />
+      <rect x={110} y={196} width={80} height={30} rx={6} fill="#B07A3A" {...S} />
+      <circle cx={150} cy={360} r={130} fill="#B87A3A" {...S} />
+      <circle cx={150} cy={360} r={100} fill="none" stroke="#8A5524" strokeWidth={5} />
+      {[0, 90, 180, 270].map((a) => (
+        <g key={a} transform={`rotate(${a} 150 360)`}>
+          <path d="M 150 270 L 162 300 L 150 330 L 138 300 Z" fill="#D9A05A" stroke={INK} strokeWidth={4} />
+          <path d="M 142 286 L 158 286 M 142 314 L 158 314" stroke={INK} strokeWidth={3} />
+        </g>
+      ))}
+      <circle cx={150} cy={360} r={26} fill="#D9A05A" stroke={INK} strokeWidth={4} />
+      <circle cx={150} cy={360} r={9} fill="#8A5524" />
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -189,6 +236,12 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <Constitution t={t} fire={fire} open={o.variant === 'open'} text={o.text} />;
     case 'degrees':
       return <Degrees t={t} text={o.text} />;
+    case 'plaster':
+      return <Plaster t={t} />;
+    case 'hockey':
+      return <Hockey />;
+    case 'pvc':
+      return <Pvc t={t} fire={fire} />;
     default:
       return null;
   }
