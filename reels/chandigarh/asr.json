@@ -1,0 +1,667 @@
+[
+ {
+  "text": "Punjab",
+  "start": 0.16,
+  "end": 1.04
+ },
+ {
+  "text": "built",
+  "start": 1.04,
+  "end": 1.44
+ },
+ {
+  "text": "a",
+  "start": 1.44,
+  "end": 1.68
+ },
+ {
+  "text": "brand",
+  "start": 1.68,
+  "end": 2.16
+ },
+ {
+  "text": "new",
+  "start": 2.16,
+  "end": 2.48
+ },
+ {
+  "text": "capital.",
+  "start": 2.48,
+  "end": 3.36
+ },
+ {
+  "text": "60",
+  "start": 3.36,
+  "end": 3.76
+ },
+ {
+  "text": "years",
+  "start": 3.76,
+  "end": 4.0
+ },
+ {
+  "text": "later,",
+  "start": 4.0,
+  "end": 4.4
+ },
+ {
+  "text": "it",
+  "start": 4.4,
+  "end": 4.56
+ },
+ {
+  "text": "still",
+  "start": 4.56,
+  "end": 4.8
+ },
+ {
+  "text": "doesn't",
+  "start": 4.8,
+  "end": 5.12
+ },
+ {
+  "text": "own",
+  "start": 5.12,
+  "end": 5.28
+ },
+ {
+  "text": "it.",
+  "start": 5.28,
+  "end": 5.84
+ },
+ {
+  "text": "1947.",
+  "start": 5.84,
+  "end": 6.74
+ },
+ {
+  "text": "Partition",
+  "start": 7.2,
+  "end": 7.92
+ },
+ {
+  "text": "hands",
+  "start": 7.92,
+  "end": 8.24
+ },
+ {
+  "text": "Lahore",
+  "start": 8.24,
+  "end": 8.8
+ },
+ {
+  "text": "to",
+  "start": 8.8,
+  "end": 8.96
+ },
+ {
+  "text": "Pakistan.",
+  "start": 8.96,
+  "end": 9.68
+ },
+ {
+  "text": "Punjab",
+  "start": 9.68,
+  "end": 10.48
+ },
+ {
+  "text": "has",
+  "start": 10.48,
+  "end": 10.64
+ },
+ {
+  "text": "lost",
+  "start": 10.64,
+  "end": 10.96
+ },
+ {
+  "text": "its",
+  "start": 10.96,
+  "end": 11.12
+ },
+ {
+  "text": "capital,",
+  "start": 11.12,
+  "end": 11.84
+ },
+ {
+  "text": "so",
+  "start": 11.84,
+  "end": 12.08
+ },
+ {
+  "text": "India",
+  "start": 12.08,
+  "end": 12.56
+ },
+ {
+  "text": "builds",
+  "start": 12.56,
+  "end": 12.88
+ },
+ {
+  "text": "a",
+  "start": 12.88,
+  "end": 13.04
+ },
+ {
+  "text": "new",
+  "start": 13.04,
+  "end": 13.28
+ },
+ {
+  "text": "one,",
+  "start": 13.28,
+  "end": 13.6
+ },
+ {
+  "text": "Chandigarh.",
+  "start": 13.6,
+  "end": 14.5
+ },
+ {
+  "text": "Then",
+  "start": 14.72,
+  "end": 15.04
+ },
+ {
+  "text": "in",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "text": "1966,",
+  "start": 15.2,
+  "end": 16.1
+ },
+ {
+  "text": "Punjab",
+  "start": 16.56,
+  "end": 17.36
+ },
+ {
+  "text": "is",
+  "start": 17.36,
+  "end": 17.52
+ },
+ {
+  "text": "split",
+  "start": 17.52,
+  "end": 18.0
+ },
+ {
+  "text": "again.",
+  "start": 18.0,
+  "end": 18.48
+ },
+ {
+  "text": "Haryana",
+  "start": 18.48,
+  "end": 19.28
+ },
+ {
+  "text": "is",
+  "start": 19.28,
+  "end": 19.44
+ },
+ {
+  "text": "carved",
+  "start": 19.44,
+  "end": 19.84
+ },
+ {
+  "text": "out",
+  "start": 19.84,
+  "end": 19.92
+ },
+ {
+  "text": "of",
+  "start": 19.92,
+  "end": 20.08
+ },
+ {
+  "text": "it.",
+  "start": 20.08,
+  "end": 20.48
+ },
+ {
+  "text": "Both",
+  "start": 20.48,
+  "end": 20.8
+ },
+ {
+  "text": "states",
+  "start": 20.8,
+  "end": 21.2
+ },
+ {
+  "text": "want",
+  "start": 21.2,
+  "end": 21.52
+ },
+ {
+  "text": "Chandigarh.",
+  "start": 21.52,
+  "end": 22.42
+ },
+ {
+  "text": "So",
+  "start": 22.64,
+  "end": 22.8
+ },
+ {
+  "text": "Delhi",
+  "start": 22.8,
+  "end": 23.28
+ },
+ {
+  "text": "makes",
+  "start": 23.28,
+  "end": 23.52
+ },
+ {
+  "text": "it",
+  "start": 23.52,
+  "end": 23.68
+ },
+ {
+  "text": "a",
+  "start": 23.68,
+  "end": 23.84
+ },
+ {
+  "text": "union",
+  "start": 23.84,
+  "end": 24.32
+ },
+ {
+  "text": "territory",
+  "start": 24.32,
+  "end": 24.96
+ },
+ {
+  "text": "and",
+  "start": 24.96,
+  "end": 25.12
+ },
+ {
+  "text": "the",
+  "start": 25.12,
+  "end": 25.28
+ },
+ {
+  "text": "capital",
+  "start": 25.28,
+  "end": 25.76
+ },
+ {
+  "text": "of",
+  "start": 25.76,
+  "end": 25.92
+ },
+ {
+  "text": "both,",
+  "start": 25.92,
+  "end": 26.56
+ },
+ {
+  "text": "meant",
+  "start": 26.56,
+  "end": 26.8
+ },
+ {
+  "text": "to",
+  "start": 26.8,
+  "end": 26.96
+ },
+ {
+  "text": "be",
+  "start": 26.96,
+  "end": 27.04
+ },
+ {
+  "text": "temporary.",
+  "start": 27.04,
+  "end": 27.94
+ },
+ {
+  "text": "In",
+  "start": 28.0,
+  "end": 28.16
+ },
+ {
+  "text": "1970,",
+  "start": 28.16,
+  "end": 29.06
+ },
+ {
+  "text": "Indira",
+  "start": 29.12,
+  "end": 29.84
+ },
+ {
+  "text": "Gandhi",
+  "start": 29.84,
+  "end": 30.24
+ },
+ {
+  "text": "announces",
+  "start": 30.24,
+  "end": 30.64
+ },
+ {
+  "text": "that",
+  "start": 30.64,
+  "end": 30.72
+ },
+ {
+  "text": "Chandigarh",
+  "start": 30.72,
+  "end": 31.52
+ },
+ {
+  "text": "will",
+  "start": 31.52,
+  "end": 31.68
+ },
+ {
+  "text": "go",
+  "start": 31.68,
+  "end": 31.76
+ },
+ {
+  "text": "to",
+  "start": 31.76,
+  "end": 31.92
+ },
+ {
+  "text": "Punjab.",
+  "start": 31.92,
+  "end": 32.8
+ },
+ {
+  "text": "It",
+  "start": 32.8,
+  "end": 33.04
+ },
+ {
+  "text": "never",
+  "start": 33.04,
+  "end": 33.28
+ },
+ {
+  "text": "does.",
+  "start": 33.28,
+  "end": 33.84
+ },
+ {
+  "text": "In",
+  "start": 33.84,
+  "end": 34.08
+ },
+ {
+  "text": "1985,",
+  "start": 34.08,
+  "end": 34.98
+ },
+ {
+  "text": "Rajiv",
+  "start": 35.36,
+  "end": 36.0
+ },
+ {
+  "text": "Gandhi",
+  "start": 36.0,
+  "end": 36.4
+ },
+ {
+  "text": "signs",
+  "start": 36.4,
+  "end": 36.64
+ },
+ {
+  "text": "an",
+  "start": 36.64,
+  "end": 36.8
+ },
+ {
+  "text": "accord",
+  "start": 36.8,
+  "end": 37.12
+ },
+ {
+  "text": "with",
+  "start": 37.12,
+  "end": 37.28
+ },
+ {
+  "text": "Sant",
+  "start": 37.28,
+  "end": 37.76
+ },
+ {
+  "text": "Longawal.",
+  "start": 37.76,
+  "end": 38.48
+ },
+ {
+  "text": "The",
+  "start": 38.48,
+  "end": 38.64
+ },
+ {
+  "text": "handover",
+  "start": 38.64,
+  "end": 39.04
+ },
+ {
+  "text": "date?",
+  "start": 39.04,
+  "end": 39.52
+ },
+ {
+  "text": "January",
+  "start": 39.52,
+  "end": 40.08
+ },
+ {
+  "text": "26th,",
+  "start": 40.08,
+  "end": 40.98
+ },
+ {
+  "text": "1986.",
+  "start": 41.04,
+  "end": 41.94
+ },
+ {
+  "text": "That",
+  "start": 42.4,
+  "end": 42.64
+ },
+ {
+  "text": "date",
+  "start": 42.64,
+  "end": 42.88
+ },
+ {
+  "text": "passes",
+  "start": 42.88,
+  "end": 43.36
+ },
+ {
+  "text": "too.",
+  "start": 43.36,
+  "end": 43.92
+ },
+ {
+  "text": "In",
+  "start": 43.92,
+  "end": 44.16
+ },
+ {
+  "text": "2025,",
+  "start": 44.16,
+  "end": 45.06
+ },
+ {
+  "text": "Delhi",
+  "start": 45.28,
+  "end": 45.76
+ },
+ {
+  "text": "moves",
+  "start": 45.76,
+  "end": 46.08
+ },
+ {
+  "text": "to",
+  "start": 46.08,
+  "end": 46.24
+ },
+ {
+  "text": "change",
+  "start": 46.24,
+  "end": 46.56
+ },
+ {
+  "text": "how",
+  "start": 46.56,
+  "end": 46.72
+ },
+ {
+  "text": "the",
+  "start": 46.72,
+  "end": 46.88
+ },
+ {
+  "text": "city",
+  "start": 46.88,
+  "end": 47.12
+ },
+ {
+  "text": "is",
+  "start": 47.12,
+  "end": 47.28
+ },
+ {
+  "text": "run.",
+  "start": 47.28,
+  "end": 47.76
+ },
+ {
+  "text": "Punjab",
+  "start": 47.76,
+  "end": 48.48
+ },
+ {
+  "text": "erupts",
+  "start": 48.48,
+  "end": 48.96
+ },
+ {
+  "text": "and",
+  "start": 48.96,
+  "end": 49.12
+ },
+ {
+  "text": "Delhi",
+  "start": 49.12,
+  "end": 49.52
+ },
+ {
+  "text": "backs",
+  "start": 49.52,
+  "end": 49.84
+ },
+ {
+  "text": "off.",
+  "start": 49.84,
+  "end": 50.32
+ },
+ {
+  "text": "60",
+  "start": 50.32,
+  "end": 50.88
+ },
+ {
+  "text": "years",
+  "start": 50.88,
+  "end": 51.12
+ },
+ {
+  "text": "on,",
+  "start": 51.12,
+  "end": 51.6
+ },
+ {
+  "text": "one",
+  "start": 51.6,
+  "end": 52.0
+ },
+ {
+  "text": "city",
+  "start": 52.0,
+  "end": 52.4
+ },
+ {
+  "text": "is",
+  "start": 52.4,
+  "end": 52.64
+ },
+ {
+  "text": "still",
+  "start": 52.64,
+  "end": 52.8
+ },
+ {
+  "text": "the",
+  "start": 52.8,
+  "end": 52.96
+ },
+ {
+  "text": "capital",
+  "start": 52.96,
+  "end": 53.36
+ },
+ {
+  "text": "of",
+  "start": 53.36,
+  "end": 53.6
+ },
+ {
+  "text": "two",
+  "start": 53.6,
+  "end": 53.84
+ },
+ {
+  "text": "states",
+  "start": 53.84,
+  "end": 54.32
+ },
+ {
+  "text": "and",
+  "start": 54.32,
+  "end": 54.56
+ },
+ {
+  "text": "it",
+  "start": 54.56,
+  "end": 54.72
+ },
+ {
+  "text": "belongs",
+  "start": 54.72,
+  "end": 55.12
+ },
+ {
+  "text": "to",
+  "start": 55.12,
+  "end": 55.28
+ },
+ {
+  "text": "neither.",
+  "start": 55.28,
+  "end": 55.93
+ }
+]

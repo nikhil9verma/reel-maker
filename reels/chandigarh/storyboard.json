@@ -1,0 +1,1423 @@
+{
+ "id": "chandigarh",
+ "title": "Chandigarh: why Punjab and Haryana still share one capital",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "brand-new",
+  "capital.",
+  "Sixty",
+  "own",
+  "1947.",
+  "Lahore",
+  "lost",
+  "Chandigarh.",
+  "1966,",
+  "split",
+  "Haryana",
+  "Both",
+  "Union",
+  "temporary.",
+  "1970,",
+  "Indira",
+  "never",
+  "1985,",
+  "accord",
+  "January",
+  "1986.",
+  "passes",
+  "2025,",
+  "erupts,",
+  "backs",
+  "two",
+  "neither."
+ ],
+ "keywordsAlt": [
+  "Punjab",
+  "still",
+  "Partition",
+  "Pakistan.",
+  "builds",
+  "again.",
+  "carved",
+  "want",
+  "Territory,",
+  "both.",
+  "announces",
+  "Punjab.",
+  "Rajiv",
+  "Longowal.",
+  "handover",
+  "date",
+  "change",
+  "run.",
+  "city",
+  "states,"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "build",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "split",
+   "to": "temp",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "mischief",
+   "from": "indira",
+   "to": "passes",
+   "gainDb": -22,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tension-drone",
+   "from": "now",
+   "to": "erupts",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "punjabi": {
+   "name": "Punjabi farmer",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#E8A030",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "refugee": {
+   "name": "Refugee",
+   "skin": "#C99A70",
+   "outfit": "#8A7A6A",
+   "outfitDark": "#5E5244",
+   "trim": "#E8A030",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "haryanvi": {
+   "name": "Haryanvi farmer",
+   "skin": "#C08A60",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#6A4A2A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "beard": "mustache",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "indira": {
+   "name": "Indira Gandhi",
+   "role": "PRIME MINISTER",
+   "skin": "#D9B08A",
+   "outfit": "#C8643A",
+   "outfitDark": "#8A3E22",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#3A3A40",
+   "height": 0.95
+  },
+  "rajiv": {
+   "name": "Rajiv Gandhi",
+   "role": "PRIME MINISTER",
+   "skin": "#E0B890",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#3A3A40",
+   "height": 1.05
+  },
+  "longowal": {
+   "name": "Sant Longowal",
+   "role": "AKALI DAL",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#2F4A8A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#2F4A8A",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#E8E4DA",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Punjab built a brand-new capital.",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95,
+     "onWord": "brand-new",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "capital."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "PUNJAB",
+     "title": "A BRAND-NEW CAPITAL",
+     "onWord": "capital.",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "capital."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "twist",
+   "narration": "Sixty years later, it still doesn't own it.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95,
+     "fireOnWord": "own",
+     "text": "PUNJAB|HARYANA"
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "still"
+      },
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "own"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "60 YEARS LATER",
+    "onWord": "Sixty",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -18,
+     "onWord": "still"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "own"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "partition",
+   "narration": "1947. Partition hands Lahore to Pakistan.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     960
+    ]
+   },
+   "objects": [
+    {
+     "kind": "punjabmap",
+     "x": 540,
+     "y": 1440,
+     "scale": 0.95,
+     "fireOnWord": "Partition",
+     "text": "PAKISTAN|INDIA"
+    }
+   ],
+   "characters": [
+    {
+     "who": "refugee",
+     "x": 180,
+     "y": 1600,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "onWord": "Lahore"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1947",
+     "title": "PARTITION",
+     "onWord": "1947.",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "Pakistan."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "lost",
+   "narration": "Punjab has lost its capital.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "crates",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.6
+    },
+    {
+     "kind": "cart",
+     "x": 260,
+     "y": 1320,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "onWord": "capital."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "NO CAPITAL",
+    "onWord": "lost",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "lost"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "build",
+   "narration": "So India builds a new one: Chandigarh.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "openhand",
+     "x": 880,
+     "y": 1320,
+     "scale": 0.8,
+     "onWord": "Chandigarh.",
+     "enter": "pop"
+    },
+    {
+     "kind": "capitol",
+     "x": 440,
+     "y": 1300,
+     "scale": 0.75,
+     "onWord": "builds",
+     "enter": "pop"
+    },
+    {
+     "kind": "crates",
+     "x": 140,
+     "y": 1330,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 140,
+     "y": 1340,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Chandigarh."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A NEW CITY",
+     "title": "CHANDIGARH",
+     "onWord": "Chandigarh.",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "builds"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Chandigarh."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "split",
+   "narration": "Then, in 1966, Punjab is split again.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     960
+    ]
+   },
+   "objects": [
+    {
+     "kind": "statemap",
+     "x": 540,
+     "y": 1440,
+     "scale": 0.95,
+     "fireOnWord": "split"
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1640,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "split"
+      }
+     ]
+    },
+    {
+     "who": "haryanvi",
+     "x": 880,
+     "y": 1640,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "split"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1966",
+     "title": "PUNJAB SPLIT AGAIN",
+     "onWord": "1966,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -16,
+     "onWord": "Then,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "split"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "haryana",
+   "narration": "Haryana is carved out of it.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     640,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "statemap",
+     "x": 540,
+     "y": 1440,
+     "scale": 0.95,
+     "variant": "drawn"
+    }
+   ],
+   "characters": [
+    {
+     "who": "haryanvi",
+     "x": 850,
+     "y": 1640,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "determined",
+     "onWord": "Haryana",
+     "enter": "pop"
+    },
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1640,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "skeptical"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "carved"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "want",
+   "narration": "Both states want Chandigarh.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "want"
+      }
+     ]
+    },
+    {
+     "who": "haryanvi",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "want"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "BOTH WANT IT",
+    "onWord": "Both",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "onWord": "Both"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Chandigarh."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "ut",
+   "narration": "So Delhi makes it a Union Territory, and the capital of both.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    },
+    {
+     "kind": "flag",
+     "x": 540,
+     "y": 880,
+     "scale": 0.7,
+     "variant": "india",
+     "onWord": "Union",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 170,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "skeptical"
+    },
+    {
+     "who": "haryanvi",
+     "x": 910,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "RUN BY DELHI",
+     "title": "UNION TERRITORY",
+     "onWord": "Territory,",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Territory,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "temp",
+   "narration": "Meant to be temporary.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     950
+    ]
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 170,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "smug",
+       "pose": "shrug",
+       "onWord": "temporary."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "TEMPORARY",
+    "onWord": "temporary.",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "temporary."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "indira",
+   "narration": "In 1970, Indira Gandhi announces that Chandigarh will go to Punjab.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     480,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 720,
+     "y": 1330,
+     "scale": 0.8
+    },
+    {
+     "kind": "newspaper",
+     "x": 760,
+     "y": 1180,
+     "scale": 0.5,
+     "variant": "header:ANNOUNCEMENT",
+     "text": "CHANDIGARH|TO PUNJAB",
+     "onWord": "announces",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "indira",
+     "x": 380,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "talking": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "announces"
+      },
+      {
+       "expression": "happy",
+       "onWord": "Punjab."
+      }
+     ]
+    },
+    {
+     "who": "punjabi",
+     "x": 900,
+     "y": 1340,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "announces"
+      },
+      {
+       "expression": "happy",
+       "onWord": "Punjab."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1970",
+     "title": "INDIRA GANDHI",
+     "onWord": "Indira",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "announces"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "Punjab."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "never",
+   "narration": "It never does.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "never"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "IT NEVER DOES",
+    "onWord": "never",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "sad-trombone",
+     "gainDb": -20,
+     "onWord": "never"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "accord",
+   "narration": "In 1985, Rajiv Gandhi signs an accord with Sant Longowal.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.9
+    },
+    {
+     "kind": "newspaper",
+     "x": 540,
+     "y": 1180,
+     "scale": 0.5,
+     "variant": "header:ACCORD",
+     "text": "RAJIV|LONGOWAL",
+     "onWord": "accord",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "rajiv",
+     "x": 250,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "signs"
+      }
+     ]
+    },
+    {
+     "who": "longowal",
+     "x": 830,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Longowal."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1985",
+     "title": "RAJIV GANDHI AND SANT LONGOWAL",
+     "onWord": "Rajiv",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "signs"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "accord"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "date",
+   "narration": "The handover date: January 26th, 1986.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "1986."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "JAN 26, 1986",
+    "onWord": "January",
+    "y": 560
+   },
+   "labels": [
+    {
+     "kicker": "THE HANDOVER",
+     "title": "DATE",
+     "onWord": "handover",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -14,
+     "onWord": "handover"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "January"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "passes",
+   "narration": "That date passes too.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A8A5A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 200,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "passes"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "IT PASSES TOO",
+    "onWord": "passes",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "That"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "too."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "now",
+   "narration": "In 2025, Delhi moves to change how the city is run.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE0EA",
+    "ground": "#B8A878",
+    "addDressing": [
+     "skyline"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    },
+    {
+     "kind": "newspaper",
+     "x": 820,
+     "y": 950,
+     "scale": 0.55,
+     "variant": "header:NEWS",
+     "text": "CHANDIGARH|CHANGE?",
+     "onWord": "change",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 180,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "change"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "2025",
+     "title": "DELHI MOVES",
+     "onWord": "2025,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "change"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "erupts",
+   "narration": "Punjab erupts, and Delhi backs off.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "erupts,"
+   },
+   "crowds": [
+    {
+     "who": "punjabi",
+     "x": 100,
+     "y": 1320,
+     "rows": 2,
+     "cols": 5,
+     "spacingX": 200,
+     "spacingY": 60,
+     "scale": 0.7,
+     "facing": "right",
+     "march": true,
+     "expression": "angry"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 900,
+     "y": 1000,
+     "scale": 0.7,
+     "variant": "india"
+    }
+   ],
+   "punch": {
+    "text": "PUNJAB ERUPTS",
+    "onWord": "erupts,",
+    "y": 470
+   },
+   "labels": [
+    {
+     "kicker": "DELHI",
+     "title": "BACKS OFF",
+     "onWord": "backs",
+     "hold": 2.0,
+     "y": 640
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "onWord": "erupts,"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "backs"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "end",
+   "narration": "Sixty years on, one city is still the capital of two states, and it belongs to neither.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A7A4A",
+    "addDressing": [
+     "birds",
+     "skyline"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95,
+     "fireOnWord": "two",
+     "text": "PUNJAB|HARYANA"
+    }
+   ],
+   "characters": [
+    {
+     "who": "punjabi",
+     "x": 170,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "neither."
+      }
+     ]
+    },
+    {
+     "who": "haryanvi",
+     "x": 910,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "neither."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "BELONGS TO NEITHER",
+    "onWord": "neither.",
+    "y": 470
+   },
+   "labels": [
+    {
+     "kicker": "60 YEARS ON",
+     "title": "ONE CITY, TWO STATES",
+     "onWord": "Sixty",
+     "hold": 2.8,
+     "y": 640
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "city"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "neither."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

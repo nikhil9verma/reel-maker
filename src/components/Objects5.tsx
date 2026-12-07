@@ -25,6 +25,9 @@ export const BOX5: Record<string, [number, number]> = {
   plaster: [340, 300],
   hockey: [120, 420],
   pvc: [300, 520],
+  capitol: [1000, 560],
+  openhand: [300, 480],
+  statemap: [1000, 1000],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -219,6 +222,74 @@ const Pvc: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   );
 };
 
+
+/** Chandigarh's Capitol: the Assembly (brise-soleil grid, curved tower, pyramid) and the Open Hand on its mast.
+ *  fireOnWord draws a red dashed line down the middle; text "LEFT|RIGHT" labels the halves after it. Box 1000 x 560. */
+const Capitol: React.FC<{t: number; fire?: number; text?: string}> = ({t, fire, text}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.9) : 0;
+  const [l, r] = (text ?? '|').split('|');
+  const sway = Math.sin(t * 0.8) * 6;
+  return (
+    <g>
+      <rect x={60} y={300} width={760} height={240} fill="#D8D2C4" {...S} />
+      {Array.from({length: 13}, (_, i) => <path key={i} d={`M ${100 + i * 56} 320 V 520`} stroke="#9A9486" strokeWidth={5} />)}
+      {[360, 420, 480].map((y) => <path key={y} d={`M 70 ${y} H 810`} stroke="#9A9486" strokeWidth={5} />)}
+      <path d="M 40 300 Q 440 250 840 300 L 840 320 L 40 320 Z" fill="#C4BDAE" {...S} />
+      <path d="M 310 300 Q 340 230 316 170 L 424 150 Q 404 230 430 300 Z" fill="#E6E0D2" {...S} />
+      <path d="M 300 176 L 440 146" stroke={INK} strokeWidth={8} />
+      {[110, 230, 590, 710].map((x) => <path key={x} d={`M ${x} 540 V 430`} stroke={INK} strokeWidth={8} />)}
+      <path d="M 80 430 Q 160 380 240 420 Q 280 440 300 400 L 300 440 L 80 440 Z" fill="#B8B0A0" {...S} />
+      <path d="M 560 400 Q 600 440 640 420 Q 720 380 790 430 L 790 440 L 560 440 Z" fill="#B8B0A0" {...S} />
+      <path d="M 560 300 L 620 200 L 680 300 Z" fill="#E6E0D2" {...S} />
+      <rect x={380} y={430} width={120} height={110} fill="#3A3E44" {...S} />
+      <path d="M 900 540 V 200" stroke={INK} strokeWidth={10} />
+      <g transform={`rotate(${sway} 900 200)`}>
+        <path d="M 850 200 L 850 120 Q 850 100 866 100 L 866 70 Q 866 56 880 56 Q 894 56 894 70 L 894 60 Q 894 46 908 46 Q 922 46 922 62 L 922 76 Q 922 64 936 64 Q 950 64 950 80 L 950 200 Z" fill="#E6E0D2" {...S} />
+      </g>
+      {k > 0 && <path d="M 440 0 L 440 560" stroke={palette.stampRed} strokeWidth={12} strokeDasharray="34 22" opacity={k} />}
+      {k >= 1 && l && <text x={240} y={250} textAnchor="middle" fontFamily={HEAD} fontSize={58} fill="#2F6B45" stroke={INK} strokeWidth={2}>{l}</text>}
+      {k >= 1 && r && <text x={660} y={250} textAnchor="middle" fontFamily={HEAD} fontSize={58} fill="#C8643A" stroke={INK} strokeWidth={2}>{r}</text>}
+    </g>
+  );
+};
+
+/** The Open Hand monument alone: a big raised palm on a mast that turns in the wind. Box 300 x 480. */
+const OpenHand: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 150 480 V 230" stroke={INK} strokeWidth={14} />
+    <g transform={`rotate(${Math.sin(t * 0.8) * 7} 150 230)`}>
+      <path d="M 60 240 L 60 110 Q 60 86 84 86 L 84 50 Q 84 26 108 26 Q 132 26 132 50 L 132 34 Q 132 10 156 10 Q 180 10 180 34 L 180 54 Q 180 32 204 32 Q 228 32 228 56 L 228 130 Q 250 110 268 124 Q 282 136 266 160 L 228 240 Z" fill="#E6E0D2" {...S} />
+    </g>
+  </g>
+);
+
+/** 1966 Punjab map: one state outline, fireOnWord draws the new borders and reveals PUNJAB / HARYANA / HIMACHAL,
+ *  with Chandigarh starred where they meet. variant 'drawn' = already split. Box 1000 x 1000. */
+const StateMap: React.FC<{t: number; fire?: number; drawn?: boolean}> = ({t, fire, drawn}) => {
+  const k = drawn ? 1 : fire !== undefined && t >= fire ? clamp((t - fire) / 1.4) : 0;
+  const OUT = 'M 140 200 L 460 90 L 720 120 L 900 300 L 880 560 L 760 860 L 520 940 L 300 820 L 120 560 Z';
+  const f = (c: string, base: string) => (k >= 1 ? c : base);
+  return (
+    <g>
+      <path d={OUT} fill="#EAD9B4" {...S} />
+      {k > 0 && <path d="M 140 200 L 460 90 L 720 120 L 900 300 L 620 420 L 520 380 Z" fill={f('#CFE0EA', '#EAD9B4')} opacity={k} />}
+      {k > 0 && <path d="M 520 380 L 620 420 L 900 300 L 880 560 L 760 860 L 520 940 L 560 600 Z" fill={f('#F0C9A0', '#EAD9B4')} opacity={k} />}
+      {k > 0 && <path d="M 140 200 L 520 380 L 560 600 L 520 940 L 300 820 L 120 560 Z" fill={f('#BFD9A8', '#EAD9B4')} opacity={k} />}
+      <path d={OUT} fill="none" {...S} />
+      {k > 0 && <path d="M 140 200 L 520 380 L 620 420 L 900 300 M 520 380 L 560 600 L 520 940" fill="none" stroke={palette.stampRed} strokeWidth={10} strokeDasharray={`${1500 * k} 1500`} />}
+      {k >= 1 && (
+        <g fontFamily={HEAD} fontSize={56} stroke={INK} strokeWidth={2}>
+          <text x={320} y={600} textAnchor="middle" fill="#2F6B45">PUNJAB</text>
+          <text x={720} y={640} textAnchor="middle" fill="#C8643A">HARYANA</text>
+          <text x={560} y={250} textAnchor="middle" fill="#3E6A8A">HIMACHAL</text>
+        </g>
+      )}
+      <path d="M 540 360 l 12 26 l 28 4 l -20 20 l 5 28 l -25 -13 l -25 13 l 5 -28 l -20 -20 l 28 -4 Z" fill="#E2BE52" {...S} transform={`rotate(${Math.sin(t * 2) * 4} 540 400)`} />
+      <text x={600} y={470} fontFamily={HEAD} fontSize={40} fill={INK}>CHANDIGARH</text>
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -242,6 +313,12 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <Hockey />;
     case 'pvc':
       return <Pvc t={t} fire={fire} />;
+    case 'capitol':
+      return <Capitol t={t} fire={fire} text={o.text} />;
+    case 'openhand':
+      return <OpenHand t={t} />;
+    case 'statemap':
+      return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:
       return null;
   }

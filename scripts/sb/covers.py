@@ -33,3 +33,4 @@ cover('radcliffe-line',dict(kind='parchment'),[O('punjabmap',540,1880,scale=0.95
 print('ok')
 cover('ambedkar',dict(kind='sunset',ground='#9A7A4A'),[O('watertap',820,1840,scale=1.0)],[C('amb',420,1840,1.4,'right','determined')],'Not allowed|to touch water','Ambedkar · architect of the Constitution')
 cover('somnath',dict(kind='sunset',ground='#8A7A4A'),[O('plaster',800,1560,scale=1.1),O('trench',540,1900,scale=1.2)],[C('major',400,1840,1.4,'right','determined')],'His hand was|in plaster','He went to war anyway · Badgam 1947')
+cover('chandigarh',dict(kind='sunset',ground='#9A7A4A'),[O('capitol',540,1560,scale=0.9,fireAt=0,text='PUNJAB|HARYANA')],[C('punjabi',220,1840,1.2,'right','skeptical'),C('haryanvi',860,1840,1.2,'left','skeptical')],'One capital,|two states','Chandigarh · since 1966')
