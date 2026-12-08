@@ -1,0 +1,1057 @@
+{
+ "id": "galwan",
+ "title": "Galwan 2020: twenty soldiers died and not one bullet was fired",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "Twenty",
+  "bullet",
+  "2020.",
+  "Galwan",
+  "fourteen",
+  "Colonel",
+  "Chinese",
+  "hasn't.",
+  "fire.",
+  "rocks,",
+  "clubs,",
+  "barbed",
+  "dark,",
+  "freezing",
+  "hours.",
+  "Wounded,",
+  "leading",
+  "twenty",
+  "dead,",
+  "four",
+  "first",
+  "forty-five",
+  "Maha",
+  "Chakra."
+ ],
+ "keywordsAlt": [
+  "soldiers",
+  "battle",
+  "June",
+  "Ladakh,",
+  "removed,",
+  "agreed.",
+  "border",
+  "fight,",
+  "wire.",
+  "river,",
+  "men.",
+  "morning,",
+  "Babu.",
+  "admits",
+  "deadly",
+  "clash",
+  "awarded",
+  "Vir"
+ ],
+ "score": [
+  {
+   "track": "mountain",
+   "from": "hook",
+   "to": "errand",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "tension-drone",
+   "from": "hasnt",
+   "to": "rule",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "battle",
+   "from": "weapons",
+   "to": "wounded",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "dead",
+   "to": "first",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "jawan": {
+   "name": "Indian soldier",
+   "skin": "#B98058",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#4A4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#55553A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96
+  },
+  "jawan2": {
+   "name": "Indian soldier",
+   "skin": "#C99A70",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#4A4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#55553A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96,
+   "beard": "mustache"
+  },
+  "colonel": {
+   "name": "Col. B. Santosh Babu",
+   "skin": "#B88A60",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#4F4E32",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 1.04,
+   "role": "BIHAR REGIMENT",
+   "beard": "mustache"
+  },
+  "pla": {
+   "name": "Chinese soldier",
+   "skin": "#E0C29A",
+   "outfit": "#4E6B3A",
+   "outfitDark": "#344A26",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "ushanka",
+   "headgearColor": "#3E5A2E",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96
+  },
+  "jawanR": {
+   "name": "Indian soldier",
+   "skin": "#B98058",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#4A4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#55553A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96,
+   "prop": "rod"
+  },
+  "plaR": {
+   "name": "Chinese soldier",
+   "skin": "#E0C29A",
+   "outfit": "#4E6B3A",
+   "outfitDark": "#344A26",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "ushanka",
+   "headgearColor": "#3E5A2E",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96,
+   "prop": "rod"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Twenty Indian soldiers died in a battle where not one bullet was fired.",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "clubs",
+     "x": 760,
+     "y": 1330,
+     "scale": 1.0,
+     "onWord": "battle",
+     "enter": "pop"
+    },
+    {
+     "kind": "moon",
+     "x": 820,
+     "y": 500,
+     "scale": 0.35
+    }
+   ],
+   "characters": [
+    {
+     "who": "jawan",
+     "x": 330,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "bullet"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "20 SOLDIERS",
+    "onWord": "Twenty",
+    "y": 760
+   },
+   "punch": {
+    "text": "NOT ONE BULLET",
+    "onWord": "bullet",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Twenty"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "bullet"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "where",
+   "narration": "June 15th, 2020. Galwan Valley, Ladakh, fourteen thousand feet up.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.0
+    },
+    {
+     "kind": "boulder",
+     "x": 200,
+     "y": 1330,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "jawan",
+     "x": 560,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "determined",
+     "walk": true
+    },
+    {
+     "who": "jawan2",
+     "x": 760,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "determined",
+     "walk": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "JUNE 15TH, 2020",
+     "title": "GALWAN VALLEY, LADAKH",
+     "onWord": "Galwan",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "14,000 FT",
+    "onWord": "fourteen",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -18,
+     "onWord": "Galwan"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "fourteen"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "errand",
+   "narration": "Colonel Santosh Babu goes to check that a Chinese post has been removed, as agreed.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.0
+    },
+    {
+     "kind": "tent",
+     "x": 860,
+     "y": 1320,
+     "scale": 0.7,
+     "onWord": "Chinese",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "colonel",
+     "x": 380,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "walk": true,
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "removed,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "INDIAN ARMY",
+     "title": "COL. SANTOSH BABU",
+     "onWord": "Santosh",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -18,
+     "onWord": "Colonel"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "Chinese"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "hasnt",
+   "narration": "It hasn't.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     760,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "tent",
+     "x": 760,
+     "y": 1320,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "colonel",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "hasn't."
+      }
+     ]
+    },
+    {
+     "who": "pla",
+     "x": 820,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "smug"
+    }
+   ],
+   "punch": {
+    "text": "IT HASN'T",
+    "onWord": "hasn't.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -18,
+     "onWord": "hasn't."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "rule",
+   "narration": "Under border agreements, neither side opens fire.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "colonel",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "angry"
+    },
+    {
+     "who": "pla",
+     "x": 780,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BORDER AGREEMENTS",
+     "title": "NO FIRING",
+     "onWord": "fire.",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "onWord": "border"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "fire."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "weapons",
+   "narration": "So when the talks turn into a fight, they fight with rocks, clubs, and rods wrapped in barbed wire.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "dawn"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "fight,"
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "clubs",
+     "x": 540,
+     "y": 1340,
+     "scale": 1.1,
+     "fireOnWord": "clubs,",
+     "onWord": "rocks,",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "jawanR",
+     "x": 180,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "fight,"
+      }
+     ]
+    },
+    {
+     "who": "plaR",
+     "x": 900,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "fight,"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "ROCKS. CLUBS. BARBED WIRE.",
+    "onWord": "barbed",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "sword-clash",
+     "gainDb": -12,
+     "onWord": "fight,"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "rocks,"
+    },
+    {
+     "sfx": "chain-clank",
+     "gainDb": -12,
+     "onWord": "barbed"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "hours",
+   "narration": "In the dark, beside a freezing river, it goes on for hours.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08,
+    "shakeOnWord": "hours."
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.0
+    },
+    {
+     "kind": "moon",
+     "x": 860,
+     "y": 480,
+     "scale": 0.35
+    }
+   ],
+   "crowds": [
+    {
+     "who": "jawanR",
+     "x": 90,
+     "y": 1330,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 150,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "angry"
+    },
+    {
+     "who": "plaR",
+     "x": 640,
+     "y": 1330,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 150,
+     "scale": 0.75,
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "IN THE DARK",
+     "title": "A FREEZING RIVER",
+     "onWord": "freezing",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "water-splash",
+     "gainDb": -14,
+     "onWord": "river,"
+    },
+    {
+     "sfx": "sword-clash",
+     "gainDb": -14,
+     "onWord": "hours."
+    },
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "at": 0
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "wounded",
+   "narration": "Wounded, the Colonel keeps leading his men.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     440,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "colonel",
+     "x": 440,
+     "y": 1330,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "pain",
+     "bandage": true,
+     "sweat": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "leading"
+      }
+     ]
+    },
+    {
+     "who": "jawan2",
+     "x": 780,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "punch": {
+    "text": "HE KEEPS LEADING",
+    "onWord": "leading",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "Wounded,"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "keeps"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "dead",
+   "narration": "By morning, twenty Indian soldiers are dead, including Colonel Babu.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "snow",
+    "color": "dawn"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "flag",
+     "x": 540,
+     "y": 1060,
+     "scale": 0.8,
+     "variant": "india"
+    }
+   ],
+   "characters": [
+    {
+     "who": "jawan",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true
+    },
+    {
+     "who": "jawan2",
+     "x": 780,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "grief",
+     "tears": true
+    }
+   ],
+   "stamp": {
+    "text": "20 DEAD",
+    "onWord": "twenty",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "onWord": "morning,"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "dead,"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "china",
+   "narration": "China later admits four of its own.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "dawn"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "tent",
+     "x": 760,
+     "y": 1320,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "pla",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "neutral",
+       "pop": false,
+       "onWord": "four"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "CHINA ADMITS: 4",
+    "onWord": "four",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "four"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "first",
+   "narration": "It was the first deadly clash on that border in forty-five years.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.0
+    },
+    {
+     "kind": "boulder",
+     "x": 800,
+     "y": 1330,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "jawan",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "punch": {
+    "text": "FIRST IN 45 YEARS",
+    "onWord": "forty-five",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "first"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "forty-five"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "Colonel Santosh Babu is awarded the Maha Vir Chakra.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "dawn"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0
+    },
+    {
+     "kind": "mvc",
+     "x": 620,
+     "y": 1250,
+     "scale": 1.0,
+     "fireOnWord": "Maha",
+     "onWord": "awarded",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "colonel",
+     "x": 260,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "tender",
+     "ghost": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "NO BULLETS FIRED",
+     "title": "MAHA VIR CHAKRA",
+     "onWord": "Maha",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "awarded"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Maha"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

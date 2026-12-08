@@ -1,0 +1,621 @@
+{
+ "words": [
+  {
+   "text": "Twenty",
+   "start": 0.32,
+   "end": 1.03
+  },
+  {
+   "text": "Indian",
+   "start": 1.04,
+   "end": 1.75
+  },
+  {
+   "text": "soldiers",
+   "start": 1.76,
+   "end": 2.37
+  },
+  {
+   "text": "died",
+   "start": 2.48,
+   "end": 2.96
+  },
+  {
+   "text": "in",
+   "start": 2.96,
+   "end": 3.11
+  },
+  {
+   "text": "a",
+   "start": 3.12,
+   "end": 3.24
+  },
+  {
+   "text": "battle",
+   "start": 3.28,
+   "end": 4.23
+  },
+  {
+   "text": "where",
+   "start": 4.24,
+   "end": 4.55
+  },
+  {
+   "text": "not",
+   "start": 4.56,
+   "end": 4.88
+  },
+  {
+   "text": "one",
+   "start": 4.88,
+   "end": 5.19
+  },
+  {
+   "text": "bullet",
+   "start": 5.2,
+   "end": 6.0
+  },
+  {
+   "text": "was",
+   "start": 6.0,
+   "end": 6.31
+  },
+  {
+   "text": "fired.",
+   "start": 6.32,
+   "end": 6.67
+  },
+  {
+   "text": "June",
+   "start": 7.76,
+   "end": 8.23
+  },
+  {
+   "text": "15th,",
+   "start": 8.24,
+   "end": 8.97
+  },
+  {
+   "text": "2020.",
+   "start": 9.2,
+   "end": 9.94
+  },
+  {
+   "text": "Galwan",
+   "start": 10.4,
+   "end": 11.19
+  },
+  {
+   "text": "Valley,",
+   "start": 11.2,
+   "end": 11.51
+  },
+  {
+   "text": "Ladakh,",
+   "start": 11.68,
+   "end": 12.25
+  },
+  {
+   "text": "fourteen",
+   "start": 12.25,
+   "end": 13.129
+  },
+  {
+   "text": "thousand",
+   "start": 13.205,
+   "end": 14.084
+  },
+  {
+   "text": "feet",
+   "start": 14.16,
+   "end": 14.59
+  },
+  {
+   "text": "up.",
+   "start": 14.64,
+   "end": 14.69
+  },
+  {
+   "text": "Colonel",
+   "start": 15.52,
+   "end": 16.07
+  },
+  {
+   "text": "Santosh",
+   "start": 16.08,
+   "end": 16.79
+  },
+  {
+   "text": "Babu",
+   "start": 16.8,
+   "end": 17.35
+  },
+  {
+   "text": "goes",
+   "start": 17.36,
+   "end": 17.56
+  },
+  {
+   "text": "to",
+   "start": 17.6,
+   "end": 17.68
+  },
+  {
+   "text": "check",
+   "start": 17.68,
+   "end": 17.96
+  },
+  {
+   "text": "that",
+   "start": 18.0,
+   "end": 18.23
+  },
+  {
+   "text": "a",
+   "start": 18.24,
+   "end": 18.28
+  },
+  {
+   "text": "Chinese",
+   "start": 18.32,
+   "end": 18.95
+  },
+  {
+   "text": "post",
+   "start": 18.96,
+   "end": 19.26
+  },
+  {
+   "text": "has",
+   "start": 19.28,
+   "end": 19.52
+  },
+  {
+   "text": "been",
+   "start": 19.52,
+   "end": 19.68
+  },
+  {
+   "text": "removed,",
+   "start": 19.68,
+   "end": 20.28
+  },
+  {
+   "text": "as",
+   "start": 20.4,
+   "end": 20.71
+  },
+  {
+   "text": "agreed.",
+   "start": 20.72,
+   "end": 21.17
+  },
+  {
+   "text": "It",
+   "start": 22.4,
+   "end": 22.63
+  },
+  {
+   "text": "hasn't.",
+   "start": 22.64,
+   "end": 23.12
+  },
+  {
+   "text": "Under",
+   "start": 24.24,
+   "end": 24.63
+  },
+  {
+   "text": "border",
+   "start": 24.64,
+   "end": 25.11
+  },
+  {
+   "text": "agreements,",
+   "start": 25.12,
+   "end": 25.84
+  },
+  {
+   "text": "neither",
+   "start": 25.84,
+   "end": 26.23
+  },
+  {
+   "text": "side",
+   "start": 26.24,
+   "end": 26.59
+  },
+  {
+   "text": "opens",
+   "start": 26.64,
+   "end": 27.11
+  },
+  {
+   "text": "fire.",
+   "start": 27.12,
+   "end": 27.92
+  },
+  {
+   "text": "So",
+   "start": 27.92,
+   "end": 28.07
+  },
+  {
+   "text": "when",
+   "start": 28.08,
+   "end": 28.23
+  },
+  {
+   "text": "the",
+   "start": 28.24,
+   "end": 28.34
+  },
+  {
+   "text": "talks",
+   "start": 28.4,
+   "end": 28.84
+  },
+  {
+   "text": "turn",
+   "start": 28.88,
+   "end": 29.11
+  },
+  {
+   "text": "into",
+   "start": 29.12,
+   "end": 29.35
+  },
+  {
+   "text": "a",
+   "start": 29.36,
+   "end": 29.47
+  },
+  {
+   "text": "fight,",
+   "start": 29.52,
+   "end": 30.23
+  },
+  {
+   "text": "they",
+   "start": 30.24,
+   "end": 30.45
+  },
+  {
+   "text": "fight",
+   "start": 30.48,
+   "end": 30.75
+  },
+  {
+   "text": "with",
+   "start": 30.8,
+   "end": 31.03
+  },
+  {
+   "text": "rocks,",
+   "start": 31.04,
+   "end": 31.61
+  },
+  {
+   "text": "clubs,",
+   "start": 31.84,
+   "end": 32.5
+  },
+  {
+   "text": "and",
+   "start": 32.64,
+   "end": 32.88
+  },
+  {
+   "text": "rods",
+   "start": 32.88,
+   "end": 33.43
+  },
+  {
+   "text": "wrapped",
+   "start": 33.44,
+   "end": 33.84
+  },
+  {
+   "text": "in",
+   "start": 33.84,
+   "end": 34.0
+  },
+  {
+   "text": "barbed",
+   "start": 34.0,
+   "end": 34.68
+  },
+  {
+   "text": "wire.",
+   "start": 34.72,
+   "end": 34.85
+  },
+  {
+   "text": "In",
+   "start": 35.84,
+   "end": 36.07
+  },
+  {
+   "text": "the",
+   "start": 36.08,
+   "end": 36.23
+  },
+  {
+   "text": "dark,",
+   "start": 36.24,
+   "end": 36.7
+  },
+  {
+   "text": "beside",
+   "start": 36.88,
+   "end": 37.27
+  },
+  {
+   "text": "a",
+   "start": 37.28,
+   "end": 37.35
+  },
+  {
+   "text": "freezing",
+   "start": 37.44,
+   "end": 38.0
+  },
+  {
+   "text": "river,",
+   "start": 38.0,
+   "end": 38.32
+  },
+  {
+   "text": "it",
+   "start": 38.8,
+   "end": 38.95
+  },
+  {
+   "text": "goes",
+   "start": 38.96,
+   "end": 39.43
+  },
+  {
+   "text": "on",
+   "start": 39.44,
+   "end": 39.68
+  },
+  {
+   "text": "for",
+   "start": 39.68,
+   "end": 40.0
+  },
+  {
+   "text": "hours.",
+   "start": 40.0,
+   "end": 40.52
+  },
+  {
+   "text": "Wounded,",
+   "start": 41.52,
+   "end": 42.17
+  },
+  {
+   "text": "the",
+   "start": 42.48,
+   "end": 42.63
+  },
+  {
+   "text": "Colonel",
+   "start": 42.64,
+   "end": 43.07
+  },
+  {
+   "text": "keeps",
+   "start": 43.12,
+   "end": 43.43
+  },
+  {
+   "text": "leading",
+   "start": 43.44,
+   "end": 44.0
+  },
+  {
+   "text": "his",
+   "start": 44.0,
+   "end": 44.31
+  },
+  {
+   "text": "men.",
+   "start": 44.32,
+   "end": 44.43
+  },
+  {
+   "text": "By",
+   "start": 45.36,
+   "end": 45.75
+  },
+  {
+   "text": "morning,",
+   "start": 45.76,
+   "end": 46.2
+  },
+  {
+   "text": "twenty",
+   "start": 46.56,
+   "end": 47.27
+  },
+  {
+   "text": "Indian",
+   "start": 47.28,
+   "end": 47.91
+  },
+  {
+   "text": "soldiers",
+   "start": 47.92,
+   "end": 48.47
+  },
+  {
+   "text": "are",
+   "start": 48.48,
+   "end": 48.79
+  },
+  {
+   "text": "dead,",
+   "start": 48.8,
+   "end": 49.03
+  },
+  {
+   "text": "including",
+   "start": 49.52,
+   "end": 50.05
+  },
+  {
+   "text": "Colonel",
+   "start": 50.08,
+   "end": 50.47
+  },
+  {
+   "text": "Babu.",
+   "start": 50.48,
+   "end": 50.88
+  },
+  {
+   "text": "China",
+   "start": 52.08,
+   "end": 52.55
+  },
+  {
+   "text": "later",
+   "start": 52.56,
+   "end": 52.87
+  },
+  {
+   "text": "admits",
+   "start": 52.88,
+   "end": 53.3
+  },
+  {
+   "text": "four",
+   "start": 53.52,
+   "end": 53.84
+  },
+  {
+   "text": "of",
+   "start": 53.84,
+   "end": 54.15
+  },
+  {
+   "text": "its",
+   "start": 54.16,
+   "end": 54.46
+  },
+  {
+   "text": "own.",
+   "start": 54.48,
+   "end": 54.52
+  },
+  {
+   "text": "It",
+   "start": 55.44,
+   "end": 55.68
+  },
+  {
+   "text": "was",
+   "start": 55.68,
+   "end": 55.91
+  },
+  {
+   "text": "the",
+   "start": 55.92,
+   "end": 55.99
+  },
+  {
+   "text": "first",
+   "start": 56.16,
+   "end": 56.43
+  },
+  {
+   "text": "deadly",
+   "start": 56.48,
+   "end": 57.0
+  },
+  {
+   "text": "clash",
+   "start": 57.04,
+   "end": 57.52
+  },
+  {
+   "text": "on",
+   "start": 57.52,
+   "end": 57.68
+  },
+  {
+   "text": "that",
+   "start": 57.68,
+   "end": 57.73
+  },
+  {
+   "text": "border",
+   "start": 57.84,
+   "end": 58.19
+  },
+  {
+   "text": "in",
+   "start": 58.32,
+   "end": 58.44
+  },
+  {
+   "text": "forty-five",
+   "start": 58.56,
+   "end": 59.41
+  },
+  {
+   "text": "years.",
+   "start": 59.76,
+   "end": 59.93
+  },
+  {
+   "text": "Colonel",
+   "start": 60.96,
+   "end": 61.43
+  },
+  {
+   "text": "Santosh",
+   "start": 61.44,
+   "end": 62.05
+  },
+  {
+   "text": "Babu",
+   "start": 62.08,
+   "end": 62.46
+  },
+  {
+   "text": "is",
+   "start": 62.8,
+   "end": 62.95
+  },
+  {
+   "text": "awarded",
+   "start": 62.96,
+   "end": 63.43
+  },
+  {
+   "text": "the",
+   "start": 63.44,
+   "end": 63.59
+  },
+  {
+   "text": "Maha",
+   "start": 63.59,
+   "end": 64.1
+  },
+  {
+   "text": "Vir",
+   "start": 64.144,
+   "end": 64.527
+  },
+  {
+   "text": "Chakra.",
+   "start": 64.56,
+   "end": 65.09
+  }
+ ],
+ "heard": "20 Indian soldiers died in a battle where not one bullet was fired. June 15th, 2020. Galwan Valley, Ladakh, 14,000 feet up. Colonel Santosh Babu goes to check that a Chinese post has been removed as agreed. It hasn't. Under border agreements, neither side opens fire. So when the talks turn into a fight, they fight with rocks, clubs, and rods wrapped in barbed wire. In the dark, beside a freezing river, it goes on for hours. Wounded, the colonel keeps leading his men. By morning, 20 Indian soldiers are dead, including Colonel Babu. China later admits four of its own. It was the first deadly clash on that border in 45 years. Colonel Santosh Babu is awarded the Mahavir Chakra.",
+ "missed": 4
+}

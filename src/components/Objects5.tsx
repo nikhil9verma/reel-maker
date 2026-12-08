@@ -28,6 +28,12 @@ export const BOX5: Record<string, [number, number]> = {
   capitol: [1000, 560],
   openhand: [300, 480],
   statemap: [1000, 1000],
+  tent: [520, 360],
+  clubs: [520, 300],
+  mvc: [300, 520],
+  tamasha: [1080, 760],
+  stone: [160, 110],
+  medals: [420, 380],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -290,6 +296,108 @@ const StateMap: React.FC<{t: number; fire?: number; drawn?: boolean}> = ({t, fir
   );
 };
 
+/** Army tent post on a rocky shelf, red star on the flap. Box 520 x 360. */
+const Tent: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 20 350 L 500 350" stroke={INK} strokeWidth={6} />
+    <path d="M 60 340 L 260 60 L 460 340 Z" fill="#5E6E4A" {...S} />
+    <path d="M 260 60 L 300 340 L 220 340 Z" fill="#3E4A32" {...S} />
+    <path d="M 260 60 L 260 20" stroke={INK} strokeWidth={6} />
+    <path d={`M 260 22 L ${300 + Math.sin(t * 3) * 6} 34 L 260 46 Z`} fill="#C8323A" {...S} />
+    <path d="M 150 200 l 10 22 l 24 2 l -18 16 l 6 24 l -22 -13 l -22 13 l 6 -24 l -18 -16 l 24 -2 Z" fill="#C8323A" stroke={INK} strokeWidth={3} />
+  </g>
+);
+
+/** Pile of improvised weapons: wooden clubs and iron rods wrapped in barbed wire. fireOnWord lifts them a little. Box 520 x 300. */
+const Clubs: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.3) : 0;
+  const wire = (x1: number, y1: number, x2: number, y2: number) => {
+    const n = 9;
+    return Array.from({length: n}, (_, i) => {
+      const x = x1 + ((x2 - x1) * (i + 0.5)) / n, y = y1 + ((y2 - y1) * (i + 0.5)) / n;
+      return <path key={i} d={`M ${x - 10} ${y - 12} L ${x + 10} ${y + 12} M ${x + 10} ${y - 12} L ${x - 10} ${y + 12}`} stroke="#9AA0A8" strokeWidth={4} />;
+    });
+  };
+  return (
+    <g transform={`translate(0 ${-30 * k})`}>
+      <path d="M 40 270 L 300 60" stroke="#7A4E2A" strokeWidth={30} strokeLinecap="round" />
+      <path d="M 40 270 L 300 60" stroke={INK} strokeWidth={36} strokeLinecap="round" opacity={0.25} />
+      <path d="M 200 280 L 470 90" stroke="#5A5E66" strokeWidth={18} strokeLinecap="round" />
+      {wire(220, 266, 450, 104)}
+      <path d="M 120 290 L 420 250" stroke="#8A5E3A" strokeWidth={26} strokeLinecap="round" />
+      <ellipse cx={460} cy={270} rx={50} ry={30} fill="#8A8F94" {...S} />
+      <ellipse cx={60} cy={210} rx={36} ry={24} fill="#7A7F84" {...S} />
+    </g>
+  );
+};
+
+/** Maha Vir Chakra: a five-pointed silver star with a central emblem on a half-white, half-orange ribbon. fireOnWord adds a glint. Box 300 x 520. */
+const Mvc: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const g = fire !== undefined && t >= fire ? clamp(1 - Math.abs(t - fire - 0.4) / 0.4) : 0;
+  return (
+    <g>
+      <path d="M 90 0 L 210 0 L 210 200 L 150 240 L 90 200 Z" fill="#F4F1EA" {...S} />
+      <path d="M 150 0 L 210 0 L 210 200 L 150 240 Z" fill="#E8822A" />
+      <path d="M 90 0 L 210 0 L 210 200 L 150 240 L 90 200 Z" fill="none" {...S} />
+      <path d="M 150 240 l 34 82 l 88 6 l -68 56 l 22 86 l -76 -48 l -76 48 l 22 -86 l -68 -56 l 88 -6 Z" fill="#C9CDD3" {...S} />
+      <circle cx={150} cy={390} r={40} fill="#E2BE52" {...S} />
+      <path d="M 130 390 L 150 365 L 170 390 L 150 415 Z" fill="#B8862A" stroke={INK} strokeWidth={3} />
+      {g > 0 && <path d="M 220 300 l 10 30 l 30 10 l -30 10 l -10 30 l -10 -30 l -30 -10 l 30 -10 Z" fill="#FFFFFF" opacity={g} />}
+    </g>
+  );
+};
+
+/** Travelling Tamasha theatre: a canvas tent stage with red curtains, oil lamps on the front edge and a dholki.
+ *  variant 'open' pulls the curtains back. Box 1080 x 760. */
+const Tamasha: React.FC<{t: number; open?: boolean}> = ({t, open}) => {
+  const c = open ? 0.35 : 0.5;
+  return (
+    <g>
+      <path d="M 40 160 Q 540 20 1040 160 L 1040 200 L 40 200 Z" fill="#E8D6A8" {...S} />
+      {[140, 340, 540, 740, 940].map((x) => <path key={x} d={`M ${x} 120 Q ${x + 50} 170 ${x + 100} 120`} fill="none" stroke="#C8323A" strokeWidth={8} />)}
+      <rect x={60} y={200} width={960} height={420} fill="#3A2A1A" {...S} />
+      <path d={`M 60 200 L ${60 + 960 * c} 200 Q ${40 + 960 * c} 420 ${60 + 960 * c - 60} 620 L 60 620 Z`} fill="#B0303A" {...S} />
+      <path d={`M 1020 200 L ${1020 - 960 * c} 200 Q ${1040 - 960 * c} 420 ${1020 - 960 * c + 60} 620 L 1020 620 Z`} fill="#B0303A" {...S} />
+      <rect x={20} y={620} width={1040} height={110} fill="#8A5E3A" {...S} />
+      {[140, 400, 680, 940].map((x, i) => (
+        <g key={x}>
+          <path d={`M ${x - 22} 620 L ${x + 22} 620 L ${x + 14} 600 L ${x - 14} 600 Z`} fill="#B8862A" stroke={INK} strokeWidth={4} />
+          <ellipse cx={x} cy={584 + Math.sin(t * 9 + i) * 3} rx={9} ry={16} fill="#F4C04A" />
+        </g>
+      ))}
+      <g transform="translate(820 700)">
+        <rect x={-70} y={-40} width={140} height={70} rx={30} fill="#7A3E2A" {...S} />
+        <path d="M -70 -5 H 70" stroke="#E2BE52" strokeWidth={6} />
+      </g>
+    </g>
+  );
+};
+
+/** A sharp flat river stone with a glint. Box 160 x 110. */
+const Stone: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 10 100 L 30 40 L 90 10 L 150 50 L 140 100 Z" fill="#8A8F94" {...S} />
+    <path d="M 30 40 L 90 10 L 100 60 Z" fill="#A8ADB2" />
+    <path d="M 120 30 l 4 10 l 10 4 l -10 4 l -4 10 l -4 -10 l -10 -4 l 10 -4 Z" fill="#FFFFFF" opacity={0.5 + 0.5 * Math.sin(t * 4)} />
+  </g>
+);
+
+/** Two gold medals on blue ribbons, side by side, glinting. Box 420 x 380. */
+const Medals: React.FC<{t: number}> = ({t}) => (
+  <g>
+    {[110, 310].map((x, i) => (
+      <g key={x} transform={`rotate(${(i ? 1 : -1) * 6} ${x} 200)`}>
+        <path d={`M ${x - 50} 0 L ${x + 50} 0 L ${x + 30} 170 L ${x - 30} 170 Z`} fill="#2F4A8A" {...S} />
+        <path d={`M ${x} 0 L ${x} 170`} stroke="#E2BE52" strokeWidth={8} />
+        <circle cx={x} cy={260} r={90} fill="#E2BE52" {...S} />
+        <circle cx={x} cy={260} r={62} fill="none" stroke="#B8862A" strokeWidth={6} />
+        <path d={`M ${x} 222 l 11 24 l 26 3 l -20 17 l 6 26 l -23 -13 l -23 13 l 6 -26 l -20 -17 l 26 -3 Z`} fill="#B8862A" />
+        <path d={`M ${x + 40} 200 l 5 14 l 14 5 l -14 5 l -5 14 l -5 -14 l -14 -5 l 14 -5 Z`} fill="#FFFFFF" opacity={0.5 + 0.5 * Math.sin(t * 3 + i * 2)} />
+      </g>
+    ))}
+  </g>
+);
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -317,6 +425,18 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <Capitol t={t} fire={fire} text={o.text} />;
     case 'openhand':
       return <OpenHand t={t} />;
+    case 'tent':
+      return <Tent t={t} />;
+    case 'clubs':
+      return <Clubs t={t} fire={fire} />;
+    case 'mvc':
+      return <Mvc t={t} fire={fire} />;
+    case 'tamasha':
+      return <Tamasha t={t} open={o.variant === 'open'} />;
+    case 'medals':
+      return <Medals t={t} />;
+    case 'stone':
+      return <Stone t={t} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

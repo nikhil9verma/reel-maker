@@ -1,0 +1,1031 @@
+{
+ "id": "vithabai",
+ "title": "Vithabai: the Tamasha queen who gave birth backstage and finished the show",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "labour",
+  "finished",
+  "show.",
+  "1935.",
+  "Tamasha",
+  "dancing",
+  "queen",
+  "pains",
+  "backstage.",
+  "birth",
+  "stone.",
+  "keeps",
+  "belly",
+  "gone.",
+  "stop",
+  "rest.",
+  "twice.",
+  "Empress.",
+  "2002,",
+  "poor,",
+  "film",
+  "story."
+ ],
+ "keywordsAlt": [
+  "middle",
+  "Vithabai",
+  "Maharashtra.",
+  "child.",
+  "night,",
+  "cord",
+  "walks",
+  "audience",
+  "beg",
+  "medal,",
+  "strangers",
+  "hospital",
+  "month,"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "queen",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tension-drone",
+   "from": "pains",
+   "to": "birth",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "triumph",
+   "from": "back",
+   "to": "medals",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "poor",
+   "to": "poor",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tender",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "vitha": {
+   "name": "Vithabai",
+   "role": "TAMASHA QUEEN",
+   "skin": "#C99A70",
+   "outfit": "#2F8A5A",
+   "outfitDark": "#1F5A3A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  },
+  "vithaP": {
+   "name": "Vithabai",
+   "role": "TAMASHA QUEEN",
+   "skin": "#C99A70",
+   "outfit": "#2F8A5A",
+   "outfitDark": "#1F5A3A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#1A1620",
+   "height": 0.95,
+   "girth": 1.22
+  },
+  "vithaKid": {
+   "name": "Vithabai",
+   "role": "TAMASHA QUEEN",
+   "skin": "#C99A70",
+   "outfit": "#2F8A5A",
+   "outfitDark": "#1F5A3A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#1A1620",
+   "height": 0.72
+  },
+  "vithaOld": {
+   "name": "Vithabai",
+   "role": "TAMASHA QUEEN",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#C9C3B4",
+   "height": 0.95
+  },
+  "dholki": {
+   "name": "Dholki player",
+   "skin": "#B98058",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#E8A030",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "beard": "mustache",
+   "hairColor": "#1A1620",
+   "height": 1.0,
+   "prop": "drum"
+  },
+  "troupe": {
+   "name": "Troupe dancer",
+   "role": "",
+   "skin": "#C99A70",
+   "outfit": "#B0303A",
+   "outfitDark": "#7A1E26",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  },
+  "villager": {
+   "name": "Villager",
+   "skin": "#B98058",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#6A4A2A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "beard": "mustache",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "She went into labour in the middle of her own show.",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vithaP",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "labour"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "IN LABOUR ON STAGE",
+    "onWord": "labour",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "labour"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "finished",
+   "narration": "Then she finished the show.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "smug",
+       "pose": "arms-up",
+       "onWord": "finished"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "THEN SHE FINISHED THE SHOW",
+    "onWord": "finished",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "show."
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "show."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "born",
+   "narration": "1935. Vithabai is born into a Tamasha troupe in Maharashtra.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#F2D9A8",
+    "ground": "#C8A878"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "cart",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.8
+    },
+    {
+     "kind": "baby",
+     "x": 540,
+     "y": 1220,
+     "scale": 1.0,
+     "onWord": "born",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dholki",
+     "x": 260,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "talking": true
+    },
+    {
+     "who": "troupe",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "tender"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1935",
+     "title": "A TAMASHA TROUPE",
+     "onWord": "Tamasha",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "born"
+    },
+    {
+     "sfx": "birds",
+     "gainDb": -20,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "child",
+   "narration": "She is dancing on stage as a child.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vithaKid",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "dancing"
+      }
+     ]
+    },
+    {
+     "who": "dholki",
+     "x": 860,
+     "y": 1320,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "happy",
+     "talking": true
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -18,
+     "onWord": "dancing"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "queen",
+   "narration": "She grows up to become the queen of Tamasha.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "queen"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "villager",
+     "x": 60,
+     "y": 1600,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 190,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "punch": {
+    "text": "QUEEN OF TAMASHA",
+    "onWord": "queen",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "onWord": "queen"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "pains",
+   "narration": "One night, mid-performance, the labour pains begin.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     540,
+     1050
+    ],
+    "shakeOnWord": "pains"
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vithaP",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "pains"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "pains"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "birth",
+   "narration": "She slips backstage. She gives birth there, and cuts the cord with a stone.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "#5A3A2A",
+    "ground": "#3A2A1A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "baby",
+     "x": 760,
+     "y": 1240,
+     "scale": 1.1,
+     "onWord": "birth",
+     "enter": "pop"
+    },
+    {
+     "kind": "stone",
+     "x": 360,
+     "y": 1180,
+     "scale": 1.2,
+     "onWord": "stone.",
+     "enter": "pop"
+    },
+    {
+     "kind": "crates",
+     "x": 880,
+     "y": 1320,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 360,
+     "y": 1310,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "pain",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "birth"
+      },
+      {
+       "expression": "exhausted",
+       "sweat": true,
+       "onWord": "stone."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BACKSTAGE",
+     "title": "THE CORD, CUT WITH A STONE",
+     "onWord": "stone.",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "backstage."
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "birth"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "stone."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "back",
+   "narration": "Then she walks back out, and keeps dancing.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "arms-up",
+       "onWord": "keeps"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "SHE KEEPS DANCING",
+    "onWord": "dancing.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "dancing."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "notice",
+   "narration": "The audience notices something. Her belly is gone.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "villager",
+     "x": 60,
+     "y": 1600,
+     "rows": 1,
+     "cols": 6,
+     "spacingX": 190,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "skeptical"
+    }
+   ],
+   "punch": {
+    "text": "HER BELLY IS GONE",
+    "onWord": "belly",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "notices"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -18,
+     "onWord": "gone."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "rest",
+   "narration": "They stop the show, and beg her to rest.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "exhausted",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "rest."
+      }
+     ]
+    },
+    {
+     "who": "villager",
+     "x": 780,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "tender",
+       "pose": "hold",
+       "onWord": "beg"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "stop"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "medals",
+   "narration": "She wins the President's medal, twice. They call her the Tamasha Empress.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#F2D9A8",
+    "ground": "#C8A878"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "medals",
+     "x": 720,
+     "y": 1180,
+     "scale": 1.0,
+     "onWord": "twice.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 340,
+     "y": 1310,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "Empress."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE PRESIDENT'S MEDAL",
+     "title": "TWICE",
+     "onWord": "twice.",
+     "hold": 2.2,
+     "y": 370
+    },
+    {
+     "kicker": "THEY CALL HER",
+     "title": "TAMASHA EMPRESS",
+     "onWord": "Empress.",
+     "hold": 2.4,
+     "y": 620
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "twice."
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -18,
+     "onWord": "Empress."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "poor",
+   "narration": "But in 2002, she dies poor, and strangers pay her hospital bills.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "#C9C3B4",
+    "ground": "#8A8478"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "coin",
+     "x": 600,
+     "y": 1150,
+     "scale": 0.6,
+     "onWord": "strangers",
+     "enter": "pop"
+    },
+    {
+     "kind": "coin",
+     "x": 680,
+     "y": 1200,
+     "scale": 0.5,
+     "onWord": "strangers",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vithaOld",
+     "x": 360,
+     "y": 1310,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "onWord": "poor,"
+      }
+     ]
+    },
+    {
+     "who": "villager",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "tender"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "2002",
+     "title": "DIES POOR",
+     "onWord": "poor,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "poor,"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -16,
+     "onWord": "strangers"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "end",
+   "narration": "This month, a film finally tells her story.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "ground": "#5A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "tamasha",
+     "x": 540,
+     "y": 1380,
+     "scale": 1.0,
+     "behind": true,
+     "variant": "open"
+    }
+   ],
+   "characters": [
+    {
+     "who": "vitha",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "tender",
+     "ghost": true,
+     "onWord": "film",
+     "enter": "pop"
+    }
+   ],
+   "punch": {
+    "text": "HER STORY, FINALLY",
+    "onWord": "story.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "film"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "story."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

@@ -1,0 +1,617 @@
+[
+{
+"text": "Twenty",
+"start": 0.15,
+"end": 0.93
+},
+{
+"text": "Indian",
+"start": 0.95,
+"end": 1.66
+},
+{
+"text": "soldiers",
+"start": 1.67,
+"end": 2.51
+},
+{
+"text": "died",
+"start": 2.63,
+"end": 3.18
+},
+{
+"text": "in",
+"start": 3.19,
+"end": 3.34
+},
+{
+"text": "a",
+"start": 3.35,
+"end": 3.48
+},
+{
+"text": "battle",
+"start": 3.51,
+"end": 4.31
+},
+{
+"text": "where",
+"start": 4.31,
+"end": 4.52
+},
+{
+"text": "not",
+"start": 4.55,
+"end": 4.86
+},
+{
+"text": "one",
+"start": 4.87,
+"end": 5.18
+},
+{
+"text": "bullet",
+"start": 5.19,
+"end": 5.9
+},
+{
+"text": "was",
+"start": 5.91,
+"end": 6.22
+},
+{
+"text": "fired.",
+"start": 6.23,
+"end": 6.55
+},
+{
+"text": "June",
+"start": 6.764,
+"end": 7.154
+},
+{
+"text": "15th,",
+"start": 7.164,
+"end": 7.874
+},
+{
+"text": "2020.",
+"start": 8.07,
+"end": 8.96
+},
+{
+"text": "Galwan",
+"start": 9.393,
+"end": 10.343
+},
+{
+"text": "Valley,",
+"start": 10.353,
+"end": 10.673
+},
+{
+"text": "Ladakh,",
+"start": 10.833,
+"end": 11.433
+},
+{
+"text": "fourteen",
+"start": 11.433,
+"end": 12.301
+},
+{
+"text": "thousand",
+"start": 12.383,
+"end": 13.321
+},
+{
+"text": "feet",
+"start": 13.403,
+"end": 13.903
+},
+{
+"text": "up.",
+"start": 13.963,
+"end": 14.003
+},
+{
+"text": "Colonel",
+"start": 14.224,
+"end": 14.704
+},
+{
+"text": "Santosh",
+"start": 14.704,
+"end": 15.334
+},
+{
+"text": "Babu",
+"start": 15.344,
+"end": 15.894
+},
+{
+"text": "goes",
+"start": 15.904,
+"end": 16.054
+},
+{
+"text": "to",
+"start": 16.064,
+"end": 16.204
+},
+{
+"text": "check",
+"start": 16.224,
+"end": 16.524
+},
+{
+"text": "that",
+"start": 16.544,
+"end": 16.704
+},
+{
+"text": "a",
+"start": 16.704,
+"end": 16.864
+},
+{
+"text": "Chinese",
+"start": 16.864,
+"end": 17.334
+},
+{
+"text": "post",
+"start": 17.424,
+"end": 17.694
+},
+{
+"text": "has",
+"start": 17.744,
+"end": 17.974
+},
+{
+"text": "been",
+"start": 17.984,
+"end": 18.134
+},
+{
+"text": "removed,",
+"start": 18.144,
+"end": 18.654
+},
+{
+"text": "as",
+"start": 18.784,
+"end": 19.024
+},
+{
+"text": "agreed.",
+"start": 19.024,
+"end": 19.494
+},
+{
+"text": "It",
+"start": 19.745,
+"end": 19.985
+},
+{
+"text": "hasn't.",
+"start": 20.065,
+"end": 20.575
+},
+{
+"text": "Under",
+"start": 20.897,
+"end": 21.287
+},
+{
+"text": "border",
+"start": 21.297,
+"end": 21.777
+},
+{
+"text": "agreements,",
+"start": 21.777,
+"end": 22.567
+},
+{
+"text": "neither",
+"start": 22.577,
+"end": 22.967
+},
+{
+"text": "side",
+"start": 22.977,
+"end": 23.387
+},
+{
+"text": "opens",
+"start": 23.457,
+"end": 23.927
+},
+{
+"text": "fire.",
+"start": 23.937,
+"end": 24.58
+},
+{
+"text": "So",
+"start": 24.59,
+"end": 24.82
+},
+{
+"text": "when",
+"start": 24.83,
+"end": 24.98
+},
+{
+"text": "the",
+"start": 24.99,
+"end": 25.06
+},
+{
+"text": "talks",
+"start": 25.15,
+"end": 25.51
+},
+{
+"text": "turn",
+"start": 25.55,
+"end": 25.78
+},
+{
+"text": "into",
+"start": 25.79,
+"end": 26.02
+},
+{
+"text": "a",
+"start": 26.03,
+"end": 26.18
+},
+{
+"text": "fight,",
+"start": 26.19,
+"end": 26.67
+},
+{
+"text": "they",
+"start": 26.67,
+"end": 26.9
+},
+{
+"text": "fight",
+"start": 26.91,
+"end": 27.2
+},
+{
+"text": "with",
+"start": 27.23,
+"end": 27.47
+},
+{
+"text": "rocks,",
+"start": 27.47,
+"end": 28.0
+},
+{
+"text": "clubs,",
+"start": 28.11,
+"end": 28.74
+},
+{
+"text": "and",
+"start": 28.75,
+"end": 28.9
+},
+{
+"text": "rods",
+"start": 28.91,
+"end": 29.38
+},
+{
+"text": "wrapped",
+"start": 29.39,
+"end": 29.86
+},
+{
+"text": "in",
+"start": 29.87,
+"end": 30.01
+},
+{
+"text": "barbed",
+"start": 30.03,
+"end": 30.83
+},
+{
+"text": "wire.",
+"start": 30.83,
+"end": 30.88
+},
+{
+"text": "In",
+"start": 31.021,
+"end": 31.261
+},
+{
+"text": "the",
+"start": 31.261,
+"end": 31.421
+},
+{
+"text": "dark,",
+"start": 31.421,
+"end": 31.851
+},
+{
+"text": "beside",
+"start": 32.068,
+"end": 32.538
+},
+{
+"text": "a",
+"start": 32.548,
+"end": 32.698
+},
+{
+"text": "freezing",
+"start": 32.708,
+"end": 33.348
+},
+{
+"text": "river,",
+"start": 33.348,
+"end": 33.978
+},
+{
+"text": "it",
+"start": 33.988,
+"end": 34.048
+},
+{
+"text": "goes",
+"start": 34.148,
+"end": 34.538
+},
+{
+"text": "on",
+"start": 34.548,
+"end": 34.778
+},
+{
+"text": "for",
+"start": 34.788,
+"end": 35.098
+},
+{
+"text": "hours.",
+"start": 35.108,
+"end": 35.578
+},
+{
+"text": "Wounded,",
+"start": 35.825,
+"end": 36.465
+},
+{
+"text": "the",
+"start": 36.582,
+"end": 36.732
+},
+{
+"text": "Colonel",
+"start": 36.742,
+"end": 37.302
+},
+{
+"text": "keeps",
+"start": 37.302,
+"end": 37.622
+},
+{
+"text": "leading",
+"start": 37.622,
+"end": 38.332
+},
+{
+"text": "his",
+"start": 38.342,
+"end": 38.572
+},
+{
+"text": "men.",
+"start": 38.582,
+"end": 38.692
+},
+{
+"text": "By",
+"start": 38.836,
+"end": 39.138
+},
+{
+"text": "morning,",
+"start": 39.148,
+"end": 39.598
+},
+{
+"text": "twenty",
+"start": 39.952,
+"end": 40.562
+},
+{
+"text": "Indian",
+"start": 40.592,
+"end": 41.222
+},
+{
+"text": "soldiers",
+"start": 41.232,
+"end": 41.862
+},
+{
+"text": "are",
+"start": 41.872,
+"end": 41.912
+},
+{
+"text": "dead,",
+"start": 42.032,
+"end": 42.569
+},
+{
+"text": "including",
+"start": 42.579,
+"end": 43.049
+},
+{
+"text": "Colonel",
+"start": 43.059,
+"end": 43.459
+},
+{
+"text": "Babu.",
+"start": 43.459,
+"end": 43.859
+},
+{
+"text": "China",
+"start": 44.084,
+"end": 44.636
+},
+{
+"text": "later",
+"start": 44.706,
+"end": 45.096
+},
+{
+"text": "admits",
+"start": 45.106,
+"end": 45.656
+},
+{
+"text": "four",
+"start": 45.666,
+"end": 45.976
+},
+{
+"text": "of",
+"start": 45.986,
+"end": 46.226
+},
+{
+"text": "its",
+"start": 46.226,
+"end": 46.546
+},
+{
+"text": "own.",
+"start": 46.546,
+"end": 46.596
+},
+{
+"text": "It",
+"start": 46.72,
+"end": 46.87
+},
+{
+"text": "was",
+"start": 46.88,
+"end": 47.12
+},
+{
+"text": "the",
+"start": 47.12,
+"end": 47.35
+},
+{
+"text": "first",
+"start": 47.36,
+"end": 47.66
+},
+{
+"text": "deadly",
+"start": 47.68,
+"end": 48.18
+},
+{
+"text": "clash",
+"start": 48.24,
+"end": 48.67
+},
+{
+"text": "on",
+"start": 48.72,
+"end": 48.96
+},
+{
+"text": "that",
+"start": 48.96,
+"end": 49.08
+},
+{
+"text": "border",
+"start": 49.12,
+"end": 49.75
+},
+{
+"text": "in",
+"start": 49.76,
+"end": 49.98
+},
+{
+"text": "forty-five",
+"start": 50.0,
+"end": 50.87
+},
+{
+"text": "years.",
+"start": 51.28,
+"end": 51.58
+},
+{
+"text": "Colonel",
+"start": 51.741,
+"end": 52.181
+},
+{
+"text": "Santosh",
+"start": 52.191,
+"end": 52.781
+},
+{
+"text": "Babu",
+"start": 52.831,
+"end": 53.131
+},
+{
+"text": "is",
+"start": 53.319,
+"end": 53.549
+},
+{
+"text": "awarded",
+"start": 53.559,
+"end": 54.069
+},
+{
+"text": "the",
+"start": 54.119,
+"end": 54.169
+},
+{
+"text": "Maha",
+"start": 54.169,
+"end": 54.732
+},
+{
+"text": "Vir",
+"start": 54.78,
+"end": 55.202
+},
+{
+"text": "Chakra.",
+"start": 55.239,
+"end": 55.719
+}
+]

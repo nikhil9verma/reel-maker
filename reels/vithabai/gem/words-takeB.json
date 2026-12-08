@@ -1,0 +1,611 @@
+{
+ "words": [
+  {
+   "text": "She",
+   "start": 0.24,
+   "end": 0.63
+  },
+  {
+   "text": "went",
+   "start": 0.64,
+   "end": 1.19
+  },
+  {
+   "text": "into",
+   "start": 1.2,
+   "end": 1.51
+  },
+  {
+   "text": "labour",
+   "start": 1.51,
+   "end": 2.55
+  },
+  {
+   "text": "in",
+   "start": 2.64,
+   "end": 2.87
+  },
+  {
+   "text": "the",
+   "start": 2.88,
+   "end": 3.03
+  },
+  {
+   "text": "middle",
+   "start": 3.04,
+   "end": 3.58
+  },
+  {
+   "text": "of",
+   "start": 3.6,
+   "end": 3.83
+  },
+  {
+   "text": "her",
+   "start": 3.84,
+   "end": 4.07
+  },
+  {
+   "text": "own",
+   "start": 4.08,
+   "end": 4.63
+  },
+  {
+   "text": "show.",
+   "start": 4.64,
+   "end": 4.89
+  },
+  {
+   "text": "Then",
+   "start": 5.92,
+   "end": 6.23
+  },
+  {
+   "text": "she",
+   "start": 6.24,
+   "end": 6.36
+  },
+  {
+   "text": "finished",
+   "start": 6.48,
+   "end": 7.27
+  },
+  {
+   "text": "the",
+   "start": 7.28,
+   "end": 7.73
+  },
+  {
+   "text": "show.",
+   "start": 7.76,
+   "end": 7.8
+  },
+  {
+   "text": "1935.",
+   "start": 9.04,
+   "end": 10.28
+  },
+  {
+   "text": "Vithabai",
+   "start": 10.28,
+   "end": 12.746
+  },
+  {
+   "text": "is",
+   "start": 12.96,
+   "end": 13.11
+  },
+  {
+   "text": "born",
+   "start": 13.12,
+   "end": 13.59
+  },
+  {
+   "text": "into",
+   "start": 13.6,
+   "end": 13.75
+  },
+  {
+   "text": "a",
+   "start": 13.76,
+   "end": 13.92
+  },
+  {
+   "text": "Tamasha",
+   "start": 13.92,
+   "end": 14.61
+  },
+  {
+   "text": "troupe",
+   "start": 14.64,
+   "end": 15.03
+  },
+  {
+   "text": "in",
+   "start": 15.04,
+   "end": 15.19
+  },
+  {
+   "text": "Maharashtra.",
+   "start": 15.2,
+   "end": 16.09
+  },
+  {
+   "text": "She",
+   "start": 17.04,
+   "end": 17.27
+  },
+  {
+   "text": "is",
+   "start": 17.28,
+   "end": 17.52
+  },
+  {
+   "text": "dancing",
+   "start": 17.52,
+   "end": 18.23
+  },
+  {
+   "text": "on",
+   "start": 18.24,
+   "end": 18.47
+  },
+  {
+   "text": "stage",
+   "start": 18.48,
+   "end": 19.03
+  },
+  {
+   "text": "as",
+   "start": 19.04,
+   "end": 19.31
+  },
+  {
+   "text": "a",
+   "start": 19.36,
+   "end": 19.84
+  },
+  {
+   "text": "child.",
+   "start": 19.84,
+   "end": 20.04
+  },
+  {
+   "text": "She",
+   "start": 21.12,
+   "end": 21.35
+  },
+  {
+   "text": "grows",
+   "start": 21.36,
+   "end": 22.07
+  },
+  {
+   "text": "up",
+   "start": 22.08,
+   "end": 22.12
+  },
+  {
+   "text": "to",
+   "start": 22.32,
+   "end": 22.55
+  },
+  {
+   "text": "become",
+   "start": 22.56,
+   "end": 22.95
+  },
+  {
+   "text": "the",
+   "start": 22.96,
+   "end": 23.06
+  },
+  {
+   "text": "queen",
+   "start": 23.2,
+   "end": 23.92
+  },
+  {
+   "text": "of",
+   "start": 23.92,
+   "end": 24.21
+  },
+  {
+   "text": "Tamasha.",
+   "start": 24.24,
+   "end": 25.02
+  },
+  {
+   "text": "One",
+   "start": 26.24,
+   "end": 26.63
+  },
+  {
+   "text": "night,",
+   "start": 26.64,
+   "end": 27.35
+  },
+  {
+   "text": "mid-performance,",
+   "start": 27.36,
+   "end": 28.48
+  },
+  {
+   "text": "the",
+   "start": 28.64,
+   "end": 28.79
+  },
+  {
+   "text": "labour",
+   "start": 28.79,
+   "end": 29.314
+  },
+  {
+   "text": "pains",
+   "start": 29.36,
+   "end": 29.92
+  },
+  {
+   "text": "begin.",
+   "start": 29.92,
+   "end": 30.32
+  },
+  {
+   "text": "She",
+   "start": 31.12,
+   "end": 31.51
+  },
+  {
+   "text": "slips",
+   "start": 31.52,
+   "end": 32.02
+  },
+  {
+   "text": "backstage.",
+   "start": 32.08,
+   "end": 32.92
+  },
+  {
+   "text": "She",
+   "start": 33.68,
+   "end": 33.91
+  },
+  {
+   "text": "gives",
+   "start": 33.92,
+   "end": 34.23
+  },
+  {
+   "text": "birth",
+   "start": 34.32,
+   "end": 34.88
+  },
+  {
+   "text": "there,",
+   "start": 34.88,
+   "end": 35.07
+  },
+  {
+   "text": "and",
+   "start": 35.44,
+   "end": 35.64
+  },
+  {
+   "text": "cuts",
+   "start": 35.68,
+   "end": 36.11
+  },
+  {
+   "text": "the",
+   "start": 36.16,
+   "end": 36.39
+  },
+  {
+   "text": "cord",
+   "start": 36.4,
+   "end": 36.83
+  },
+  {
+   "text": "with",
+   "start": 36.88,
+   "end": 37.2
+  },
+  {
+   "text": "a",
+   "start": 37.2,
+   "end": 37.52
+  },
+  {
+   "text": "stone.",
+   "start": 37.52,
+   "end": 37.91
+  },
+  {
+   "text": "Then",
+   "start": 38.8,
+   "end": 39.1
+  },
+  {
+   "text": "she",
+   "start": 39.12,
+   "end": 39.36
+  },
+  {
+   "text": "walks",
+   "start": 39.36,
+   "end": 40.15
+  },
+  {
+   "text": "back",
+   "start": 40.16,
+   "end": 40.31
+  },
+  {
+   "text": "out,",
+   "start": 40.32,
+   "end": 40.39
+  },
+  {
+   "text": "and",
+   "start": 40.8,
+   "end": 41.06
+  },
+  {
+   "text": "keeps",
+   "start": 41.12,
+   "end": 41.68
+  },
+  {
+   "text": "dancing.",
+   "start": 41.68,
+   "end": 42.28
+  },
+  {
+   "text": "The",
+   "start": 43.68,
+   "end": 43.91
+  },
+  {
+   "text": "audience",
+   "start": 43.92,
+   "end": 44.57
+  },
+  {
+   "text": "notices",
+   "start": 44.64,
+   "end": 45.52
+  },
+  {
+   "text": "something.",
+   "start": 45.52,
+   "end": 45.67
+  },
+  {
+   "text": "Her",
+   "start": 47.04,
+   "end": 47.43
+  },
+  {
+   "text": "belly",
+   "start": 47.44,
+   "end": 48.23
+  },
+  {
+   "text": "is",
+   "start": 48.24,
+   "end": 48.32
+  },
+  {
+   "text": "gone.",
+   "start": 48.56,
+   "end": 49.06
+  },
+  {
+   "text": "They",
+   "start": 50.0,
+   "end": 50.23
+  },
+  {
+   "text": "stop",
+   "start": 50.24,
+   "end": 50.64
+  },
+  {
+   "text": "the",
+   "start": 50.72,
+   "end": 51.03
+  },
+  {
+   "text": "show,",
+   "start": 51.04,
+   "end": 51.36
+  },
+  {
+   "text": "and",
+   "start": 51.36,
+   "end": 51.68
+  },
+  {
+   "text": "beg",
+   "start": 51.68,
+   "end": 52.15
+  },
+  {
+   "text": "her",
+   "start": 52.16,
+   "end": 52.39
+  },
+  {
+   "text": "to",
+   "start": 52.4,
+   "end": 52.71
+  },
+  {
+   "text": "rest.",
+   "start": 52.72,
+   "end": 53.03
+  },
+  {
+   "text": "She",
+   "start": 54.24,
+   "end": 54.63
+  },
+  {
+   "text": "wins",
+   "start": 54.64,
+   "end": 55.11
+  },
+  {
+   "text": "the",
+   "start": 55.12,
+   "end": 55.27
+  },
+  {
+   "text": "President's",
+   "start": 55.36,
+   "end": 56.07
+  },
+  {
+   "text": "medal,",
+   "start": 56.08,
+   "end": 56.28
+  },
+  {
+   "text": "twice.",
+   "start": 56.96,
+   "end": 57.61
+  },
+  {
+   "text": "They",
+   "start": 58.32,
+   "end": 58.52
+  },
+  {
+   "text": "call",
+   "start": 58.56,
+   "end": 58.79
+  },
+  {
+   "text": "her",
+   "start": 58.8,
+   "end": 59.03
+  },
+  {
+   "text": "the",
+   "start": 59.04,
+   "end": 59.26
+  },
+  {
+   "text": "Tamasha",
+   "start": 59.28,
+   "end": 59.98
+  },
+  {
+   "text": "Empress.",
+   "start": 60.16,
+   "end": 60.79
+  },
+  {
+   "text": "But",
+   "start": 61.84,
+   "end": 62.07
+  },
+  {
+   "text": "in",
+   "start": 62.08,
+   "end": 62.24
+  },
+  {
+   "text": "2002,",
+   "start": 62.32,
+   "end": 63.4
+  },
+  {
+   "text": "she",
+   "start": 64.24,
+   "end": 64.47
+  },
+  {
+   "text": "dies",
+   "start": 64.48,
+   "end": 65.27
+  },
+  {
+   "text": "poor,",
+   "start": 65.28,
+   "end": 65.76
+  },
+  {
+   "text": "and",
+   "start": 66.48,
+   "end": 66.72
+  },
+  {
+   "text": "strangers",
+   "start": 66.72,
+   "end": 67.51
+  },
+  {
+   "text": "pay",
+   "start": 67.52,
+   "end": 67.83
+  },
+  {
+   "text": "her",
+   "start": 67.84,
+   "end": 68.08
+  },
+  {
+   "text": "hospital",
+   "start": 68.08,
+   "end": 68.72
+  },
+  {
+   "text": "bills.",
+   "start": 68.72,
+   "end": 69.02
+  },
+  {
+   "text": "This",
+   "start": 70.32,
+   "end": 70.63
+  },
+  {
+   "text": "month,",
+   "start": 70.64,
+   "end": 71.04
+  },
+  {
+   "text": "a",
+   "start": 71.52,
+   "end": 71.76
+  },
+  {
+   "text": "film",
+   "start": 71.76,
+   "end": 72.32
+  },
+  {
+   "text": "finally",
+   "start": 72.4,
+   "end": 73.04
+  },
+  {
+   "text": "tells",
+   "start": 73.04,
+   "end": 73.43
+  },
+  {
+   "text": "her",
+   "start": 73.44,
+   "end": 73.59
+  },
+  {
+   "text": "story.",
+   "start": 73.6,
+   "end": 74.09
+  }
+ ],
+ "heard": "She went into labor in the middle of her own show. Then she finished the show. 1935. Vita Bai is born into a Tamasha troupe in Maharashtra. She is dancing on stage as a child. She grows up to become the queen of Tamasha. One night, mid-performance, the labor pains begin. She slips backstage. She gives birth there and cuts the cord with a stone. Then she walks back out and keeps dancing. The audience notices something. Her belly is gone. They stop the show and beg her to rest. She wins the president's medal twice. They call her the Tamasha Empress. But in 2002, she dies poor and strangers pay her hospital bills. This month, a film finally tells her story.",
+ "missed": 3
+}
