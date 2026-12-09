@@ -1,0 +1,646 @@
+{
+ "words": [
+  {
+   "text": "In",
+   "start": 0.16,
+   "end": 0.39
+  },
+  {
+   "text": "1971,",
+   "start": 0.4,
+   "end": 1.6
+  },
+  {
+   "text": "Pakistan",
+   "start": 2.96,
+   "end": 4.0
+  },
+  {
+   "text": "sent",
+   "start": 4.0,
+   "end": 4.31
+  },
+  {
+   "text": "a",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "text": "submarine",
+   "start": 4.48,
+   "end": 5.27
+  },
+  {
+   "text": "to",
+   "start": 5.28,
+   "end": 5.51
+  },
+  {
+   "text": "sink",
+   "start": 5.52,
+   "end": 5.89
+  },
+  {
+   "text": "India's",
+   "start": 5.92,
+   "end": 6.79
+  },
+  {
+   "text": "only",
+   "start": 6.8,
+   "end": 7.03
+  },
+  {
+   "text": "aircraft",
+   "start": 7.04,
+   "end": 7.92
+  },
+  {
+   "text": "carrier.",
+   "start": 8.08,
+   "end": 8.47
+  },
+  {
+   "text": "The",
+   "start": 9.36,
+   "end": 9.45
+  },
+  {
+   "text": "Ghazi",
+   "start": 9.52,
+   "end": 10.39
+  },
+  {
+   "text": "sails",
+   "start": 10.4,
+   "end": 10.88
+  },
+  {
+   "text": "all",
+   "start": 10.88,
+   "end": 11.11
+  },
+  {
+   "text": "the",
+   "start": 11.12,
+   "end": 11.43
+  },
+  {
+   "text": "way",
+   "start": 11.44,
+   "end": 11.67
+  },
+  {
+   "text": "around",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "text": "India",
+   "start": 11.92,
+   "end": 12.47
+  },
+  {
+   "text": "to",
+   "start": 12.48,
+   "end": 12.63
+  },
+  {
+   "text": "hunt",
+   "start": 12.64,
+   "end": 12.96
+  },
+  {
+   "text": "the",
+   "start": 12.96,
+   "end": 13.06
+  },
+  {
+   "text": "Vikrant.",
+   "start": 13.06,
+   "end": 14.587
+  },
+  {
+   "text": "But",
+   "start": 14.72,
+   "end": 14.88
+  },
+  {
+   "text": "the",
+   "start": 14.88,
+   "end": 15.01
+  },
+  {
+   "text": "Vikrant",
+   "start": 15.01,
+   "end": 16.068
+  },
+  {
+   "text": "has",
+   "start": 16.16,
+   "end": 16.39
+  },
+  {
+   "text": "already",
+   "start": 16.4,
+   "end": 16.87
+  },
+  {
+   "text": "slipped",
+   "start": 16.88,
+   "end": 17.52
+  },
+  {
+   "text": "away",
+   "start": 17.52,
+   "end": 17.84
+  },
+  {
+   "text": "in",
+   "start": 18.0,
+   "end": 18.31
+  },
+  {
+   "text": "secret.",
+   "start": 18.32,
+   "end": 18.8
+  },
+  {
+   "text": "So",
+   "start": 19.84,
+   "end": 20.07
+  },
+  {
+   "text": "the",
+   "start": 20.08,
+   "end": 20.31
+  },
+  {
+   "text": "Navy",
+   "start": 20.32,
+   "end": 20.82
+  },
+  {
+   "text": "builds",
+   "start": 21.12,
+   "end": 21.68
+  },
+  {
+   "text": "a",
+   "start": 21.68,
+   "end": 21.73
+  },
+  {
+   "text": "ghost.",
+   "start": 21.92,
+   "end": 22.48
+  },
+  {
+   "text": "An",
+   "start": 23.6,
+   "end": 23.84
+  },
+  {
+   "text": "old",
+   "start": 23.84,
+   "end": 24.15
+  },
+  {
+   "text": "destroyer,",
+   "start": 24.16,
+   "end": 24.98
+  },
+  {
+   "text": "INS",
+   "start": 25.12,
+   "end": 25.68
+  },
+  {
+   "text": "Rajput,",
+   "start": 25.68,
+   "end": 26.65
+  },
+  {
+   "text": "pretends",
+   "start": 26.72,
+   "end": 27.27
+  },
+  {
+   "text": "to",
+   "start": 27.28,
+   "end": 27.43
+  },
+  {
+   "text": "be",
+   "start": 27.44,
+   "end": 27.68
+  },
+  {
+   "text": "the",
+   "start": 27.68,
+   "end": 27.86
+  },
+  {
+   "text": "carrier,",
+   "start": 27.92,
+   "end": 28.71
+  },
+  {
+   "text": "flooding",
+   "start": 28.72,
+   "end": 29.27
+  },
+  {
+   "text": "the",
+   "start": 29.28,
+   "end": 29.35
+  },
+  {
+   "text": "air",
+   "start": 29.44,
+   "end": 29.76
+  },
+  {
+   "text": "with",
+   "start": 29.76,
+   "end": 29.92
+  },
+  {
+   "text": "radio",
+   "start": 29.92,
+   "end": 30.47
+  },
+  {
+   "text": "messages.",
+   "start": 30.48,
+   "end": 31.01
+  },
+  {
+   "text": "The",
+   "start": 31.84,
+   "end": 32.07
+  },
+  {
+   "text": "Navy",
+   "start": 32.08,
+   "end": 32.49
+  },
+  {
+   "text": "even",
+   "start": 32.72,
+   "end": 32.95
+  },
+  {
+   "text": "orders",
+   "start": 32.96,
+   "end": 33.43
+  },
+  {
+   "text": "huge",
+   "start": 33.52,
+   "end": 33.89
+  },
+  {
+   "text": "amounts",
+   "start": 33.92,
+   "end": 34.39
+  },
+  {
+   "text": "of",
+   "start": 34.4,
+   "end": 34.45
+  },
+  {
+   "text": "food,",
+   "start": 34.64,
+   "end": 35.2
+  },
+  {
+   "text": "as",
+   "start": 35.2,
+   "end": 35.36
+  },
+  {
+   "text": "if",
+   "start": 35.36,
+   "end": 35.52
+  },
+  {
+   "text": "a",
+   "start": 35.52,
+   "end": 35.68
+  },
+  {
+   "text": "giant",
+   "start": 35.68,
+   "end": 36.15
+  },
+  {
+   "text": "ship",
+   "start": 36.16,
+   "end": 36.41
+  },
+  {
+   "text": "is",
+   "start": 36.48,
+   "end": 36.71
+  },
+  {
+   "text": "in",
+   "start": 36.72,
+   "end": 37.04
+  },
+  {
+   "text": "port.",
+   "start": 37.04,
+   "end": 37.21
+  },
+  {
+   "text": "Pakistan",
+   "start": 38.32,
+   "end": 39.18
+  },
+  {
+   "text": "takes",
+   "start": 39.28,
+   "end": 39.59
+  },
+  {
+   "text": "the",
+   "start": 39.6,
+   "end": 39.73
+  },
+  {
+   "text": "bait.",
+   "start": 39.76,
+   "end": 40.14
+  },
+  {
+   "text": "\"Carrier",
+   "start": 40.8,
+   "end": 41.43
+  },
+  {
+   "text": "in",
+   "start": 41.44,
+   "end": 41.68
+  },
+  {
+   "text": "port,\"",
+   "start": 41.68,
+   "end": 42.05
+  },
+  {
+   "text": "it",
+   "start": 42.32,
+   "end": 42.38
+  },
+  {
+   "text": "tells",
+   "start": 42.4,
+   "end": 42.63
+  },
+  {
+   "text": "the",
+   "start": 42.64,
+   "end": 42.79
+  },
+  {
+   "text": "Ghazi.",
+   "start": 42.79,
+   "end": 44.786
+  },
+  {
+   "text": "Just",
+   "start": 44.96,
+   "end": 45.33
+  },
+  {
+   "text": "after",
+   "start": 45.36,
+   "end": 45.59
+  },
+  {
+   "text": "midnight",
+   "start": 45.6,
+   "end": 46.11
+  },
+  {
+   "text": "on",
+   "start": 46.24,
+   "end": 46.47
+  },
+  {
+   "text": "December",
+   "start": 46.48,
+   "end": 46.87
+  },
+  {
+   "text": "4th,",
+   "start": 46.96,
+   "end": 47.52
+  },
+  {
+   "text": "the",
+   "start": 47.52,
+   "end": 47.68
+  },
+  {
+   "text": "Rajput",
+   "start": 47.68,
+   "end": 48.39
+  },
+  {
+   "text": "drops",
+   "start": 48.4,
+   "end": 48.65
+  },
+  {
+   "text": "depth",
+   "start": 48.72,
+   "end": 49.11
+  },
+  {
+   "text": "charges",
+   "start": 49.12,
+   "end": 49.52
+  },
+  {
+   "text": "off",
+   "start": 49.52,
+   "end": 49.65
+  },
+  {
+   "text": "Visakhapatnam.",
+   "start": 49.65,
+   "end": 51.444
+  },
+  {
+   "text": "A",
+   "start": 51.6,
+   "end": 51.84
+  },
+  {
+   "text": "huge",
+   "start": 51.84,
+   "end": 52.39
+  },
+  {
+   "text": "explosion",
+   "start": 52.4,
+   "end": 53.28
+  },
+  {
+   "text": "shakes",
+   "start": 53.44,
+   "end": 53.96
+  },
+  {
+   "text": "the",
+   "start": 54.0,
+   "end": 54.31
+  },
+  {
+   "text": "coast.",
+   "start": 54.32,
+   "end": 54.5
+  },
+  {
+   "text": "The",
+   "start": 55.6,
+   "end": 55.87
+  },
+  {
+   "text": "Ghazi",
+   "start": 55.87,
+   "end": 56.505
+  },
+  {
+   "text": "sinks",
+   "start": 56.56,
+   "end": 57.01
+  },
+  {
+   "text": "with",
+   "start": 57.04,
+   "end": 57.19
+  },
+  {
+   "text": "all",
+   "start": 57.28,
+   "end": 57.56
+  },
+  {
+   "text": "ninety-three",
+   "start": 57.6,
+   "end": 58.55
+  },
+  {
+   "text": "men",
+   "start": 58.56,
+   "end": 59.0
+  },
+  {
+   "text": "aboard.",
+   "start": 59.04,
+   "end": 59.48
+  },
+  {
+   "text": "Pakistan",
+   "start": 60.72,
+   "end": 61.49
+  },
+  {
+   "text": "says",
+   "start": 61.52,
+   "end": 61.84
+  },
+  {
+   "text": "its",
+   "start": 61.84,
+   "end": 62.07
+  },
+  {
+   "text": "own",
+   "start": 62.08,
+   "end": 62.31
+  },
+  {
+   "text": "mine",
+   "start": 62.32,
+   "end": 62.95
+  },
+  {
+   "text": "did",
+   "start": 62.96,
+   "end": 63.11
+  },
+  {
+   "text": "it.",
+   "start": 63.2,
+   "end": 63.24
+  },
+  {
+   "text": "No",
+   "start": 64.08,
+   "end": 64.23
+  },
+  {
+   "text": "one",
+   "start": 64.24,
+   "end": 64.47
+  },
+  {
+   "text": "knows",
+   "start": 64.48,
+   "end": 65.04
+  },
+  {
+   "text": "for",
+   "start": 65.04,
+   "end": 65.36
+  },
+  {
+   "text": "sure.",
+   "start": 65.36,
+   "end": 65.41
+  },
+  {
+   "text": "But",
+   "start": 66.64,
+   "end": 66.87
+  },
+  {
+   "text": "the",
+   "start": 66.88,
+   "end": 67.04
+  },
+  {
+   "text": "ghost",
+   "start": 67.04,
+   "end": 67.55
+  },
+  {
+   "text": "carrier",
+   "start": 67.6,
+   "end": 68.09
+  },
+  {
+   "text": "did",
+   "start": 68.96,
+   "end": 69.27
+  },
+  {
+   "text": "its",
+   "start": 69.28,
+   "end": 69.59
+  },
+  {
+   "text": "job.",
+   "start": 69.6,
+   "end": 70.0
+  }
+ ],
+ "heard": "In 1971, Pakistan sent a submarine to sink India's only aircraft carrier. The Ghazi sails all the way around India to hunt the Vakrant. But the Vakrant has already slipped away in secret. So the Navy builds a ghost. An old destroyer, INS Rajput, pretends to be the carrier, flooding the air with radio messages the Navy even orders huge amounts of food as if a giant ship is in port. Pakistan takes the bait. Carrier in port, it tells the Gazi Just after midnight on December 4th, the Rajput drops depth charges off Visakotnam. A huge explosion shakes the coast. The Gazi sinks with all 93 men aboard Pakistan says its own mine did it. No one knows for sure. But the ghost carrier did its job.",
+ "missed": 5
+}

@@ -584,14 +584,14 @@ const Abbey: React.FC<{t: number; ruined?: boolean}> = ({t, ruined}) => (
   </g>
 );
 
-/** Stack of wooden ammunition crates. Box 340 x 220. */
-const Crates: React.FC = () => (
+/** Stack of wooden crates, stencilled AMMO unless text is given. Box 340 x 220. */
+const Crates: React.FC<{text?: string}> = ({text}) => (
   <g>
     {[[10, 120], [170, 120], [90, 20]].map(([x, y], i) => (
       <g key={i}>
         <rect x={x} y={y} width={160} height={100} fill="#7A6A3A" {...S} strokeWidth={5} />
         <path d={`M ${x} ${y + 50} H ${x + 160}`} stroke="#5A4A2A" strokeWidth={5} />
-        <text x={x + 80} y={y + 40} textAnchor="middle" fontFamily={TYPE} fontSize={22} fill="#EDE4CC">AMMO</text>
+        <text x={x + 80} y={y + 40} textAnchor="middle" fontFamily={TYPE} fontSize={22} fill="#EDE4CC">{text ?? 'AMMO'}</text>
       </g>
     ))}
   </g>
@@ -697,7 +697,7 @@ export function renderObject3(o: SceneObject, p: {t: number; tt: number; local: 
     case 'abbey':
       return <Abbey t={t} ruined={o.variant === 'ruined'} />;
     case 'crates':
-      return <Crates />;
+      return <Crates text={o.text} />;
     case 'zoo':
       return <Zoo text={o.text} />;
     case 'idcard':

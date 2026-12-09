@@ -34,6 +34,10 @@ export const BOX5: Record<string, [number, number]> = {
   tamasha: [1080, 760],
   stone: [160, 110],
   medals: [420, 380],
+  carrier: [1000, 380],
+  ashoka: [300, 540],
+  pistol: [240, 150],
+  sigwaves: [600, 520],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -398,6 +402,77 @@ const Medals: React.FC<{t: number}> = ({t}) => (
   </g>
 );
 
+
+/** Aircraft carrier, side view, bow to the right: flat deck, island with mast, parked jets.
+ *  variant 'ghost' draws it as a flickering, dashed, see-through decoy. Box 1000 x 380. */
+const Carrier: React.FC<{t: number; ghost?: boolean}> = ({t, ghost}) => {
+  const op = ghost ? 0.45 + 0.15 * Math.sin(t * 7) + 0.1 * Math.sin(t * 17) : 1;
+  const st = ghost ? {stroke: '#DDEBFF', strokeWidth: 5, strokeDasharray: '18 12', strokeLinejoin: 'round' as const} : S;
+  const hull = ghost ? 'rgba(200,225,255,0.18)' : '#5E6878';
+  const deck = ghost ? 'rgba(200,225,255,0.10)' : '#7A8494';
+  return (
+    <g opacity={op}>
+      <path d="M 20 210 L 980 210 L 930 340 L 90 340 Z" fill={hull} {...st} />
+      <rect x={0} y={180} width={1000} height={32} fill={deck} {...st} />
+      <path d="M 620 180 L 620 90 L 720 90 L 740 180 Z" fill={hull} {...st} />
+      <path d="M 670 90 L 670 20 M 650 44 L 690 44" stroke={ghost ? '#DDEBFF' : INK} strokeWidth={6} />
+      {[140, 300, 450].map((x) => (
+        <path key={x} d={`M ${x} 178 L ${x + 90} 178 L ${x + 70} 160 L ${x + 40} 160 L ${x + 30} 140 L ${x + 20} 160 Z`} fill={ghost ? 'none' : '#9AA4B2'} {...st} strokeWidth={4} />
+      ))}
+      {!ghost && <text x={500} y={290} textAnchor="middle" fontFamily={HEAD} fontSize={44} fill="#E4E8EE">R11</text>}
+      {ghost && <text x={500} y={290} textAnchor="middle" fontFamily={HEAD} fontSize={44} fill="#DDEBFF" opacity={0.8}>?</text>}
+    </g>
+  );
+};
+
+/** Ashoka Chakra medal: round gilt medal with the 24-spoke wheel inside a lotus wreath, on a green ribbon with a saffron stripe.
+ *  fireOnWord adds a glint. Box 300 x 540. */
+const Ashoka: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const g = fire !== undefined && t >= fire ? clamp(1 - Math.abs(t - fire - 0.4) / 0.4) : 0;
+  return (
+    <g>
+      <path d="M 90 0 L 210 0 L 210 200 L 150 240 L 90 200 Z" fill="#2E7D4A" {...S} />
+      <rect x={140} y={0} width={20} height={230} fill="#E8822A" />
+      <path d="M 90 0 L 210 0 L 210 200 L 150 240 L 90 200 Z" fill="none" {...S} />
+      <circle cx={150} cy={380} r={140} fill="#E2BE52" {...S} />
+      <circle cx={150} cy={380} r={112} fill="none" stroke="#B8862A" strokeWidth={10} strokeDasharray="20 10" />
+      <circle cx={150} cy={380} r={70} fill="none" stroke="#22397A" strokeWidth={8} />
+      {Array.from({length: 24}, (_, i) => {
+        const a = (i / 24) * Math.PI * 2 + t * 0.4;
+        return <path key={i} d={`M ${150} ${380} L ${150 + Math.cos(a) * 66} ${380 + Math.sin(a) * 66}`} stroke="#22397A" strokeWidth={4} />;
+      })}
+      <circle cx={150} cy={380} r={12} fill="#22397A" />
+      {g > 0 && <path d="M 230 300 l 10 30 l 30 10 l -30 10 l -10 30 l -10 -30 l -30 -10 l 30 -10 Z" fill="#FFFFFF" opacity={g} />}
+    </g>
+  );
+};
+
+/** A 9 mm pistol, muzzle to the right. fireOnWord shows a muzzle flash. Box 240 x 150. */
+const Pistol: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const f = fire !== undefined && t >= fire && t < fire + 0.35 ? 1 - (t - fire) / 0.35 : 0;
+  return (
+    <g>
+      <path d="M 20 20 L 190 20 L 190 62 L 90 62 L 70 140 L 22 140 L 40 62 L 20 62 Z" fill="#2C2E33" {...S} />
+      <path d="M 84 62 Q 100 96 120 62" fill="none" stroke={INK} strokeWidth={5} />
+      <path d="M 30 32 H 180" stroke="#5A5E66" strokeWidth={5} />
+      {f > 0 && <path d="M 196 41 l 30 -26 l -6 20 l 22 4 l -22 8 l 8 24 l -32 -18 Z" fill="#FFD27A" stroke="#E8822A" strokeWidth={4} opacity={f} />}
+    </g>
+  );
+};
+
+/** Radio signal: a short mast pulsing concentric arcs upward (fake radio traffic). Box 600 x 520. */
+const SigWaves: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 300 520 L 300 380 M 270 520 L 300 400 L 330 520" stroke={INK} strokeWidth={8} fill="none" />
+    <circle cx={300} cy={372} r={14} fill="#C8323A" {...S} strokeWidth={4} />
+    {Array.from({length: 4}, (_, i) => {
+      const k = ((t * 0.9 + i / 4) % 1);
+      const r = 40 + k * 260;
+      return <path key={i} d={`M ${300 - r} ${372 - r * 0.2} Q 300 ${372 - r * 1.25} ${300 + r} ${372 - r * 0.2}`} fill="none" stroke="#F4C04A" strokeWidth={10 - k * 6} opacity={1 - k} strokeLinecap="round" />;
+    })}
+  </g>
+);
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -437,6 +512,14 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <Medals t={t} />;
     case 'stone':
       return <Stone t={t} />;
+    case 'carrier':
+      return <Carrier t={t} ghost={o.variant === 'ghost'} />;
+    case 'ashoka':
+      return <Ashoka t={t} fire={fire} />;
+    case 'pistol':
+      return <Pistol t={t} fire={fire} />;
+    case 'sigwaves':
+      return <SigWaves t={t} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

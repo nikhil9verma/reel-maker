@@ -1,0 +1,1198 @@
+{
+ "id": "mohit",
+ "title": "Major Mohit Sharma: the officer who became Iftikhar Bhatt",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "terrorists,",
+  "became",
+  "Kashmir,",
+  "2004.",
+  "Mohit",
+  "beard",
+  "Iftikhar",
+  "Bhatt.",
+  "Hizbul",
+  "brother.",
+  "revenge.",
+  "trust",
+  "map.",
+  "doubt",
+  "drops",
+  "kill",
+  "pistol",
+  "shoots",
+  "Five",
+  "Kupwara's",
+  "ambushed",
+  "three",
+  "wounded",
+  "Shot",
+  "charges.",
+  "March",
+  "2009.",
+  "thirty-one.",
+  "Ashoka",
+  "Chakra."
+ ],
+ "keywordsAlt": [
+  "officer",
+  "Army",
+  "Major",
+  "Special",
+  "hair",
+  "long.",
+  "name:",
+  "militants",
+  "Slowly,",
+  "attack",
+  "doubt",
+  "rifle.",
+  "confusion,",
+  "both.",
+  "later,",
+  "forests,",
+  "sides.",
+  "safety.",
+  "chest,",
+  "dies",
+  "awards"
+ ],
+ "score": [
+  {
+   "track": "spy-pulse",
+   "from": "hook",
+   "to": "trust",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "tension-drone",
+   "from": "doubt",
+   "to": "shoot",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "battle",
+   "from": "ambush",
+   "to": "charge",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "dies",
+   "to": "dies",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "mohit": {
+   "name": "Maj. Mohit Sharma",
+   "skin": "#C99A70",
+   "outfit": "#5E6B3A",
+   "outfitDark": "#434C2A",
+   "trim": "#7A1F2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#4F5634",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 1.04,
+   "role": "PARA SPECIAL FORCES",
+   "beard": "mustache"
+  },
+  "ifti": {
+   "name": "\"Iftikhar Bhatt\"",
+   "skin": "#C99A70",
+   "outfit": "#6E5A48",
+   "outfitDark": "#4E3E30",
+   "trim": "#3E423A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 1.04,
+   "role": "MAJ. MOHIT SHARMA, UNDERCOVER"
+  },
+  "mil1": {
+   "name": "Militant",
+   "skin": "#D2A47A",
+   "outfit": "#5A5E52",
+   "outfitDark": "#3E423A",
+   "trim": "#3E423A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 0.98
+  },
+  "mil2": {
+   "name": "Militant",
+   "skin": "#C8986C",
+   "outfit": "#4E5A62",
+   "outfitDark": "#3E423A",
+   "trim": "#3E423A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 0.98
+  },
+  "maj": {
+   "name": "Maj. Mohit Sharma",
+   "skin": "#C99A70",
+   "outfit": "#5E6B3A",
+   "outfitDark": "#434C2A",
+   "trim": "#7A1F2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#4F5634",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 1.04,
+   "role": "PARA SPECIAL FORCES",
+   "beard": "mustache",
+   "prop": "rifle"
+  },
+  "cdo": {
+   "name": "Indian commando",
+   "skin": "#B98058",
+   "outfit": "#5E6B3A",
+   "outfitDark": "#434C2A",
+   "trim": "#7A1F2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#4F5634",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96,
+   "prop": "rifle"
+  },
+  "cdo2": {
+   "name": "Indian commando",
+   "skin": "#C69068",
+   "outfit": "#5E6B3A",
+   "outfitDark": "#434C2A",
+   "trim": "#7A1F2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#4F5634",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96,
+   "beard": "mustache",
+   "prop": "rifle"
+  },
+  "iftiM": {
+   "name": "\"Iftikhar Bhatt\"",
+   "skin": "#C99A70",
+   "outfit": "#6E5A48",
+   "outfitDark": "#4E3E30",
+   "trim": "#3E423A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 1.04,
+   "role": "MAJ. MOHIT SHARMA, UNDERCOVER",
+   "prop": "map"
+  },
+  "mil1R": {
+   "name": "Militant",
+   "skin": "#D2A47A",
+   "outfit": "#5A5E52",
+   "outfitDark": "#3E423A",
+   "trim": "#3E423A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 0.98,
+   "prop": "rifle"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "To get close to two terrorists, an Indian Army officer became one of them.",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "trees",
+     "grass",
+     "fog"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "moon",
+     "x": 820,
+     "y": 480,
+     "scale": 0.35
+    }
+   ],
+   "characters": [
+    {
+     "who": "mohit",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "sly",
+       "pop": false,
+       "onWord": "became"
+      }
+     ]
+    },
+    {
+     "who": "mil1",
+     "x": 700,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "skeptical",
+     "onWord": "terrorists,",
+     "enter": "pop"
+    },
+    {
+     "who": "mil2",
+     "x": 900,
+     "y": 1320,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "angry",
+     "onWord": "terrorists,",
+     "enter": "pop"
+    }
+   ],
+   "punch": {
+    "text": "HE BECAME ONE OF THEM",
+    "onWord": "became",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "became"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "disguise",
+   "narration": "Kashmir, 2004. Major Mohit Sharma, Para Special Forces, grows his hair and beard long.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "day",
+    "addDressing": [
+     "trees"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "hut",
+     "x": 880,
+     "y": 1300,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "mohit",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "sly",
+       "pop": false,
+       "onWord": "grows"
+      }
+     ]
+    },
+    {
+     "who": "ifti",
+     "x": 700,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "sly",
+     "onWord": "beard",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "KASHMIR, 2004",
+     "title": "MAJOR MOHIT SHARMA",
+     "onWord": "Kashmir,",
+     "hold": 2.4,
+     "y": 370
+    },
+    {
+     "kicker": "PARA SPECIAL FORCES",
+     "title": "HAIR AND BEARD: LONG",
+     "onWord": "beard",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "grows"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "beard"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "name",
+   "narration": "His new name: Iftikhar Bhatt.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day",
+    "addDressing": [
+     "trees"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     540,
+     900
+    ]
+   },
+   "objects": [
+    {
+     "kind": "idcard",
+     "x": 540,
+     "y": 1000,
+     "scale": 0.95,
+     "text": "NEW IDENTITY|NAME: IFTIKHAR BHATT|FROM: SHOPIAN",
+     "onWord": "name:",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "ifti",
+     "x": 240,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Iftikhar"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "lie",
+   "narration": "He tells two Hizbul militants the Army killed his brother. He wants revenge.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day",
+    "addDressing": [
+     "trees"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "hut",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.85
+    }
+   ],
+   "characters": [
+    {
+     "who": "ifti",
+     "x": 240,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "revenge."
+      }
+     ]
+    },
+    {
+     "who": "mil1",
+     "x": 680,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "neutral",
+       "pop": false,
+       "onWord": "revenge."
+      }
+     ]
+    },
+    {
+     "who": "mil2",
+     "x": 880,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIZBUL MUJAHIDEEN",
+     "title": "TWO MILITANTS",
+     "onWord": "Hizbul",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "REVENGE",
+    "onWord": "revenge.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "onWord": "tells"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "revenge."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "trust",
+   "narration": "Slowly, they trust him, and plan an attack using his map.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1220,
+     "scale": 0.8,
+     "text": "ARMY POST",
+     "onWord": "map.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "iftiM",
+     "x": 240,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sly",
+     "pose": "point"
+    },
+    {
+     "who": "mil1",
+     "x": 800,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pop": false,
+       "onWord": "trust"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "THE PLAN",
+    "onWord": "attack",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "map."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "doubt",
+   "narration": "Then one of them starts to doubt him.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.22,
+    "focus": [
+     760,
+     1000
+    ]
+   },
+   "objects": [],
+   "characters": [
+    {
+     "who": "ifti",
+     "x": 280,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sly",
+     "react": [
+      {
+       "expression": "scared",
+       "pop": false,
+       "onWord": "doubt"
+      }
+     ]
+    },
+    {
+     "who": "mil1R",
+     "x": 780,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "doubt"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "doubt"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -20,
+     "onWord": "starts"
+    }
+   ],
+   "delivery": "tense",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "drop",
+   "narration": "Mohit drops his rifle.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     400,
+     1050
+    ]
+   },
+   "characters": [
+    {
+     "who": "ifti",
+     "x": 320,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "arms-up",
+       "onWord": "drops"
+      }
+     ]
+    },
+    {
+     "who": "mil1R",
+     "x": 800,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "rifle."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -8,
+     "onWord": "drops"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "dare",
+   "narration": "\"If you don't trust me, kill me.\"",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     400,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "ifti",
+     "x": 320,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "arms-up"
+    },
+    {
+     "who": "mil1R",
+     "x": 800,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "pop": false,
+       "onWord": "kill"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "\"KILL ME.\"",
+    "onWord": "kill",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "trust"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "shoot",
+   "narration": "In their confusion, he draws his pistol and shoots them both.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "shoots"
+   },
+   "objects": [
+    {
+     "kind": "pistol",
+     "x": 470,
+     "y": 1080,
+     "scale": 1.0,
+     "onWord": "draws",
+     "enter": "pop",
+     "fireOnWord": "shoots"
+    }
+   ],
+   "characters": [
+    {
+     "who": "ifti",
+     "x": 260,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "pop": false,
+       "onWord": "shoots"
+      }
+     ]
+    },
+    {
+     "who": "mil1",
+     "x": 740,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "draws"
+      }
+     ]
+    },
+    {
+     "who": "mil2",
+     "x": 920,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "draws"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -14,
+     "onWord": "draws"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -8,
+     "onWord": "shoots"
+    }
+   ],
+   "whiteoutOnWord": "both.",
+   "delivery": "action"
+  },
+  {
+   "id": "ambush",
+   "narration": "Five years later, in Kupwara's forests, his team is ambushed from three sides.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "trees",
+     "grass",
+     "fog"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08,
+    "shakeOnWord": "ambushed"
+   },
+   "objects": [
+    {
+     "kind": "shellburst",
+     "x": 200,
+     "y": 1100,
+     "scale": 0.8,
+     "onWord": "ambushed"
+    },
+    {
+     "kind": "shellburst",
+     "x": 880,
+     "y": 1050,
+     "scale": 0.8,
+     "onWord": "three"
+    },
+    {
+     "kind": "shellburst",
+     "x": 540,
+     "y": 900,
+     "scale": 0.6,
+     "onWord": "sides."
+    }
+   ],
+   "characters": [
+    {
+     "who": "maj",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "ambushed"
+      }
+     ]
+    },
+    {
+     "who": "cdo",
+     "x": 700,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "scared"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FIVE YEARS LATER",
+     "title": "KUPWARA'S FORESTS",
+     "onWord": "Kupwara's",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "AMBUSHED FROM 3 SIDES",
+    "onWord": "three",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -10,
+     "onWord": "ambushed"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -12,
+     "onWord": "sides."
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "charge",
+   "narration": "He pulls two wounded men to safety. Shot in the chest, he still charges.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "trees",
+     "grass",
+     "fog"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     440,
+     1050
+    ],
+    "shakeOnWord": "Shot"
+   },
+   "objects": [
+    {
+     "kind": "shellburst",
+     "x": 860,
+     "y": 1000,
+     "scale": 0.7
+    },
+    {
+     "kind": "shellburst",
+     "x": 700,
+     "y": 880,
+     "scale": 0.6,
+     "onWord": "charges."
+    }
+   ],
+   "characters": [
+    {
+     "who": "maj",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "pain",
+       "onWord": "Shot"
+      },
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "charges."
+      }
+     ]
+    },
+    {
+     "who": "cdo",
+     "x": 150,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "pain",
+     "bandage": true
+    }
+   ],
+   "punch": {
+    "text": "HE STILL CHARGES",
+    "onWord": "charges.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "Shot"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -10,
+     "onWord": "charges."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "charges."
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "still"
+    }
+   ],
+   "impactOnWord": "charges.",
+   "delivery": "weighty"
+  },
+  {
+   "id": "dies",
+   "narration": "March 21st, 2009. Major Mohit Sharma dies at thirty-one.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "snow",
+    "color": "dawn",
+    "addDressing": [
+     "trees"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 540,
+     "y": 1060,
+     "scale": 0.8,
+     "variant": "india"
+    }
+   ],
+   "characters": [
+    {
+     "who": "cdo",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true
+    },
+    {
+     "who": "cdo2",
+     "x": 780,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "grief",
+     "tears": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MARCH 21ST, 2009",
+     "title": "MAJOR MOHIT SHARMA",
+     "onWord": "March",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "AGE 31",
+    "onWord": "thirty-one.",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "dies"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "end",
+   "narration": "India awards him the Ashoka Chakra.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "dawn",
+    "addDressing": [
+     "trees"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "ashoka",
+     "x": 640,
+     "y": 1240,
+     "scale": 1.0,
+     "fireOnWord": "Ashoka",
+     "onWord": "awards",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "maj",
+     "x": 280,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined",
+     "ghost": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "IFTIKHAR BHATT WAS A SOLDIER",
+     "title": "ASHOKA CHAKRA",
+     "onWord": "Ashoka",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "awards"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Ashoka"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}
