@@ -38,6 +38,10 @@ export const BOX5: Record<string, [number, number]> = {
   ashoka: [300, 540],
   pistol: [240, 150],
   sigwaves: [600, 520],
+  airliner: [1000, 340],
+  parliament: [1000, 460],
+  mc: [300, 520],
+  seats: [1000, 360],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -473,6 +477,73 @@ const SigWaves: React.FC<{t: number}> = ({t}) => (
   </g>
 );
 
+/** Airliner (A300-style) in profile, nose to the right, white with a red cheatline and tail.
+ *  text paints a short label on the fuselage (e.g. "IC 814"). Box 1000 x 340. */
+const Airliner: React.FC<{t: number; text?: string}> = ({t, text}) => (
+  <g>
+    <path d="M 60 200 Q 40 150 120 140 L 860 140 Q 980 150 990 200 Q 980 250 860 256 L 120 256 Q 60 250 60 200 Z" fill="#F4F1EA" {...S} />
+    <path d="M 70 214 L 980 214" stroke="#C8323A" strokeWidth={14} />
+    <path d="M 80 140 L 40 20 L 140 20 L 230 140 Z" fill="#C8323A" {...S} />
+    <path d="M 420 230 L 300 330 L 380 330 L 560 236 Z" fill="#D8D4CA" {...S} />
+    <ellipse cx={470} cy={292} rx={50} ry={22} fill="#9AA0A8" {...S} strokeWidth={4} />
+    {Array.from({length: 14}, (_, i) => <rect key={i} x={200 + i * 44} y={166} width={20} height={22} rx={8} fill="#5E7FA8" stroke={INK} strokeWidth={3} />)}
+    <path d="M 900 168 Q 950 168 972 194 L 900 194 Z" fill="#5E7FA8" stroke={INK} strokeWidth={3} />
+    {text && <text x={160} y={118} fontFamily={HEAD} fontSize={44} fill="#F4F1EA" stroke={INK} strokeWidth={2}>{text}</text>}
+    <circle cx={110} cy={70} r={6} fill="#FF5A5A" opacity={0.5 + 0.5 * Math.sin(t * 8)} />
+  </g>
+);
+
+/** Parliament House, New Delhi: a long circular colonnade under a low red-sandstone base. fireOnWord adds smoke and a flash. Box 1000 x 460. */
+const Parliament: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.5) : 0;
+  return (
+    <g>
+      <path d="M 20 440 L 980 440 L 940 360 L 60 360 Z" fill="#B0674A" {...S} />
+      <path d="M 80 360 L 80 190 L 920 190 L 920 360 Z" fill="#E8D6B4" {...S} />
+      {Array.from({length: 22}, (_, i) => <rect key={i} x={100 + i * 37} y={200} width={16} height={150} fill="#F4ECD8" stroke={INK} strokeWidth={3} />)}
+      <path d="M 60 190 L 940 190 L 900 150 L 100 150 Z" fill="#C8A47A" {...S} />
+      <path d="M 420 150 Q 500 70 580 150 Z" fill="#C8A47A" {...S} />
+      <path d="M 500 92 L 500 40" stroke={INK} strokeWidth={5} />
+      <path d="M 500 40 L 540 50 L 500 60 Z" fill="#E8822A" stroke={INK} strokeWidth={3} />
+      {k > 0 && [0, 1, 2].map((i) => (
+        <circle key={i} cx={260 + i * 220} cy={300 - k * (120 + i * 30) - ((t * 20) % 40)} r={40 + k * 50} fill="#5A5248" opacity={0.6 * k} />
+      ))}
+      {k > 0 && k < 1 && <circle cx={480} cy={330} r={60 + k * 120} fill="#FFD27A" opacity={1 - k} />}
+    </g>
+  );
+};
+
+/** Military Cross: a silver cross pattée on a white-purple-white ribbon. fireOnWord adds a glint. Box 300 x 520. */
+const MilitaryCross: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const g = fire !== undefined && t >= fire ? clamp(1 - Math.abs(t - fire - 0.4) / 0.4) : 0;
+  return (
+    <g>
+      <path d="M 90 0 L 210 0 L 210 200 L 90 200 Z" fill="#F4F1EA" {...S} />
+      <rect x={120} y={0} width={60} height={200} fill="#6B3E8A" />
+      <path d="M 90 0 L 210 0 L 210 200 L 90 200 Z" fill="none" {...S} />
+      <path d="M 130 220 L 170 220 L 160 300 L 240 290 L 240 330 L 160 320 L 170 400 L 130 400 L 140 320 L 60 330 L 60 290 L 140 300 Z" fill="#C9CDD3" {...S} />
+      <circle cx={150} cy={310} r={18} fill="#A8ADB2" stroke={INK} strokeWidth={3} />
+      {g > 0 && <path d="M 230 250 l 10 30 l 30 10 l -30 10 l -10 30 l -10 -30 l -30 -10 l 30 -10 Z" fill="#FFFFFF" opacity={g} />}
+    </g>
+  );
+};
+
+/** Rows of airline seats seen from the aisle, with headrest covers. Box 1000 x 360. */
+const Seats: React.FC = () => (
+  <g>
+    {[0, 1, 2].map((r) => (
+      <g key={r} transform={`translate(${r * 40} ${r * 30})`}>
+        {[0, 1, 2, 3, 4, 5].map((c) => (
+          <g key={c}>
+            <rect x={40 + c * 150} y={60} width={110} height={220} rx={26} fill={r === 2 ? '#2F4A8A' : '#3E5A9A'} {...S} strokeWidth={5} />
+            <rect x={58 + c * 150} y={74} width={74} height={40} rx={10} fill="#F4F1EA" stroke={INK} strokeWidth={3} />
+          </g>
+        ))}
+      </g>
+    ))}
+  </g>
+);
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -520,6 +591,14 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <Pistol t={t} fire={fire} />;
     case 'sigwaves':
       return <SigWaves t={t} />;
+    case 'airliner':
+      return <Airliner t={t} text={o.text} />;
+    case 'parliament':
+      return <Parliament t={t} fire={fire} />;
+    case 'mc':
+      return <MilitaryCross t={t} fire={fire} />;
+    case 'seats':
+      return <Seats />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

@@ -1,0 +1,606 @@
+{
+ "words": [
+  {
+   "text": "For",
+   "start": 0.0,
+   "end": 0.47
+  },
+  {
+   "text": "seven",
+   "start": 0.48,
+   "end": 0.95
+  },
+  {
+   "text": "days,",
+   "start": 0.96,
+   "end": 1.43
+  },
+  {
+   "text": "a",
+   "start": 1.43,
+   "end": 1.511
+  },
+  {
+   "text": "hundred",
+   "start": 1.518,
+   "end": 2.085
+  },
+  {
+   "text": "and",
+   "start": 2.135,
+   "end": 2.378
+  },
+  {
+   "text": "seventy-six",
+   "start": 2.399,
+   "end": 3.21
+  },
+  {
+   "text": "passengers",
+   "start": 3.28,
+   "end": 4.01
+  },
+  {
+   "text": "were",
+   "start": 4.08,
+   "end": 4.31
+  },
+  {
+   "text": "hostages",
+   "start": 4.32,
+   "end": 5.11
+  },
+  {
+   "text": "on",
+   "start": 5.12,
+   "end": 5.44
+  },
+  {
+   "text": "one",
+   "start": 5.44,
+   "end": 5.67
+  },
+  {
+   "text": "plane.",
+   "start": 5.68,
+   "end": 5.98
+  },
+  {
+   "text": "December",
+   "start": 7.92,
+   "end": 8.46
+  },
+  {
+   "text": "24th,",
+   "start": 8.48,
+   "end": 9.43
+  },
+  {
+   "text": "1999.",
+   "start": 9.44,
+   "end": 10.44
+  },
+  {
+   "text": "Five",
+   "start": 10.88,
+   "end": 11.19
+  },
+  {
+   "text": "hijackers",
+   "start": 11.2,
+   "end": 11.92
+  },
+  {
+   "text": "seize",
+   "start": 11.92,
+   "end": 12.18
+  },
+  {
+   "text": "Indian",
+   "start": 12.24,
+   "end": 12.55
+  },
+  {
+   "text": "Airlines",
+   "start": 12.56,
+   "end": 13.03
+  },
+  {
+   "text": "flight",
+   "start": 13.04,
+   "end": 13.43
+  },
+  {
+   "text": "IC",
+   "start": 13.43,
+   "end": 13.934
+  },
+  {
+   "text": "814,",
+   "start": 13.978,
+   "end": 14.734
+  },
+  {
+   "text": "from",
+   "start": 14.8,
+   "end": 15.03
+  },
+  {
+   "text": "Kathmandu",
+   "start": 15.04,
+   "end": 16.0
+  },
+  {
+   "text": "to",
+   "start": 16.0,
+   "end": 16.15
+  },
+  {
+   "text": "Delhi.",
+   "start": 16.16,
+   "end": 16.31
+  },
+  {
+   "text": "Low",
+   "start": 17.68,
+   "end": 18.07
+  },
+  {
+   "text": "on",
+   "start": 18.08,
+   "end": 18.29
+  },
+  {
+   "text": "fuel,",
+   "start": 18.32,
+   "end": 18.69
+  },
+  {
+   "text": "it",
+   "start": 18.88,
+   "end": 19.03
+  },
+  {
+   "text": "lands",
+   "start": 19.04,
+   "end": 19.27
+  },
+  {
+   "text": "in",
+   "start": 19.28,
+   "end": 19.43
+  },
+  {
+   "text": "Amritsar.",
+   "start": 19.44,
+   "end": 20.05
+  },
+  {
+   "text": "A",
+   "start": 20.8,
+   "end": 21.03
+  },
+  {
+   "text": "young",
+   "start": 21.04,
+   "end": 21.35
+  },
+  {
+   "text": "man",
+   "start": 21.36,
+   "end": 21.6
+  },
+  {
+   "text": "on",
+   "start": 21.6,
+   "end": 21.76
+  },
+  {
+   "text": "his",
+   "start": 21.76,
+   "end": 21.92
+  },
+  {
+   "text": "honeymoon,",
+   "start": 21.92,
+   "end": 22.44
+  },
+  {
+   "text": "Rupin",
+   "start": 22.48,
+   "end": 22.95
+  },
+  {
+   "text": "Katyal,",
+   "start": 22.96,
+   "end": 23.84
+  },
+  {
+   "text": "is",
+   "start": 23.84,
+   "end": 23.98
+  },
+  {
+   "text": "stabbed.",
+   "start": 24.0,
+   "end": 24.4
+  },
+  {
+   "text": "The",
+   "start": 26.16,
+   "end": 26.2
+  },
+  {
+   "text": "plane",
+   "start": 26.4,
+   "end": 26.79
+  },
+  {
+   "text": "flies",
+   "start": 26.8,
+   "end": 27.11
+  },
+  {
+   "text": "on",
+   "start": 27.12,
+   "end": 27.27
+  },
+  {
+   "text": "to",
+   "start": 27.28,
+   "end": 27.43
+  },
+  {
+   "text": "Lahore,",
+   "start": 27.44,
+   "end": 28.23
+  },
+  {
+   "text": "then",
+   "start": 28.24,
+   "end": 28.39
+  },
+  {
+   "text": "Dubai,",
+   "start": 28.4,
+   "end": 28.86
+  },
+  {
+   "text": "where",
+   "start": 29.2,
+   "end": 29.35
+  },
+  {
+   "text": "twenty-seven",
+   "start": 29.36,
+   "end": 30.0
+  },
+  {
+   "text": "people",
+   "start": 30.0,
+   "end": 30.23
+  },
+  {
+   "text": "are",
+   "start": 30.24,
+   "end": 30.47
+  },
+  {
+   "text": "let",
+   "start": 30.48,
+   "end": 30.71
+  },
+  {
+   "text": "go,",
+   "start": 30.72,
+   "end": 30.93
+  },
+  {
+   "text": "with",
+   "start": 31.12,
+   "end": 31.27
+  },
+  {
+   "text": "Rupin's",
+   "start": 31.28,
+   "end": 32.05
+  },
+  {
+   "text": "body.",
+   "start": 32.08,
+   "end": 32.12
+  },
+  {
+   "text": "Then",
+   "start": 33.92,
+   "end": 34.31
+  },
+  {
+   "text": "Kandahar,",
+   "start": 34.32,
+   "end": 35.27
+  },
+  {
+   "text": "Afghanistan,",
+   "start": 35.28,
+   "end": 35.87
+  },
+  {
+   "text": "under",
+   "start": 36.24,
+   "end": 36.47
+  },
+  {
+   "text": "the",
+   "start": 36.48,
+   "end": 36.62
+  },
+  {
+   "text": "Taliban.",
+   "start": 36.64,
+   "end": 37.13
+  },
+  {
+   "text": "For",
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "text": "a",
+   "start": 39.2,
+   "end": 39.43
+  },
+  {
+   "text": "week,",
+   "start": 39.44,
+   "end": 39.84
+  },
+  {
+   "text": "families",
+   "start": 40.0,
+   "end": 40.47
+  },
+  {
+   "text": "in",
+   "start": 40.48,
+   "end": 40.63
+  },
+  {
+   "text": "India",
+   "start": 40.64,
+   "end": 41.04
+  },
+  {
+   "text": "beg",
+   "start": 41.04,
+   "end": 41.43
+  },
+  {
+   "text": "the",
+   "start": 41.44,
+   "end": 41.52
+  },
+  {
+   "text": "government",
+   "start": 41.52,
+   "end": 41.9
+  },
+  {
+   "text": "to",
+   "start": 41.92,
+   "end": 42.07
+  },
+  {
+   "text": "bring",
+   "start": 42.08,
+   "end": 42.39
+  },
+  {
+   "text": "them",
+   "start": 42.4,
+   "end": 42.69
+  },
+  {
+   "text": "home.",
+   "start": 42.72,
+   "end": 42.76
+  },
+  {
+   "text": "On",
+   "start": 44.32,
+   "end": 44.63
+  },
+  {
+   "text": "December",
+   "start": 44.64,
+   "end": 45.11
+  },
+  {
+   "text": "31st,",
+   "start": 45.11,
+   "end": 46.002
+  },
+  {
+   "text": "India",
+   "start": 46.08,
+   "end": 46.55
+  },
+  {
+   "text": "gives",
+   "start": 46.56,
+   "end": 47.03
+  },
+  {
+   "text": "in.",
+   "start": 47.04,
+   "end": 47.18
+  },
+  {
+   "text": "It",
+   "start": 47.52,
+   "end": 47.68
+  },
+  {
+   "text": "frees",
+   "start": 47.68,
+   "end": 48.09
+  },
+  {
+   "text": "three",
+   "start": 48.16,
+   "end": 48.31
+  },
+  {
+   "text": "militants,",
+   "start": 48.32,
+   "end": 49.2
+  },
+  {
+   "text": "including",
+   "start": 49.2,
+   "end": 49.52
+  },
+  {
+   "text": "Masood",
+   "start": 49.52,
+   "end": 50.15
+  },
+  {
+   "text": "Azhar.",
+   "start": 50.15,
+   "end": 52.22
+  },
+  {
+   "text": "The",
+   "start": 52.4,
+   "end": 52.44
+  },
+  {
+   "text": "passengers",
+   "start": 52.56,
+   "end": 53.27
+  },
+  {
+   "text": "are",
+   "start": 53.28,
+   "end": 53.43
+  },
+  {
+   "text": "home",
+   "start": 53.44,
+   "end": 53.68
+  },
+  {
+   "text": "for",
+   "start": 53.68,
+   "end": 53.91
+  },
+  {
+   "text": "New",
+   "start": 53.92,
+   "end": 54.23
+  },
+  {
+   "text": "Year.",
+   "start": 54.24,
+   "end": 54.32
+  },
+  {
+   "text": "But",
+   "start": 55.84,
+   "end": 55.89
+  },
+  {
+   "text": "Azhar",
+   "start": 56.0,
+   "end": 56.71
+  },
+  {
+   "text": "starts",
+   "start": 56.72,
+   "end": 56.95
+  },
+  {
+   "text": "a",
+   "start": 56.96,
+   "end": 57.11
+  },
+  {
+   "text": "new",
+   "start": 57.12,
+   "end": 57.27
+  },
+  {
+   "text": "group,",
+   "start": 57.28,
+   "end": 57.61
+  },
+  {
+   "text": "Jaish-e-Mohammed.",
+   "start": 57.61,
+   "end": 60.177
+  },
+  {
+   "text": "Two",
+   "start": 60.4,
+   "end": 60.71
+  },
+  {
+   "text": "years",
+   "start": 60.72,
+   "end": 61.03
+  },
+  {
+   "text": "later,",
+   "start": 61.04,
+   "end": 61.35
+  },
+  {
+   "text": "India",
+   "start": 61.52,
+   "end": 62.0
+  },
+  {
+   "text": "blames",
+   "start": 62.0,
+   "end": 62.31
+  },
+  {
+   "text": "it",
+   "start": 62.32,
+   "end": 62.47
+  },
+  {
+   "text": "for",
+   "start": 62.48,
+   "end": 62.63
+  },
+  {
+   "text": "the",
+   "start": 62.64,
+   "end": 62.79
+  },
+  {
+   "text": "attack",
+   "start": 62.8,
+   "end": 63.09
+  },
+  {
+   "text": "on",
+   "start": 63.12,
+   "end": 63.35
+  },
+  {
+   "text": "its",
+   "start": 63.36,
+   "end": 63.5
+  },
+  {
+   "text": "Parliament.",
+   "start": 63.52,
+   "end": 64.0
+  }
+ ],
+ "heard": "For seven days, 176 passengers were hostages on one plane. December 24th, 1999, five hijackers seize Indian Airlines flight IC-814 from Kathmandu to Delhi. Low on fuel, it lands in Amritsar. A young man on his honeymoon, Rupin Katyal, is stabbed. The plane flies on to Lahore, then Dubai. where 27 people are let go with Rupin's body. Then Kandahar, Afghanistan, under the Taliban. For a week, families in India beg the government to bring them home. On December 31, India gives in. It frees three militants, including Masood Azha. The passengers are home for New Year. But Azhar starts a new group, Jaish A. Mohammad. Two years later, India blames it for the attack on its parliament.",
+ "missed": 9
+}

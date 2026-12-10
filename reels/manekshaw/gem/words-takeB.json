@@ -1,0 +1,636 @@
+{
+ "words": [
+  {
+   "text": "He",
+   "start": 0.16,
+   "end": 0.39
+  },
+  {
+   "text": "was",
+   "start": 0.4,
+   "end": 0.63
+  },
+  {
+   "text": "shot",
+   "start": 0.64,
+   "end": 1.12
+  },
+  {
+   "text": "nine",
+   "start": 1.12,
+   "end": 1.59
+  },
+  {
+   "text": "times,",
+   "start": 1.6,
+   "end": 2.06
+  },
+  {
+   "text": "and",
+   "start": 2.24,
+   "end": 2.38
+  },
+  {
+   "text": "he",
+   "start": 2.4,
+   "end": 2.55
+  },
+  {
+   "text": "made",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "a",
+   "start": 2.72,
+   "end": 2.79
+  },
+  {
+   "text": "joke",
+   "start": 2.8,
+   "end": 3.27
+  },
+  {
+   "text": "about",
+   "start": 3.28,
+   "end": 3.39
+  },
+  {
+   "text": "it.",
+   "start": 3.52,
+   "end": 3.56
+  },
+  {
+   "text": "Burma,",
+   "start": 4.16,
+   "end": 4.96
+  },
+  {
+   "text": "1942.",
+   "start": 4.96,
+   "end": 5.86
+  },
+  {
+   "text": "Captain",
+   "start": 6.56,
+   "end": 7.11
+  },
+  {
+   "text": "Sam",
+   "start": 7.12,
+   "end": 7.44
+  },
+  {
+   "text": "Manekshaw",
+   "start": 7.44,
+   "end": 8.25
+  },
+  {
+   "text": "is",
+   "start": 8.32,
+   "end": 8.39
+  },
+  {
+   "text": "leading",
+   "start": 8.4,
+   "end": 8.63
+  },
+  {
+   "text": "his",
+   "start": 8.64,
+   "end": 8.8
+  },
+  {
+   "text": "men",
+   "start": 8.8,
+   "end": 9.03
+  },
+  {
+   "text": "near",
+   "start": 9.04,
+   "end": 9.27
+  },
+  {
+   "text": "the",
+   "start": 9.28,
+   "end": 9.35
+  },
+  {
+   "text": "Sittang",
+   "start": 9.35,
+   "end": 10.022
+  },
+  {
+   "text": "River",
+   "start": 10.08,
+   "end": 10.28
+  },
+  {
+   "text": "when",
+   "start": 10.48,
+   "end": 10.63
+  },
+  {
+   "text": "bullets",
+   "start": 10.64,
+   "end": 11.15
+  },
+  {
+   "text": "tear",
+   "start": 11.2,
+   "end": 11.51
+  },
+  {
+   "text": "through",
+   "start": 11.52,
+   "end": 11.75
+  },
+  {
+   "text": "his",
+   "start": 11.76,
+   "end": 11.92
+  },
+  {
+   "text": "stomach",
+   "start": 11.92,
+   "end": 12.39
+  },
+  {
+   "text": "and",
+   "start": 12.4,
+   "end": 12.55
+  },
+  {
+   "text": "lungs.",
+   "start": 12.56,
+   "end": 12.95
+  },
+  {
+   "text": "His",
+   "start": 12.95,
+   "end": 13.328
+  },
+  {
+   "text": "general",
+   "start": 13.361,
+   "end": 14.243
+  },
+  {
+   "text": "pins",
+   "start": 14.32,
+   "end": 14.79
+  },
+  {
+   "text": "his",
+   "start": 14.8,
+   "end": 15.03
+  },
+  {
+   "text": "own",
+   "start": 15.04,
+   "end": 15.19
+  },
+  {
+   "text": "Military",
+   "start": 15.2,
+   "end": 15.67
+  },
+  {
+   "text": "Cross",
+   "start": 15.68,
+   "end": 16.15
+  },
+  {
+   "text": "on",
+   "start": 16.16,
+   "end": 16.31
+  },
+  {
+   "text": "him,",
+   "start": 16.32,
+   "end": 16.4
+  },
+  {
+   "text": "because",
+   "start": 16.64,
+   "end": 16.87
+  },
+  {
+   "text": "a",
+   "start": 16.88,
+   "end": 17.03
+  },
+  {
+   "text": "dead",
+   "start": 17.04,
+   "end": 17.35
+  },
+  {
+   "text": "man",
+   "start": 17.36,
+   "end": 17.52
+  },
+  {
+   "text": "can't",
+   "start": 17.52,
+   "end": 17.84
+  },
+  {
+   "text": "receive",
+   "start": 17.84,
+   "end": 18.27
+  },
+  {
+   "text": "one.",
+   "start": 18.4,
+   "end": 18.44
+  },
+  {
+   "text": "His",
+   "start": 19.04,
+   "end": 19.35
+  },
+  {
+   "text": "orderly,",
+   "start": 19.36,
+   "end": 19.89
+  },
+  {
+   "text": "Sher",
+   "start": 20.0,
+   "end": 20.39
+  },
+  {
+   "text": "Singh,",
+   "start": 20.4,
+   "end": 20.66
+  },
+  {
+   "text": "carries",
+   "start": 21.04,
+   "end": 21.43
+  },
+  {
+   "text": "him",
+   "start": 21.44,
+   "end": 21.6
+  },
+  {
+   "text": "to",
+   "start": 21.6,
+   "end": 21.76
+  },
+  {
+   "text": "a",
+   "start": 21.76,
+   "end": 21.92
+  },
+  {
+   "text": "surgeon,",
+   "start": 21.92,
+   "end": 22.3
+  },
+  {
+   "text": "who",
+   "start": 22.56,
+   "end": 22.79
+  },
+  {
+   "text": "refuses.",
+   "start": 22.8,
+   "end": 23.34
+  },
+  {
+   "text": "Wounds",
+   "start": 23.68,
+   "end": 24.15
+  },
+  {
+   "text": "like",
+   "start": 24.16,
+   "end": 24.26
+  },
+  {
+   "text": "these",
+   "start": 24.32,
+   "end": 24.55
+  },
+  {
+   "text": "are",
+   "start": 24.56,
+   "end": 24.71
+  },
+  {
+   "text": "hopeless.",
+   "start": 24.72,
+   "end": 25.2
+  },
+  {
+   "text": "The",
+   "start": 26.08,
+   "end": 26.12
+  },
+  {
+   "text": "surgeon",
+   "start": 26.32,
+   "end": 26.79
+  },
+  {
+   "text": "asks",
+   "start": 26.8,
+   "end": 27.19
+  },
+  {
+   "text": "what",
+   "start": 27.2,
+   "end": 27.43
+  },
+  {
+   "text": "happened.",
+   "start": 27.44,
+   "end": 27.65
+  },
+  {
+   "text": "Sam",
+   "start": 28.24,
+   "end": 28.71
+  },
+  {
+   "text": "smiles.",
+   "start": 28.72,
+   "end": 29.19
+  },
+  {
+   "text": "\"A",
+   "start": 29.52,
+   "end": 29.76
+  },
+  {
+   "text": "mule",
+   "start": 29.76,
+   "end": 30.15
+  },
+  {
+   "text": "kicked",
+   "start": 30.16,
+   "end": 30.54
+  },
+  {
+   "text": "me.\"",
+   "start": 30.72,
+   "end": 30.76
+  },
+  {
+   "text": "The",
+   "start": 31.36,
+   "end": 31.4
+  },
+  {
+   "text": "surgeon",
+   "start": 31.52,
+   "end": 32.0
+  },
+  {
+   "text": "laughs,",
+   "start": 32.0,
+   "end": 32.33
+  },
+  {
+   "text": "and",
+   "start": 32.48,
+   "end": 32.63
+  },
+  {
+   "text": "decides",
+   "start": 32.64,
+   "end": 33.04
+  },
+  {
+   "text": "he's",
+   "start": 33.04,
+   "end": 33.27
+  },
+  {
+   "text": "worth",
+   "start": 33.28,
+   "end": 33.52
+  },
+  {
+   "text": "saving.",
+   "start": 33.52,
+   "end": 33.73
+  },
+  {
+   "text": "In",
+   "start": 34.72,
+   "end": 34.95
+  },
+  {
+   "text": "April",
+   "start": 34.96,
+   "end": 35.43
+  },
+  {
+   "text": "1971,",
+   "start": 35.44,
+   "end": 36.41
+  },
+  {
+   "text": "the",
+   "start": 36.64,
+   "end": 36.79
+  },
+  {
+   "text": "Prime",
+   "start": 36.8,
+   "end": 37.11
+  },
+  {
+   "text": "Minister",
+   "start": 37.12,
+   "end": 37.52
+  },
+  {
+   "text": "wants",
+   "start": 37.52,
+   "end": 37.84
+  },
+  {
+   "text": "war",
+   "start": 37.84,
+   "end": 38.15
+  },
+  {
+   "text": "in",
+   "start": 38.16,
+   "end": 38.31
+  },
+  {
+   "text": "East",
+   "start": 38.32,
+   "end": 38.55
+  },
+  {
+   "text": "Pakistan.",
+   "start": 38.56,
+   "end": 39.15
+  },
+  {
+   "text": "Sam",
+   "start": 39.6,
+   "end": 40.0
+  },
+  {
+   "text": "says,",
+   "start": 40.0,
+   "end": 40.29
+  },
+  {
+   "text": "not",
+   "start": 40.48,
+   "end": 40.71
+  },
+  {
+   "text": "yet,",
+   "start": 40.72,
+   "end": 41.0
+  },
+  {
+   "text": "and",
+   "start": 41.28,
+   "end": 41.43
+  },
+  {
+   "text": "offers",
+   "start": 41.44,
+   "end": 41.84
+  },
+  {
+   "text": "to",
+   "start": 41.84,
+   "end": 42.07
+  },
+  {
+   "text": "resign.",
+   "start": 42.08,
+   "end": 42.22
+  },
+  {
+   "text": "He",
+   "start": 43.04,
+   "end": 43.27
+  },
+  {
+   "text": "gets",
+   "start": 43.28,
+   "end": 43.68
+  },
+  {
+   "text": "his",
+   "start": 43.68,
+   "end": 43.91
+  },
+  {
+   "text": "time.",
+   "start": 43.92,
+   "end": 44.47
+  },
+  {
+   "text": "On",
+   "start": 44.48,
+   "end": 44.71
+  },
+  {
+   "text": "December",
+   "start": 44.72,
+   "end": 45.2
+  },
+  {
+   "text": "16th,",
+   "start": 45.2,
+   "end": 45.936
+  },
+  {
+   "text": "1971,",
+   "start": 46.0,
+   "end": 46.94
+  },
+  {
+   "text": "Pakistan's",
+   "start": 47.2,
+   "end": 48.0
+  },
+  {
+   "text": "army",
+   "start": 48.0,
+   "end": 48.31
+  },
+  {
+   "text": "surrenders",
+   "start": 48.32,
+   "end": 48.79
+  },
+  {
+   "text": "in",
+   "start": 48.8,
+   "end": 48.95
+  },
+  {
+   "text": "Dhaka.",
+   "start": 48.96,
+   "end": 49.34
+  },
+  {
+   "text": "The",
+   "start": 49.76,
+   "end": 49.91
+  },
+  {
+   "text": "man",
+   "start": 49.92,
+   "end": 50.07
+  },
+  {
+   "text": "who",
+   "start": 50.08,
+   "end": 50.31
+  },
+  {
+   "text": "joked",
+   "start": 50.32,
+   "end": 50.71
+  },
+  {
+   "text": "with",
+   "start": 50.72,
+   "end": 50.87
+  },
+  {
+   "text": "death",
+   "start": 50.88,
+   "end": 51.08
+  },
+  {
+   "text": "had",
+   "start": 51.36,
+   "end": 51.59
+  },
+  {
+   "text": "won",
+   "start": 51.6,
+   "end": 51.84
+  },
+  {
+   "text": "a",
+   "start": 51.84,
+   "end": 51.91
+  },
+  {
+   "text": "war.",
+   "start": 51.92,
+   "end": 52.25
+  }
+ ],
+ "heard": "He was shot nine times, and he made a joke about it. Burma, 1942. Captain Sam Manikshaw is leading his men near the Satang River when bullets tear through his stomach and lungs. Heneral pins his own military cross on him because a dead man can't receive one. His orderly, Sher Singh, carries him to a surgeon, who refuses. Wounds like these are hopeless. The surgeon asks what happened. Sam smiles. A mule kicked me. The surgeon laughs and decides he's worth saving. In April 1971, the prime minister wants war in East Pakistan. Sam says, not yet, and offers to resign. He gets his time. On December 16, 1971, Pakistan's army surrenders in Dhaka. The man who joked with death had won a war.",
+ "missed": 5
+}

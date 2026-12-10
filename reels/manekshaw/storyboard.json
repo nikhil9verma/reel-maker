@@ -1,0 +1,986 @@
+{
+ "id": "manekshaw",
+ "title": "Sam Manekshaw: shot nine times, he made a joke",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "nine",
+  "joke",
+  "Burma,",
+  "1942.",
+  "Manekshaw",
+  "Sittang",
+  "bullets",
+  "lungs.",
+  "Military",
+  "Cross",
+  "dead",
+  "Sher",
+  "refuses.",
+  "hopeless.",
+  "happened.",
+  "mule",
+  "kicked",
+  "laughs,",
+  "saving.",
+  "April",
+  "1971,",
+  "war",
+  "not",
+  "resign.",
+  "December",
+  "surrenders",
+  "Dhaka.",
+  "joked",
+  "death",
+  "war."
+ ],
+ "keywordsAlt": [
+  "shot",
+  "times,",
+  "Captain",
+  "leading",
+  "River",
+  "stomach",
+  "general",
+  "own",
+  "orderly,",
+  "surgeon,",
+  "Wounds",
+  "smiles.",
+  "decides",
+  "Prime",
+  "Minister",
+  "yet,",
+  "time.",
+  "16th,",
+  "army",
+  "won"
+ ],
+ "score": [
+  {
+   "track": "battle",
+   "from": "hook",
+   "to": "burma",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "cross",
+   "to": "asks",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mischief",
+   "from": "mule",
+   "to": "laughs",
+   "gainDb": -21,
+   "fadeIn": 0.1,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "epic-tension",
+   "from": "april",
+   "to": "april",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "dhaka",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "sam": {
+   "name": "Capt. Sam Manekshaw",
+   "skin": "#E0B48A",
+   "outfit": "#B89A5E",
+   "outfitDark": "#8A7244",
+   "trim": "#6B4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#8A7244",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 1.04,
+   "role": "FRONTIER FORCE REGIMENT",
+   "beard": "mustache"
+  },
+  "sepoy": {
+   "name": "Soldier",
+   "skin": "#C69068",
+   "outfit": "#B89A5E",
+   "outfitDark": "#8A7244",
+   "trim": "#6B4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#8A7244",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96
+  },
+  "cowan": {
+   "name": "Maj. Gen. D. T. Cowan",
+   "skin": "#F0CDB0",
+   "outfit": "#B89A5E",
+   "outfitDark": "#8A7244",
+   "trim": "#6B4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#8A7244",
+   "hair": "short",
+   "hairColor": "#B8B2A0",
+   "height": 1.06,
+   "role": "HIS DIVISION COMMANDER",
+   "beard": "mustache"
+  },
+  "sher": {
+   "name": "Sepoy Sher Singh",
+   "skin": "#C69068",
+   "outfit": "#B89A5E",
+   "outfitDark": "#8A7244",
+   "trim": "#6B4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#3E4A6E",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96,
+   "role": "HIS ORDERLY",
+   "beard": "long"
+  },
+  "surgeon": {
+   "name": "Australian surgeon",
+   "skin": "#F0CDB0",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#8AA0B8",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#B8862A",
+   "height": 1.0
+  },
+  "chief": {
+   "name": "Gen. Sam Manekshaw",
+   "role": "CHIEF OF THE ARMY STAFF",
+   "skin": "#E0B48A",
+   "outfit": "#5E6B3A",
+   "outfitDark": "#434C2A",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#4F5634",
+   "hair": "short",
+   "hairColor": "#B8B2A0",
+   "beard": "mustache",
+   "height": 1.06
+  },
+  "pm": {
+   "name": "Indira Gandhi",
+   "role": "PRIME MINISTER",
+   "skin": "#D2A47A",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#8A5E3A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#3A3640",
+   "height": 0.98
+  },
+  "pakgen": {
+   "name": "Pakistani general",
+   "skin": "#C9946A",
+   "outfit": "#7A7A5A",
+   "outfitDark": "#5A5A3E",
+   "headgearColor": "#7A1F2E",
+   "trim": "#1F6B3A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "He was shot nine times, and he made a joke about it.",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     460,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "shellburst",
+     "x": 800,
+     "y": 1000,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "sam",
+     "x": 420,
+     "y": 1320,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "pain",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "happy",
+       "pop": false,
+       "onWord": "joke"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "SHOT 9 TIMES",
+    "onWord": "nine",
+    "y": 560
+   },
+   "punch": {
+    "text": "HE MADE A JOKE",
+    "onWord": "joke",
+    "y": 360
+   },
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -10,
+     "onWord": "shot"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "nine"
+    },
+    {
+     "sfx": "boing",
+     "gainDb": -18,
+     "onWord": "joke"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "burma",
+   "narration": "Burma, 1942. Captain Sam Manekshaw is leading his men near the Sittang River when bullets tear through his stomach and lungs.",
+   "transition": "ink",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08,
+    "shakeOnWord": "bullets"
+   },
+   "objects": [
+    {
+     "kind": "stream",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.0
+    },
+    {
+     "kind": "shellburst",
+     "x": 820,
+     "y": 1000,
+     "scale": 0.8,
+     "onWord": "bullets"
+    },
+    {
+     "kind": "shellburst",
+     "x": 300,
+     "y": 950,
+     "scale": 0.6,
+     "onWord": "tear"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sam",
+     "x": 360,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "pain",
+       "pose": "idle",
+       "onWord": "bullets"
+      }
+     ]
+    },
+    {
+     "who": "sepoy",
+     "x": 700,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "bullets"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BURMA, 1942",
+     "title": "CAPT. SAM MANEKSHAW",
+     "onWord": "Burma,",
+     "hold": 2.4,
+     "y": 370
+    },
+    {
+     "kicker": "SITTANG RIVER",
+     "title": "UNDER JAPANESE FIRE",
+     "onWord": "Sittang",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -18,
+     "at": 0.2
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -8,
+     "onWord": "bullets"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "stomach"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "lungs."
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "cross",
+   "narration": "His general pins his own Military Cross on him, because a dead man can't receive one.",
+   "transition": "cut",
+   "background": {
+    "kind": "jungle"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mc",
+     "x": 540,
+     "y": 1180,
+     "scale": 0.8,
+     "onWord": "Military",
+     "enter": "pop",
+     "fireOnWord": "Cross"
+    }
+   ],
+   "characters": [
+    {
+     "who": "cowan",
+     "x": 820,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "dead"
+      }
+     ]
+    },
+    {
+     "who": "sam",
+     "x": 260,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true
+    }
+   ],
+   "punch": {
+    "text": "A DEAD MAN CAN'T RECEIVE ONE",
+    "onWord": "dead",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Cross"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "dead"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "surgeon",
+   "narration": "His orderly, Sher Singh, carries him to a surgeon, who refuses. Wounds like these are hopeless.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "sher",
+     "x": 260,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "refuses."
+      }
+     ]
+    },
+    {
+     "who": "sam",
+     "x": 470,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true
+    },
+    {
+     "who": "surgeon",
+     "x": 820,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "sad",
+       "pose": "shrug",
+       "onWord": "hopeless."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS ORDERLY",
+     "title": "SEPOY SHER SINGH",
+     "onWord": "Sher",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "HOPELESS",
+    "onWord": "hopeless.",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps",
+     "gainDb": -16,
+     "onWord": "carries"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "refuses."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "hopeless."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "asks",
+   "narration": "The surgeon asks what happened.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "sam",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true
+    },
+    {
+     "who": "surgeon",
+     "x": 760,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "at": 0.2
+    }
+   ],
+   "delivery": "tense",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "smiles",
+   "narration": "Sam smiles.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     330,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "sam",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "smiles."
+      }
+     ]
+    },
+    {
+     "who": "surgeon",
+     "x": 780,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "sfx": [],
+   "delivery": "punchline",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "mule",
+   "narration": "\"A mule kicked me.\"",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.25,
+    "focus": [
+     330,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "sam",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "mule"
+      }
+     ]
+    },
+    {
+     "who": "surgeon",
+     "x": 780,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "kicked"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "\"A MULE KICKED ME.\"",
+    "onWord": "mule",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "boing",
+     "gainDb": -14,
+     "onWord": "kicked"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "laughs",
+   "narration": "The surgeon laughs, and decides he's worth saving.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "sam",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "relieved",
+     "bandage": true
+    },
+    {
+     "who": "surgeon",
+     "x": 760,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "saving."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "WORTH SAVING",
+    "onWord": "saving.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "saving."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "april",
+   "narration": "In April 1971, the Prime Minister wants war in East Pakistan. Sam says, not yet, and offers to resign.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "pm",
+     "x": 780,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "shocked",
+       "pop": false,
+       "onWord": "not"
+      }
+     ]
+    },
+    {
+     "who": "chief",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "arms-crossed",
+       "onWord": "not"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "APRIL 1971",
+     "title": "THE PRIME MINISTER WANTS WAR",
+     "onWord": "April",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "\"NOT YET.\"",
+    "onWord": "not",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "onWord": "war"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "not"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "resign."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "dhaka",
+   "narration": "He gets his time. On December 16th, 1971, Pakistan's army surrenders in Dhaka.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 120,
+     "y": 1180,
+     "scale": 1.0,
+     "variant": "india"
+    },
+    {
+     "kind": "flag",
+     "x": 960,
+     "y": 1180,
+     "scale": 1.0,
+     "variant": "pak"
+    },
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "chief",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Dhaka."
+      }
+     ]
+    },
+    {
+     "who": "pakgen",
+     "x": 780,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "sad",
+     "onWord": "Pakistan's",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 16TH, 1971",
+     "title": "DHAKA",
+     "onWord": "December",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "SURRENDER",
+    "onWord": "surrenders",
+    "y": 640
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "surrenders"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "Dhaka."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "The man who joked with death had won a war.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sunset"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 840,
+     "y": 1180,
+     "scale": 1.0,
+     "variant": "india"
+    },
+    {
+     "kind": "mc",
+     "x": 620,
+     "y": 1220,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "chief",
+     "x": 330,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FIELD MARSHAL",
+     "title": "SAM BAHADUR",
+     "onWord": "war.",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "joked"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "war."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}
