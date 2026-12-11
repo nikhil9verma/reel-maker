@@ -1,0 +1,642 @@
+[
+ {
+  "text": "To",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "text": "save",
+  "start": 0.4,
+  "end": 0.8
+ },
+ {
+  "text": "a",
+  "start": 0.8,
+  "end": 1.04
+ },
+ {
+  "text": "prince,",
+  "start": 1.04,
+  "end": 1.84
+ },
+ {
+  "text": "she",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "text": "pointed",
+  "start": 2.08,
+  "end": 2.56
+ },
+ {
+  "text": "the",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "text": "killer",
+  "start": 2.72,
+  "end": 3.36
+ },
+ {
+  "text": "at",
+  "start": 3.36,
+  "end": 3.68
+ },
+ {
+  "text": "her",
+  "start": 3.68,
+  "end": 4.0
+ },
+ {
+  "text": "own",
+  "start": 4.0,
+  "end": 4.24
+ },
+ {
+  "text": "son's",
+  "start": 4.24,
+  "end": 4.88
+ },
+ {
+  "text": "bed,",
+  "start": 4.88,
+  "end": 5.68
+ },
+ {
+  "text": "Chittor",
+  "start": 5.68,
+  "end": 6.56
+ },
+ {
+  "text": "Fort,",
+  "start": 6.56,
+  "end": 7.12
+ },
+ {
+  "text": "nearly",
+  "start": 7.12,
+  "end": 7.44
+ },
+ {
+  "text": "500",
+  "start": 7.44,
+  "end": 8.32
+ },
+ {
+  "text": "years",
+  "start": 8.32,
+  "end": 8.64
+ },
+ {
+  "text": "ago.",
+  "start": 8.64,
+  "end": 9.28
+ },
+ {
+  "text": "Banbir",
+  "start": 9.28,
+  "end": 10.16
+ },
+ {
+  "text": "has",
+  "start": 10.16,
+  "end": 10.32
+ },
+ {
+  "text": "just",
+  "start": 10.32,
+  "end": 10.48
+ },
+ {
+  "text": "murdered",
+  "start": 10.48,
+  "end": 10.96
+ },
+ {
+  "text": "the",
+  "start": 10.96,
+  "end": 11.12
+ },
+ {
+  "text": "king.",
+  "start": 11.12,
+  "end": 11.84
+ },
+ {
+  "text": "Now",
+  "start": 11.84,
+  "end": 12.08
+ },
+ {
+  "text": "he",
+  "start": 12.08,
+  "end": 12.32
+ },
+ {
+  "text": "hunts",
+  "start": 12.32,
+  "end": 12.88
+ },
+ {
+  "text": "the",
+  "start": 12.88,
+  "end": 13.12
+ },
+ {
+  "text": "last",
+  "start": 13.12,
+  "end": 13.44
+ },
+ {
+  "text": "heir,",
+  "start": 13.44,
+  "end": 14.24
+ },
+ {
+  "text": "a",
+  "start": 14.24,
+  "end": 14.4
+ },
+ {
+  "text": "little",
+  "start": 14.4,
+  "end": 14.72
+ },
+ {
+  "text": "boy,",
+  "start": 14.72,
+  "end": 15.2
+ },
+ {
+  "text": "Udai",
+  "start": 15.2,
+  "end": 15.84
+ },
+ {
+  "text": "Sing.",
+  "start": 15.84,
+  "end": 16.56
+ },
+ {
+  "text": "The",
+  "start": 16.56,
+  "end": 16.72
+ },
+ {
+  "text": "prince's",
+  "start": 16.72,
+  "end": 17.28
+ },
+ {
+  "text": "nurse,",
+  "start": 17.28,
+  "end": 17.68
+ },
+ {
+  "text": "Pana,",
+  "start": 17.68,
+  "end": 18.48
+ },
+ {
+  "text": "hears",
+  "start": 18.48,
+  "end": 18.8
+ },
+ {
+  "text": "the",
+  "start": 18.8,
+  "end": 18.96
+ },
+ {
+  "text": "screams.",
+  "start": 18.96,
+  "end": 19.84
+ },
+ {
+  "text": "She",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "text": "has",
+  "start": 20.08,
+  "end": 20.32
+ },
+ {
+  "text": "seconds.",
+  "start": 20.32,
+  "end": 21.22
+ },
+ {
+  "text": "She",
+  "start": 21.44,
+  "end": 21.68
+ },
+ {
+  "text": "hides",
+  "start": 21.68,
+  "end": 22.08
+ },
+ {
+  "text": "the",
+  "start": 22.08,
+  "end": 22.24
+ },
+ {
+  "text": "prince",
+  "start": 22.24,
+  "end": 22.64
+ },
+ {
+  "text": "in",
+  "start": 22.64,
+  "end": 22.8
+ },
+ {
+  "text": "a",
+  "start": 22.8,
+  "end": 22.88
+ },
+ {
+  "text": "fruit",
+  "start": 22.88,
+  "end": 23.28
+ },
+ {
+  "text": "basket",
+  "start": 23.28,
+  "end": 23.84
+ },
+ {
+  "text": "and",
+  "start": 23.84,
+  "end": 24.0
+ },
+ {
+  "text": "a",
+  "start": 24.0,
+  "end": 24.16
+ },
+ {
+  "text": "servant",
+  "start": 24.16,
+  "end": 24.56
+ },
+ {
+  "text": "carries",
+  "start": 24.56,
+  "end": 25.04
+ },
+ {
+  "text": "him",
+  "start": 25.04,
+  "end": 25.28
+ },
+ {
+  "text": "out.",
+  "start": 25.28,
+  "end": 25.92
+ },
+ {
+  "text": "But",
+  "start": 25.92,
+  "end": 26.16
+ },
+ {
+  "text": "Banbir",
+  "start": 26.16,
+  "end": 27.06
+ },
+ {
+  "text": "will",
+  "start": 27.2,
+  "end": 27.44
+ },
+ {
+  "text": "want",
+  "start": 27.44,
+  "end": 27.68
+ },
+ {
+  "text": "a",
+  "start": 27.68,
+  "end": 27.92
+ },
+ {
+  "text": "body.",
+  "start": 27.92,
+  "end": 28.64
+ },
+ {
+  "text": "So",
+  "start": 28.64,
+  "end": 28.8
+ },
+ {
+  "text": "Pana",
+  "start": 28.8,
+  "end": 29.44
+ },
+ {
+  "text": "lays",
+  "start": 29.44,
+  "end": 29.84
+ },
+ {
+  "text": "her",
+  "start": 29.84,
+  "end": 30.08
+ },
+ {
+  "text": "own",
+  "start": 30.08,
+  "end": 30.32
+ },
+ {
+  "text": "son,",
+  "start": 30.32,
+  "end": 30.96
+ },
+ {
+  "text": "Chandan,",
+  "start": 30.96,
+  "end": 31.68
+ },
+ {
+  "text": "in",
+  "start": 31.68,
+  "end": 31.84
+ },
+ {
+  "text": "the",
+  "start": 31.84,
+  "end": 31.92
+ },
+ {
+  "text": "prince's",
+  "start": 31.92,
+  "end": 32.48
+ },
+ {
+  "text": "bed.",
+  "start": 32.48,
+  "end": 33.2
+ },
+ {
+  "text": "The",
+  "start": 33.2,
+  "end": 33.36
+ },
+ {
+  "text": "door",
+  "start": 33.36,
+  "end": 33.92
+ },
+ {
+  "text": "crashes",
+  "start": 33.92,
+  "end": 34.8
+ },
+ {
+  "text": "open.",
+  "start": 34.8,
+  "end": 35.44
+ },
+ {
+  "text": "Where",
+  "start": 35.44,
+  "end": 35.76
+ },
+ {
+  "text": "is",
+  "start": 35.76,
+  "end": 35.92
+ },
+ {
+  "text": "the",
+  "start": 35.92,
+  "end": 36.08
+ },
+ {
+  "text": "prince?",
+  "start": 36.08,
+  "end": 36.8
+ },
+ {
+  "text": "She",
+  "start": 36.8,
+  "end": 37.04
+ },
+ {
+  "text": "can't",
+  "start": 37.04,
+  "end": 37.36
+ },
+ {
+  "text": "speak.",
+  "start": 37.36,
+  "end": 38.08
+ },
+ {
+  "text": "She",
+  "start": 38.08,
+  "end": 38.32
+ },
+ {
+  "text": "just",
+  "start": 38.32,
+  "end": 38.64
+ },
+ {
+  "text": "points",
+  "start": 38.64,
+  "end": 39.52
+ },
+ {
+  "text": "at",
+  "start": 39.52,
+  "end": 39.76
+ },
+ {
+  "text": "the",
+  "start": 39.76,
+  "end": 40.08
+ },
+ {
+  "text": "bed.",
+  "start": 40.08,
+  "end": 40.98
+ },
+ {
+  "text": "Then",
+  "start": 41.04,
+  "end": 41.28
+ },
+ {
+  "text": "she",
+  "start": 41.28,
+  "end": 41.44
+ },
+ {
+  "text": "flees",
+  "start": 41.44,
+  "end": 41.92
+ },
+ {
+  "text": "to",
+  "start": 41.92,
+  "end": 42.08
+ },
+ {
+  "text": "Kumbulgar",
+  "start": 42.08,
+  "end": 42.98
+ },
+ {
+  "text": "Fort",
+  "start": 43.04,
+  "end": 43.44
+ },
+ {
+  "text": "with",
+  "start": 43.44,
+  "end": 43.68
+ },
+ {
+  "text": "the",
+  "start": 43.68,
+  "end": 43.84
+ },
+ {
+  "text": "boy",
+  "start": 43.84,
+  "end": 44.16
+ },
+ {
+  "text": "who",
+  "start": 44.16,
+  "end": 44.4
+ },
+ {
+  "text": "wasn't",
+  "start": 44.4,
+  "end": 44.88
+ },
+ {
+  "text": "hers.",
+  "start": 44.88,
+  "end": 45.6
+ },
+ {
+  "text": "He",
+  "start": 45.6,
+  "end": 45.84
+ },
+ {
+  "text": "became",
+  "start": 45.84,
+  "end": 46.24
+ },
+ {
+  "text": "Maharana",
+  "start": 46.24,
+  "end": 47.14
+ },
+ {
+  "text": "Udai",
+  "start": 47.28,
+  "end": 47.84
+ },
+ {
+  "text": "Sing,",
+  "start": 47.84,
+  "end": 48.56
+ },
+ {
+  "text": "founder",
+  "start": 48.56,
+  "end": 48.96
+ },
+ {
+  "text": "of",
+  "start": 48.96,
+  "end": 49.12
+ },
+ {
+  "text": "Udaipur,",
+  "start": 49.12,
+  "end": 50.02
+ },
+ {
+  "text": "father",
+  "start": 50.32,
+  "end": 50.64
+ },
+ {
+  "text": "of",
+  "start": 50.64,
+  "end": 50.8
+ },
+ {
+  "text": "Maharana",
+  "start": 50.8,
+  "end": 51.6
+ },
+ {
+  "text": "Pratop.",
+  "start": 51.6,
+  "end": 52.5
+ },
+ {
+  "text": "Mewar",
+  "start": 52.64,
+  "end": 53.52
+ },
+ {
+  "text": "survived",
+  "start": 53.52,
+  "end": 54.16
+ },
+ {
+  "text": "because",
+  "start": 54.16,
+  "end": 54.48
+ },
+ {
+  "text": "a",
+  "start": 54.48,
+  "end": 54.64
+ },
+ {
+  "text": "mother",
+  "start": 54.64,
+  "end": 55.12
+ },
+ {
+  "text": "pointed",
+  "start": 55.12,
+  "end": 55.68
+ },
+ {
+  "text": "at",
+  "start": 55.68,
+  "end": 55.92
+ },
+ {
+  "text": "her",
+  "start": 55.92,
+  "end": 56.24
+ },
+ {
+  "text": "own",
+  "start": 56.24,
+  "end": 56.56
+ },
+ {
+  "text": "son.",
+  "start": 56.56,
+  "end": 57.13
+ }
+]

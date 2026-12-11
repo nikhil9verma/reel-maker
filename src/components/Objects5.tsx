@@ -42,6 +42,13 @@ export const BOX5: Record<string, [number, number]> = {
   parliament: [1000, 460],
   mc: [300, 520],
   seats: [1000, 360],
+  elephant: [720, 620],
+  gopuram: [640, 900],
+  redpaper: [460, 600],
+  fruitbasket: [380, 280],
+  cradle: [560, 320],
+  hillfort: [1060, 620],
+  portrait: [380, 500],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -544,6 +551,157 @@ const Seats: React.FC = () => (
   </g>
 );
 
+
+/** Temple elephant (faces left): grey, painted forehead (namam), red-gold caparison, trunk sways. fireOnWord = trunk lashes out with a dust burst. Box 720 x 620. */
+const Elephant: React.FC<{t: number; fire?: number; rut?: boolean}> = ({t, fire, rut}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.3) : 0;
+  const back = fire !== undefined && t >= fire ? clamp(1 - (t - fire - 0.3) / 0.8) : 0;
+  const sway = Math.sin(t * 2.2) * 8 * (1 - k);
+  const lash = k * back * 70;
+  const G = '#8E949B', GD = '#6E747B';
+  return (
+    <g transform="translate(720 0) scale(-1 1)">
+      <rect x={150} y={420} width={70} height={190} rx={16} fill={GD} {...S} />
+      <rect x={430} y={420} width={70} height={190} rx={16} fill={GD} {...S} />
+      <ellipse cx={360} cy={360} rx={270} ry={170} fill={G} {...S} />
+      <rect x={220} y={440} width={72} height={175} rx={16} fill={G} {...S} />
+      <rect x={500} y={440} width={72} height={175} rx={16} fill={G} {...S} />
+      <path d="M 220 230 Q 360 200 470 240 L 460 420 Q 340 450 230 420 Z" fill="#B8322E" {...S} />
+      <path d="M 232 400 Q 345 430 456 400" fill="none" stroke="#E2BE52" strokeWidth={10} />
+      {[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={260 + i * 45} cy={424} r={9} fill="#E2BE52" stroke={INK} strokeWidth={3} />)}
+      <path d="M 90 120 q 120 -40 120 120 q -20 120 -110 90 Z" fill={GD} {...S} />
+      <ellipse cx={600} cy={230} rx={110} ry={120} fill={G} {...S} />
+      <path d="M 520 140 q -90 30 -70 150 q 40 70 100 20 Z" fill={GD} {...S} />
+      <g transform={`rotate(${sway - lash} 650 300)`}>
+        <path d="M 640 290 Q 700 380 690 470 Q 686 540 650 560 Q 630 566 636 546 Q 660 520 652 470 Q 640 400 600 330 Z" fill={G} {...S} />
+      </g>
+      <path d="M 640 330 q 40 30 56 10" fill="#F4F1EA" {...S} strokeWidth={5} />
+      <circle cx={640} cy={210} r={9} fill={INK} />
+      <path d="M 590 120 L 600 200 M 610 118 L 610 200 M 630 120 L 620 200" stroke="#F4F1EA" strokeWidth={7} strokeLinecap="round" />
+      <path d="M 610 128 L 610 196" stroke="#C8323A" strokeWidth={6} strokeLinecap="round" />
+      {rut && <path d="M 662 226 q 8 30 -2 60" fill="none" stroke="#3A3430" strokeWidth={8} strokeLinecap="round" opacity={0.8} />}
+      {k > 0 && back > 0 && [0, 1, 2, 3].map((i) => (
+        <circle key={i} cx={700 - i * 40 + k * 20} cy={560 - i * 18} r={20 + k * 30} fill="#C9B08A" opacity={0.7 * back} />
+      ))}
+    </g>
+  );
+};
+
+/** South Indian temple gopuram: tiered tower with painted bands and kalasam finials. Box 640 x 900. */
+const Gopuram: React.FC<{t: number}> = ({t}) => {
+  const tiers = [0, 1, 2, 3, 4, 5];
+  const cols = ['#E8D6B4', '#E8822A', '#E8D6B4', '#4E8F7A', '#E8D6B4', '#C8323A'];
+  return (
+    <g>
+      <rect x={60} y={700} width={520} height={200} fill="#E8D6B4" {...S} />
+      <path d="M 250 900 L 250 780 Q 320 720 390 780 L 390 900 Z" fill="#3A2A20" {...S} />
+      {tiers.map((i) => {
+        const w = 500 - i * 66, y = 700 - (i + 1) * 92;
+        return (
+          <g key={i}>
+            <rect x={320 - w / 2} y={y} width={w} height={92} fill={cols[i]} {...S} />
+            {Array.from({length: Math.max(2, 7 - i)}, (_, j) => (
+              <rect key={j} x={320 - w / 2 + 18 + j * ((w - 50) / Math.max(1, 6 - i))} y={y + 22} width={20} height={48} rx={8} fill="#F4F1EA" stroke={INK} strokeWidth={3} />
+            ))}
+          </g>
+        );
+      })}
+      <path d="M 170 148 Q 320 40 470 148 Z" fill="#E8822A" {...S} />
+      {[230, 320, 410].map((x) => <path key={x} d={`M ${x} ${100 + (x === 320 ? -30 : 0)} q -14 -30 0 -50 q 14 20 0 50 Z`} fill="#E2BE52" {...S} strokeWidth={4} />)}
+      <circle cx={320} cy={60 + Math.sin(t * 3) * 2} r={0} />
+    </g>
+  );
+};
+
+/** Bharati's weekly "India", printed on red paper. Box 460 x 600. */
+const RedPaper: React.FC<{t: number; text?: string}> = ({text}) => (
+  <g>
+    <rect x={10} y={10} width={440} height={580} fill="#C8323A" {...S} />
+    <text x={230} y={100} textAnchor="middle" fontFamily={HEAD} fontSize={78} fill="#FBF6EA" stroke={INK} strokeWidth={3}>{text ?? 'INDIA'}</text>
+    <path d="M 40 130 H 420 M 40 142 H 420" stroke={INK} strokeWidth={4} />
+    <rect x={40} y={170} width={180} height={150} fill="#9E2228" stroke={INK} strokeWidth={4} />
+    <path d="M 60 300 L 110 220 L 150 270 L 175 240 L 200 300 Z" fill="#F4E7C8" stroke={INK} strokeWidth={3} />
+    {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M 245 ${185 + i * 24} H ${400 - (i % 3) * 30}`} stroke="#3A1416" strokeWidth={8} strokeLinecap="round" />)}
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <path key={'b' + i} d={`M 45 ${360 + i * 26} H ${415 - (i % 4) * 40}`} stroke="#3A1416" strokeWidth={8} strokeLinecap="round" />)}
+  </g>
+);
+
+/** Woven fruit basket heaped with leaves; variant 'prince' shows a sleeping baby's face peeking out. Box 380 x 280. */
+const FruitBasket: React.FC<{t: number; prince?: boolean}> = ({t, prince}) => (
+  <g>
+    <path d="M 40 110 Q 190 -10 340 110" fill="none" stroke="#8A5A2E" strokeWidth={14} strokeLinecap="round" />
+    <path d="M 40 110 Q 190 -10 340 110" fill="none" stroke={INK} strokeWidth={4} />
+    {prince && (
+      <g>
+        <circle cx={190} cy={112} r={44} fill="#E0B48A" {...S} />
+        <path d="M 168 112 q 8 6 16 0 M 198 112 q 8 6 16 0" fill="none" stroke={INK} strokeWidth={4} />
+        <path d="M 150 92 Q 190 56 230 92 Z" fill="#E2BE52" {...S} strokeWidth={4} />
+      </g>
+    )}
+    {[60, 110, 160, 220, 270, 320].map((x, i) => (
+      <path key={x} d={`M ${x} 128 q ${i % 2 ? 30 : -30} -50 ${i % 2 ? 50 : -10} -${60 + (i % 3) * 10} q -10 50 -${i % 2 ? 50 : -10} 60 Z`} fill={i % 2 ? '#4E8F4A' : '#6FAE5A'} {...S} strokeWidth={4} transform={`rotate(${Math.sin(t * 2 + i) * 3} ${x} 128)`} />
+    ))}
+    {[120, 250].map((x) => <circle key={x} cx={x} cy={120} r={26} fill="#E8822A" {...S} strokeWidth={4} />)}
+    <path d="M 30 120 L 350 120 L 320 270 L 60 270 Z" fill="#C8924A" {...S} />
+    {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${40 + i * 4} ${150 + i * 32} H ${340 - i * 4}`} stroke="#8A5A2E" strokeWidth={6} />)}
+    {[0, 1, 2, 3, 4, 5, 6].map((i) => <path key={'v' + i} d={`M ${80 + i * 38} 124 L ${86 + i * 34} 266`} stroke="#8A5A2E" strokeWidth={4} />)}
+  </g>
+);
+
+/** Royal bed with carved posts and a blanket over a small sleeping child. Box 560 x 320. */
+const Cradle: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <rect x={30} y={40} width={26} height={260} rx={8} fill="#8A5A2E" {...S} />
+    <rect x={504} y={40} width={26} height={260} rx={8} fill="#8A5A2E" {...S} />
+    <circle cx={43} cy={34} r={20} fill="#E2BE52" {...S} strokeWidth={4} />
+    <circle cx={517} cy={34} r={20} fill="#E2BE52" {...S} strokeWidth={4} />
+    <rect x={40} y={170} width={480} height={70} rx={14} fill="#8A5A2E" {...S} />
+    <rect x={56} y={140} width={448} height={40} rx={16} fill="#F4F1EA" {...S} strokeWidth={5} />
+    <ellipse cx={120} cy={138} rx={58} ry={26} fill="#FBF6EA" {...S} strokeWidth={4} />
+    <path d={`M 150 150 Q 300 ${96 + Math.sin(t * 1.6) * 3} 460 150 Z`} fill="#6B3E8A" {...S} strokeWidth={5} />
+    <path d="M 170 146 Q 300 112 440 146" fill="none" stroke="#E2BE52" strokeWidth={5} />
+    <circle cx={140} cy={122} r={26} fill="#E0B48A" {...S} strokeWidth={4} />
+    <path d="M 128 122 q 6 5 12 0" fill="none" stroke={INK} strokeWidth={3} />
+  </g>
+);
+
+/** Rajput hill fort: crenellated walls snaking over a rocky hill, a palace block and a saffron flag. Box 1060 x 620. */
+const HillFort: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 0 620 Q 120 380 330 330 Q 560 270 760 320 Q 960 380 1060 620 Z" fill="#9C8A6A" {...S} />
+    <path d="M 60 470 L 60 400 L 980 400 L 980 470" fill="none" />
+    <path d="M 80 430 Q 280 300 520 300 Q 780 300 980 430 L 980 470 Q 780 350 520 350 Q 280 350 80 470 Z" fill="#D8B88A" {...S} />
+    {Array.from({length: 18}, (_, i) => {
+      const x = 110 + i * 48; const y = 330 - Math.sin((i / 17) * Math.PI) * 30 + (i < 3 || i > 15 ? 60 : 0);
+      return <rect key={i} x={x} y={y - 22} width={26} height={24} fill="#D8B88A" stroke={INK} strokeWidth={4} />;
+    })}
+    <rect x={400} y={150} width={240} height={170} fill="#E8D6B4" {...S} />
+    {[0, 1, 2].map((i) => <path key={i} d={`M ${430 + i * 70} 310 L ${430 + i * 70} 250 Q ${455 + i * 70} 220 ${480 + i * 70} 250 L ${480 + i * 70} 310 Z`} fill="#5A4A3A" stroke={INK} strokeWidth={4} />)}
+    {[0, 1, 2].map((i) => <path key={'c' + i} d={`M ${400 + i * 100} 150 Q ${440 + i * 100} 100 ${480 + i * 100} 150 Z`} fill="#E8D6B4" {...S} strokeWidth={4} />)}
+    <rect x={420} y={180} width={200} height={20} fill="#C8924A" stroke={INK} strokeWidth={3} />
+    <path d="M 520 110 L 520 30" stroke={INK} strokeWidth={6} />
+    <path d={`M 520 30 L ${600 + Math.sin(t * 4) * 8} ${48 + Math.sin(t * 4) * 4} L 520 66 Z`} fill="#E8822A" stroke={INK} strokeWidth={4} />
+  </g>
+);
+
+/** Garlanded portrait on an easel-frame; variant 'bharati' draws a turbaned, moustached poet. Box 380 x 500. */
+const Portrait: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <rect x={30} y={20} width={320} height={400} fill="#8A5A2E" {...S} />
+    <rect x={60} y={50} width={260} height={340} fill="#F4E7C8" stroke={INK} strokeWidth={4} />
+    <path d="M 90 390 Q 190 250 290 390 Z" fill="#F4F1EA" {...S} strokeWidth={4} />
+    <circle cx={190} cy={210} r={70} fill="#B98058" {...S} strokeWidth={5} />
+    <path d="M 110 180 Q 120 100 190 100 Q 270 100 270 180 Q 240 150 190 156 Q 140 150 110 180 Z" fill="#F4F1EA" {...S} strokeWidth={5} />
+    <path d="M 150 238 q 20 18 40 0 q 20 18 40 0" fill="#1A1620" stroke={INK} strokeWidth={4} />
+    <circle cx={165} cy={205} r={6} fill={INK} />
+    <circle cx={215} cy={205} r={6} fill={INK} />
+    <path d="M 182 178 L 182 196 M 190 176 L 190 196 M 198 178 L 198 196" stroke="#C8323A" strokeWidth={4} />
+    <path d={`M 40 40 Q 190 ${300 + Math.sin(t * 1.5) * 4} 340 40`} fill="none" stroke="#E2BE52" strokeWidth={22} strokeDasharray="2 20" strokeLinecap="round" />
+    <path d={`M 40 40 Q 190 ${300 + Math.sin(t * 1.5) * 4} 340 40`} fill="none" stroke="#E8822A" strokeWidth={14} strokeDasharray="2 22" strokeDashoffset={11} strokeLinecap="round" />
+    <path d="M 120 420 L 80 500 M 260 420 L 300 500" stroke={INK} strokeWidth={8} />
+  </g>
+);
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -599,6 +757,20 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <MilitaryCross t={t} fire={fire} />;
     case 'seats':
       return <Seats />;
+    case 'elephant':
+      return <Elephant t={t} fire={fire} rut={o.variant === 'rut'} />;
+    case 'gopuram':
+      return <Gopuram t={t} />;
+    case 'redpaper':
+      return <RedPaper t={t} text={o.text} />;
+    case 'fruitbasket':
+      return <FruitBasket t={t} prince={o.variant === 'prince'} />;
+    case 'cradle':
+      return <Cradle t={t} />;
+    case 'hillfort':
+      return <HillFort t={t} />;
+    case 'portrait':
+      return <Portrait t={t} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

@@ -1,0 +1,592 @@
+[
+{
+"text": "He",
+"start": 0.16,
+"end": 0.39
+},
+{
+"text": "fed",
+"start": 0.4,
+"end": 0.87
+},
+{
+"text": "the",
+"start": 0.88,
+"end": 1.03
+},
+{
+"text": "temple",
+"start": 1.04,
+"end": 1.67
+},
+{
+"text": "elephant",
+"start": 1.68,
+"end": 2.72
+},
+{
+"text": "every",
+"start": 2.72,
+"end": 3.27
+},
+{
+"text": "day.",
+"start": 3.28,
+"end": 3.54
+},
+{
+"text": "One",
+"start": 3.99,
+"end": 4.46
+},
+{
+"text": "day,",
+"start": 4.47,
+"end": 4.71
+},
+{
+"text": "it",
+"start": 4.863,
+"end": 5.173
+},
+{
+"text": "struck",
+"start": 5.183,
+"end": 5.973
+},
+{
+"text": "him",
+"start": 5.983,
+"end": 6.533
+},
+{
+"text": "down.",
+"start": 6.623,
+"end": 7.028
+},
+{
+"text": "Subramania",
+"start": 7.028,
+"end": 8.154
+},
+{
+"text": "Bharati,",
+"start": 8.252,
+"end": 9.039
+},
+{
+"text": "born",
+"start": 9.108,
+"end": 9.578
+},
+{
+"text": "today,",
+"start": 9.588,
+"end": 10.118
+},
+{
+"text": "December",
+"start": 10.228,
+"end": 10.858
+},
+{
+"text": "11th,",
+"start": 10.868,
+"end": 11.658
+},
+{
+"text": "1882.",
+"start": 11.668,
+"end": 12.528
+},
+{
+"text": "A",
+"start": 13.348,
+"end": 13.458
+},
+{
+"text": "poet",
+"start": 13.508,
+"end": 13.978
+},
+{
+"text": "whose",
+"start": 13.988,
+"end": 14.298
+},
+{
+"text": "words",
+"start": 14.308,
+"end": 14.778
+},
+{
+"text": "scared",
+"start": 14.788,
+"end": 15.418
+},
+{
+"text": "an",
+"start": 15.428,
+"end": 15.558
+},
+{
+"text": "empire.",
+"start": 15.668,
+"end": 16.438
+},
+{
+"text": "He",
+"start": 16.868,
+"end": 17.018
+},
+{
+"text": "printed",
+"start": 17.028,
+"end": 17.578
+},
+{
+"text": "his",
+"start": 17.588,
+"end": 17.748
+},
+{
+"text": "newspaper,",
+"start": 17.748,
+"end": 18.588
+},
+{
+"text": "India,",
+"start": 18.708,
+"end": 19.238
+},
+{
+"text": "on",
+"start": 19.406,
+"end": 19.646
+},
+{
+"text": "red",
+"start": 19.646,
+"end": 20.196
+},
+{
+"text": "paper.",
+"start": 20.206,
+"end": 20.596
+},
+{
+"text": "Red,",
+"start": 20.925,
+"end": 21.465
+},
+{
+"text": "like",
+"start": 21.617,
+"end": 21.927
+},
+{
+"text": "revolution.",
+"start": 21.937,
+"end": 22.757
+},
+{
+"text": "The",
+"start": 23.271,
+"end": 23.501
+},
+{
+"text": "British",
+"start": 23.511,
+"end": 24.071
+},
+{
+"text": "sent",
+"start": 24.071,
+"end": 24.461
+},
+{
+"text": "a",
+"start": 24.471,
+"end": 24.541
+},
+{
+"text": "warrant.",
+"start": 24.551,
+"end": 25.261
+},
+{
+"text": "So",
+"start": 25.271,
+"end": 25.421
+},
+{
+"text": "he",
+"start": 25.431,
+"end": 25.581
+},
+{
+"text": "slipped",
+"start": 25.591,
+"end": 25.981
+},
+{
+"text": "into",
+"start": 25.991,
+"end": 26.181
+},
+{
+"text": "French",
+"start": 26.231,
+"end": 26.541
+},
+{
+"text": "Pondicherry,",
+"start": 26.551,
+"end": 27.431
+},
+{
+"text": "and",
+"start": 27.591,
+"end": 27.781
+},
+{
+"text": "kept",
+"start": 27.831,
+"end": 28.231
+},
+{
+"text": "writing,",
+"start": 28.231,
+"end": 28.661
+},
+{
+"text": "for",
+"start": 28.81,
+"end": 29.05
+},
+{
+"text": "ten",
+"start": 29.126,
+"end": 30.044
+},
+{
+"text": "years.",
+"start": 30.214,
+"end": 30.474
+},
+{
+"text": "Poor",
+"start": 30.639,
+"end": 31.348
+},
+{
+"text": "and",
+"start": 31.358,
+"end": 31.668
+},
+{
+"text": "hungry,",
+"start": 31.678,
+"end": 32.758
+},
+{
+"text": "he",
+"start": 32.798,
+"end": 33.038
+},
+{
+"text": "sang",
+"start": 33.038,
+"end": 33.588
+},
+{
+"text": "of",
+"start": 33.598,
+"end": 33.828
+},
+{
+"text": "a",
+"start": 33.838,
+"end": 33.878
+},
+{
+"text": "free",
+"start": 33.998,
+"end": 34.468
+},
+{
+"text": "India",
+"start": 34.478,
+"end": 35.088
+},
+{
+"text": "before",
+"start": 35.368,
+"end": 35.688
+},
+{
+"text": "it",
+"start": 35.688,
+"end": 36.168
+},
+{
+"text": "existed.",
+"start": 36.168,
+"end": 36.678
+},
+{
+"text": "In",
+"start": 37.159,
+"end": 37.389
+},
+{
+"text": "1921,",
+"start": 37.399,
+"end": 38.639
+},
+{
+"text": "in",
+"start": 38.759,
+"end": 38.999
+},
+{
+"text": "Madras,",
+"start": 38.999,
+"end": 39.869
+},
+{
+"text": "he",
+"start": 39.879,
+"end": 40.029
+},
+{
+"text": "went",
+"start": 40.039,
+"end": 40.239
+},
+{
+"text": "to",
+"start": 40.279,
+"end": 40.409
+},
+{
+"text": "feed",
+"start": 40.439,
+"end": 40.839
+},
+{
+"text": "his",
+"start": 40.839,
+"end": 41.069
+},
+{
+"text": "old",
+"start": 41.079,
+"end": 41.289
+},
+{
+"text": "friend,",
+"start": 41.319,
+"end": 41.869
+},
+{
+"text": "the",
+"start": 41.879,
+"end": 42.019
+},
+{
+"text": "Triplicane",
+"start": 42.039,
+"end": 42.889
+},
+{
+"text": "temple",
+"start": 43.079,
+"end": 43.479
+},
+{
+"text": "elephant.",
+"start": 43.479,
+"end": 43.829
+},
+{
+"text": "But",
+"start": 43.987,
+"end": 44.025
+},
+{
+"text": "it",
+"start": 44.145,
+"end": 44.295
+},
+{
+"text": "was",
+"start": 44.305,
+"end": 44.545
+},
+{
+"text": "in",
+"start": 44.545,
+"end": 44.695
+},
+{
+"text": "rut.",
+"start": 44.785,
+"end": 45.165
+},
+{
+"text": "It",
+"start": 45.441,
+"end": 45.681
+},
+{
+"text": "struck",
+"start": 45.681,
+"end": 46.431
+},
+{
+"text": "him",
+"start": 46.481,
+"end": 46.791
+},
+{
+"text": "down.",
+"start": 46.801,
+"end": 47.001
+},
+{
+"text": "He",
+"start": 47.216,
+"end": 47.486
+},
+{
+"text": "died",
+"start": 47.536,
+"end": 48.106
+},
+{
+"text": "two",
+"start": 48.176,
+"end": 48.656
+},
+{
+"text": "months",
+"start": 48.656,
+"end": 49.286
+},
+{
+"text": "later,",
+"start": 49.296,
+"end": 49.456
+},
+{
+"text": "at",
+"start": 49.575,
+"end": 49.735
+},
+{
+"text": "thirty-eight.",
+"start": 49.815,
+"end": 50.665
+},
+{
+"text": "Only",
+"start": 51.049,
+"end": 51.439
+},
+{
+"text": "a",
+"start": 51.449,
+"end": 51.679
+},
+{
+"text": "handful",
+"start": 51.689,
+"end": 52.349
+},
+{
+"text": "came",
+"start": 52.409,
+"end": 52.689
+},
+{
+"text": "to",
+"start": 52.729,
+"end": 52.889
+},
+{
+"text": "his",
+"start": 52.889,
+"end": 53.209
+},
+{
+"text": "funeral.",
+"start": 53.209,
+"end": 53.509
+},
+{
+"text": "Twenty-six",
+"start": 53.787,
+"end": 54.652
+},
+{
+"text": "years",
+"start": 54.972,
+"end": 55.282
+},
+{
+"text": "later,",
+"start": 55.292,
+"end": 55.902
+},
+{
+"text": "India",
+"start": 56.012,
+"end": 56.642
+},
+{
+"text": "was",
+"start": 56.652,
+"end": 57.122
+},
+{
+"text": "free.",
+"start": 57.132,
+"end": 57.512
+},
+{
+"text": "And",
+"start": 57.858,
+"end": 58.028
+},
+{
+"text": "every",
+"start": 58.146,
+"end": 58.686
+},
+{
+"text": "Tamil",
+"start": 58.706,
+"end": 59.416
+},
+{
+"text": "child",
+"start": 59.426,
+"end": 59.876
+},
+{
+"text": "knows",
+"start": 59.906,
+"end": 60.456
+},
+{
+"text": "his",
+"start": 60.466,
+"end": 60.786
+},
+{
+"text": "songs.",
+"start": 60.786,
+"end": 61.406
+}
+]

@@ -1,0 +1,596 @@
+{
+ "words": [
+  {
+   "text": "He",
+   "start": 0.16,
+   "end": 0.39
+  },
+  {
+   "text": "fed",
+   "start": 0.4,
+   "end": 0.87
+  },
+  {
+   "text": "the",
+   "start": 0.88,
+   "end": 1.03
+  },
+  {
+   "text": "temple",
+   "start": 1.04,
+   "end": 1.67
+  },
+  {
+   "text": "elephant",
+   "start": 1.68,
+   "end": 2.72
+  },
+  {
+   "text": "every",
+   "start": 2.72,
+   "end": 3.27
+  },
+  {
+   "text": "day.",
+   "start": 3.28,
+   "end": 3.54
+  },
+  {
+   "text": "One",
+   "start": 4.56,
+   "end": 5.03
+  },
+  {
+   "text": "day,",
+   "start": 5.04,
+   "end": 5.28
+  },
+  {
+   "text": "it",
+   "start": 6.08,
+   "end": 6.39
+  },
+  {
+   "text": "struck",
+   "start": 6.4,
+   "end": 7.19
+  },
+  {
+   "text": "him",
+   "start": 7.2,
+   "end": 7.75
+  },
+  {
+   "text": "down.",
+   "start": 7.84,
+   "end": 8.8
+  },
+  {
+   "text": "Subramania",
+   "start": 8.8,
+   "end": 9.926
+  },
+  {
+   "text": "Bharati,",
+   "start": 10.024,
+   "end": 10.811
+  },
+  {
+   "text": "born",
+   "start": 10.88,
+   "end": 11.35
+  },
+  {
+   "text": "today,",
+   "start": 11.36,
+   "end": 11.89
+  },
+  {
+   "text": "December",
+   "start": 12.0,
+   "end": 12.63
+  },
+  {
+   "text": "11th,",
+   "start": 12.64,
+   "end": 13.43
+  },
+  {
+   "text": "1882.",
+   "start": 13.44,
+   "end": 14.3
+  },
+  {
+   "text": "A",
+   "start": 15.12,
+   "end": 15.23
+  },
+  {
+   "text": "poet",
+   "start": 15.28,
+   "end": 15.75
+  },
+  {
+   "text": "whose",
+   "start": 15.76,
+   "end": 16.07
+  },
+  {
+   "text": "words",
+   "start": 16.08,
+   "end": 16.55
+  },
+  {
+   "text": "scared",
+   "start": 16.56,
+   "end": 17.19
+  },
+  {
+   "text": "an",
+   "start": 17.2,
+   "end": 17.33
+  },
+  {
+   "text": "empire.",
+   "start": 17.44,
+   "end": 18.21
+  },
+  {
+   "text": "He",
+   "start": 18.64,
+   "end": 18.79
+  },
+  {
+   "text": "printed",
+   "start": 18.8,
+   "end": 19.35
+  },
+  {
+   "text": "his",
+   "start": 19.36,
+   "end": 19.52
+  },
+  {
+   "text": "newspaper,",
+   "start": 19.52,
+   "end": 20.36
+  },
+  {
+   "text": "India,",
+   "start": 20.48,
+   "end": 21.01
+  },
+  {
+   "text": "on",
+   "start": 21.28,
+   "end": 21.52
+  },
+  {
+   "text": "red",
+   "start": 21.52,
+   "end": 22.07
+  },
+  {
+   "text": "paper.",
+   "start": 22.08,
+   "end": 22.47
+  },
+  {
+   "text": "Red,",
+   "start": 23.28,
+   "end": 23.82
+  },
+  {
+   "text": "like",
+   "start": 24.56,
+   "end": 24.87
+  },
+  {
+   "text": "revolution.",
+   "start": 24.88,
+   "end": 25.7
+  },
+  {
+   "text": "The",
+   "start": 26.88,
+   "end": 27.11
+  },
+  {
+   "text": "British",
+   "start": 27.12,
+   "end": 27.68
+  },
+  {
+   "text": "sent",
+   "start": 27.68,
+   "end": 28.07
+  },
+  {
+   "text": "a",
+   "start": 28.08,
+   "end": 28.15
+  },
+  {
+   "text": "warrant.",
+   "start": 28.16,
+   "end": 28.87
+  },
+  {
+   "text": "So",
+   "start": 28.88,
+   "end": 29.03
+  },
+  {
+   "text": "he",
+   "start": 29.04,
+   "end": 29.19
+  },
+  {
+   "text": "slipped",
+   "start": 29.2,
+   "end": 29.59
+  },
+  {
+   "text": "into",
+   "start": 29.6,
+   "end": 29.79
+  },
+  {
+   "text": "French",
+   "start": 29.84,
+   "end": 30.15
+  },
+  {
+   "text": "Pondicherry,",
+   "start": 30.16,
+   "end": 31.04
+  },
+  {
+   "text": "and",
+   "start": 31.2,
+   "end": 31.39
+  },
+  {
+   "text": "kept",
+   "start": 31.44,
+   "end": 31.84
+  },
+  {
+   "text": "writing,",
+   "start": 31.84,
+   "end": 32.27
+  },
+  {
+   "text": "for",
+   "start": 32.88,
+   "end": 33.12
+  },
+  {
+   "text": "ten",
+   "start": 33.2,
+   "end": 34.15
+  },
+  {
+   "text": "years.",
+   "start": 34.32,
+   "end": 34.58
+  },
+  {
+   "text": "Poor",
+   "start": 35.6,
+   "end": 36.31
+  },
+  {
+   "text": "and",
+   "start": 36.32,
+   "end": 36.63
+  },
+  {
+   "text": "hungry,",
+   "start": 36.64,
+   "end": 37.72
+  },
+  {
+   "text": "he",
+   "start": 37.76,
+   "end": 38.0
+  },
+  {
+   "text": "sang",
+   "start": 38.0,
+   "end": 38.55
+  },
+  {
+   "text": "of",
+   "start": 38.56,
+   "end": 38.79
+  },
+  {
+   "text": "a",
+   "start": 38.8,
+   "end": 38.84
+  },
+  {
+   "text": "free",
+   "start": 38.96,
+   "end": 39.43
+  },
+  {
+   "text": "India",
+   "start": 39.44,
+   "end": 40.05
+  },
+  {
+   "text": "before",
+   "start": 40.88,
+   "end": 41.2
+  },
+  {
+   "text": "it",
+   "start": 41.2,
+   "end": 41.68
+  },
+  {
+   "text": "existed.",
+   "start": 41.68,
+   "end": 42.19
+  },
+  {
+   "text": "In",
+   "start": 43.52,
+   "end": 43.75
+  },
+  {
+   "text": "1921,",
+   "start": 43.76,
+   "end": 45.0
+  },
+  {
+   "text": "in",
+   "start": 45.12,
+   "end": 45.36
+  },
+  {
+   "text": "Madras,",
+   "start": 45.36,
+   "end": 46.23
+  },
+  {
+   "text": "he",
+   "start": 46.24,
+   "end": 46.39
+  },
+  {
+   "text": "went",
+   "start": 46.4,
+   "end": 46.6
+  },
+  {
+   "text": "to",
+   "start": 46.64,
+   "end": 46.77
+  },
+  {
+   "text": "feed",
+   "start": 46.8,
+   "end": 47.2
+  },
+  {
+   "text": "his",
+   "start": 47.2,
+   "end": 47.43
+  },
+  {
+   "text": "old",
+   "start": 47.44,
+   "end": 47.65
+  },
+  {
+   "text": "friend,",
+   "start": 47.68,
+   "end": 48.23
+  },
+  {
+   "text": "the",
+   "start": 48.24,
+   "end": 48.38
+  },
+  {
+   "text": "Triplicane",
+   "start": 48.4,
+   "end": 49.25
+  },
+  {
+   "text": "temple",
+   "start": 49.44,
+   "end": 49.84
+  },
+  {
+   "text": "elephant.",
+   "start": 49.84,
+   "end": 50.19
+  },
+  {
+   "text": "But",
+   "start": 51.12,
+   "end": 51.16
+  },
+  {
+   "text": "it",
+   "start": 51.28,
+   "end": 51.43
+  },
+  {
+   "text": "was",
+   "start": 51.44,
+   "end": 51.68
+  },
+  {
+   "text": "in",
+   "start": 51.68,
+   "end": 51.83
+  },
+  {
+   "text": "rut.",
+   "start": 51.92,
+   "end": 52.3
+  },
+  {
+   "text": "It",
+   "start": 53.6,
+   "end": 53.84
+  },
+  {
+   "text": "struck",
+   "start": 53.84,
+   "end": 54.59
+  },
+  {
+   "text": "him",
+   "start": 54.64,
+   "end": 54.95
+  },
+  {
+   "text": "down.",
+   "start": 54.96,
+   "end": 55.16
+  },
+  {
+   "text": "He",
+   "start": 56.4,
+   "end": 56.67
+  },
+  {
+   "text": "died",
+   "start": 56.72,
+   "end": 57.29
+  },
+  {
+   "text": "two",
+   "start": 57.36,
+   "end": 57.84
+  },
+  {
+   "text": "months",
+   "start": 57.84,
+   "end": 58.47
+  },
+  {
+   "text": "later,",
+   "start": 58.48,
+   "end": 58.64
+  },
+  {
+   "text": "at",
+   "start": 59.52,
+   "end": 59.68
+  },
+  {
+   "text": "thirty-eight.",
+   "start": 59.76,
+   "end": 60.61
+  },
+  {
+   "text": "Only",
+   "start": 61.68,
+   "end": 62.07
+  },
+  {
+   "text": "a",
+   "start": 62.08,
+   "end": 62.31
+  },
+  {
+   "text": "handful",
+   "start": 62.32,
+   "end": 62.98
+  },
+  {
+   "text": "came",
+   "start": 63.04,
+   "end": 63.32
+  },
+  {
+   "text": "to",
+   "start": 63.36,
+   "end": 63.52
+  },
+  {
+   "text": "his",
+   "start": 63.52,
+   "end": 63.84
+  },
+  {
+   "text": "funeral.",
+   "start": 63.84,
+   "end": 64.14
+  },
+  {
+   "text": "Twenty-six",
+   "start": 66.08,
+   "end": 66.96
+  },
+  {
+   "text": "years",
+   "start": 67.28,
+   "end": 67.59
+  },
+  {
+   "text": "later,",
+   "start": 67.6,
+   "end": 68.21
+  },
+  {
+   "text": "India",
+   "start": 68.32,
+   "end": 68.95
+  },
+  {
+   "text": "was",
+   "start": 68.96,
+   "end": 69.43
+  },
+  {
+   "text": "free.",
+   "start": 69.44,
+   "end": 69.82
+  },
+  {
+   "text": "And",
+   "start": 70.72,
+   "end": 70.89
+  },
+  {
+   "text": "every",
+   "start": 71.04,
+   "end": 71.58
+  },
+  {
+   "text": "Tamil",
+   "start": 71.6,
+   "end": 72.31
+  },
+  {
+   "text": "child",
+   "start": 72.32,
+   "end": 72.77
+  },
+  {
+   "text": "knows",
+   "start": 72.8,
+   "end": 73.35
+  },
+  {
+   "text": "his",
+   "start": 73.36,
+   "end": 73.68
+  },
+  {
+   "text": "songs.",
+   "start": 73.68,
+   "end": 74.3
+  }
+ ],
+ "heard": "He fed the temple elephant every day. One day, it struck him down. Subramani Abharati, born today, December 11th, 1882, a poet whose words scared an empire. He printed his newspaper, India, on red paper. Red, like revolution. The British sent a warrant, so he slipped into French pondicherry and kept writing for 10 years. Poor and hungry, he sang of a free India before it existed. In 1921, in Madras, he went to feed his old friend, the Triplicane Temple Elephant. But it was in rut. It struck him down. He died two months later, at 38. Only a handful came to his funeral. Twenty-six years later, India was free, and every Tamil child knows his songs.",
+ "missed": 2
+}

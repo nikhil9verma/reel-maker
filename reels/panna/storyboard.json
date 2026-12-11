@@ -1,0 +1,1136 @@
+{
+ "id": "panna",
+ "title": "Panna Dhai: the nurse who saved Mewar's prince",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "save",
+  "prince,",
+  "pointed",
+  "killer",
+  "own",
+  "son's",
+  "bed.",
+  "Chittor",
+  "five",
+  "hundred",
+  "Banbir",
+  "murdered",
+  "king.",
+  "hunts",
+  "last",
+  "heir,",
+  "Udai",
+  "Singh.",
+  "Panna,",
+  "screams.",
+  "seconds.",
+  "hides",
+  "basket,",
+  "servant",
+  "out.",
+  "body.",
+  "own",
+  "son,",
+  "Chandan,",
+  "door",
+  "crashes",
+  "\"Where",
+  "prince?\"",
+  "can't",
+  "points...",
+  "bed.",
+  "flees",
+  "Kumbhalgarh",
+  "wasn't",
+  "hers.",
+  "Maharana",
+  "Udaipur,",
+  "Pratap.",
+  "Mewar",
+  "survived,",
+  "mother",
+  "son."
+ ],
+ "keywordsAlt": [
+  "she",
+  "fort,",
+  "years",
+  "ago.",
+  "just",
+  "little",
+  "boy,",
+  "prince's",
+  "nurse,",
+  "hears",
+  "fruit",
+  "carries",
+  "want",
+  "lays",
+  "open.",
+  "speak.",
+  "just",
+  "fort,",
+  "boy",
+  "became",
+  "founder",
+  "father",
+  "because"
+ ],
+ "score": [
+  {
+   "track": "somber",
+   "from": "hook",
+   "to": "chittor",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "epic-tension",
+   "from": "king",
+   "to": "basket",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tension-drone",
+   "from": "body",
+   "to": "body",
+   "gainDb": -18,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "requiem",
+   "from": "son",
+   "to": "points",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tender",
+   "from": "flee",
+   "to": "flee",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "became",
+   "to": "became",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "requiem",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "panna": {
+   "name": "Panna",
+   "role": "ROYAL NURSE",
+   "skin": "#C69068",
+   "outfit": "#2F7A5A",
+   "outfitDark": "#1F5A3E",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  },
+  "banbir": {
+   "skin": "#C9946A",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "name": "Banbir",
+   "role": "THE USURPER",
+   "outfit": "#5A1F2A",
+   "outfitDark": "#3A1418",
+   "trim": "#E2BE52",
+   "headgear": "turban",
+   "headgearColor": "#2E2E36",
+   "beard": "short",
+   "height": 1.05,
+   "prop": "sword"
+  },
+  "udai": {
+   "skin": "#D2A47A",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "name": "Udai Singh",
+   "role": "THE PRINCE",
+   "outfit": "#E2BE52",
+   "outfitDark": "#B8962A",
+   "trim": "#C8323A",
+   "headgear": "turban",
+   "headgearColor": "#E8822A",
+   "height": 0.7
+  },
+  "udaiK": {
+   "skin": "#D2A47A",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "name": "Maharana Udai Singh",
+   "outfit": "#E2BE52",
+   "outfitDark": "#B8962A",
+   "trim": "#C8323A",
+   "headgear": "crown",
+   "headgearColor": "#E2BE52",
+   "beard": "mustache",
+   "height": 0.95
+  },
+  "pratap": {
+   "skin": "#D2A47A",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "name": "Maharana Pratap",
+   "role": "HIS SON",
+   "outfit": "#8A6A3A",
+   "outfitDark": "#5A4426",
+   "trim": "#E2BE52",
+   "headgear": "turban",
+   "headgearColor": "#E8822A",
+   "beard": "long",
+   "height": 1.05,
+   "prop": "spear"
+  },
+  "guard": {
+   "skin": "#B98058",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "name": "Guard",
+   "outfit": "#5A1F2A",
+   "outfitDark": "#3A1418",
+   "trim": "#5A5248",
+   "headgear": "turban",
+   "headgearColor": "#5A1F2A",
+   "beard": "mustache",
+   "height": 1.0,
+   "prop": "spear"
+  },
+  "servant": {
+   "skin": "#A87048",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "name": "Servant",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "beard": "mustache",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "To save a prince, she pointed the killer at her own son's bed.",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     620,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "cradle",
+     "x": 720,
+     "y": 1300,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "panna",
+     "x": 280,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "grief",
+       "pose": "point",
+       "tears": true,
+       "onWord": "killer"
+      }
+     ]
+    },
+    {
+     "who": "banbir",
+     "x": 980,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "punch": {
+    "text": "HER OWN SON",
+    "onWord": "own",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "at": 0.2
+    },
+    {
+     "sfx": "sword-clash",
+     "gainDb": -18,
+     "onWord": "killer"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "chittor",
+   "narration": "Chittor fort, nearly five hundred years ago.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9C8A6A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "hillfort",
+     "x": 540,
+     "y": 1320,
+     "scale": 0.95
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "NEARLY 500 YEARS AGO",
+     "title": "CHITTOR FORT",
+     "onWord": "Chittor",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -18,
+     "onWord": "Chittor"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "king",
+   "narration": "Banbir has just murdered the king.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#5A3A2A",
+    "ground": "#3A2418",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "shakeOnWord": "murdered"
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 800,
+     "y": 1290,
+     "scale": 0.85
+    }
+   ],
+   "characters": [
+    {
+     "who": "banbir",
+     "x": 360,
+     "y": 1320,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "murdered"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "MURDERED",
+    "onWord": "murdered",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -16,
+     "onWord": "Banbir"
+    },
+    {
+     "sfx": "sword-clash",
+     "gainDb": -12,
+     "onWord": "murdered"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "king."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "heir",
+   "narration": "Now he hunts the last heir, a little boy, Udai Singh.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     400,
+     1150
+    ]
+   },
+   "characters": [
+    {
+     "who": "udai",
+     "x": 330,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "Udai"
+      }
+     ]
+    },
+    {
+     "who": "banbir",
+     "x": 860,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "angry",
+     "walk": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE LAST HEIR",
+     "title": "UDAI SINGH",
+     "onWord": "Udai",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "hunts"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "boy,"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "nurse",
+   "narration": "The prince's nurse, Panna, hears the screams. She has seconds.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "shakeOnWord": "screams."
+   },
+   "objects": [
+    {
+     "kind": "cradle",
+     "x": 760,
+     "y": 1300,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "panna",
+     "x": 360,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "screams."
+      },
+      {
+       "expression": "scared",
+       "onWord": "seconds."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE PRINCE'S NURSE",
+     "title": "PANNA",
+     "onWord": "Panna,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "SECONDS",
+    "onWord": "seconds.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "screams."
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "seconds."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "basket",
+   "narration": "She hides the prince in a fruit basket, and a servant carries him out.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "fruitbasket",
+     "x": 500,
+     "y": 1300,
+     "scale": 0.9,
+     "drift": 45
+    }
+   ],
+   "characters": [
+    {
+     "who": "panna",
+     "x": 260,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "basket,"
+      }
+     ]
+    },
+    {
+     "who": "servant",
+     "x": 860,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "carries"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIDDEN",
+     "title": "IN A FRUIT BASKET",
+     "onWord": "basket,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -16,
+     "onWord": "hides"
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "carries"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "body",
+   "narration": "But Banbir will want a body.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "color": "#2A1A1A",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "moon",
+     "x": 820,
+     "y": 440,
+     "scale": 0.3
+    }
+   ],
+   "characters": [
+    {
+     "who": "banbir",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-crossed",
+       "onWord": "body."
+      }
+     ]
+    },
+    {
+     "who": "guard",
+     "x": 150,
+     "y": 1320,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "angry"
+    },
+    {
+     "who": "guard",
+     "x": 930,
+     "y": 1320,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "punch": {
+    "text": "A BODY",
+    "onWord": "body.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -14,
+     "onWord": "But"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "body."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "son",
+   "narration": "So Panna lays her own son, Chandan, in the prince's bed.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     600,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "cradle",
+     "x": 680,
+     "y": 1300,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "panna",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "grief",
+     "prop": "baby",
+     "pose": "hold",
+     "tears": true,
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "pose": "point",
+       "onWord": "bed."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HER OWN SON",
+     "title": "CHANDAN",
+     "onWord": "Chandan,",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "at": 0.2
+    }
+   ],
+   "delivery": "tender"
+  },
+  {
+   "id": "door",
+   "narration": "The door crashes open. \"Where is the prince?\"",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "shakeOnWord": "crashes"
+   },
+   "characters": [
+    {
+     "who": "banbir",
+     "x": 820,
+     "y": 1320,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "angry",
+     "enter": "slide-left",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "\"Where"
+      }
+     ]
+    },
+    {
+     "who": "panna",
+     "x": 260,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "crashes"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "WHERE IS THE PRINCE?",
+    "onWord": "\"Where",
+    "y": 500
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "door"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "crashes"
+    },
+    {
+     "sfx": "sword-clash",
+     "gainDb": -16,
+     "onWord": "\"Where"
+    }
+   ],
+   "impactOnWord": "crashes",
+   "delivery": "tense"
+  },
+  {
+   "id": "points",
+   "narration": "She can't speak. She just points... at the bed.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "cradle",
+     "x": 760,
+     "y": 1300,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "panna",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true,
+     "react": [
+      {
+       "expression": "grief",
+       "pose": "point",
+       "tears": true,
+       "onWord": "points..."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "at": 0
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -8,
+     "onWord": "bed."
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.6
+  },
+  {
+   "id": "flee",
+   "narration": "Then she flees to Kumbhalgarh fort, with the boy who wasn't hers.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "hillfort",
+     "x": 700,
+     "y": 1180,
+     "scale": 0.7
+    },
+    {
+     "kind": "moon",
+     "x": 200,
+     "y": 450,
+     "scale": 0.35
+    }
+   ],
+   "characters": [
+    {
+     "who": "panna",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true,
+     "walk": true,
+     "react": [
+      {
+       "expression": "tender",
+       "pose": "hold",
+       "onWord": "boy"
+      }
+     ]
+    },
+    {
+     "who": "udai",
+     "x": 470,
+     "y": 1320,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "terrified",
+     "walk": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A NEW REFUGE",
+     "title": "KUMBHALGARH FORT",
+     "onWord": "Kumbhalgarh",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -16,
+     "onWord": "flees"
+    }
+   ],
+   "delivery": "tender"
+  },
+  {
+   "id": "became",
+   "narration": "He became Maharana Udai Singh, founder of Udaipur, father of Maharana Pratap.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "interior",
+    "color": "#5A3A2A",
+    "ground": "#3A2418",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 380,
+     "y": 1290,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "udaiK",
+     "x": 380,
+     "y": 1240,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Udaipur,"
+      }
+     ]
+    },
+    {
+     "who": "pratap",
+     "x": 820,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "determined",
+     "onWord": "Pratap.",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MAHARANA UDAI SINGH",
+     "title": "FOUNDER OF UDAIPUR",
+     "onWord": "Udaipur,",
+     "hold": 2.4,
+     "y": 370
+    },
+    {
+     "kicker": "FATHER OF",
+     "title": "MAHARANA PRATAP",
+     "onWord": "Pratap.",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -18,
+     "onWord": "Maharana"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Pratap."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "end",
+   "narration": "Mewar survived, because a mother pointed at her own son.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9C8A6A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "hillfort",
+     "x": 540,
+     "y": 1160,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "panna",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "own"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "A MOTHER",
+    "onWord": "mother",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "son."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

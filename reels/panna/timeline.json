@@ -1,0 +1,2688 @@
+{
+  "id": "panna",
+  "fps": 30,
+  "duration": 57.8,
+  "words": [
+    {
+      "text": "To",
+      "start": 0.147,
+      "end": 0.373
+    },
+    {
+      "text": "save",
+      "start": 0.382,
+      "end": 0.843
+    },
+    {
+      "text": "a",
+      "start": 0.853,
+      "end": 0.922
+    },
+    {
+      "text": "prince,",
+      "start": 1.01,
+      "end": 1.676
+    },
+    {
+      "text": "she",
+      "start": 1.785,
+      "end": 2.021
+    },
+    {
+      "text": "pointed",
+      "start": 2.021,
+      "end": 2.56
+    },
+    {
+      "text": "the",
+      "start": 2.57,
+      "end": 2.697
+    },
+    {
+      "text": "killer",
+      "start": 2.805,
+      "end": 3.305
+    },
+    {
+      "text": "at",
+      "start": 3.424,
+      "end": 3.727
+    },
+    {
+      "text": "her",
+      "start": 3.737,
+      "end": 3.973
+    },
+    {
+      "text": "own",
+      "start": 3.973,
+      "end": 4.198
+    },
+    {
+      "text": "son's",
+      "start": 4.208,
+      "end": 5.139
+    },
+    {
+      "text": "bed.",
+      "start": 5.149,
+      "end": 5.664
+    },
+    {
+      "text": "Chittor",
+      "start": 5.674,
+      "end": 6.536
+    },
+    {
+      "text": "fort,",
+      "start": 6.536,
+      "end": 6.909
+    },
+    {
+      "text": "nearly",
+      "start": 7.025,
+      "end": 7.407
+    },
+    {
+      "text": "five",
+      "start": 7.407,
+      "end": 7.751
+    },
+    {
+      "text": "hundred",
+      "start": 7.781,
+      "end": 8.384
+    },
+    {
+      "text": "years",
+      "start": 8.436,
+      "end": 8.672
+    },
+    {
+      "text": "ago.",
+      "start": 8.672,
+      "end": 9.207
+    },
+    {
+      "text": "Banbir",
+      "start": 9.217,
+      "end": 10.148
+    },
+    {
+      "text": "has",
+      "start": 10.158,
+      "end": 10.305
+    },
+    {
+      "text": "just",
+      "start": 10.315,
+      "end": 10.413
+    },
+    {
+      "text": "murdered",
+      "start": 10.472,
+      "end": 10.932
+    },
+    {
+      "text": "the",
+      "start": 11.021,
+      "end": 11.089
+    },
+    {
+      "text": "king.",
+      "start": 11.177,
+      "end": 11.77
+    },
+    {
+      "text": "Now",
+      "start": 11.819,
+      "end": 12.044
+    },
+    {
+      "text": "he",
+      "start": 12.054,
+      "end": 12.289
+    },
+    {
+      "text": "hunts",
+      "start": 12.289,
+      "end": 12.828
+    },
+    {
+      "text": "the",
+      "start": 12.838,
+      "end": 13.064
+    },
+    {
+      "text": "last",
+      "start": 13.074,
+      "end": 13.456
+    },
+    {
+      "text": "heir,",
+      "start": 13.466,
+      "end": 14.247
+    },
+    {
+      "text": "a",
+      "start": 14.257,
+      "end": 14.404
+    },
+    {
+      "text": "little",
+      "start": 14.414,
+      "end": 14.678
+    },
+    {
+      "text": "boy,",
+      "start": 14.727,
+      "end": 15.129
+    },
+    {
+      "text": "Udai",
+      "start": 15.207,
+      "end": 15.828
+    },
+    {
+      "text": "Singh.",
+      "start": 15.828,
+      "end": 16.375
+    },
+    {
+      "text": "The",
+      "start": 16.456,
+      "end": 16.574
+    },
+    {
+      "text": "prince's",
+      "start": 16.613,
+      "end": 17.24
+    },
+    {
+      "text": "nurse,",
+      "start": 17.24,
+      "end": 17.652
+    },
+    {
+      "text": "Panna,",
+      "start": 17.652,
+      "end": 18.323
+    },
+    {
+      "text": "hears",
+      "start": 18.39,
+      "end": 18.782
+    },
+    {
+      "text": "the",
+      "start": 18.782,
+      "end": 18.939
+    },
+    {
+      "text": "screams.",
+      "start": 18.939,
+      "end": 19.586
+    },
+    {
+      "text": "She",
+      "start": 19.818,
+      "end": 20.043
+    },
+    {
+      "text": "has",
+      "start": 20.053,
+      "end": 20.357
+    },
+    {
+      "text": "seconds.",
+      "start": 20.367,
+      "end": 20.965
+    },
+    {
+      "text": "She",
+      "start": 21.426,
+      "end": 21.652
+    },
+    {
+      "text": "hides",
+      "start": 21.662,
+      "end": 22.044
+    },
+    {
+      "text": "the",
+      "start": 22.054,
+      "end": 22.201
+    },
+    {
+      "text": "prince",
+      "start": 22.211,
+      "end": 22.593
+    },
+    {
+      "text": "in",
+      "start": 22.603,
+      "end": 22.76
+    },
+    {
+      "text": "a",
+      "start": 22.76,
+      "end": 22.828
+    },
+    {
+      "text": "fruit",
+      "start": 22.917,
+      "end": 23.044
+    },
+    {
+      "text": "basket,",
+      "start": 23.23,
+      "end": 23.672
+    },
+    {
+      "text": "and",
+      "start": 23.85,
+      "end": 23.997
+    },
+    {
+      "text": "a",
+      "start": 24.007,
+      "end": 24.154
+    },
+    {
+      "text": "servant",
+      "start": 24.164,
+      "end": 24.507
+    },
+    {
+      "text": "carries",
+      "start": 24.556,
+      "end": 25.095
+    },
+    {
+      "text": "him",
+      "start": 25.105,
+      "end": 25.33
+    },
+    {
+      "text": "out.",
+      "start": 25.34,
+      "end": 25.823
+    },
+    {
+      "text": "But",
+      "start": 25.94,
+      "end": 26.166
+    },
+    {
+      "text": "Banbir",
+      "start": 26.175,
+      "end": 26.979
+    },
+    {
+      "text": "will",
+      "start": 27.151,
+      "end": 27.376
+    },
+    {
+      "text": "want",
+      "start": 27.386,
+      "end": 27.69
+    },
+    {
+      "text": "a",
+      "start": 27.7,
+      "end": 27.837
+    },
+    {
+      "text": "body.",
+      "start": 28.014,
+      "end": 28.376
+    },
+    {
+      "text": "So",
+      "start": 28.557,
+      "end": 28.792
+    },
+    {
+      "text": "Panna",
+      "start": 28.792,
+      "end": 29.37
+    },
+    {
+      "text": "lays",
+      "start": 29.42,
+      "end": 29.802
+    },
+    {
+      "text": "her",
+      "start": 29.812,
+      "end": 30.116
+    },
+    {
+      "text": "own",
+      "start": 30.125,
+      "end": 30.351
+    },
+    {
+      "text": "son,",
+      "start": 30.361,
+      "end": 30.831
+    },
+    {
+      "text": "Chandan,",
+      "start": 30.935,
+      "end": 31.425
+    },
+    {
+      "text": "in",
+      "start": 31.616,
+      "end": 31.761
+    },
+    {
+      "text": "the",
+      "start": 31.771,
+      "end": 31.859
+    },
+    {
+      "text": "prince's",
+      "start": 31.927,
+      "end": 32.624
+    },
+    {
+      "text": "bed.",
+      "start": 32.633,
+      "end": 33.091
+    },
+    {
+      "text": "The",
+      "start": 33.111,
+      "end": 33.336
+    },
+    {
+      "text": "door",
+      "start": 33.346,
+      "end": 33.964
+    },
+    {
+      "text": "crashes",
+      "start": 33.974,
+      "end": 34.836
+    },
+    {
+      "text": "open.",
+      "start": 34.836,
+      "end": 35.367
+    },
+    {
+      "text": "\"Where",
+      "start": 35.416,
+      "end": 35.808
+    },
+    {
+      "text": "is",
+      "start": 35.808,
+      "end": 35.965
+    },
+    {
+      "text": "the",
+      "start": 35.965,
+      "end": 36.053
+    },
+    {
+      "text": "prince?\"",
+      "start": 36.122,
+      "end": 36.651
+    },
+    {
+      "text": "She",
+      "start": 36.731,
+      "end": 36.916
+    },
+    {
+      "text": "can't",
+      "start": 36.916,
+      "end": 37.416
+    },
+    {
+      "text": "speak.",
+      "start": 37.465,
+      "end": 37.769
+    },
+    {
+      "text": "She",
+      "start": 37.978,
+      "end": 38.282
+    },
+    {
+      "text": "just",
+      "start": 38.292,
+      "end": 38.596
+    },
+    {
+      "text": "points...",
+      "start": 38.606,
+      "end": 39.125
+    },
+    {
+      "text": "at",
+      "start": 39.5,
+      "end": 39.745
+    },
+    {
+      "text": "the",
+      "start": 39.814,
+      "end": 40.118
+    },
+    {
+      "text": "bed.",
+      "start": 40.127,
+      "end": 40.382
+    },
+    {
+      "text": "Then",
+      "start": 40.971,
+      "end": 41.275
+    },
+    {
+      "text": "she",
+      "start": 41.284,
+      "end": 41.431
+    },
+    {
+      "text": "flees",
+      "start": 41.441,
+      "end": 41.902
+    },
+    {
+      "text": "to",
+      "start": 41.912,
+      "end": 42.059
+    },
+    {
+      "text": "Kumbhalgarh",
+      "start": 42.059,
+      "end": 43.006
+    },
+    {
+      "text": "fort,",
+      "start": 43.088,
+      "end": 43.324
+    },
+    {
+      "text": "with",
+      "start": 43.411,
+      "end": 43.568
+    },
+    {
+      "text": "the",
+      "start": 43.646,
+      "end": 43.734
+    },
+    {
+      "text": "boy",
+      "start": 43.803,
+      "end": 44.185
+    },
+    {
+      "text": "who",
+      "start": 44.195,
+      "end": 44.421
+    },
+    {
+      "text": "wasn't",
+      "start": 44.43,
+      "end": 44.97
+    },
+    {
+      "text": "hers.",
+      "start": 44.979,
+      "end": 45.362
+    },
+    {
+      "text": "He",
+      "start": 45.533,
+      "end": 45.759
+    },
+    {
+      "text": "became",
+      "start": 45.769,
+      "end": 46.229
+    },
+    {
+      "text": "Maharana",
+      "start": 46.239,
+      "end": 47.171
+    },
+    {
+      "text": "Udai",
+      "start": 47.259,
+      "end": 47.798
+    },
+    {
+      "text": "Singh,",
+      "start": 47.798,
+      "end": 48.41
+    },
+    {
+      "text": "founder",
+      "start": 48.474,
+      "end": 48.944
+    },
+    {
+      "text": "of",
+      "start": 48.944,
+      "end": 49.091
+    },
+    {
+      "text": "Udaipur,",
+      "start": 49.101,
+      "end": 49.983
+    },
+    {
+      "text": "father",
+      "start": 50.345,
+      "end": 50.659
+    },
+    {
+      "text": "of",
+      "start": 50.659,
+      "end": 50.816
+    },
+    {
+      "text": "Maharana",
+      "start": 50.816,
+      "end": 51.541
+    },
+    {
+      "text": "Pratap.",
+      "start": 51.541,
+      "end": 52.458
+    },
+    {
+      "text": "Mewar",
+      "start": 52.57,
+      "end": 53.501
+    },
+    {
+      "text": "survived,",
+      "start": 53.511,
+      "end": 54.05
+    },
+    {
+      "text": "because",
+      "start": 54.136,
+      "end": 54.436
+    },
+    {
+      "text": "a",
+      "start": 54.446,
+      "end": 54.593
+    },
+    {
+      "text": "mother",
+      "start": 54.603,
+      "end": 55.064
+    },
+    {
+      "text": "pointed",
+      "start": 55.153,
+      "end": 55.682
+    },
+    {
+      "text": "at",
+      "start": 55.702,
+      "end": 55.937
+    },
+    {
+      "text": "her",
+      "start": 55.937,
+      "end": 56.241
+    },
+    {
+      "text": "own",
+      "start": 56.251,
+      "end": 56.555
+    },
+    {
+      "text": "son.",
+      "start": 56.565,
+      "end": 56.898
+    }
+  ],
+  "keywords": [
+    "save",
+    "prince,",
+    "pointed",
+    "killer",
+    "own",
+    "son's",
+    "bed.",
+    "Chittor",
+    "five",
+    "hundred",
+    "Banbir",
+    "murdered",
+    "king.",
+    "hunts",
+    "last",
+    "heir,",
+    "Udai",
+    "Singh.",
+    "Panna,",
+    "screams.",
+    "seconds.",
+    "hides",
+    "basket,",
+    "servant",
+    "out.",
+    "body.",
+    "own",
+    "son,",
+    "Chandan,",
+    "door",
+    "crashes",
+    "\"Where",
+    "prince?\"",
+    "can't",
+    "points...",
+    "bed.",
+    "flees",
+    "Kumbhalgarh",
+    "wasn't",
+    "hers.",
+    "Maharana",
+    "Udaipur,",
+    "Pratap.",
+    "Mewar",
+    "survived,",
+    "mother",
+    "son."
+  ],
+  "keywordsAlt": [
+    "she",
+    "fort,",
+    "years",
+    "ago.",
+    "just",
+    "little",
+    "boy,",
+    "prince's",
+    "nurse,",
+    "hears",
+    "fruit",
+    "carries",
+    "want",
+    "lays",
+    "open.",
+    "speak.",
+    "just",
+    "fort,",
+    "boy",
+    "became",
+    "founder",
+    "father",
+    "because"
+  ],
+  "cast": {
+    "panna": {
+      "name": "Panna",
+      "role": "ROYAL NURSE",
+      "skin": "#C69068",
+      "outfit": "#2F7A5A",
+      "outfitDark": "#1F5A3E",
+      "trim": "#E8822A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "long",
+      "hairColor": "#1A1620",
+      "height": 0.95
+    },
+    "banbir": {
+      "skin": "#C9946A",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "name": "Banbir",
+      "role": "THE USURPER",
+      "outfit": "#5A1F2A",
+      "outfitDark": "#3A1418",
+      "trim": "#E2BE52",
+      "headgear": "turban",
+      "headgearColor": "#2E2E36",
+      "beard": "short",
+      "height": 1.05,
+      "prop": "sword"
+    },
+    "udai": {
+      "skin": "#D2A47A",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "name": "Udai Singh",
+      "role": "THE PRINCE",
+      "outfit": "#E2BE52",
+      "outfitDark": "#B8962A",
+      "trim": "#C8323A",
+      "headgear": "turban",
+      "headgearColor": "#E8822A",
+      "height": 0.7
+    },
+    "udaiK": {
+      "skin": "#D2A47A",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "name": "Maharana Udai Singh",
+      "outfit": "#E2BE52",
+      "outfitDark": "#B8962A",
+      "trim": "#C8323A",
+      "headgear": "crown",
+      "headgearColor": "#E2BE52",
+      "beard": "mustache",
+      "height": 0.95
+    },
+    "pratap": {
+      "skin": "#D2A47A",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "name": "Maharana Pratap",
+      "role": "HIS SON",
+      "outfit": "#8A6A3A",
+      "outfitDark": "#5A4426",
+      "trim": "#E2BE52",
+      "headgear": "turban",
+      "headgearColor": "#E8822A",
+      "beard": "long",
+      "height": 1.05,
+      "prop": "spear"
+    },
+    "guard": {
+      "skin": "#B98058",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "name": "Guard",
+      "outfit": "#5A1F2A",
+      "outfitDark": "#3A1418",
+      "trim": "#5A5248",
+      "headgear": "turban",
+      "headgearColor": "#5A1F2A",
+      "beard": "mustache",
+      "height": 1,
+      "prop": "spear"
+    },
+    "servant": {
+      "skin": "#A87048",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "name": "Servant",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C9C3B4",
+      "headgear": "turban",
+      "headgearColor": "#F4F1EA",
+      "beard": "mustache",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "To save a prince, she pointed the killer at her own son's bed.",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          620,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "cradle",
+          "x": 720,
+          "y": 1300,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "panna",
+          "x": 280,
+          "y": 1320,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "grief",
+              "pose": "point",
+              "tears": true,
+              "onWord": "killer"
+            }
+          ]
+        },
+        {
+          "who": "banbir",
+          "x": 980,
+          "y": 1320,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "angry"
+        }
+      ],
+      "punch": {
+        "text": "HER OWN SON",
+        "onWord": "own",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "at": 0.2
+        },
+        {
+          "sfx": "sword-clash",
+          "gainDb": -18,
+          "onWord": "killer"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 0,
+      "end": 5.554,
+      "words": [
+        {
+          "text": "To",
+          "start": 0.147,
+          "end": 0.373
+        },
+        {
+          "text": "save",
+          "start": 0.382,
+          "end": 0.843
+        },
+        {
+          "text": "a",
+          "start": 0.853,
+          "end": 0.922
+        },
+        {
+          "text": "prince,",
+          "start": 1.01,
+          "end": 1.676
+        },
+        {
+          "text": "she",
+          "start": 1.785,
+          "end": 2.021
+        },
+        {
+          "text": "pointed",
+          "start": 2.021,
+          "end": 2.56
+        },
+        {
+          "text": "the",
+          "start": 2.57,
+          "end": 2.697
+        },
+        {
+          "text": "killer",
+          "start": 2.805,
+          "end": 3.305
+        },
+        {
+          "text": "at",
+          "start": 3.424,
+          "end": 3.727
+        },
+        {
+          "text": "her",
+          "start": 3.737,
+          "end": 3.973
+        },
+        {
+          "text": "own",
+          "start": 3.973,
+          "end": 4.198
+        },
+        {
+          "text": "son's",
+          "start": 4.208,
+          "end": 5.139
+        },
+        {
+          "text": "bed.",
+          "start": 5.149,
+          "end": 5.664
+        }
+      ],
+      "t": {
+        "punch": 3.973,
+        "react:0:0": 2.805
+      }
+    },
+    {
+      "id": "chittor",
+      "narration": "Chittor fort, nearly five hundred years ago.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#9C8A6A",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "hillfort",
+          "x": 540,
+          "y": 1320,
+          "scale": 0.95
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "NEARLY 500 YEARS AGO",
+          "title": "CHITTOR FORT",
+          "onWord": "Chittor",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "whoosh",
+          "gainDb": -18,
+          "onWord": "Chittor"
+        }
+      ],
+      "delivery": "normal",
+      "start": 5.554,
+      "end": 9.097000000000001,
+      "words": [
+        {
+          "text": "Chittor",
+          "start": 5.674,
+          "end": 6.536
+        },
+        {
+          "text": "fort,",
+          "start": 6.536,
+          "end": 6.909
+        },
+        {
+          "text": "nearly",
+          "start": 7.025,
+          "end": 7.407
+        },
+        {
+          "text": "five",
+          "start": 7.407,
+          "end": 7.751
+        },
+        {
+          "text": "hundred",
+          "start": 7.781,
+          "end": 8.384
+        },
+        {
+          "text": "years",
+          "start": 8.436,
+          "end": 8.672
+        },
+        {
+          "text": "ago.",
+          "start": 8.672,
+          "end": 9.207
+        }
+      ],
+      "t": {
+        "label:0": 5.674
+      }
+    },
+    {
+      "id": "king",
+      "narration": "Banbir has just murdered the king.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#5A3A2A",
+        "ground": "#3A2418",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "shakeOnWord": "murdered"
+      },
+      "objects": [
+        {
+          "kind": "throne",
+          "x": 800,
+          "y": 1290,
+          "scale": 0.85
+        }
+      ],
+      "characters": [
+        {
+          "who": "banbir",
+          "x": 360,
+          "y": 1320,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "angry",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "arms-up",
+              "onWord": "murdered"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "MURDERED",
+        "onWord": "murdered",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -16,
+          "onWord": "Banbir"
+        },
+        {
+          "sfx": "sword-clash",
+          "gainDb": -12,
+          "onWord": "murdered"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -14,
+          "onWord": "king."
+        }
+      ],
+      "delivery": "tense",
+      "start": 9.097000000000001,
+      "end": 11.699000000000002,
+      "words": [
+        {
+          "text": "Banbir",
+          "start": 9.217,
+          "end": 10.148
+        },
+        {
+          "text": "has",
+          "start": 10.158,
+          "end": 10.305
+        },
+        {
+          "text": "just",
+          "start": 10.315,
+          "end": 10.413
+        },
+        {
+          "text": "murdered",
+          "start": 10.472,
+          "end": 10.932
+        },
+        {
+          "text": "the",
+          "start": 11.021,
+          "end": 11.089
+        },
+        {
+          "text": "king.",
+          "start": 11.177,
+          "end": 11.77
+        }
+      ],
+      "t": {
+        "stamp": 10.472,
+        "react:0:0": 10.472,
+        "shake": 10.472
+      }
+    },
+    {
+      "id": "heir",
+      "narration": "Now he hunts the last heir, a little boy, Udai Singh.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          400,
+          1150
+        ]
+      },
+      "characters": [
+        {
+          "who": "udai",
+          "x": 330,
+          "y": 1320,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "terrified",
+              "onWord": "Udai"
+            }
+          ]
+        },
+        {
+          "who": "banbir",
+          "x": 860,
+          "y": 1320,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "angry",
+          "walk": true
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE LAST HEIR",
+          "title": "UDAI SINGH",
+          "onWord": "Udai",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footstep",
+          "gainDb": -14,
+          "onWord": "hunts"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "boy,"
+        }
+      ],
+      "delivery": "tense",
+      "start": 11.699000000000002,
+      "end": 16.336,
+      "words": [
+        {
+          "text": "Now",
+          "start": 11.819,
+          "end": 12.044
+        },
+        {
+          "text": "he",
+          "start": 12.054,
+          "end": 12.289
+        },
+        {
+          "text": "hunts",
+          "start": 12.289,
+          "end": 12.828
+        },
+        {
+          "text": "the",
+          "start": 12.838,
+          "end": 13.064
+        },
+        {
+          "text": "last",
+          "start": 13.074,
+          "end": 13.456
+        },
+        {
+          "text": "heir,",
+          "start": 13.466,
+          "end": 14.247
+        },
+        {
+          "text": "a",
+          "start": 14.257,
+          "end": 14.404
+        },
+        {
+          "text": "little",
+          "start": 14.414,
+          "end": 14.678
+        },
+        {
+          "text": "boy,",
+          "start": 14.727,
+          "end": 15.129
+        },
+        {
+          "text": "Udai",
+          "start": 15.207,
+          "end": 15.828
+        },
+        {
+          "text": "Singh.",
+          "start": 15.828,
+          "end": 16.375
+        }
+      ],
+      "t": {
+        "label:0": 15.207,
+        "react:0:0": 15.207
+      }
+    },
+    {
+      "id": "nurse",
+      "narration": "The prince's nurse, Panna, hears the screams. She has seconds.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "shakeOnWord": "screams."
+      },
+      "objects": [
+        {
+          "kind": "cradle",
+          "x": 760,
+          "y": 1300,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "panna",
+          "x": 360,
+          "y": 1320,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "screams."
+            },
+            {
+              "expression": "scared",
+              "onWord": "seconds."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE PRINCE'S NURSE",
+          "title": "PANNA",
+          "onWord": "Panna,",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "SECONDS",
+        "onWord": "seconds.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -16,
+          "onWord": "screams."
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "seconds."
+        }
+      ],
+      "delivery": "tense",
+      "start": 16.336,
+      "end": 21.305999999999997,
+      "words": [
+        {
+          "text": "The",
+          "start": 16.456,
+          "end": 16.574
+        },
+        {
+          "text": "prince's",
+          "start": 16.613,
+          "end": 17.24
+        },
+        {
+          "text": "nurse,",
+          "start": 17.24,
+          "end": 17.652
+        },
+        {
+          "text": "Panna,",
+          "start": 17.652,
+          "end": 18.323
+        },
+        {
+          "text": "hears",
+          "start": 18.39,
+          "end": 18.782
+        },
+        {
+          "text": "the",
+          "start": 18.782,
+          "end": 18.939
+        },
+        {
+          "text": "screams.",
+          "start": 18.939,
+          "end": 19.586
+        },
+        {
+          "text": "She",
+          "start": 19.818,
+          "end": 20.043
+        },
+        {
+          "text": "has",
+          "start": 20.053,
+          "end": 20.357
+        },
+        {
+          "text": "seconds.",
+          "start": 20.367,
+          "end": 20.965
+        }
+      ],
+      "t": {
+        "label:0": 17.652,
+        "punch": 20.367,
+        "react:0:0": 18.939,
+        "react:0:1": 20.367,
+        "shake": 18.939
+      }
+    },
+    {
+      "id": "basket",
+      "narration": "She hides the prince in a fruit basket, and a servant carries him out.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "fruitbasket",
+          "x": 500,
+          "y": 1300,
+          "scale": 0.9,
+          "drift": 45
+        }
+      ],
+      "characters": [
+        {
+          "who": "panna",
+          "x": 260,
+          "y": 1320,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "determined",
+              "pose": "point",
+              "onWord": "basket,"
+            }
+          ]
+        },
+        {
+          "who": "servant",
+          "x": 860,
+          "y": 1320,
+          "scale": 1,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "terrified",
+              "onWord": "carries"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HIDDEN",
+          "title": "IN A FRUIT BASKET",
+          "onWord": "basket,",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -16,
+          "onWord": "hides"
+        },
+        {
+          "sfx": "footstep",
+          "gainDb": -14,
+          "onWord": "carries"
+        }
+      ],
+      "delivery": "tense",
+      "start": 21.305999999999997,
+      "end": 25.82,
+      "words": [
+        {
+          "text": "She",
+          "start": 21.426,
+          "end": 21.652
+        },
+        {
+          "text": "hides",
+          "start": 21.662,
+          "end": 22.044
+        },
+        {
+          "text": "the",
+          "start": 22.054,
+          "end": 22.201
+        },
+        {
+          "text": "prince",
+          "start": 22.211,
+          "end": 22.593
+        },
+        {
+          "text": "in",
+          "start": 22.603,
+          "end": 22.76
+        },
+        {
+          "text": "a",
+          "start": 22.76,
+          "end": 22.828
+        },
+        {
+          "text": "fruit",
+          "start": 22.917,
+          "end": 23.044
+        },
+        {
+          "text": "basket,",
+          "start": 23.23,
+          "end": 23.672
+        },
+        {
+          "text": "and",
+          "start": 23.85,
+          "end": 23.997
+        },
+        {
+          "text": "a",
+          "start": 24.007,
+          "end": 24.154
+        },
+        {
+          "text": "servant",
+          "start": 24.164,
+          "end": 24.507
+        },
+        {
+          "text": "carries",
+          "start": 24.556,
+          "end": 25.095
+        },
+        {
+          "text": "him",
+          "start": 25.105,
+          "end": 25.33
+        },
+        {
+          "text": "out.",
+          "start": 25.34,
+          "end": 25.823
+        }
+      ],
+      "t": {
+        "label:0": 23.23,
+        "react:0:0": 23.23,
+        "react:1:0": 24.556
+      }
+    },
+    {
+      "id": "body",
+      "narration": "But Banbir will want a body.",
+      "transition": "cut",
+      "background": {
+        "kind": "night",
+        "color": "#2A1A1A",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "moon",
+          "x": 820,
+          "y": 440,
+          "scale": 0.3
+        }
+      ],
+      "characters": [
+        {
+          "who": "banbir",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "angry",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "arms-crossed",
+              "onWord": "body."
+            }
+          ]
+        },
+        {
+          "who": "guard",
+          "x": 150,
+          "y": 1320,
+          "scale": 0.9,
+          "facing": "right",
+          "expression": "angry"
+        },
+        {
+          "who": "guard",
+          "x": 930,
+          "y": 1320,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "angry"
+        }
+      ],
+      "punch": {
+        "text": "A BODY",
+        "onWord": "body.",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -14,
+          "onWord": "But"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "body."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 25.82,
+      "end": 28.436999999999998,
+      "words": [
+        {
+          "text": "But",
+          "start": 25.94,
+          "end": 26.166
+        },
+        {
+          "text": "Banbir",
+          "start": 26.175,
+          "end": 26.979
+        },
+        {
+          "text": "will",
+          "start": 27.151,
+          "end": 27.376
+        },
+        {
+          "text": "want",
+          "start": 27.386,
+          "end": 27.69
+        },
+        {
+          "text": "a",
+          "start": 27.7,
+          "end": 27.837
+        },
+        {
+          "text": "body.",
+          "start": 28.014,
+          "end": 28.376
+        }
+      ],
+      "t": {
+        "punch": 28.014,
+        "react:0:0": 28.014
+      }
+    },
+    {
+      "id": "son",
+      "narration": "So Panna lays her own son, Chandan, in the prince's bed.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          600,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "cradle",
+          "x": 680,
+          "y": 1300,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "panna",
+          "x": 300,
+          "y": 1320,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "grief",
+          "prop": "baby",
+          "pose": "hold",
+          "tears": true,
+          "react": [
+            {
+              "expression": "grief",
+              "tears": true,
+              "pose": "point",
+              "onWord": "bed."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HER OWN SON",
+          "title": "CHANDAN",
+          "onWord": "Chandan,",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -16,
+          "at": 0.2
+        }
+      ],
+      "delivery": "tender",
+      "start": 28.436999999999998,
+      "end": 32.991,
+      "words": [
+        {
+          "text": "So",
+          "start": 28.557,
+          "end": 28.792
+        },
+        {
+          "text": "Panna",
+          "start": 28.792,
+          "end": 29.37
+        },
+        {
+          "text": "lays",
+          "start": 29.42,
+          "end": 29.802
+        },
+        {
+          "text": "her",
+          "start": 29.812,
+          "end": 30.116
+        },
+        {
+          "text": "own",
+          "start": 30.125,
+          "end": 30.351
+        },
+        {
+          "text": "son,",
+          "start": 30.361,
+          "end": 30.831
+        },
+        {
+          "text": "Chandan,",
+          "start": 30.935,
+          "end": 31.425
+        },
+        {
+          "text": "in",
+          "start": 31.616,
+          "end": 31.761
+        },
+        {
+          "text": "the",
+          "start": 31.771,
+          "end": 31.859
+        },
+        {
+          "text": "prince's",
+          "start": 31.927,
+          "end": 32.624
+        },
+        {
+          "text": "bed.",
+          "start": 32.633,
+          "end": 33.091
+        }
+      ],
+      "t": {
+        "label:0": 30.935,
+        "react:0:0": 32.633
+      }
+    },
+    {
+      "id": "door",
+      "narration": "The door crashes open. \"Where is the prince?\"",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "shakeOnWord": "crashes"
+      },
+      "characters": [
+        {
+          "who": "banbir",
+          "x": 820,
+          "y": 1320,
+          "scale": 1.2,
+          "facing": "left",
+          "expression": "angry",
+          "enter": "slide-left",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "arms-up",
+              "onWord": "\"Where"
+            }
+          ]
+        },
+        {
+          "who": "panna",
+          "x": 260,
+          "y": 1320,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "terrified",
+              "onWord": "crashes"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "WHERE IS THE PRINCE?",
+        "onWord": "\"Where",
+        "y": 500
+      },
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "door"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -10,
+          "onWord": "crashes"
+        },
+        {
+          "sfx": "sword-clash",
+          "gainDb": -16,
+          "onWord": "\"Where"
+        }
+      ],
+      "impactOnWord": "crashes",
+      "delivery": "tense",
+      "start": 32.991,
+      "end": 36.611000000000004,
+      "words": [
+        {
+          "text": "The",
+          "start": 33.111,
+          "end": 33.336
+        },
+        {
+          "text": "door",
+          "start": 33.346,
+          "end": 33.964
+        },
+        {
+          "text": "crashes",
+          "start": 33.974,
+          "end": 34.836
+        },
+        {
+          "text": "open.",
+          "start": 34.836,
+          "end": 35.367
+        },
+        {
+          "text": "\"Where",
+          "start": 35.416,
+          "end": 35.808
+        },
+        {
+          "text": "is",
+          "start": 35.808,
+          "end": 35.965
+        },
+        {
+          "text": "the",
+          "start": 35.965,
+          "end": 36.053
+        },
+        {
+          "text": "prince?\"",
+          "start": 36.122,
+          "end": 36.651
+        }
+      ],
+      "t": {
+        "stamp": 35.416,
+        "react:0:0": 35.416,
+        "react:1:0": 33.974,
+        "impact": 33.974,
+        "shake": 33.974
+      }
+    },
+    {
+      "id": "points",
+      "narration": "She can't speak. She just points... at the bed.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "cradle",
+          "x": 760,
+          "y": 1300,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "panna",
+          "x": 300,
+          "y": 1320,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "grief",
+          "tears": true,
+          "react": [
+            {
+              "expression": "grief",
+              "pose": "point",
+              "tears": true,
+              "onWord": "points..."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "at": 0
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -8,
+          "onWord": "bed."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.6,
+      "start": 36.611000000000004,
+      "end": 40.851,
+      "words": [
+        {
+          "text": "She",
+          "start": 36.731,
+          "end": 36.916
+        },
+        {
+          "text": "can't",
+          "start": 36.916,
+          "end": 37.416
+        },
+        {
+          "text": "speak.",
+          "start": 37.465,
+          "end": 37.769
+        },
+        {
+          "text": "She",
+          "start": 37.978,
+          "end": 38.282
+        },
+        {
+          "text": "just",
+          "start": 38.292,
+          "end": 38.596
+        },
+        {
+          "text": "points...",
+          "start": 38.606,
+          "end": 39.125
+        },
+        {
+          "text": "at",
+          "start": 39.5,
+          "end": 39.745
+        },
+        {
+          "text": "the",
+          "start": 39.814,
+          "end": 40.118
+        },
+        {
+          "text": "bed.",
+          "start": 40.127,
+          "end": 40.382
+        }
+      ],
+      "t": {
+        "react:0:0": 38.606
+      }
+    },
+    {
+      "id": "flee",
+      "narration": "Then she flees to Kumbhalgarh fort, with the boy who wasn't hers.",
+      "transition": "ink",
+      "background": {
+        "kind": "night",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "hillfort",
+          "x": 700,
+          "y": 1180,
+          "scale": 0.7
+        },
+        {
+          "kind": "moon",
+          "x": 200,
+          "y": 450,
+          "scale": 0.35
+        }
+      ],
+      "characters": [
+        {
+          "who": "panna",
+          "x": 300,
+          "y": 1320,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "grief",
+          "tears": true,
+          "walk": true,
+          "react": [
+            {
+              "expression": "tender",
+              "pose": "hold",
+              "onWord": "boy"
+            }
+          ]
+        },
+        {
+          "who": "udai",
+          "x": 470,
+          "y": 1320,
+          "scale": 0.8,
+          "facing": "right",
+          "expression": "terrified",
+          "walk": true
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "A NEW REFUGE",
+          "title": "KUMBHALGARH FORT",
+          "onWord": "Kumbhalgarh",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "footstep",
+          "gainDb": -16,
+          "onWord": "flees"
+        }
+      ],
+      "delivery": "tender",
+      "start": 40.851,
+      "end": 45.413000000000004,
+      "words": [
+        {
+          "text": "Then",
+          "start": 40.971,
+          "end": 41.275
+        },
+        {
+          "text": "she",
+          "start": 41.284,
+          "end": 41.431
+        },
+        {
+          "text": "flees",
+          "start": 41.441,
+          "end": 41.902
+        },
+        {
+          "text": "to",
+          "start": 41.912,
+          "end": 42.059
+        },
+        {
+          "text": "Kumbhalgarh",
+          "start": 42.059,
+          "end": 43.006
+        },
+        {
+          "text": "fort,",
+          "start": 43.088,
+          "end": 43.324
+        },
+        {
+          "text": "with",
+          "start": 43.411,
+          "end": 43.568
+        },
+        {
+          "text": "the",
+          "start": 43.646,
+          "end": 43.734
+        },
+        {
+          "text": "boy",
+          "start": 43.803,
+          "end": 44.185
+        },
+        {
+          "text": "who",
+          "start": 44.195,
+          "end": 44.421
+        },
+        {
+          "text": "wasn't",
+          "start": 44.43,
+          "end": 44.97
+        },
+        {
+          "text": "hers.",
+          "start": 44.979,
+          "end": 45.362
+        }
+      ],
+      "t": {
+        "label:0": 42.059,
+        "react:0:0": 43.803
+      }
+    },
+    {
+      "id": "became",
+      "narration": "He became Maharana Udai Singh, founder of Udaipur, father of Maharana Pratap.",
+      "transition": "whiteout",
+      "background": {
+        "kind": "interior",
+        "color": "#5A3A2A",
+        "ground": "#3A2418",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "throne",
+          "x": 380,
+          "y": 1290,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "who": "udaiK",
+          "x": 380,
+          "y": 1240,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "Udaipur,"
+            }
+          ]
+        },
+        {
+          "who": "pratap",
+          "x": 820,
+          "y": 1320,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "determined",
+          "onWord": "Pratap.",
+          "enter": "pop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "MAHARANA UDAI SINGH",
+          "title": "FOUNDER OF UDAIPUR",
+          "onWord": "Udaipur,",
+          "hold": 2.4,
+          "y": 370
+        },
+        {
+          "kicker": "FATHER OF",
+          "title": "MAHARANA PRATAP",
+          "onWord": "Pratap.",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -18,
+          "onWord": "Maharana"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Pratap."
+        }
+      ],
+      "delivery": "normal",
+      "start": 45.413000000000004,
+      "end": 52.45,
+      "words": [
+        {
+          "text": "He",
+          "start": 45.533,
+          "end": 45.759
+        },
+        {
+          "text": "became",
+          "start": 45.769,
+          "end": 46.229
+        },
+        {
+          "text": "Maharana",
+          "start": 46.239,
+          "end": 47.171
+        },
+        {
+          "text": "Udai",
+          "start": 47.259,
+          "end": 47.798
+        },
+        {
+          "text": "Singh,",
+          "start": 47.798,
+          "end": 48.41
+        },
+        {
+          "text": "founder",
+          "start": 48.474,
+          "end": 48.944
+        },
+        {
+          "text": "of",
+          "start": 48.944,
+          "end": 49.091
+        },
+        {
+          "text": "Udaipur,",
+          "start": 49.101,
+          "end": 49.983
+        },
+        {
+          "text": "father",
+          "start": 50.345,
+          "end": 50.659
+        },
+        {
+          "text": "of",
+          "start": 50.659,
+          "end": 50.816
+        },
+        {
+          "text": "Maharana",
+          "start": 50.816,
+          "end": 51.541
+        },
+        {
+          "text": "Pratap.",
+          "start": 51.541,
+          "end": 52.458
+        }
+      ],
+      "t": {
+        "label:0": 49.101,
+        "label:1": 51.541,
+        "react:0:0": 49.101,
+        "char:1": 51.541
+      }
+    },
+    {
+      "id": "end",
+      "narration": "Mewar survived, because a mother pointed at her own son.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#9C8A6A",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "hillfort",
+          "x": 540,
+          "y": 1160,
+          "scale": 0.7
+        }
+      ],
+      "characters": [
+        {
+          "who": "panna",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "tears": true,
+              "onWord": "own"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "A MOTHER",
+        "onWord": "mother",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "son."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 52.45,
+      "end": 57.8,
+      "words": [
+        {
+          "text": "Mewar",
+          "start": 52.57,
+          "end": 53.501
+        },
+        {
+          "text": "survived,",
+          "start": 53.511,
+          "end": 54.05
+        },
+        {
+          "text": "because",
+          "start": 54.136,
+          "end": 54.436
+        },
+        {
+          "text": "a",
+          "start": 54.446,
+          "end": 54.593
+        },
+        {
+          "text": "mother",
+          "start": 54.603,
+          "end": 55.064
+        },
+        {
+          "text": "pointed",
+          "start": 55.153,
+          "end": 55.682
+        },
+        {
+          "text": "at",
+          "start": 55.702,
+          "end": 55.937
+        },
+        {
+          "text": "her",
+          "start": 55.937,
+          "end": 56.241
+        },
+        {
+          "text": "own",
+          "start": 56.251,
+          "end": 56.555
+        },
+        {
+          "text": "son.",
+          "start": 56.565,
+          "end": 56.898
+        }
+      ],
+      "t": {
+        "punch": 54.603,
+        "react:0:0": 56.251
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "heartbeat",
+      "at": 0.2,
+      "gainDb": -14
+    },
+    {
+      "file": "sword-clash",
+      "at": 2.805,
+      "gainDb": -18
+    },
+    {
+      "file": "wind",
+      "at": 5.554,
+      "gainDb": -18
+    },
+    {
+      "file": "whoosh",
+      "at": 5.674,
+      "gainDb": -18
+    },
+    {
+      "file": "tension-drone",
+      "at": 9.217,
+      "gainDb": -16
+    },
+    {
+      "file": "sword-clash",
+      "at": 10.472,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 11.177,
+      "gainDb": -14
+    },
+    {
+      "file": "footstep",
+      "at": 12.289,
+      "gainDb": -14
+    },
+    {
+      "file": "heartbeat",
+      "at": 14.727,
+      "gainDb": -14
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 18.939,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 20.367,
+      "gainDb": -10
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 21.662,
+      "gainDb": -16
+    },
+    {
+      "file": "footstep",
+      "at": 24.556,
+      "gainDb": -14
+    },
+    {
+      "file": "tension-drone",
+      "at": 25.94,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 28.014,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 28.636999999999997,
+      "gainDb": -16
+    },
+    {
+      "file": "thud",
+      "at": 33.346,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 33.974,
+      "gainDb": -10
+    },
+    {
+      "file": "sword-clash",
+      "at": 35.416,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 36.611000000000004,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 40.127,
+      "gainDb": -8
+    },
+    {
+      "file": "wind",
+      "at": 40.851,
+      "gainDb": -18
+    },
+    {
+      "file": "footstep",
+      "at": 41.441,
+      "gainDb": -16
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 46.239,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 51.541,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 56.565,
+      "gainDb": -14
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "somber",
+      "from": "hook",
+      "to": "chittor",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 9.097000000000001
+    },
+    {
+      "track": "epic-tension",
+      "from": "king",
+      "to": "basket",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 9.097000000000001,
+      "end": 25.82
+    },
+    {
+      "track": "tension-drone",
+      "from": "body",
+      "to": "body",
+      "gainDb": -18,
+      "fadeIn": 0.1,
+      "fadeOut": 0.3,
+      "start": 25.82,
+      "end": 28.436999999999998
+    },
+    {
+      "track": "requiem",
+      "from": "son",
+      "to": "points",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 28.436999999999998,
+      "end": 40.851
+    },
+    {
+      "track": "tender",
+      "from": "flee",
+      "to": "flee",
+      "gainDb": -20,
+      "fadeIn": 0.4,
+      "fadeOut": 0.4,
+      "start": 40.851,
+      "end": 45.413000000000004
+    },
+    {
+      "track": "triumph",
+      "from": "became",
+      "to": "became",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 45.413000000000004,
+      "end": 52.45
+    },
+    {
+      "track": "requiem",
+      "from": "end",
+      "to": "end",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 52.45,
+      "end": 57.8
+    }
+  ],
+  "audio": "reels/panna/mix.wav",
+  "showSafeArea": false
+}

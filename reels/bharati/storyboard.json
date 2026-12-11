@@ -1,0 +1,1192 @@
+{
+ "id": "bharati",
+ "title": "Subramania Bharati: the poet and the temple elephant",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "elephant",
+  "every",
+  "struck",
+  "down.",
+  "Bharati,",
+  "today,",
+  "December",
+  "1882.",
+  "words",
+  "empire.",
+  "India,",
+  "red",
+  "Red,",
+  "revolution.",
+  "warrant.",
+  "French",
+  "Pondicherry,",
+  "ten",
+  "hungry,",
+  "free",
+  "existed.",
+  "1921,",
+  "Madras,",
+  "friend,",
+  "elephant.",
+  "rut.",
+  "struck",
+  "down.",
+  "two",
+  "thirty-eight.",
+  "handful",
+  "funeral.",
+  "Twenty-six",
+  "free.",
+  "Tamil",
+  "songs."
+ ],
+ "keywordsAlt": [
+  "temple",
+  "day.",
+  "Subramania",
+  "born",
+  "11th,",
+  "poet",
+  "scared",
+  "printed",
+  "newspaper,",
+  "paper.",
+  "British",
+  "slipped",
+  "writing,",
+  "years.",
+  "Poor",
+  "sang",
+  "India",
+  "feed",
+  "old",
+  "Triplicane",
+  "months",
+  "later,",
+  "came",
+  "India",
+  "child",
+  "knows"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "hook",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tension-drone",
+   "from": "strike",
+   "to": "strike",
+   "gainDb": -19,
+   "fadeIn": 0.1,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "triumph",
+   "from": "born",
+   "to": "red",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "spy-pulse",
+   "from": "warrant",
+   "to": "pondy",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tender",
+   "from": "poor",
+   "to": "madras",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tension-drone",
+   "from": "rut",
+   "to": "rut",
+   "gainDb": -18,
+   "fadeIn": 0.1,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "died",
+   "to": "funeral",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "triumph",
+   "from": "free",
+   "to": "songs",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "bharati": {
+   "name": "Subramania Bharati",
+   "role": "POET",
+   "skin": "#B98058",
+   "outfit": "#2E2E36",
+   "outfitDark": "#1E1E24",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "officer": {
+   "name": "British officer",
+   "skin": "#F0C8A8",
+   "outfit": "#B8322E",
+   "outfitDark": "#8A1F2A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#2E2E36",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "mustache",
+   "height": 1.02
+  },
+  "kannan": {
+   "name": "Kuvalai Kannan",
+   "skin": "#B98058",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.98,
+   "role": "FRIEND"
+  },
+  "chellamma": {
+   "name": "Chellamma",
+   "skin": "#B98058",
+   "outfit": "#C8323A",
+   "outfitDark": "#8A1F2A",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.92,
+   "role": "HIS WIFE"
+  },
+  "mourner": {
+   "name": "Friend",
+   "skin": "#A87048",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.98
+  },
+  "kid": {
+   "name": "Child",
+   "skin": "#B98058",
+   "outfit": "#E8822A",
+   "outfitDark": "#B8621A",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.7
+  },
+  "kid2": {
+   "name": "Child",
+   "skin": "#B98058",
+   "outfit": "#4E8F7A",
+   "outfitDark": "#2E6F5A",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.7
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "He fed the temple elephant every day.",
+   "background": {
+    "kind": "sky",
+    "color": "#F2D9A8",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gopuram",
+     "x": 200,
+     "y": 1240,
+     "scale": 0.75
+    },
+    {
+     "kind": "elephant",
+     "x": 700,
+     "y": 1300,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 290,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "tender",
+       "pose": "hold",
+       "onWord": "elephant"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -20,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "strike",
+   "narration": "One day, it struck him down.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#F2D9A8",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     480,
+     1080
+    ],
+    "shakeOnWord": "struck"
+   },
+   "objects": [
+    {
+     "kind": "elephant",
+     "x": 700,
+     "y": 1300,
+     "scale": 1.0,
+     "fireOnWord": "struck",
+     "variant": "rut"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 290,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "struck"
+      },
+      {
+       "expression": "pain",
+       "onWord": "down."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "STRUCK DOWN",
+    "onWord": "down.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -16,
+     "onWord": "One"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "struck"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "down."
+    }
+   ],
+   "impactOnWord": "struck",
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "born",
+   "narration": "Subramania Bharati, born today, December 11th, 1882.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "1882."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BORN TODAY",
+     "title": "SUBRAMANIA BHARATI",
+     "onWord": "Subramania",
+     "hold": 2.2,
+     "y": 370
+    },
+    {
+     "kicker": "DECEMBER 11TH",
+     "title": "1882",
+     "onWord": "December",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "today,"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -18,
+     "onWord": "December"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "empire",
+   "narration": "A poet whose words scared an empire.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "scared"
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 840,
+     "y": 1050,
+     "variant": "uk",
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "arms-up",
+       "onWord": "words"
+      }
+     ]
+    },
+    {
+     "who": "officer",
+     "x": 820,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "scared"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "WORDS",
+    "onWord": "words",
+    "y": 450
+   },
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -16,
+     "onWord": "words"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "scared"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "red",
+   "narration": "He printed his newspaper, India, on red paper. Red, like revolution.",
+   "transition": "ink",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     700,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "redpaper",
+     "x": 700,
+     "y": 1250,
+     "scale": 1.0,
+     "text": "INDIA",
+     "onWord": "India,",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 280,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "Red,"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "RED = REVOLUTION",
+    "onWord": "Red,",
+    "y": 430
+   },
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "India,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Red,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "warrant",
+   "narration": "The British sent a warrant.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 700,
+     "y": 1140,
+     "scale": 0.6,
+     "text": "WARRANT"
+    }
+   ],
+   "characters": [
+    {
+     "who": "officer",
+     "x": 820,
+     "y": 1320,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "angry"
+    },
+    {
+     "who": "bharati",
+     "x": 280,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "warrant."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "WARRANT",
+    "onWord": "warrant.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "warrant."
+    },
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "British"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "pondy",
+   "narration": "So he slipped into French Pondicherry, and kept writing, for ten years.",
+   "transition": "whip",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 820,
+     "y": 1060,
+     "variant": "fr",
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 360,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "scared",
+     "prop": "book",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "writing,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FRENCH TERRITORY",
+     "title": "PONDICHERRY",
+     "onWord": "Pondicherry,",
+     "hold": 1.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "10 YEARS",
+    "onWord": "ten",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -16,
+     "onWord": "slipped"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "writing,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "ten"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "poor",
+   "narration": "Poor and hungry, he sang of a free India before it existed.",
+   "transition": "ink",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "moon",
+     "x": 820,
+     "y": 420,
+     "scale": 0.4
+    },
+    {
+     "kind": "flag",
+     "x": 800,
+     "y": 1080,
+     "variant": "india",
+     "scale": 0.75,
+     "onWord": "free",
+     "enter": "rise"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 360,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "hopeful",
+       "pose": "arms-up",
+       "onWord": "sang"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "A FREE INDIA",
+    "onWord": "free",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "free"
+    }
+   ],
+   "delivery": "tender"
+  },
+  {
+   "id": "madras",
+   "narration": "In 1921, in Madras, he went to feed his old friend, the Triplicane temple elephant.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#F2D9A8",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gopuram",
+     "x": 220,
+     "y": 1240,
+     "scale": 0.8
+    },
+    {
+     "kind": "elephant",
+     "x": 720,
+     "y": 1300,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 310,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "tender",
+       "pose": "hold",
+       "onWord": "friend,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MADRAS",
+     "title": "1921",
+     "onWord": "1921,",
+     "hold": 2.4,
+     "y": 370
+    },
+    {
+     "kicker": "TRIPLICANE",
+     "title": "THE TEMPLE ELEPHANT",
+     "onWord": "Triplicane",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "friend,"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "rut",
+   "narration": "But it was in rut. It struck him down.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#F2D9A8",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.22,
+    "focus": [
+     500,
+     1080
+    ],
+    "shakeOnWord": "struck"
+   },
+   "objects": [
+    {
+     "kind": "elephant",
+     "x": 720,
+     "y": 1300,
+     "scale": 1.0,
+     "variant": "rut",
+     "fireOnWord": "struck"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bharati",
+     "x": 310,
+     "y": 1320,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "rut."
+      },
+      {
+       "expression": "pain",
+       "onWord": "struck"
+      }
+     ]
+    },
+    {
+     "who": "kannan",
+     "x": 120,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "shocked",
+       "pose": "arms-up",
+       "onWord": "down."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "IN RUT",
+    "onWord": "rut.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "rut."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "struck"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "down."
+    }
+   ],
+   "impactOnWord": "struck",
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "died",
+   "narration": "He died two months later, at thirty-eight.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "portrait",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "chellamma",
+     "x": 240,
+     "y": 1320,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true
+    }
+   ],
+   "stamp": {
+    "text": "AGE 38",
+    "onWord": "thirty-eight.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "died"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "thirty-eight."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "funeral",
+   "narration": "Only a handful came to his funeral.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "portrait",
+     "x": 540,
+     "y": 1180,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "chellamma",
+     "x": 300,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "grief",
+     "tears": true
+    },
+    {
+     "who": "kannan",
+     "x": 780,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "grief"
+    },
+    {
+     "who": "mourner",
+     "x": 920,
+     "y": 1320,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "sad"
+    }
+   ],
+   "punch": {
+    "text": "A HANDFUL",
+    "onWord": "handful",
+    "y": 450
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "at": 0
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.6
+  },
+  {
+   "id": "free",
+   "narration": "Twenty-six years later, India was free.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 540,
+     "y": 1060,
+     "variant": "india",
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "kid",
+     "x": 160,
+     "y": 1330,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 190,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "TWENTY-SIX YEARS LATER",
+     "title": "INDIA IS FREE",
+     "onWord": "free.",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "free."
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "India"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "songs",
+   "narration": "And every Tamil child knows his songs.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gopuram",
+     "x": 150,
+     "y": 1240,
+     "scale": 0.6
+    },
+    {
+     "kind": "elephant",
+     "x": 820,
+     "y": 1300,
+     "scale": 0.7
+    },
+    {
+     "kind": "portrait",
+     "x": 470,
+     "y": 1150,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "kid",
+     "x": 240,
+     "y": 1320,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "songs."
+      }
+     ]
+    },
+    {
+     "who": "kid2",
+     "x": 640,
+     "y": 1320,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "songs."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HIS SONGS",
+    "onWord": "songs.",
+    "y": 430
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "songs."
+    }
+   ],
+   "delivery": "tender"
+  }
+ ]
+}
