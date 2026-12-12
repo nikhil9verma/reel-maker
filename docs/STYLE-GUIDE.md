@@ -422,6 +422,8 @@ For every scene: duration, narration, characters (with expression and pose), act
 
 ## 14. Quick checklist before rendering
 
+- [ ] Scene 1 is a hook taken from the story itself (its most striking moment in one line), then the story continues from its start (nikhi rule, 2026-12-12; editing-style.md 15a).
+
 - [ ] 1080×1920, 30 fps, 30–60 s, watermark on.
 - [ ] Every character has a reference sheet and the same kit in every shot.
 - [ ] Faction colors differ in hue and value; leaders stand out.
