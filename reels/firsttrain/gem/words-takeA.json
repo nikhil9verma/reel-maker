@@ -1,0 +1,561 @@
+{
+ "words": [
+  {
+   "text": "On",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "text": "a",
+   "start": 0.56,
+   "end": 0.71
+  },
+  {
+   "text": "Saturday",
+   "start": 0.72,
+   "end": 1.51
+  },
+  {
+   "text": "afternoon",
+   "start": 1.52,
+   "end": 2.31
+  },
+  {
+   "text": "in",
+   "start": 2.32,
+   "end": 2.46
+  },
+  {
+   "text": "1853,",
+   "start": 2.56,
+   "end": 3.59
+  },
+  {
+   "text": "Bombay",
+   "start": 4.8,
+   "end": 5.83
+  },
+  {
+   "text": "stopped",
+   "start": 5.84,
+   "end": 6.48
+  },
+  {
+   "text": "to",
+   "start": 6.48,
+   "end": 6.71
+  },
+  {
+   "text": "watch",
+   "start": 6.72,
+   "end": 7.03
+  },
+  {
+   "text": "a",
+   "start": 7.04,
+   "end": 7.27
+  },
+  {
+   "text": "machine",
+   "start": 7.28,
+   "end": 8.07
+  },
+  {
+   "text": "that",
+   "start": 8.08,
+   "end": 8.28
+  },
+  {
+   "text": "breathed",
+   "start": 8.4,
+   "end": 9.28
+  },
+  {
+   "text": "fire.",
+   "start": 9.6,
+   "end": 10.01
+  },
+  {
+   "text": "April",
+   "start": 10.88,
+   "end": 11.51
+  },
+  {
+   "text": "16th,",
+   "start": 11.52,
+   "end": 12.35
+  },
+  {
+   "text": "1853.",
+   "start": 12.56,
+   "end": 13.36
+  },
+  {
+   "text": "Bori",
+   "start": 13.36,
+   "end": 14.302
+  },
+  {
+   "text": "Bunder.",
+   "start": 14.384,
+   "end": 15.797
+  },
+  {
+   "text": "Fourteen",
+   "start": 15.92,
+   "end": 16.63
+  },
+  {
+   "text": "carriages,",
+   "start": 16.64,
+   "end": 17.6
+  },
+  {
+   "text": "about",
+   "start": 17.6,
+   "end": 17.83
+  },
+  {
+   "text": "four",
+   "start": 17.83,
+   "end": 18.181
+  },
+  {
+   "text": "hundred",
+   "start": 18.212,
+   "end": 18.827
+  },
+  {
+   "text": "guests.",
+   "start": 18.88,
+   "end": 19.49
+  },
+  {
+   "text": "And",
+   "start": 20.08,
+   "end": 20.23
+  },
+  {
+   "text": "three",
+   "start": 20.24,
+   "end": 20.63
+  },
+  {
+   "text": "engines,",
+   "start": 20.64,
+   "end": 21.43
+  },
+  {
+   "text": "named",
+   "start": 21.44,
+   "end": 21.84
+  },
+  {
+   "text": "Sahib,",
+   "start": 21.84,
+   "end": 22.54
+  },
+  {
+   "text": "Sultan",
+   "start": 22.88,
+   "end": 23.75
+  },
+  {
+   "text": "and",
+   "start": 24.0,
+   "end": 24.23
+  },
+  {
+   "text": "Sindh.",
+   "start": 24.24,
+   "end": 24.87
+  },
+  {
+   "text": "At",
+   "start": 25.76,
+   "end": 26.0
+  },
+  {
+   "text": "half",
+   "start": 26.0,
+   "end": 26.3
+  },
+  {
+   "text": "past",
+   "start": 26.4,
+   "end": 26.79
+  },
+  {
+   "text": "three,",
+   "start": 26.8,
+   "end": 27.32
+  },
+  {
+   "text": "twenty-one",
+   "start": 27.44,
+   "end": 28.31
+  },
+  {
+   "text": "guns",
+   "start": 28.32,
+   "end": 28.95
+  },
+  {
+   "text": "fire,",
+   "start": 28.96,
+   "end": 29.59
+  },
+  {
+   "text": "and",
+   "start": 29.6,
+   "end": 29.82
+  },
+  {
+   "text": "India's",
+   "start": 29.84,
+   "end": 30.63
+  },
+  {
+   "text": "first",
+   "start": 30.64,
+   "end": 30.87
+  },
+  {
+   "text": "passenger",
+   "start": 30.88,
+   "end": 31.67
+  },
+  {
+   "text": "train",
+   "start": 31.68,
+   "end": 32.01
+  },
+  {
+   "text": "pulls",
+   "start": 32.16,
+   "end": 32.88
+  },
+  {
+   "text": "out.",
+   "start": 32.88,
+   "end": 33.75
+  },
+  {
+   "text": "Tens",
+   "start": 33.76,
+   "end": 34.31
+  },
+  {
+   "text": "of",
+   "start": 34.32,
+   "end": 34.54
+  },
+  {
+   "text": "thousands",
+   "start": 34.56,
+   "end": 35.36
+  },
+  {
+   "text": "line",
+   "start": 35.36,
+   "end": 35.84
+  },
+  {
+   "text": "the",
+   "start": 35.84,
+   "end": 36.0
+  },
+  {
+   "text": "track.",
+   "start": 36.0,
+   "end": 36.7
+  },
+  {
+   "text": "On",
+   "start": 36.72,
+   "end": 36.95
+  },
+  {
+   "text": "walls,",
+   "start": 36.96,
+   "end": 37.75
+  },
+  {
+   "text": "in",
+   "start": 37.76,
+   "end": 37.88
+  },
+  {
+   "text": "trees,",
+   "start": 37.92,
+   "end": 38.71
+  },
+  {
+   "text": "on",
+   "start": 38.72,
+   "end": 38.87
+  },
+  {
+   "text": "rooftops,",
+   "start": 38.88,
+   "end": 39.89
+  },
+  {
+   "text": "even",
+   "start": 40.0,
+   "end": 40.15
+  },
+  {
+   "text": "up",
+   "start": 40.16,
+   "end": 40.28
+  },
+  {
+   "text": "the",
+   "start": 40.4,
+   "end": 40.55
+  },
+  {
+   "text": "masts",
+   "start": 40.56,
+   "end": 41.11
+  },
+  {
+   "text": "of",
+   "start": 41.12,
+   "end": 41.36
+  },
+  {
+   "text": "ships.",
+   "start": 41.36,
+   "end": 41.75
+  },
+  {
+   "text": "Most",
+   "start": 42.48,
+   "end": 42.95
+  },
+  {
+   "text": "had",
+   "start": 42.96,
+   "end": 43.2
+  },
+  {
+   "text": "never",
+   "start": 43.2,
+   "end": 43.59
+  },
+  {
+   "text": "seen",
+   "start": 43.6,
+   "end": 44.0
+  },
+  {
+   "text": "anything",
+   "start": 44.0,
+   "end": 44.47
+  },
+  {
+   "text": "move",
+   "start": 44.48,
+   "end": 44.92
+  },
+  {
+   "text": "without",
+   "start": 44.96,
+   "end": 45.27
+  },
+  {
+   "text": "an",
+   "start": 45.28,
+   "end": 45.34
+  },
+  {
+   "text": "animal",
+   "start": 45.44,
+   "end": 45.82
+  },
+  {
+   "text": "pulling",
+   "start": 45.92,
+   "end": 46.51
+  },
+  {
+   "text": "it.",
+   "start": 46.72,
+   "end": 47.63
+  },
+  {
+   "text": "Fifty-seven",
+   "start": 47.68,
+   "end": 48.63
+  },
+  {
+   "text": "minutes",
+   "start": 48.64,
+   "end": 49.16
+  },
+  {
+   "text": "and",
+   "start": 49.2,
+   "end": 49.37
+  },
+  {
+   "text": "thirty-four",
+   "start": 49.44,
+   "end": 50.31
+  },
+  {
+   "text": "kilometres",
+   "start": 50.31,
+   "end": 51.055
+  },
+  {
+   "text": "later,",
+   "start": 51.12,
+   "end": 51.59
+  },
+  {
+   "text": "it",
+   "start": 51.6,
+   "end": 51.75
+  },
+  {
+   "text": "reaches",
+   "start": 51.76,
+   "end": 52.23
+  },
+  {
+   "text": "Thane.",
+   "start": 52.24,
+   "end": 52.77
+  },
+  {
+   "text": "Today,",
+   "start": 53.68,
+   "end": 54.38
+  },
+  {
+   "text": "Indian",
+   "start": 54.4,
+   "end": 54.95
+  },
+  {
+   "text": "Railways",
+   "start": 54.96,
+   "end": 55.5
+  },
+  {
+   "text": "carries",
+   "start": 55.52,
+   "end": 55.91
+  },
+  {
+   "text": "nearly",
+   "start": 55.92,
+   "end": 56.18
+  },
+  {
+   "text": "two",
+   "start": 56.32,
+   "end": 56.61
+  },
+  {
+   "text": "crore",
+   "start": 56.61,
+   "end": 57.374
+  },
+  {
+   "text": "people...",
+   "start": 57.44,
+   "end": 58.15
+  },
+  {
+   "text": "every",
+   "start": 58.16,
+   "end": 58.47
+  },
+  {
+   "text": "single",
+   "start": 58.48,
+   "end": 59.48
+  },
+  {
+   "text": "day.",
+   "start": 59.52,
+   "end": 59.57
+  },
+  {
+   "text": "And",
+   "start": 60.4,
+   "end": 60.63
+  },
+  {
+   "text": "it",
+   "start": 60.64,
+   "end": 60.87
+  },
+  {
+   "text": "all",
+   "start": 60.88,
+   "end": 61.19
+  },
+  {
+   "text": "began",
+   "start": 61.2,
+   "end": 61.56
+  },
+  {
+   "text": "with",
+   "start": 61.76,
+   "end": 62.01
+  },
+  {
+   "text": "three",
+   "start": 62.08,
+   "end": 62.63
+  },
+  {
+   "text": "engines,",
+   "start": 62.64,
+   "end": 63.18
+  },
+  {
+   "text": "and",
+   "start": 63.6,
+   "end": 63.84
+  },
+  {
+   "text": "a",
+   "start": 63.84,
+   "end": 64.08
+  },
+  {
+   "text": "crowd",
+   "start": 64.08,
+   "end": 64.71
+  },
+  {
+   "text": "that",
+   "start": 64.8,
+   "end": 65.03
+  },
+  {
+   "text": "couldn't",
+   "start": 65.12,
+   "end": 65.82
+  },
+  {
+   "text": "look",
+   "start": 65.84,
+   "end": 66.15
+  },
+  {
+   "text": "away.",
+   "start": 66.16,
+   "end": 66.28
+  }
+ ],
+ "heard": "On a Saturday afternoon in 1853, Bombay stopped to watch a machine that breathed fire. April 16th, 1853, Boribunder. 14 carriages, about 400 guests, and three engines named Sahib, Sultan, and Sindh. At half past three, 21 guns fire and India's first passenger train pulls out. Tens of thousands line the track, on walls, in trees, on rooftops, even up the masts of ships. Most had never seen anything move without an animal pulling it. Fifty-seven minutes and thirty-four kilometers later, it reaches Thane. Today, Indian Railways carries nearly two crow people every single day. And it all began with three engines and a crowd that couldn't look away.",
+ "missed": 6
+}

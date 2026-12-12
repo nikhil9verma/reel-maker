@@ -1,0 +1,950 @@
+{
+ "id": "firsttrain",
+ "title": "1853: India's first passenger train",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "Saturday",
+  "1853,",
+  "Bombay",
+  "machine",
+  "breathed",
+  "fire.",
+  "April",
+  "16th,",
+  "1853.",
+  "Bori",
+  "Bunder.",
+  "Fourteen",
+  "four",
+  "hundred",
+  "guests.",
+  "three",
+  "Sahib,",
+  "Sultan",
+  "Sindh.",
+  "three,",
+  "twenty-one",
+  "guns",
+  "fire,",
+  "first",
+  "passenger",
+  "train",
+  "Tens",
+  "thousands",
+  "walls,",
+  "trees,",
+  "rooftops,",
+  "masts",
+  "ships.",
+  "never",
+  "animal",
+  "Fifty-seven",
+  "thirty-four",
+  "Thane.",
+  "Indian",
+  "Railways",
+  "two",
+  "crore",
+  "every",
+  "single",
+  "day.",
+  "three",
+  "engines,",
+  "crowd",
+  "away."
+ ],
+ "keywordsAlt": [
+  "afternoon",
+  "stopped",
+  "watch",
+  "carriages,",
+  "engines,",
+  "named",
+  "half",
+  "past",
+  "pulls",
+  "out.",
+  "line",
+  "track.",
+  "move",
+  "pulling",
+  "minutes",
+  "kilometres",
+  "reaches",
+  "Today,",
+  "carries",
+  "people...",
+  "began",
+  "look"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "engines",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "guns",
+   "to": "crowds",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mischief",
+   "from": "never",
+   "to": "never",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "wonder",
+   "from": "thane",
+   "to": "today",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tender",
+   "from": "end",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "villager": {
+   "name": "Onlooker",
+   "skin": "#B98058",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8822A",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.98
+  },
+  "villager2": {
+   "name": "Onlooker",
+   "skin": "#B98058",
+   "outfit": "#8A7244",
+   "outfitDark": "#5A4A2E",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.98
+  },
+  "kid": {
+   "name": "Child",
+   "skin": "#B98058",
+   "outfit": "#4E8F7A",
+   "outfitDark": "#2E6F5A",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#E8822A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.7
+  },
+  "guest": {
+   "name": "Guest",
+   "skin": "#F0C8A8",
+   "outfit": "#2E2E36",
+   "outfitDark": "#1E1E24",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#1E1E24",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "lady": {
+   "name": "Guest",
+   "skin": "#F0C8A8",
+   "outfit": "#8A4A6A",
+   "outfitDark": "#6A2A4A",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#E8D6B4",
+   "hair": "bun",
+   "hairColor": "#8A6A3A",
+   "beard": "none",
+   "height": 0.92
+  },
+  "sailor": {
+   "name": "Sailor",
+   "skin": "#B98058",
+   "outfit": "#4E7FD8",
+   "outfitDark": "#2E5FB8",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 0.98
+  },
+  "commuter": {
+   "name": "Onlooker",
+   "skin": "#B98058",
+   "outfit": "#4E8F7A",
+   "outfitDark": "#2E6F5A",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#E8822A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.98
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "On a Saturday afternoon in 1853, Bombay stopped to watch a machine that breathed fire.",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     600,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "steamtrain",
+     "x": 560,
+     "y": 1260,
+     "scale": 0.95
+    }
+   ],
+   "crowds": [
+    {
+     "who": "villager",
+     "x": 120,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "skeptical"
+    },
+    {
+     "who": "villager",
+     "x": 820,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "characters": [
+    {
+     "who": "kid",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.7,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "shocked",
+       "pose": "arms-up",
+       "onWord": "fire."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "1853",
+    "onWord": "1853,",
+    "y": 440
+   },
+   "punch": {
+    "text": "A MACHINE THAT BREATHED FIRE",
+    "onWord": "breathed",
+    "y": 580
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "1853,"
+    },
+    {
+     "sfx": "train-arrive",
+     "gainDb": -16,
+     "onWord": "machine"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "date",
+   "narration": "April 16th, 1853. Bori Bunder. Fourteen carriages, about four hundred guests.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "stationsign",
+     "x": 780,
+     "y": 1060,
+     "scale": 0.7,
+     "text": "BORI BUNDER"
+    },
+    {
+     "kind": "steamtrain",
+     "x": 540,
+     "y": 1290,
+     "scale": 0.85
+    }
+   ],
+   "characters": [
+    {
+     "who": "guest",
+     "x": 180,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "lady",
+     "x": 330,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "APRIL 16TH, 1853",
+     "title": "BORI BUNDER",
+     "onWord": "April",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "400 GUESTS",
+    "onWord": "four",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "four"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "engines",
+   "narration": "And three engines, named Sahib, Sultan and Sindh.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "steamtrain",
+     "x": 560,
+     "y": 900,
+     "scale": 0.6,
+     "text": "SAHIB",
+     "onWord": "Sahib,",
+     "enter": "pop"
+    },
+    {
+     "kind": "steamtrain",
+     "x": 560,
+     "y": 1120,
+     "scale": 0.6,
+     "text": "SULTAN",
+     "onWord": "Sultan",
+     "enter": "pop"
+    },
+    {
+     "kind": "steamtrain",
+     "x": 560,
+     "y": 1340,
+     "scale": 0.6,
+     "text": "SINDH",
+     "onWord": "Sindh.",
+     "enter": "pop"
+    }
+   ],
+   "stamp": {
+    "text": "3 ENGINES",
+    "onWord": "three",
+    "y": 380
+   },
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "Sahib,"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "Sultan"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "Sindh."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "guns",
+   "narration": "At half past three, twenty-one guns fire, and India's first passenger train pulls out.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "fire,"
+   },
+   "objects": [
+    {
+     "kind": "cannon",
+     "x": 200,
+     "y": 1300,
+     "scale": 0.8,
+     "fireOnWord": "fire,"
+    },
+    {
+     "kind": "smoke",
+     "x": 220,
+     "y": 1120,
+     "scale": 0.7,
+     "onWord": "fire,",
+     "enter": "pop"
+    },
+    {
+     "kind": "steamtrain",
+     "x": 500,
+     "y": 1290,
+     "scale": 0.8,
+     "drift": 35
+    }
+   ],
+   "characters": [
+    {
+     "who": "guest",
+     "x": 820,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "fire,"
+      },
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "pulls"
+      }
+     ]
+    },
+    {
+     "who": "lady",
+     "x": 960,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "fire,"
+      },
+      {
+       "expression": "happy",
+       "pose": "wave",
+       "onWord": "out."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "21 GUNS",
+    "onWord": "twenty-one",
+    "y": 470
+   },
+   "punch": {
+    "text": "INDIA'S FIRST PASSENGER TRAIN",
+    "onWord": "first",
+    "y": 720
+   },
+   "sfx": [
+    {
+     "sfx": "cannon",
+     "gainDb": -7,
+     "onWord": "fire,"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "fire,"
+    },
+    {
+     "sfx": "cannon",
+     "gainDb": -12,
+     "onWord": "and"
+    },
+    {
+     "sfx": "train-arrive",
+     "gainDb": -12,
+     "onWord": "pulls"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "out."
+    }
+   ],
+   "impactOnWord": "fire,",
+   "delivery": "normal"
+  },
+  {
+   "id": "crowds",
+   "narration": "Tens of thousands line the track. On walls, in trees, on rooftops, even up the masts of ships.",
+   "transition": "whip",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "palm",
+     "x": 170,
+     "y": 1300,
+     "scale": 0.9
+    },
+    {
+     "kind": "ship",
+     "x": 860,
+     "y": 1300,
+     "scale": 0.8
+    }
+   ],
+   "crowds": [
+    {
+     "who": "villager",
+     "x": 280,
+     "y": 1340,
+     "rows": 2,
+     "cols": 4,
+     "spacingX": 150,
+     "spacingY": 80,
+     "scale": 0.62,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "kid",
+     "x": 190,
+     "y": 900,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "trees,",
+     "enter": "pop"
+    },
+    {
+     "who": "sailor",
+     "x": 860,
+     "y": 930,
+     "scale": 0.6,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "masts",
+     "enter": "pop",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "wave",
+       "onWord": "ships."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "TENS OF THOUSANDS",
+    "onWord": "thousands",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "at": 0.2
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "trees,"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "masts"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "never",
+   "narration": "Most had never seen anything move without an animal pulling it.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "cart",
+     "x": 300,
+     "y": 1320,
+     "scale": 0.8
+    },
+    {
+     "kind": "steamtrain",
+     "x": 780,
+     "y": 1300,
+     "scale": 0.55
+    }
+   ],
+   "characters": [
+    {
+     "who": "villager2",
+     "x": 560,
+     "y": 1340,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "pose": "arms-up",
+       "onWord": "animal"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "boing-soft",
+     "gainDb": -18,
+     "onWord": "animal"
+    },
+    {
+     "sfx": "train-arrive",
+     "gainDb": -18,
+     "onWord": "pulling"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "thane",
+   "narration": "Fifty-seven minutes and thirty-four kilometres later, it reaches Thane.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "stationsign",
+     "x": 820,
+     "y": 1060,
+     "scale": 0.7,
+     "text": "THANE"
+    },
+    {
+     "kind": "steamtrain",
+     "x": 420,
+     "y": 1300,
+     "scale": 0.8,
+     "drift": 40
+    }
+   ],
+   "crowds": [
+    {
+     "who": "villager",
+     "x": 820,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "stamp": {
+    "text": "57 MINUTES",
+    "onWord": "Fifty-seven",
+    "y": 450
+   },
+   "labels": [
+    {
+     "kicker": "34 KM LATER",
+     "title": "THANE",
+     "onWord": "Thane.",
+     "hold": 2.4,
+     "y": 620
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "train-arrive",
+     "gainDb": -12,
+     "onWord": "reaches"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Thane."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "today",
+   "narration": "Today, Indian Railways carries nearly two crore people... every single day.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "train",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "commuter",
+     "x": 110,
+     "y": 1340,
+     "rows": 2,
+     "cols": 6,
+     "spacingX": 170,
+     "spacingY": 80,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "neutral"
+    }
+   ],
+   "stamp": {
+    "text": "2 CRORE A DAY",
+    "onWord": "two",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "two"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "And it all began with three engines, and a crowd that couldn't look away.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "steamtrain",
+     "x": 560,
+     "y": 1240,
+     "scale": 0.95
+    }
+   ],
+   "crowds": [
+    {
+     "who": "villager",
+     "x": 100,
+     "y": 1330,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "villager",
+     "x": 760,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "kid",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "away."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "3 ENGINES",
+    "onWord": "three",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "train-arrive",
+     "gainDb": -18,
+     "onWord": "began"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "away."
+    }
+   ],
+   "delivery": "tender"
+  }
+ ]
+}

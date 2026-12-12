@@ -49,6 +49,11 @@ export const BOX5: Record<string, [number, number]> = {
   cradle: [560, 320],
   hillfort: [1060, 620],
   portrait: [380, 500],
+  steamtrain: [1060, 380],
+  durbar: [1000, 620],
+  capitalmap: [900, 1000],
+  imperialcrown: [320, 320],
+  proclamation: [420, 520],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -702,6 +707,128 @@ const Portrait: React.FC<{t: number}> = ({t}) => (
   </g>
 );
 
+/** 1853-style steam train: tall bell funnel, brass dome, green engine with a name plate (`text`), two open carriages with passengers' heads. Smoke puffs; wheels turn. Box 1060 x 380. */
+const SteamTrain: React.FC<{t: number; text?: string}> = ({t, text}) => (
+  <g>
+    {[0, 1, 2, 3, 4].map((i) => {
+      const p = (t * 0.8 + i * 0.2) % 1;
+      return <circle key={i} cx={905 - p * 520} cy={40 - p * 140} r={26 + p * 50} fill="#E4E0D6" stroke={INK} strokeWidth={3} opacity={0.85 * (1 - p)} />;
+    })}
+    {[0, 1].map((c) => (
+      <g key={c} transform={`translate(${c * 300} 0)`}>
+        <rect x={20} y={200} width={270} height={100} rx={8} fill={c ? '#8A3A2A' : '#A8562E'} {...S} />
+        <path d="M 10 200 L 300 200" stroke={INK} strokeWidth={8} />
+        {[0, 1, 2, 3].map((h) => (
+          <g key={h}>
+            <circle cx={60 + h * 60} cy={185} r={22} fill={['#C69068', '#B98058', '#D2A47A', '#A87048'][(h + c) % 4]} stroke={INK} strokeWidth={4} />
+            <path d={`M ${40 + h * 60} 176 Q ${60 + h * 60} ${150 - (h % 2) * 6} ${80 + h * 60} 176 Z`} fill={['#F4F1EA', '#2E2E36', '#E8822A', '#4E8F7A'][(h + c * 2) % 4]} stroke={INK} strokeWidth={3} />
+          </g>
+        ))}
+        {[70, 240].map((x) => (
+          <g key={x} transform={`rotate(${t * 360} ${x} 320)`}>
+            <circle cx={x} cy={320} r={34} fill="#3A3A44" {...S} />
+            <path d={`M ${x - 30} 320 H ${x + 30} M ${x} 290 V 350`} stroke="#8A93A6" strokeWidth={4} />
+          </g>
+        ))}
+      </g>
+    ))}
+    <rect x={630} y={130} width={110} height={170} fill="#2F6B45" {...S} />
+    <rect x={645} y={150} width={60} height={50} rx={6} fill="#BFE3F0" stroke={INK} strokeWidth={4} />
+    <path d="M 620 130 L 750 130 L 740 110 L 630 110 Z" fill="#1F4B30" {...S} strokeWidth={4} />
+    <rect x={740} y={190} width={240} height={110} rx={50} fill="#2F6B45" {...S} />
+    <path d="M 790 190 V 300 M 870 190 V 300" stroke="#E2BE52" strokeWidth={6} />
+    <path d="M 820 190 Q 820 150 850 150 Q 880 150 880 190 Z" fill="#E2BE52" {...S} strokeWidth={4} />
+    <path d="M 900 190 L 910 90 L 880 50 L 960 50 L 930 90 L 940 190 Z" fill="#2A2A33" {...S} />
+    <path d="M 975 300 L 1040 300 L 990 250 Z" fill="#8A93A6" {...S} strokeWidth={4} />
+    <circle cx={985} cy={230} r={14} fill="#FFE8A8" stroke={INK} strokeWidth={3} />
+    {text && (
+      <g>
+        <rect x={760} y={226} width={200} height={44} rx={8} fill="#E2BE52" stroke={INK} strokeWidth={4} />
+        <text x={860} y={258} textAnchor="middle" fontFamily={HEAD} fontSize={30} fill={INK}>{text}</text>
+      </g>
+    )}
+    {[680, 800, 920].map((x, i) => (
+      <g key={x} transform={`rotate(${t * 420 + i * 30} ${x} 318)`}>
+        <circle cx={x} cy={318} r={i === 1 ? 48 : 36} fill="#3A3A44" {...S} />
+        <path d={`M ${x - 30} 318 H ${x + 30} M ${x} 288 V 348`} stroke="#8A93A6" strokeWidth={4} />
+      </g>
+    ))}
+    <rect x={0} y={360} width={1060} height={14} fill="#5A4A3E" />
+  </g>
+);
+
+/** The 1911 Durbar dais: a raised scarlet platform under a golden domed canopy with two thrones. Box 1000 x 620. */
+const Durbar: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 40 620 L 960 620 L 900 470 L 100 470 Z" fill="#B8322E" {...S} />
+    {[0, 1, 2].map((i) => <path key={i} d={`M ${100 + i * 20} ${510 + i * 36} H ${900 - i * 20}`} stroke="#8A1F2A" strokeWidth={6} />)}
+    {[180, 820].map((x) => <rect key={x} x={x - 14} y={180} width={28} height={290} fill="#E2BE52" {...S} strokeWidth={5} />)}
+    <path d="M 130 190 L 870 190 L 820 140 L 180 140 Z" fill="#E2BE52" {...S} />
+    <path d="M 330 140 Q 500 -10 670 140 Z" fill="#E2BE52" {...S} />
+    <path d="M 500 40 L 500 -10" stroke={INK} strokeWidth={6} />
+    <circle cx={500} cy={-16} r={12} fill="#E2BE52" stroke={INK} strokeWidth={4} />
+    {Array.from({length: 12}, (_, i) => <path key={i} d={`M ${150 + i * 60} 190 q 30 ${26 + Math.sin(t * 2 + i) * 3} 60 0`} fill="#C8323A" stroke={INK} strokeWidth={3} />)}
+    {[400, 600].map((x) => (
+      <g key={x}>
+        <path d={`M ${x - 60} 470 L ${x - 60} 330 Q ${x} 270 ${x + 60} 330 L ${x + 60} 470 Z`} fill="#E2BE52" {...S} strokeWidth={5} />
+        <rect x={x - 46} y={360} width={92} height={90} rx={10} fill="#6B3E8A" stroke={INK} strokeWidth={4} />
+      </g>
+    ))}
+  </g>
+);
+
+/** Stylised map of India: Calcutta and Delhi dots; fireOnWord draws an arrow from Calcutta to Delhi and makes Delhi glow. Box 900 x 1000. */
+const CapitalMap: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.9) : 0;
+  const D = [330, 300], C = [640, 520];
+  const mx = C[0] + (D[0] - C[0]) * k, my = C[1] + (D[1] - C[1]) * k;
+  return (
+    <g>
+      <path d="M 300 40 L 380 60 L 420 140 L 400 200 L 470 250 L 560 290 L 640 330 L 720 300 L 820 280 L 860 330 L 780 380 L 720 440 L 660 500 L 600 560 L 560 640 L 520 720 L 480 820 L 430 960 L 400 960 L 360 840 L 320 720 L 270 600 L 200 560 L 120 520 L 80 470 L 150 430 L 180 360 L 230 300 L 240 220 L 260 120 Z" fill="#E8D6B4" {...S} />
+      <circle cx={C[0]} cy={C[1]} r={18} fill={k > 0.9 ? '#8A93A6' : '#C8323A'} stroke={INK} strokeWidth={4} />
+      <text x={C[0] + 30} y={C[1] + 12} fontFamily={HEAD} fontSize={44} fill={INK}>CALCUTTA</text>
+      <circle cx={D[0]} cy={D[1]} r={18 + (k >= 1 ? 6 + Math.sin(t * 6) * 4 : 0)} fill={k >= 1 ? '#E2BE52' : '#8A93A6'} stroke={INK} strokeWidth={4} />
+      <text x={D[0] - 30} y={D[1] - 30} textAnchor="end" fontFamily={HEAD} fontSize={44} fill={INK}>DELHI</text>
+      {k > 0 && (
+        <g>
+          <path d={`M ${C[0]} ${C[1]} L ${mx} ${my}`} stroke="#C8323A" strokeWidth={12} strokeDasharray="24 14" strokeLinecap="round" />
+          <circle cx={mx} cy={my} r={16} fill="#C8323A" stroke={INK} strokeWidth={4} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** The Imperial Crown of India: gold arches, velvet cap, gems that sparkle. Box 320 x 320. */
+const ImperialCrown: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <rect x={40} y={250} width={240} height={50} rx={10} fill="#E2BE52" {...S} />
+    <path d="M 60 250 Q 70 110 160 90 Q 250 110 260 250 Z" fill="#6B3E8A" {...S} />
+    {[80, 120, 160, 200, 240].map((x) => <path key={x} d={`M ${x} 250 Q ${x + (160 - x) * 0.6} 100 160 80`} fill="none" stroke="#E2BE52" strokeWidth={14} strokeLinecap="round" />)}
+    {[80, 120, 160, 200, 240].map((x) => <path key={'o' + x} d={`M ${x} 250 Q ${x + (160 - x) * 0.6} 100 160 80`} fill="none" stroke={INK} strokeWidth={3} />)}
+    <path d="M 150 80 L 150 30 M 130 50 L 170 50" stroke="#E2BE52" strokeWidth={14} strokeLinecap="round" />
+    <rect x={145} y={36} width={10} height={20} fill="#3FA06A" />
+    {[70, 110, 160, 210, 250].map((x, i) => <circle key={x} cx={x} cy={275} r={11} fill={['#3FA06A', '#C8323A', '#4E7FD8', '#C8323A', '#3FA06A'][i]} stroke={INK} strokeWidth={3} />)}
+    {[0, 1, 2].map((i) => {
+      const g = (Math.sin(t * 4 + i * 2.1) + 1) / 2;
+      return <path key={i} d={`M ${90 + i * 70} ${150 + (i % 2) * 40} l 8 22 l 22 8 l -22 8 l -8 22 l -8 -22 l -22 -8 l 22 -8 Z`} fill="#FFFFFF" opacity={g} />;
+    })}
+  </g>
+);
+
+/** Royal proclamation scroll with a red seal and the words `text`. Box 420 x 520. */
+const Proclamation: React.FC<{t: number; text?: string}> = ({text}) => (
+  <g>
+    <rect x={40} y={40} width={340} height={440} fill="#F4E7C8" {...S} />
+    <rect x={20} y={20} width={380} height={40} rx={20} fill="#D8B88A" {...S} />
+    <rect x={20} y={460} width={380} height={40} rx={20} fill="#D8B88A" {...S} />
+    <text x={210} y={130} textAnchor="middle" fontFamily={CHALK} fontSize={34} fill={INK}>PROCLAMATION</text>
+    {(text ?? '').split('|').map((l, i) => <text key={i} x={210} y={210 + i * 56} textAnchor="middle" fontFamily={HEAD} fontSize={44} fill="#8A1F2A">{l}</text>)}
+    {[0, 1, 2].map((i) => <path key={i} d={`M 80 ${340 + i * 30} H ${340 - i * 40}`} stroke="#8A7A66" strokeWidth={6} strokeLinecap="round" />)}
+    <circle cx={320} cy={420} r={30} fill="#C8323A" stroke={INK} strokeWidth={4} />
+  </g>
+);
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -771,6 +898,16 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <HillFort t={t} />;
     case 'portrait':
       return <Portrait t={t} />;
+    case 'steamtrain':
+      return <SteamTrain t={t} text={o.text} />;
+    case 'durbar':
+      return <Durbar t={t} />;
+    case 'capitalmap':
+      return <CapitalMap t={t} fire={fire} />;
+    case 'imperialcrown':
+      return <ImperialCrown t={t} />;
+    case 'proclamation':
+      return <Proclamation t={t} text={o.text} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

@@ -1,0 +1,552 @@
+[
+ {
+  "text": "On",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "text": "a",
+  "start": 0.48,
+  "end": 0.64
+ },
+ {
+  "text": "Saturday",
+  "start": 0.64,
+  "end": 1.28
+ },
+ {
+  "text": "afternoon",
+  "start": 1.28,
+  "end": 2.08
+ },
+ {
+  "text": "in",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "text": "1853,",
+  "start": 2.32,
+  "end": 3.22
+ },
+ {
+  "text": "Bombay",
+  "start": 4.32,
+  "end": 5.22
+ },
+ {
+  "text": "stopped",
+  "start": 5.28,
+  "end": 5.84
+ },
+ {
+  "text": "to",
+  "start": 5.84,
+  "end": 6.0
+ },
+ {
+  "text": "watch",
+  "start": 6.0,
+  "end": 6.4
+ },
+ {
+  "text": "a",
+  "start": 6.4,
+  "end": 6.56
+ },
+ {
+  "text": "machine",
+  "start": 6.56,
+  "end": 7.36
+ },
+ {
+  "text": "that",
+  "start": 7.36,
+  "end": 7.68
+ },
+ {
+  "text": "breathed",
+  "start": 7.68,
+  "end": 8.56
+ },
+ {
+  "text": "fire.",
+  "start": 8.56,
+  "end": 9.46
+ },
+ {
+  "text": "April",
+  "start": 9.68,
+  "end": 10.16
+ },
+ {
+  "text": "16th,",
+  "start": 10.16,
+  "end": 11.06
+ },
+ {
+  "text": "1853,",
+  "start": 11.12,
+  "end": 12.02
+ },
+ {
+  "text": "Boribunder,",
+  "start": 12.8,
+  "end": 13.7
+ },
+ {
+  "text": "14",
+  "start": 14.16,
+  "end": 14.8
+ },
+ {
+  "text": "carriages,",
+  "start": 14.8,
+  "end": 15.68
+ },
+ {
+  "text": "about",
+  "start": 15.68,
+  "end": 16.0
+ },
+ {
+  "text": "400",
+  "start": 16.0,
+  "end": 16.88
+ },
+ {
+  "text": "guests,",
+  "start": 16.88,
+  "end": 17.78
+ },
+ {
+  "text": "and",
+  "start": 17.84,
+  "end": 18.08
+ },
+ {
+  "text": "three",
+  "start": 18.08,
+  "end": 18.4
+ },
+ {
+  "text": "engines",
+  "start": 18.4,
+  "end": 19.2
+ },
+ {
+  "text": "named",
+  "start": 19.2,
+  "end": 19.52
+ },
+ {
+  "text": "Sahib,",
+  "start": 19.52,
+  "end": 20.4
+ },
+ {
+  "text": "Sultan",
+  "start": 20.4,
+  "end": 21.3
+ },
+ {
+  "text": "and",
+  "start": 21.36,
+  "end": 21.52
+ },
+ {
+  "text": "Sind.",
+  "start": 21.52,
+  "end": 22.42
+ },
+ {
+  "text": "At",
+  "start": 22.48,
+  "end": 22.72
+ },
+ {
+  "text": "half",
+  "start": 22.72,
+  "end": 23.04
+ },
+ {
+  "text": "past",
+  "start": 23.04,
+  "end": 23.44
+ },
+ {
+  "text": "three,",
+  "start": 23.44,
+  "end": 24.0
+ },
+ {
+  "text": "twenty-one",
+  "start": 24.0,
+  "end": 24.9
+ },
+ {
+  "text": "guns",
+  "start": 24.96,
+  "end": 25.44
+ },
+ {
+  "text": "fire,",
+  "start": 25.44,
+  "end": 26.08
+ },
+ {
+  "text": "and",
+  "start": 26.08,
+  "end": 26.32
+ },
+ {
+  "text": "India's",
+  "start": 26.32,
+  "end": 27.04
+ },
+ {
+  "text": "first",
+  "start": 27.04,
+  "end": 27.28
+ },
+ {
+  "text": "passenger",
+  "start": 27.28,
+  "end": 28.0
+ },
+ {
+  "text": "train",
+  "start": 28.0,
+  "end": 28.4
+ },
+ {
+  "text": "pulls",
+  "start": 28.4,
+  "end": 28.88
+ },
+ {
+  "text": "out.",
+  "start": 28.88,
+  "end": 29.44
+ },
+ {
+  "text": "Tens",
+  "start": 29.44,
+  "end": 29.92
+ },
+ {
+  "text": "of",
+  "start": 29.92,
+  "end": 30.16
+ },
+ {
+  "text": "thousands",
+  "start": 30.16,
+  "end": 30.88
+ },
+ {
+  "text": "line",
+  "start": 30.88,
+  "end": 31.28
+ },
+ {
+  "text": "the",
+  "start": 31.28,
+  "end": 31.44
+ },
+ {
+  "text": "track,",
+  "start": 31.44,
+  "end": 32.08
+ },
+ {
+  "text": "on",
+  "start": 32.08,
+  "end": 32.32
+ },
+ {
+  "text": "walls,",
+  "start": 32.32,
+  "end": 33.04
+ },
+ {
+  "text": "in",
+  "start": 33.04,
+  "end": 33.2
+ },
+ {
+  "text": "trees,",
+  "start": 33.2,
+  "end": 33.92
+ },
+ {
+  "text": "on",
+  "start": 33.92,
+  "end": 34.08
+ },
+ {
+  "text": "rooftops,",
+  "start": 34.08,
+  "end": 34.98
+ },
+ {
+  "text": "even",
+  "start": 35.12,
+  "end": 35.28
+ },
+ {
+  "text": "up",
+  "start": 35.28,
+  "end": 35.52
+ },
+ {
+  "text": "the",
+  "start": 35.52,
+  "end": 35.68
+ },
+ {
+  "text": "masts",
+  "start": 35.68,
+  "end": 36.16
+ },
+ {
+  "text": "of",
+  "start": 36.16,
+  "end": 36.32
+ },
+ {
+  "text": "ships.",
+  "start": 36.32,
+  "end": 37.12
+ },
+ {
+  "text": "Most",
+  "start": 37.12,
+  "end": 37.52
+ },
+ {
+  "text": "had",
+  "start": 37.52,
+  "end": 37.76
+ },
+ {
+  "text": "never",
+  "start": 37.76,
+  "end": 38.08
+ },
+ {
+  "text": "seen",
+  "start": 38.08,
+  "end": 38.48
+ },
+ {
+  "text": "anything",
+  "start": 38.48,
+  "end": 38.96
+ },
+ {
+  "text": "move",
+  "start": 38.96,
+  "end": 39.36
+ },
+ {
+  "text": "without",
+  "start": 39.36,
+  "end": 39.68
+ },
+ {
+  "text": "an",
+  "start": 39.68,
+  "end": 39.84
+ },
+ {
+  "text": "animal",
+  "start": 39.84,
+  "end": 40.32
+ },
+ {
+  "text": "pulling",
+  "start": 40.32,
+  "end": 40.72
+ },
+ {
+  "text": "it.",
+  "start": 40.72,
+  "end": 41.28
+ },
+ {
+  "text": "Fifty",
+  "start": 41.28,
+  "end": 41.84
+ },
+ {
+  "text": "seven",
+  "start": 41.84,
+  "end": 42.16
+ },
+ {
+  "text": "minutes",
+  "start": 42.16,
+  "end": 42.64
+ },
+ {
+  "text": "and",
+  "start": 42.64,
+  "end": 42.88
+ },
+ {
+  "text": "thirty-four",
+  "start": 42.88,
+  "end": 43.68
+ },
+ {
+  "text": "kilometers",
+  "start": 43.68,
+  "end": 44.4
+ },
+ {
+  "text": "later,",
+  "start": 44.4,
+  "end": 44.88
+ },
+ {
+  "text": "it",
+  "start": 44.88,
+  "end": 45.04
+ },
+ {
+  "text": "reaches",
+  "start": 45.04,
+  "end": 45.44
+ },
+ {
+  "text": "Thane.",
+  "start": 45.44,
+  "end": 46.34
+ },
+ {
+  "text": "Today,",
+  "start": 46.4,
+  "end": 46.96
+ },
+ {
+  "text": "Indian",
+  "start": 46.96,
+  "end": 47.52
+ },
+ {
+  "text": "Railways",
+  "start": 47.52,
+  "end": 48.08
+ },
+ {
+  "text": "carries",
+  "start": 48.08,
+  "end": 48.4
+ },
+ {
+  "text": "nearly",
+  "start": 48.4,
+  "end": 48.8
+ },
+ {
+  "text": "two",
+  "start": 48.8,
+  "end": 49.12
+ },
+ {
+  "text": "crow",
+  "start": 49.12,
+  "end": 49.76
+ },
+ {
+  "text": "people",
+  "start": 49.76,
+  "end": 50.32
+ },
+ {
+  "text": "every",
+  "start": 50.32,
+  "end": 50.8
+ },
+ {
+  "text": "single",
+  "start": 50.8,
+  "end": 51.44
+ },
+ {
+  "text": "day.",
+  "start": 51.44,
+  "end": 52.08
+ },
+ {
+  "text": "And",
+  "start": 52.08,
+  "end": 52.24
+ },
+ {
+  "text": "it",
+  "start": 52.24,
+  "end": 52.4
+ },
+ {
+  "text": "all",
+  "start": 52.4,
+  "end": 52.64
+ },
+ {
+  "text": "began",
+  "start": 52.64,
+  "end": 53.12
+ },
+ {
+  "text": "with",
+  "start": 53.12,
+  "end": 53.44
+ },
+ {
+  "text": "three",
+  "start": 53.44,
+  "end": 53.76
+ },
+ {
+  "text": "engines",
+  "start": 53.76,
+  "end": 54.48
+ },
+ {
+  "text": "and",
+  "start": 54.48,
+  "end": 54.72
+ },
+ {
+  "text": "a",
+  "start": 54.72,
+  "end": 54.88
+ },
+ {
+  "text": "crowd",
+  "start": 54.88,
+  "end": 55.44
+ },
+ {
+  "text": "that",
+  "start": 55.44,
+  "end": 55.76
+ },
+ {
+  "text": "couldn't",
+  "start": 55.76,
+  "end": 56.24
+ },
+ {
+  "text": "look",
+  "start": 56.24,
+  "end": 56.48
+ },
+ {
+  "text": "away.",
+  "start": 56.48,
+  "end": 57.05
+ }
+]

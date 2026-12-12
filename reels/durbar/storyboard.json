@@ -1,0 +1,1107 @@
+{
+ "id": "durbar",
+ "title": "1911: the secret that moved India's capital",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "day",
+  "1911,",
+  "king",
+  "capital,",
+  "nobody",
+  "coming.",
+  "Delhi.",
+  "George",
+  "crowned",
+  "Emperor",
+  "crown",
+  "six",
+  "thousand",
+  "gems.",
+  "hundred",
+  "thousand",
+  "Maharajas",
+  "bow,",
+  "Gaekwar",
+  "Baroda",
+  "once,",
+  "back",
+  "king,",
+  "away.",
+  "secret.",
+  "capital",
+  "Calcutta,",
+  "Delhi.",
+  "programme",
+  "hint.",
+  "secret",
+  "six",
+  "months.",
+  "Building",
+  "New",
+  "Delhi",
+  "twenty",
+  "years.",
+  "British",
+  "sixteen.",
+  "1947,",
+  "left.",
+  "stayed,",
+  "free",
+  "India."
+ ],
+ "keywordsAlt": [
+  "moved",
+  "India's",
+  "almost",
+  "India,",
+  "people",
+  "watch.",
+  "one",
+  "turns",
+  "walks",
+  "reads",
+  "move,",
+  "official",
+  "kept",
+  "took",
+  "enjoyed",
+  "grand",
+  "capital"
+ ],
+ "score": [
+  {
+   "track": "triumph",
+   "from": "hook",
+   "to": "watch",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mischief",
+   "from": "gaekwar",
+   "to": "walks",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "spy-pulse",
+   "from": "secret",
+   "to": "nohint",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "wonder",
+   "from": "build",
+   "to": "sixteen",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "free",
+   "to": "free",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "king": {
+   "name": "King George V",
+   "role": "EMPEROR OF INDIA",
+   "skin": "#F0C8A8",
+   "outfit": "#6B3E8A",
+   "outfitDark": "#4A2A60",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "crown",
+   "headgearColor": "#E2BE52",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "beard": "short",
+   "height": 1.0
+  },
+  "maharaja": {
+   "name": "Maharaja",
+   "skin": "#C99A70",
+   "outfit": "#2F6B45",
+   "outfitDark": "#1F4B30",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 1.0
+  },
+  "maharaja2": {
+   "name": "Maharaja",
+   "skin": "#C99A70",
+   "outfit": "#B8322E",
+   "outfitDark": "#8A1F2A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 1.0
+  },
+  "gaekwar": {
+   "name": "Sayajirao Gaekwar III",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#C8323A",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0,
+   "role": "MAHARAJA OF BARODA"
+  },
+  "official": {
+   "name": "Official",
+   "skin": "#F0C8A8",
+   "outfit": "#2E2E36",
+   "outfitDark": "#1E1E24",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#1E1E24",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "officer": {
+   "name": "British officer",
+   "skin": "#F0C8A8",
+   "outfit": "#B8322E",
+   "outfitDark": "#8A1F2A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#2E2E36",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "mustache",
+   "height": 1.02
+  },
+  "worker": {
+   "name": "Worker",
+   "skin": "#A87048",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8822A",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.95
+  },
+  "worker2": {
+   "name": "Worker",
+   "skin": "#B98058",
+   "outfit": "#8A7244",
+   "outfitDark": "#5A4A2E",
+   "trim": "#5A4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.95
+  },
+  "kid": {
+   "name": "Child",
+   "skin": "#C69068",
+   "outfit": "#E8822A",
+   "outfitDark": "#B8621A",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.7
+  },
+  "citizen": {
+   "name": "Citizen",
+   "skin": "#C69068",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "On this day in 1911, a king moved India's capital, and almost nobody saw it coming.",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "durbar",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "king",
+     "x": 540,
+     "y": 1150,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "capital,"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "maharaja",
+     "x": 110,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "maharaja",
+     "x": 800,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "stamp": {
+    "text": "1911",
+    "onWord": "1911,",
+    "y": 430
+   },
+   "punch": {
+    "text": "NOBODY SAW IT COMING",
+    "onWord": "nobody",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "1911,"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -18,
+     "onWord": "nobody"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "crowned",
+   "qa": "ASR writes George V for George the Fifth (audio is correct)",
+   "narration": "Delhi. King George is crowned Emperor of India, in a crown with six thousand gems.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "durbar",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    },
+    {
+     "kind": "imperialcrown",
+     "x": 850,
+     "y": 860,
+     "scale": 0.9,
+     "onWord": "crown",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "king",
+     "x": 440,
+     "y": 1150,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "Emperor"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DELHI",
+     "title": "KING GEORGE",
+     "onWord": "George",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "6,000 GEMS",
+    "onWord": "six",
+    "y": 430
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -18,
+     "onWord": "crowned"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "crown"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -16,
+     "onWord": "gems."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "watch",
+   "narration": "A hundred thousand people watch. Maharajas bow, one by one.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "crowds": [
+    {
+     "who": "maharaja",
+     "x": 120,
+     "y": 1330,
+     "rows": 2,
+     "cols": 5,
+     "spacingX": 200,
+     "spacingY": 90,
+     "scale": 0.7,
+     "facing": "right",
+     "expression": "neutral"
+    }
+   ],
+   "characters": [
+    {
+     "who": "maharaja2",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "arms-crossed",
+       "onWord": "bow,"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "100,000 PEOPLE",
+    "onWord": "hundred",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "hundred"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "gaekwar",
+   "narration": "But the Gaekwar of Baroda bows once,",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "durbar",
+     "x": 800,
+     "y": 1250,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "king",
+     "x": 800,
+     "y": 1170,
+     "scale": 0.75,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "once,"
+      }
+     ]
+    },
+    {
+     "who": "gaekwar",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "skeptical"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MAHARAJA OF BARODA",
+     "title": "THE GAEKWAR",
+     "onWord": "Gaekwar",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "But"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "walks",
+   "narration": "turns his back on the king, and walks away.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     500,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "durbar",
+     "x": 820,
+     "y": 1250,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "gaekwar",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "determined",
+     "walk": true
+    },
+    {
+     "who": "king",
+     "x": 820,
+     "y": 1170,
+     "scale": 0.75,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "back"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "maharaja",
+     "x": 90,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.65,
+     "facing": "right",
+     "expression": "shocked"
+    }
+   ],
+   "punch": {
+    "text": "HIS BACK TO THE KING",
+    "onWord": "back",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -14,
+     "onWord": "turns"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "back"
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "walks"
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "away."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "secret",
+   "narration": "Then the king reads out a secret.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "durbar",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "king",
+     "x": 540,
+     "y": 1150,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "prop": "scroll",
+     "pose": "hold"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "maharaja",
+     "x": 110,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "skeptical"
+    },
+    {
+     "who": "maharaja",
+     "x": 800,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "secret."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "move",
+   "narration": "The capital will move, from Calcutta, to Delhi.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "capitalmap",
+     "x": 600,
+     "y": 1520,
+     "scale": 1.0,
+     "fireOnWord": "Calcutta,"
+    }
+   ],
+   "characters": [
+    {
+     "who": "king",
+     "x": 170,
+     "y": 1330,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "point",
+       "onWord": "Delhi."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "DELHI!",
+    "onWord": "Delhi.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "move,"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "Calcutta,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "Delhi."
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "Delhi."
+    }
+   ],
+   "impactOnWord": "Delhi.",
+   "delivery": "normal"
+  },
+  {
+   "id": "nohint",
+   "narration": "Even the official programme gave no hint. It had been kept secret for six months.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 700,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "letter",
+     "x": 700,
+     "y": 1120,
+     "scale": 0.55,
+     "text": "PROGRAMME"
+    }
+   ],
+   "characters": [
+    {
+     "who": "official",
+     "x": 300,
+     "y": 1320,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "sly",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "shrug",
+       "onWord": "secret"
+      }
+     ]
+    },
+    {
+     "who": "maharaja2",
+     "x": 880,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "secret"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "KEPT SECRET",
+     "title": "6 MONTHS",
+     "onWord": "six",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "programme"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "six"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "build",
+   "narration": "Building New Delhi took twenty years.",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "parliament",
+     "x": 560,
+     "y": 1240,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "worker",
+     "x": 150,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "exhausted",
+     "prop": "hammer"
+    },
+    {
+     "who": "worker2",
+     "x": 940,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "exhausted"
+    }
+   ],
+   "stamp": {
+    "text": "20 YEARS",
+    "onWord": "twenty",
+    "y": 500
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "Building"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "twenty"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "sixteen",
+   "narration": "The British enjoyed their grand new capital for just sixteen.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "parliament",
+     "x": 560,
+     "y": 1180,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 880,
+     "y": 1020,
+     "variant": "uk",
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "officer",
+     "x": 360,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "sixteen."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "JUST 16",
+    "onWord": "sixteen.",
+    "y": 500
+   },
+   "sfx": [
+    {
+     "sfx": "boing-soft",
+     "gainDb": -16,
+     "onWord": "sixteen."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "free",
+   "narration": "In 1947, they left. And Delhi stayed, the capital of a free India.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sky",
+    "color": "#C9DCE6",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "parliament",
+     "x": 540,
+     "y": 1180,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 540,
+     "y": 880,
+     "variant": "india",
+     "scale": 1.0,
+     "onWord": "free",
+     "enter": "rise"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "citizen",
+     "x": 130,
+     "y": 1330,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 205,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "kid",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "free"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1947",
+     "title": "THEY LEFT",
+     "onWord": "1947,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "CAPITAL OF A FREE INDIA",
+    "onWord": "free",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "onWord": "free"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "Delhi"
+    }
+   ],
+   "delivery": "normal"
+  }
+ ]
+}

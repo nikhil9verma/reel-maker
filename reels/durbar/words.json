@@ -1,0 +1,582 @@
+[
+{
+"text": "On",
+"start": 0.146,
+"end": 0.602
+},
+{
+"text": "this",
+"start": 0.612,
+"end": 0.893
+},
+{
+"text": "day",
+"start": 0.922,
+"end": 1.34
+},
+{
+"text": "in",
+"start": 1.388,
+"end": 1.612
+},
+{
+"text": "1911,",
+"start": 1.621,
+"end": 2.796
+},
+{
+"text": "a",
+"start": 3.408,
+"end": 3.709
+},
+{
+"text": "king",
+"start": 3.718,
+"end": 4.262
+},
+{
+"text": "moved",
+"start": 4.262,
+"end": 4.874
+},
+{
+"text": "India's",
+"start": 4.883,
+"end": 5.476
+},
+{
+"text": "capital,",
+"start": 5.505,
+"end": 6.058
+},
+{
+"text": "and",
+"start": 6.241,
+"end": 6.542
+},
+{
+"text": "almost",
+"start": 6.551,
+"end": 7.241
+},
+{
+"text": "nobody",
+"start": 7.25,
+"end": 7.784
+},
+{
+"text": "saw",
+"start": 7.794,
+"end": 8.338
+},
+{
+"text": "it",
+"start": 8.338,
+"end": 8.483
+},
+{
+"text": "coming.",
+"start": 8.493,
+"end": 8.561
+},
+{
+"text": "Delhi.",
+"start": 8.888,
+"end": 9.432
+},
+{
+"text": "King",
+"start": 9.882,
+"end": 10.26
+},
+{
+"text": "George",
+"start": 10.27,
+"end": 10.804
+},
+{
+"text": "is",
+"start": 10.814,
+"end": 10.988
+},
+{
+"text": "crowned",
+"start": 11.047,
+"end": 11.551
+},
+{
+"text": "Emperor",
+"start": 11.59,
+"end": 12.124
+},
+{
+"text": "of",
+"start": 12.134,
+"end": 12.367
+},
+{
+"text": "India,",
+"start": 12.367,
+"end": 12.833
+},
+{
+"text": "in",
+"start": 12.988,
+"end": 13.212
+},
+{
+"text": "a",
+"start": 13.221,
+"end": 13.377
+},
+{
+"text": "crown",
+"start": 13.377,
+"end": 13.911
+},
+{
+"text": "with",
+"start": 13.92,
+"end": 14.144
+},
+{
+"text": "six",
+"start": 14.144,
+"end": 14.458
+},
+{
+"text": "thousand",
+"start": 14.485,
+"end": 15.288
+},
+{
+"text": "gems.",
+"start": 15.361,
+"end": 16.041
+},
+{
+"text": "A",
+"start": 16.512,
+"end": 16.89
+},
+{
+"text": "hundred",
+"start": 16.9,
+"end": 17.366
+},
+{
+"text": "thousand",
+"start": 17.447,
+"end": 18.364
+},
+{
+"text": "people",
+"start": 18.374,
+"end": 18.597
+},
+{
+"text": "watch.",
+"start": 18.607,
+"end": 19.131
+},
+{
+"text": "Maharajas",
+"start": 19.461,
+"end": 20.49
+},
+{
+"text": "bow,",
+"start": 20.549,
+"end": 21.316
+},
+{
+"text": "one",
+"start": 21.325,
+"end": 21.636
+},
+{
+"text": "by",
+"start": 21.636,
+"end": 22.092
+},
+{
+"text": "one.",
+"start": 22.257,
+"end": 22.345
+},
+{
+"text": "But",
+"start": 22.499,
+"end": 22.645
+},
+{
+"text": "the",
+"start": 22.654,
+"end": 22.81
+},
+{
+"text": "Gaekwar",
+"start": 22.81,
+"end": 23.596
+},
+{
+"text": "of",
+"start": 23.664,
+"end": 23.713
+},
+{
+"text": "Baroda",
+"start": 23.742,
+"end": 24.353
+},
+{
+"text": "bows",
+"start": 24.441,
+"end": 24.984
+},
+{
+"text": "once,",
+"start": 24.984,
+"end": 25.716
+},
+{
+"text": "turns",
+"start": 25.735,
+"end": 26.191
+},
+{
+"text": "his",
+"start": 26.201,
+"end": 26.366
+},
+{
+"text": "back",
+"start": 26.512,
+"end": 26.706
+},
+{
+"text": "on",
+"start": 26.745,
+"end": 26.968
+},
+{
+"text": "the",
+"start": 26.978,
+"end": 27.075
+},
+{
+"text": "king,",
+"start": 27.133,
+"end": 27.56
+},
+{
+"text": "and",
+"start": 27.65,
+"end": 27.874
+},
+{
+"text": "walks",
+"start": 27.883,
+"end": 28.66
+},
+{
+"text": "away.",
+"start": 28.66,
+"end": 28.806
+},
+{
+"text": "Then",
+"start": 29.169,
+"end": 29.625
+},
+{
+"text": "the",
+"start": 29.635,
+"end": 29.839
+},
+{
+"text": "king",
+"start": 29.946,
+"end": 30.402
+},
+{
+"text": "reads",
+"start": 30.412,
+"end": 30.79
+},
+{
+"text": "out",
+"start": 30.8,
+"end": 30.994
+},
+{
+"text": "a",
+"start": 31.033,
+"end": 31.256
+},
+{
+"text": "secret.",
+"start": 31.266,
+"end": 31.8
+},
+{
+"text": "The",
+"start": 32.181,
+"end": 32.326
+},
+{
+"text": "capital",
+"start": 32.336,
+"end": 33.035
+},
+{
+"text": "will",
+"start": 33.035,
+"end": 33.346
+},
+{
+"text": "move,",
+"start": 33.346,
+"end": 33.724
+},
+{
+"text": "from",
+"start": 33.734,
+"end": 34.035
+},
+{
+"text": "Calcutta,",
+"start": 34.045,
+"end": 34.744
+},
+{
+"text": "to",
+"start": 34.916,
+"end": 35.139
+},
+{
+"text": "Delhi.",
+"start": 35.149,
+"end": 35.595
+},
+{
+"text": "Even",
+"start": 35.945,
+"end": 36.246
+},
+{
+"text": "the",
+"start": 36.255,
+"end": 36.401
+},
+{
+"text": "official",
+"start": 36.411,
+"end": 36.916
+},
+{
+"text": "programme",
+"start": 36.916,
+"end": 37.594
+},
+{
+"text": "gave",
+"start": 37.653,
+"end": 37.964
+},
+{
+"text": "no",
+"start": 37.964,
+"end": 38.187
+},
+{
+"text": "hint.",
+"start": 38.197,
+"end": 38.858
+},
+{
+"text": "It",
+"start": 38.868,
+"end": 39.014
+},
+{
+"text": "had",
+"start": 39.023,
+"end": 39.247
+},
+{
+"text": "been",
+"start": 39.256,
+"end": 39.344
+},
+{
+"text": "kept",
+"start": 39.412,
+"end": 39.722
+},
+{
+"text": "secret",
+"start": 39.722,
+"end": 40.344
+},
+{
+"text": "for",
+"start": 40.344,
+"end": 40.567
+},
+{
+"text": "six",
+"start": 40.577,
+"end": 41.033
+},
+{
+"text": "months.",
+"start": 41.043,
+"end": 41.577
+},
+{
+"text": "Building",
+"start": 41.816,
+"end": 42.427
+},
+{
+"text": "New",
+"start": 42.437,
+"end": 42.66
+},
+{
+"text": "Delhi",
+"start": 42.67,
+"end": 43.136
+},
+{
+"text": "took",
+"start": 43.136,
+"end": 43.447
+},
+{
+"text": "twenty",
+"start": 43.447,
+"end": 44.136
+},
+{
+"text": "years.",
+"start": 44.146,
+"end": 44.553
+},
+{
+"text": "The",
+"start": 44.898,
+"end": 45.044
+},
+{
+"text": "British",
+"start": 45.053,
+"end": 45.549
+},
+{
+"text": "enjoyed",
+"start": 45.597,
+"end": 46.209
+},
+{
+"text": "their",
+"start": 46.218,
+"end": 46.364
+},
+{
+"text": "grand",
+"start": 46.374,
+"end": 46.83
+},
+{
+"text": "new",
+"start": 46.84,
+"end": 47.053
+},
+{
+"text": "capital",
+"start": 47.073,
+"end": 47.704
+},
+{
+"text": "for",
+"start": 47.772,
+"end": 47.995
+},
+{
+"text": "just",
+"start": 48.005,
+"end": 48.228
+},
+{
+"text": "sixteen.",
+"start": 48.238,
+"end": 49.092
+},
+{
+"text": "In",
+"start": 49.26,
+"end": 49.445
+},
+{
+"text": "1947,",
+"start": 49.454,
+"end": 50.513
+},
+{
+"text": "they",
+"start": 50.77,
+"end": 51.021
+},
+{
+"text": "left.",
+"start": 51.031,
+"end": 51.429
+},
+{
+"text": "And",
+"start": 51.68,
+"end": 51.835
+},
+{
+"text": "Delhi",
+"start": 51.835,
+"end": 52.447
+},
+{
+"text": "stayed,",
+"start": 52.456,
+"end": 53.236
+},
+{
+"text": "the",
+"start": 53.246,
+"end": 53.362
+},
+{
+"text": "capital",
+"start": 53.401,
+"end": 53.877
+},
+{
+"text": "of",
+"start": 54.047,
+"end": 54.153
+},
+{
+"text": "a",
+"start": 54.173,
+"end": 54.289
+},
+{
+"text": "free",
+"start": 54.406,
+"end": 54.959
+},
+{
+"text": "India.",
+"start": 55.027,
+"end": 55.65
+}
+]
