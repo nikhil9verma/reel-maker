@@ -15,3 +15,11 @@ Budget: at most 5% of the rules and context per week, measured as bytes added or
 
 ## 2026-12-06 (week 2): 0% used
 - No changes. Buffer metrics had not refreshed since 2026-12-05 10:16 UTC and nothing new was posted, so there was no new evidence. Report: performance/2026-12-06-week2.md.
+
+## 2026-12-13 (week 3): 1.9% used
+- 16.1 narrowed to Instagram, numbers refreshed; added that universal stories do as well as Indian ones on YouTube Shorts (Arkhipov 1,040, Yamaguchi 955, Violet 911 vs Ambedkar 1,071, Duleep 1,132).
+- 16.6 test result: concrete personal prompts got 0 comments on 8 reels; only Chandigarh's opinion question got a comment. New test: two-sided questions.
+- New 16.7 (provisional): person-led human-twist stories broke out on IG (median ~1,400 views), combat/valour stories stalled (median ~200), all posted in daytime. War stories: hook on the person; no guns/blasts in the first 3 s.
+- Section intro now names the YouTube channel too. Report: performance/2026-12-13-week3.md.
+- Not changed: 16.2, 16.3 (daytime still needed; slot 13:00 vs 18:30 no difference), 16.4, 16.5 (no daytime puzzle reel yet).
+- Next week: does 16.7 hold for Parliament attack / Vijay Diwas reels; does a two-sided question get comments.
