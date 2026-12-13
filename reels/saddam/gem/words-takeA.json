@@ -1,0 +1,726 @@
+{
+ "words": [
+  {
+   "text": "When",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "text": "soldiers",
+   "start": 0.56,
+   "end": 1.2
+  },
+  {
+   "text": "pulled",
+   "start": 1.28,
+   "end": 1.75
+  },
+  {
+   "text": "the",
+   "start": 1.76,
+   "end": 1.91
+  },
+  {
+   "text": "lid",
+   "start": 1.92,
+   "end": 2.31
+  },
+  {
+   "text": "off",
+   "start": 2.32,
+   "end": 2.63
+  },
+  {
+   "text": "the",
+   "start": 2.64,
+   "end": 2.79
+  },
+  {
+   "text": "hole,",
+   "start": 2.8,
+   "end": 3.29
+  },
+  {
+   "text": "two",
+   "start": 3.6,
+   "end": 3.91
+  },
+  {
+   "text": "hands",
+   "start": 3.92,
+   "end": 4.48
+  },
+  {
+   "text": "came",
+   "start": 4.48,
+   "end": 4.88
+  },
+  {
+   "text": "up,",
+   "start": 4.88,
+   "end": 5.07
+  },
+  {
+   "text": "and",
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "text": "a",
+   "start": 5.44,
+   "end": 5.58
+  },
+  {
+   "text": "voice",
+   "start": 5.6,
+   "end": 6.15
+  },
+  {
+   "text": "said:",
+   "start": 6.16,
+   "end": 6.96
+  },
+  {
+   "text": "I",
+   "start": 6.96,
+   "end": 7.27
+  },
+  {
+   "text": "am",
+   "start": 7.28,
+   "end": 7.67
+  },
+  {
+   "text": "the",
+   "start": 7.68,
+   "end": 7.83
+  },
+  {
+   "text": "president",
+   "start": 7.92,
+   "end": 8.72
+  },
+  {
+   "text": "of",
+   "start": 8.72,
+   "end": 9.03
+  },
+  {
+   "text": "Iraq.",
+   "start": 9.04,
+   "end": 9.74
+  },
+  {
+   "text": "December",
+   "start": 11.04,
+   "end": 11.67
+  },
+  {
+   "text": "13th,",
+   "start": 11.68,
+   "end": 12.49
+  },
+  {
+   "text": "2003.",
+   "start": 12.72,
+   "end": 13.71
+  },
+  {
+   "text": "For",
+   "start": 14.48,
+   "end": 14.79
+  },
+  {
+   "text": "eight",
+   "start": 14.88,
+   "end": 15.19
+  },
+  {
+   "text": "months,",
+   "start": 15.2,
+   "end": 15.71
+  },
+  {
+   "text": "the",
+   "start": 15.76,
+   "end": 16.0
+  },
+  {
+   "text": "most",
+   "start": 16.0,
+   "end": 16.23
+  },
+  {
+   "text": "wanted",
+   "start": 16.24,
+   "end": 16.79
+  },
+  {
+   "text": "man",
+   "start": 16.8,
+   "end": 17.03
+  },
+  {
+   "text": "in",
+   "start": 17.04,
+   "end": 17.27
+  },
+  {
+   "text": "Iraq",
+   "start": 17.28,
+   "end": 17.82
+  },
+  {
+   "text": "has",
+   "start": 17.92,
+   "end": 18.25
+  },
+  {
+   "text": "vanished.",
+   "start": 18.32,
+   "end": 18.89
+  },
+  {
+   "text": "Then",
+   "start": 20.0,
+   "end": 20.55
+  },
+  {
+   "text": "one",
+   "start": 20.56,
+   "end": 20.87
+  },
+  {
+   "text": "of",
+   "start": 20.88,
+   "end": 21.03
+  },
+  {
+   "text": "his",
+   "start": 21.04,
+   "end": 21.2
+  },
+  {
+   "text": "closest",
+   "start": 21.28,
+   "end": 21.87
+  },
+  {
+   "text": "aides",
+   "start": 21.92,
+   "end": 22.63
+  },
+  {
+   "text": "talks.",
+   "start": 22.64,
+   "end": 23.03
+  },
+  {
+   "text": "A",
+   "start": 23.68,
+   "end": 23.9
+  },
+  {
+   "text": "farm",
+   "start": 23.92,
+   "end": 24.39
+  },
+  {
+   "text": "near",
+   "start": 24.4,
+   "end": 24.63
+  },
+  {
+   "text": "Tikrit,",
+   "start": 24.64,
+   "end": 25.37
+  },
+  {
+   "text": "his",
+   "start": 25.6,
+   "end": 25.84
+  },
+  {
+   "text": "hometown.",
+   "start": 25.84,
+   "end": 26.6
+  },
+  {
+   "text": "At",
+   "start": 27.68,
+   "end": 27.92
+  },
+  {
+   "text": "nightfall,",
+   "start": 27.92,
+   "end": 28.78
+  },
+  {
+   "text": "six",
+   "start": 29.04,
+   "end": 29.43
+  },
+  {
+   "text": "hundred",
+   "start": 29.44,
+   "end": 30.0
+  },
+  {
+   "text": "American",
+   "start": 30.0,
+   "end": 30.55
+  },
+  {
+   "text": "soldiers",
+   "start": 30.56,
+   "end": 31.19
+  },
+  {
+   "text": "surround",
+   "start": 31.2,
+   "end": 31.63
+  },
+  {
+   "text": "it.",
+   "start": 31.68,
+   "end": 31.86
+  },
+  {
+   "text": "They",
+   "start": 32.32,
+   "end": 32.55
+  },
+  {
+   "text": "search",
+   "start": 32.56,
+   "end": 32.91
+  },
+  {
+   "text": "the",
+   "start": 32.96,
+   "end": 33.01
+  },
+  {
+   "text": "farmhouses.",
+   "start": 33.12,
+   "end": 33.91
+  },
+  {
+   "text": "Nothing.",
+   "start": 34.88,
+   "end": 35.51
+  },
+  {
+   "text": "Then",
+   "start": 36.8,
+   "end": 37.27
+  },
+  {
+   "text": "a",
+   "start": 37.28,
+   "end": 37.54
+  },
+  {
+   "text": "captured",
+   "start": 37.6,
+   "end": 38.31
+  },
+  {
+   "text": "man",
+   "start": 38.32,
+   "end": 38.62
+  },
+  {
+   "text": "points",
+   "start": 38.64,
+   "end": 39.11
+  },
+  {
+   "text": "at",
+   "start": 39.12,
+   "end": 39.27
+  },
+  {
+   "text": "the",
+   "start": 39.28,
+   "end": 39.43
+  },
+  {
+   "text": "ground.",
+   "start": 39.44,
+   "end": 39.93
+  },
+  {
+   "text": "Under",
+   "start": 40.4,
+   "end": 40.71
+  },
+  {
+   "text": "a",
+   "start": 40.72,
+   "end": 40.87
+  },
+  {
+   "text": "rug",
+   "start": 40.88,
+   "end": 41.36
+  },
+  {
+   "text": "and",
+   "start": 41.36,
+   "end": 41.52
+  },
+  {
+   "text": "some",
+   "start": 41.52,
+   "end": 41.72
+  },
+  {
+   "text": "bricks,",
+   "start": 41.76,
+   "end": 42.3
+  },
+  {
+   "text": "a",
+   "start": 42.64,
+   "end": 42.79
+  },
+  {
+   "text": "hidden",
+   "start": 42.8,
+   "end": 43.52
+  },
+  {
+   "text": "lid.",
+   "start": 43.52,
+   "end": 43.82
+  },
+  {
+   "text": "Below",
+   "start": 44.96,
+   "end": 45.43
+  },
+  {
+   "text": "it,",
+   "start": 45.44,
+   "end": 45.63
+  },
+  {
+   "text": "a",
+   "start": 45.76,
+   "end": 46.0
+  },
+  {
+   "text": "hole",
+   "start": 46.0,
+   "end": 46.39
+  },
+  {
+   "text": "about",
+   "start": 46.4,
+   "end": 46.57
+  },
+  {
+   "text": "two",
+   "start": 46.72,
+   "end": 47.03
+  },
+  {
+   "text": "metres",
+   "start": 47.03,
+   "end": 47.481
+  },
+  {
+   "text": "deep,",
+   "start": 47.52,
+   "end": 47.97
+  },
+  {
+   "text": "barely",
+   "start": 48.24,
+   "end": 48.7
+  },
+  {
+   "text": "big",
+   "start": 48.72,
+   "end": 48.87
+  },
+  {
+   "text": "enough",
+   "start": 48.88,
+   "end": 49.2
+  },
+  {
+   "text": "to",
+   "start": 49.2,
+   "end": 49.36
+  },
+  {
+   "text": "lie",
+   "start": 49.36,
+   "end": 49.84
+  },
+  {
+   "text": "down",
+   "start": 49.84,
+   "end": 50.15
+  },
+  {
+   "text": "in.",
+   "start": 50.16,
+   "end": 50.2
+  },
+  {
+   "text": "Inside,",
+   "start": 51.44,
+   "end": 52.29
+  },
+  {
+   "text": "a",
+   "start": 52.56,
+   "end": 52.79
+  },
+  {
+   "text": "man",
+   "start": 52.8,
+   "end": 53.03
+  },
+  {
+   "text": "with",
+   "start": 53.04,
+   "end": 53.27
+  },
+  {
+   "text": "a",
+   "start": 53.28,
+   "end": 53.4
+  },
+  {
+   "text": "wild",
+   "start": 53.52,
+   "end": 53.91
+  },
+  {
+   "text": "beard,",
+   "start": 53.92,
+   "end": 54.48
+  },
+  {
+   "text": "a",
+   "start": 54.72,
+   "end": 54.84
+  },
+  {
+   "text": "pistol",
+   "start": 54.88,
+   "end": 55.52
+  },
+  {
+   "text": "he",
+   "start": 55.52,
+   "end": 55.75
+  },
+  {
+   "text": "never",
+   "start": 55.76,
+   "end": 55.93
+  },
+  {
+   "text": "fires,",
+   "start": 56.0,
+   "end": 56.56
+  },
+  {
+   "text": "and",
+   "start": 57.28,
+   "end": 57.43
+  },
+  {
+   "text": "seven",
+   "start": 57.44,
+   "end": 58.0
+  },
+  {
+   "text": "hundred",
+   "start": 58.0,
+   "end": 58.31
+  },
+  {
+   "text": "and",
+   "start": 58.32,
+   "end": 58.43
+  },
+  {
+   "text": "fifty",
+   "start": 58.48,
+   "end": 58.89
+  },
+  {
+   "text": "thousand",
+   "start": 59.04,
+   "end": 59.54
+  },
+  {
+   "text": "dollars.",
+   "start": 59.6,
+   "end": 60.09
+  },
+  {
+   "text": "\"I",
+   "start": 61.44,
+   "end": 61.84
+  },
+  {
+   "text": "am",
+   "start": 61.84,
+   "end": 62.15
+  },
+  {
+   "text": "Saddam",
+   "start": 62.16,
+   "end": 62.87
+  },
+  {
+   "text": "Hussein,\"",
+   "start": 62.88,
+   "end": 63.7
+  },
+  {
+   "text": "he",
+   "start": 63.92,
+   "end": 64.08
+  },
+  {
+   "text": "says.",
+   "start": 64.08,
+   "end": 64.44
+  },
+  {
+   "text": "\"I",
+   "start": 64.8,
+   "end": 64.95
+  },
+  {
+   "text": "want",
+   "start": 64.96,
+   "end": 65.19
+  },
+  {
+   "text": "to",
+   "start": 65.2,
+   "end": 65.43
+  },
+  {
+   "text": "negotiate.\"",
+   "start": 65.44,
+   "end": 66.33
+  },
+  {
+   "text": "Not",
+   "start": 67.76,
+   "end": 68.06
+  },
+  {
+   "text": "a",
+   "start": 68.08,
+   "end": 68.31
+  },
+  {
+   "text": "single",
+   "start": 68.32,
+   "end": 68.79
+  },
+  {
+   "text": "shot",
+   "start": 68.8,
+   "end": 69.19
+  },
+  {
+   "text": "was",
+   "start": 69.28,
+   "end": 69.59
+  },
+  {
+   "text": "fired.",
+   "start": 69.6,
+   "end": 70.02
+  },
+  {
+   "text": "The",
+   "start": 71.12,
+   "end": 71.36
+  },
+  {
+   "text": "man",
+   "start": 71.36,
+   "end": 71.76
+  },
+  {
+   "text": "who",
+   "start": 71.76,
+   "end": 72.0
+  },
+  {
+   "text": "ruled",
+   "start": 72.0,
+   "end": 72.47
+  },
+  {
+   "text": "Iraq",
+   "start": 72.48,
+   "end": 72.91
+  },
+  {
+   "text": "from",
+   "start": 72.96,
+   "end": 73.1
+  },
+  {
+   "text": "palaces",
+   "start": 73.2,
+   "end": 73.92
+  },
+  {
+   "text": "was",
+   "start": 74.96,
+   "end": 75.27
+  },
+  {
+   "text": "found",
+   "start": 75.28,
+   "end": 75.75
+  },
+  {
+   "text": "in",
+   "start": 75.76,
+   "end": 76.0
+  },
+  {
+   "text": "a",
+   "start": 76.0,
+   "end": 76.15
+  },
+  {
+   "text": "hole",
+   "start": 76.16,
+   "end": 76.55
+  },
+  {
+   "text": "in",
+   "start": 76.56,
+   "end": 76.78
+  },
+  {
+   "text": "the",
+   "start": 76.8,
+   "end": 76.95
+  },
+  {
+   "text": "ground.",
+   "start": 76.96,
+   "end": 77.59
+  }
+ ],
+ "heard": "When soldiers pulled the lid off the hole, two hands came up and a voice said, I am the president of Iraq. December 13th, 2003. For eight months, the most wanted man in Iraq has vanished. Then one of his closest aides talks. A farm near Tikrit, his hometown. At nightfall, six hundred American soldiers surround it. They search the farmhouses. Nothing. Then a captured man points at the ground. Under a rug and some bricks, a hidden lid. Below it, a hole about two meters deep, barely big enough to lie down in. Inside, a man with a wild beard, a pistol he never fires, and seven hundred and fifty thousand dollars. I am Saddam Hussein, he says. I want to negotiate. Not a single shot was fired. The man who ruled Iraq from palaces was found in a hole in the ground.",
+ "missed": 1
+}

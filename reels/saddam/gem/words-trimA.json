@@ -1,0 +1,722 @@
+[
+{
+"text": "When",
+"start": 0.15,
+"end": 0.47
+},
+{
+"text": "soldiers",
+"start": 0.47,
+"end": 1.11
+},
+{
+"text": "pulled",
+"start": 1.19,
+"end": 1.66
+},
+{
+"text": "the",
+"start": 1.67,
+"end": 1.82
+},
+{
+"text": "lid",
+"start": 1.83,
+"end": 2.22
+},
+{
+"text": "off",
+"start": 2.23,
+"end": 2.54
+},
+{
+"text": "the",
+"start": 2.55,
+"end": 2.7
+},
+{
+"text": "hole,",
+"start": 2.71,
+"end": 3.2
+},
+{
+"text": "two",
+"start": 3.397,
+"end": 3.707
+},
+{
+"text": "hands",
+"start": 3.717,
+"end": 4.277
+},
+{
+"text": "came",
+"start": 4.277,
+"end": 4.677
+},
+{
+"text": "up,",
+"start": 4.677,
+"end": 4.867
+},
+{
+"text": "and",
+"start": 4.943,
+"end": 5.133
+},
+{
+"text": "a",
+"start": 5.133,
+"end": 5.273
+},
+{
+"text": "voice",
+"start": 5.293,
+"end": 5.843
+},
+{
+"text": "said:",
+"start": 5.853,
+"end": 6.291
+},
+{
+"text": "I",
+"start": 6.291,
+"end": 6.601
+},
+{
+"text": "am",
+"start": 6.611,
+"end": 7.001
+},
+{
+"text": "the",
+"start": 7.011,
+"end": 7.161
+},
+{
+"text": "president",
+"start": 7.251,
+"end": 8.051
+},
+{
+"text": "of",
+"start": 8.051,
+"end": 8.361
+},
+{
+"text": "Iraq.",
+"start": 8.371,
+"end": 9.071
+},
+{
+"text": "December",
+"start": 9.28,
+"end": 9.91
+},
+{
+"text": "13th,",
+"start": 9.92,
+"end": 10.73
+},
+{
+"text": "2003.",
+"start": 10.926,
+"end": 11.916
+},
+{
+"text": "For",
+"start": 12.181,
+"end": 12.478
+},
+{
+"text": "eight",
+"start": 12.568,
+"end": 12.878
+},
+{
+"text": "months,",
+"start": 12.888,
+"end": 13.398
+},
+{
+"text": "the",
+"start": 13.448,
+"end": 13.688
+},
+{
+"text": "most",
+"start": 13.688,
+"end": 13.918
+},
+{
+"text": "wanted",
+"start": 13.928,
+"end": 14.478
+},
+{
+"text": "man",
+"start": 14.488,
+"end": 14.718
+},
+{
+"text": "in",
+"start": 14.728,
+"end": 14.958
+},
+{
+"text": "Iraq",
+"start": 14.968,
+"end": 15.508
+},
+{
+"text": "has",
+"start": 15.608,
+"end": 15.938
+},
+{
+"text": "vanished.",
+"start": 16.008,
+"end": 16.578
+},
+{
+"text": "Then",
+"start": 16.763,
+"end": 17.313
+},
+{
+"text": "one",
+"start": 17.323,
+"end": 17.566
+},
+{
+"text": "of",
+"start": 17.576,
+"end": 17.726
+},
+{
+"text": "his",
+"start": 17.736,
+"end": 17.896
+},
+{
+"text": "closest",
+"start": 17.976,
+"end": 18.566
+},
+{
+"text": "aides",
+"start": 18.616,
+"end": 19.326
+},
+{
+"text": "talks.",
+"start": 19.336,
+"end": 19.726
+},
+{
+"text": "A",
+"start": 19.881,
+"end": 20.093
+},
+{
+"text": "farm",
+"start": 20.113,
+"end": 20.583
+},
+{
+"text": "near",
+"start": 20.593,
+"end": 20.823
+},
+{
+"text": "Tikrit,",
+"start": 20.833,
+"end": 21.563
+},
+{
+"text": "his",
+"start": 21.755,
+"end": 21.995
+},
+{
+"text": "hometown.",
+"start": 21.995,
+"end": 22.755
+},
+{
+"text": "At",
+"start": 22.911,
+"end": 23.144
+},
+{
+"text": "nightfall,",
+"start": 23.144,
+"end": 24.004
+},
+{
+"text": "six",
+"start": 24.264,
+"end": 24.654
+},
+{
+"text": "hundred",
+"start": 24.664,
+"end": 25.224
+},
+{
+"text": "American",
+"start": 25.224,
+"end": 25.774
+},
+{
+"text": "soldiers",
+"start": 25.784,
+"end": 26.414
+},
+{
+"text": "surround",
+"start": 26.424,
+"end": 26.854
+},
+{
+"text": "it.",
+"start": 26.904,
+"end": 27.084
+},
+{
+"text": "They",
+"start": 27.28,
+"end": 27.51
+},
+{
+"text": "search",
+"start": 27.52,
+"end": 27.87
+},
+{
+"text": "the",
+"start": 27.92,
+"end": 27.97
+},
+{
+"text": "farmhouses.",
+"start": 28.08,
+"end": 28.87
+},
+{
+"text": "Nothing.",
+"start": 29.195,
+"end": 29.825
+},
+{
+"text": "Then",
+"start": 30.029,
+"end": 30.495
+},
+{
+"text": "a",
+"start": 30.505,
+"end": 30.765
+},
+{
+"text": "captured",
+"start": 30.825,
+"end": 31.535
+},
+{
+"text": "man",
+"start": 31.545,
+"end": 31.845
+},
+{
+"text": "points",
+"start": 31.865,
+"end": 32.335
+},
+{
+"text": "at",
+"start": 32.345,
+"end": 32.495
+},
+{
+"text": "the",
+"start": 32.505,
+"end": 32.655
+},
+{
+"text": "ground.",
+"start": 32.665,
+"end": 33.155
+},
+{
+"text": "Under",
+"start": 33.339,
+"end": 33.649
+},
+{
+"text": "a",
+"start": 33.659,
+"end": 33.809
+},
+{
+"text": "rug",
+"start": 33.819,
+"end": 34.299
+},
+{
+"text": "and",
+"start": 34.299,
+"end": 34.459
+},
+{
+"text": "some",
+"start": 34.459,
+"end": 34.659
+},
+{
+"text": "bricks,",
+"start": 34.699,
+"end": 35.239
+},
+{
+"text": "a",
+"start": 35.365,
+"end": 35.515
+},
+{
+"text": "hidden",
+"start": 35.525,
+"end": 36.245
+},
+{
+"text": "lid.",
+"start": 36.245,
+"end": 36.545
+},
+{
+"text": "Below",
+"start": 36.7,
+"end": 37.155
+},
+{
+"text": "it,",
+"start": 37.165,
+"end": 37.355
+},
+{
+"text": "a",
+"start": 37.485,
+"end": 37.725
+},
+{
+"text": "hole",
+"start": 37.725,
+"end": 38.115
+},
+{
+"text": "about",
+"start": 38.125,
+"end": 38.295
+},
+{
+"text": "two",
+"start": 38.445,
+"end": 38.755
+},
+{
+"text": "metres",
+"start": 38.755,
+"end": 39.206
+},
+{
+"text": "deep,",
+"start": 39.245,
+"end": 39.695
+},
+{
+"text": "barely",
+"start": 39.786,
+"end": 40.246
+},
+{
+"text": "big",
+"start": 40.266,
+"end": 40.416
+},
+{
+"text": "enough",
+"start": 40.426,
+"end": 40.746
+},
+{
+"text": "to",
+"start": 40.746,
+"end": 40.906
+},
+{
+"text": "lie",
+"start": 40.906,
+"end": 41.386
+},
+{
+"text": "down",
+"start": 41.386,
+"end": 41.696
+},
+{
+"text": "in.",
+"start": 41.706,
+"end": 41.746
+},
+{
+"text": "Inside,",
+"start": 41.943,
+"end": 42.793
+},
+{
+"text": "a",
+"start": 42.892,
+"end": 43.115
+},
+{
+"text": "man",
+"start": 43.125,
+"end": 43.355
+},
+{
+"text": "with",
+"start": 43.365,
+"end": 43.595
+},
+{
+"text": "a",
+"start": 43.605,
+"end": 43.725
+},
+{
+"text": "wild",
+"start": 43.845,
+"end": 44.235
+},
+{
+"text": "beard,",
+"start": 44.245,
+"end": 44.805
+},
+{
+"text": "a",
+"start": 44.892,
+"end": 45.012
+},
+{
+"text": "pistol",
+"start": 45.052,
+"end": 45.692
+},
+{
+"text": "he",
+"start": 45.692,
+"end": 45.922
+},
+{
+"text": "never",
+"start": 45.932,
+"end": 46.102
+},
+{
+"text": "fires,",
+"start": 46.172,
+"end": 46.732
+},
+{
+"text": "and",
+"start": 46.886,
+"end": 47.036
+},
+{
+"text": "seven",
+"start": 47.046,
+"end": 47.606
+},
+{
+"text": "hundred",
+"start": 47.606,
+"end": 47.916
+},
+{
+"text": "and",
+"start": 47.926,
+"end": 48.036
+},
+{
+"text": "fifty",
+"start": 48.086,
+"end": 48.496
+},
+{
+"text": "thousand",
+"start": 48.646,
+"end": 49.146
+},
+{
+"text": "dollars.",
+"start": 49.206,
+"end": 49.696
+},
+{
+"text": "\"I",
+"start": 49.989,
+"end": 50.389
+},
+{
+"text": "am",
+"start": 50.389,
+"end": 50.699
+},
+{
+"text": "Saddam",
+"start": 50.709,
+"end": 51.419
+},
+{
+"text": "Hussein,\"",
+"start": 51.429,
+"end": 52.249
+},
+{
+"text": "he",
+"start": 52.469,
+"end": 52.629
+},
+{
+"text": "says.",
+"start": 52.629,
+"end": 52.989
+},
+{
+"text": "\"I",
+"start": 53.218,
+"end": 53.368
+},
+{
+"text": "want",
+"start": 53.378,
+"end": 53.608
+},
+{
+"text": "to",
+"start": 53.618,
+"end": 53.848
+},
+{
+"text": "negotiate.\"",
+"start": 53.858,
+"end": 54.748
+},
+{
+"text": "Not",
+"start": 54.83,
+"end": 55.074
+},
+{
+"text": "a",
+"start": 55.094,
+"end": 55.324
+},
+{
+"text": "single",
+"start": 55.334,
+"end": 55.804
+},
+{
+"text": "shot",
+"start": 55.814,
+"end": 56.204
+},
+{
+"text": "was",
+"start": 56.294,
+"end": 56.604
+},
+{
+"text": "fired.",
+"start": 56.614,
+"end": 57.034
+},
+{
+"text": "The",
+"start": 57.179,
+"end": 57.387
+},
+{
+"text": "man",
+"start": 57.387,
+"end": 57.787
+},
+{
+"text": "who",
+"start": 57.787,
+"end": 58.027
+},
+{
+"text": "ruled",
+"start": 58.027,
+"end": 58.497
+},
+{
+"text": "Iraq",
+"start": 58.507,
+"end": 58.937
+},
+{
+"text": "from",
+"start": 58.987,
+"end": 59.127
+},
+{
+"text": "palaces",
+"start": 59.227,
+"end": 59.947
+},
+{
+"text": "was",
+"start": 60.026,
+"end": 60.231
+},
+{
+"text": "found",
+"start": 60.241,
+"end": 60.711
+},
+{
+"text": "in",
+"start": 60.721,
+"end": 60.961
+},
+{
+"text": "a",
+"start": 60.961,
+"end": 61.111
+},
+{
+"text": "hole",
+"start": 61.121,
+"end": 61.511
+},
+{
+"text": "in",
+"start": 61.521,
+"end": 61.741
+},
+{
+"text": "the",
+"start": 61.761,
+"end": 61.911
+},
+{
+"text": "ground.",
+"start": 61.921,
+"end": 62.551
+}
+]

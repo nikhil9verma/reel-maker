@@ -1,0 +1,1017 @@
+{
+ "id": "saddam",
+ "title": "13 Dec 2003: the president in the hole",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "lid",
+  "hole,",
+  "hands",
+  "came",
+  "up,",
+  "president",
+  "Iraq.",
+  "December",
+  "13th,",
+  "2003.",
+  "eight",
+  "months,",
+  "wanted",
+  "vanished.",
+  "aides",
+  "talks.",
+  "farm",
+  "Tikrit,",
+  "hometown.",
+  "nightfall,",
+  "six",
+  "hundred",
+  "American",
+  "soldiers",
+  "farmhouses.",
+  "Nothing.",
+  "captured",
+  "points",
+  "ground.",
+  "rug",
+  "bricks,",
+  "lid.",
+  "hole",
+  "two",
+  "metres",
+  "deep,",
+  "lie",
+  "wild",
+  "beard,",
+  "pistol",
+  "never",
+  "seven",
+  "fifty",
+  "thousand",
+  "dollars.",
+  "Saddam",
+  "Hussein,\"",
+  "negotiate.\"",
+  "single",
+  "shot",
+  "fired.",
+  "ruled",
+  "palaces",
+  "found",
+  "hole",
+  "ground."
+ ],
+ "keywordsAlt": [
+  "soldiers",
+  "pulled",
+  "voice",
+  "most",
+  "closest",
+  "surround",
+  "search",
+  "hidden",
+  "barely",
+  "Inside,",
+  "fires,",
+  "says.",
+  "Not"
+ ],
+ "score": [
+  {
+   "track": "tension-drone",
+   "from": "hook",
+   "to": "hook",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "desert",
+   "from": "vanished",
+   "to": "aide",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "stealth",
+   "from": "surround",
+   "to": "hole",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "inside",
+   "to": "noshot",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "requiem",
+   "from": "palaces",
+   "to": "palaces",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "us1": {
+   "name": "US soldier",
+   "skin": "#E0B48A",
+   "outfit": "#B8A47A",
+   "outfitDark": "#8A7A52",
+   "trim": "#8A7A52",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#8A7A52",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "height": 1.0,
+   "prop": "rifle"
+  },
+  "us2": {
+   "name": "US soldier",
+   "skin": "#8A5E3A",
+   "outfit": "#B8A47A",
+   "outfitDark": "#8A7A52",
+   "trim": "#8A7A52",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#8A7A52",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "height": 1.0,
+   "prop": "rifle"
+  },
+  "us": {
+   "name": "US soldier",
+   "skin": "#E0B48A",
+   "outfit": "#B8A47A",
+   "outfitDark": "#8A7A52",
+   "trim": "#8A7A52",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#8A7A52",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "height": 1.0,
+   "prop": "rifle"
+  },
+  "officer": {
+   "name": "US officer",
+   "skin": "#E0B48A",
+   "outfit": "#B8A47A",
+   "outfitDark": "#8A7A52",
+   "trim": "#8A7A52",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#8A7A52",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "height": 1.0
+  },
+  "aide": {
+   "name": "Former aide",
+   "skin": "#C9946A",
+   "outfit": "#5A5E52",
+   "outfitDark": "#3E423A",
+   "trim": "#3E423A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.98
+  },
+  "captive": {
+   "name": "Captured man",
+   "skin": "#C9946A",
+   "outfit": "#E8E4DA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#8A7A66",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 0.98
+  },
+  "saddam": {
+   "name": "Saddam Hussein",
+   "role": "FORMER RULER OF IRAQ",
+   "skin": "#C9946A",
+   "outfit": "#7A6A52",
+   "outfitDark": "#5A4A36",
+   "trim": "#5A4A36",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#4A4A4A",
+   "beard": "long",
+   "height": 1.02
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "When soldiers pulled the lid off the hole, two hands came up, and a voice said: I am the president of Iraq.",
+   "background": {
+    "kind": "night",
+    "color": "#1E2236",
+    "ground": "#6A5A42",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "spiderhole",
+     "x": 540,
+     "y": 1390,
+     "scale": 1.4,
+     "fireOnWord": "lid"
+    }
+   ],
+   "characters": [
+    {
+     "who": "us1",
+     "x": 190,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "hands"
+      }
+     ]
+    },
+    {
+     "who": "us2",
+     "x": 890,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "president"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "\"I AM THE PRESIDENT\"",
+    "onWord": "president",
+    "y": 500
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "lid"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "hands"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "president"
+    }
+   ],
+   "delivery": "tense",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "vanished",
+   "narration": "December 13th, 2003. For eight months, the most wanted man in Iraq has vanished.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#C9A86A",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "redpaper",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.8,
+     "text": "MOST WANTED"
+    },
+    {
+     "kind": "palm",
+     "x": 180,
+     "y": 1330,
+     "scale": 0.8
+    },
+    {
+     "kind": "palm",
+     "x": 900,
+     "y": 1330,
+     "scale": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 13TH",
+     "title": "2003",
+     "onWord": "December",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "8 MONTHS",
+    "onWord": "eight",
+    "y": 430
+   },
+   "punch": {
+    "text": "VANISHED",
+    "onWord": "vanished.",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "2003."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "eight"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "vanished."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "aide",
+   "narration": "Then one of his closest aides talks. A farm near Tikrit, his hometown.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1310,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "aide",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "terrified",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "point",
+       "onWord": "Tikrit,"
+      }
+     ]
+    },
+    {
+     "who": "officer",
+     "x": 800,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "Tikrit,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A FARM NEAR TIKRIT",
+     "title": "HIS HOMETOWN",
+     "onWord": "Tikrit,",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "talks."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "Tikrit,"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "surround",
+   "narration": "At nightfall, six hundred American soldiers surround it. They search the farmhouses. Nothing.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "color": "#1E2236",
+    "ground": "#6A5A42",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "hut",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.0
+    },
+    {
+     "kind": "palm",
+     "x": 150,
+     "y": 1250,
+     "scale": 0.7
+    },
+    {
+     "kind": "flag",
+     "x": 900,
+     "y": 1000,
+     "variant": "us",
+     "scale": 0.5
+    }
+   ],
+   "crowds": [
+    {
+     "who": "us",
+     "x": 100,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "determined"
+    },
+    {
+     "who": "us",
+     "x": 780,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "stamp": {
+    "text": "600 SOLDIERS",
+    "onWord": "six",
+    "y": 470
+   },
+   "punch": {
+    "text": "NOTHING",
+    "onWord": "Nothing.",
+    "y": 640
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "onWord": "surround"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "six"
+    },
+    {
+     "sfx": "sad-trombone",
+     "gainDb": -22,
+     "onWord": "Nothing."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "points",
+   "narration": "Then a captured man points at the ground. Under a rug and some bricks, a hidden lid.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "color": "#1E2236",
+    "ground": "#6A5A42",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     600,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "spiderhole",
+     "x": 600,
+     "y": 1360,
+     "scale": 0.9,
+     "variant": "covered"
+    }
+   ],
+   "characters": [
+    {
+     "who": "captive",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "terrified",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "point",
+       "onWord": "points"
+      }
+     ]
+    },
+    {
+     "who": "us1",
+     "x": 920,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "lid."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "A HIDDEN LID",
+    "onWord": "lid.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "ground."
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "rug"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "lid."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "hole",
+   "narration": "Below it, a hole about two metres deep, barely big enough to lie down in.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "color": "#1E2236",
+    "ground": "#6A5A42",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     540,
+     1150
+    ]
+   },
+   "objects": [
+    {
+     "kind": "spiderhole",
+     "x": 560,
+     "y": 1420,
+     "scale": 1.05,
+     "variant": "cut"
+    }
+   ],
+   "characters": [
+    {
+     "who": "us2",
+     "x": 180,
+     "y": 1330,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "barely"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A HOLE",
+     "title": "ABOUT 2 METRES DEEP",
+     "onWord": "two",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -16,
+     "onWord": "Below"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "two"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "inside",
+   "qa": "says the pistol is never fired; it is shown unfired on purpose",
+   "narration": "Inside, a man with a wild beard, a pistol he never fires, and seven hundred and fifty thousand dollars.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "color": "#2A1E16",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "pistol",
+     "x": 820,
+     "y": 980,
+     "scale": 1.1,
+     "onWord": "pistol",
+     "enter": "pop"
+    },
+    {
+     "kind": "cash",
+     "x": 760,
+     "y": 1330,
+     "scale": 1.1,
+     "onWord": "seven",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "saddam",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "shocked",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "pistol"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "$750,000",
+    "onWord": "seven",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "beard,"
+    },
+    {
+     "sfx": "chain-clank",
+     "gainDb": -16,
+     "onWord": "pistol"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -12,
+     "onWord": "dollars."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "seven"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "negotiate",
+   "narration": "\"I am Saddam Hussein,\" he says. \"I want to negotiate.\"",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "color": "#1E2236",
+    "ground": "#6A5A42",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     400,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "spiderhole",
+     "x": 380,
+     "y": 1360,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "saddam",
+     "x": 380,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "scared",
+     "pose": "arms-up",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "onWord": "negotiate.\""
+      }
+     ]
+    },
+    {
+     "who": "us1",
+     "x": 830,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "negotiate.\""
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FORMER RULER OF IRAQ",
+     "title": "SADDAM HUSSEIN",
+     "onWord": "Saddam",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "radio-static",
+     "gainDb": -20,
+     "onWord": "says."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "negotiate.\""
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "noshot",
+   "narration": "Not a single shot was fired.",
+   "transition": "cut",
+   "background": {
+    "kind": "night",
+    "color": "#1E2236",
+    "ground": "#6A5A42",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "crowds": [
+    {
+     "who": "us",
+     "x": 130,
+     "y": 1330,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "relieved"
+    }
+   ],
+   "characters": [
+    {
+     "who": "saddam",
+     "x": 820,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "sad"
+    }
+   ],
+   "punch": {
+    "text": "NOT A SINGLE SHOT",
+    "onWord": "single",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "single"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "palaces",
+   "narration": "The man who ruled Iraq from palaces was found in a hole in the ground.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sunset",
+    "ground": "#C9A86A",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 260,
+     "y": 1240,
+     "scale": 0.8,
+     "onWord": "palaces"
+    },
+    {
+     "kind": "spiderhole",
+     "x": 780,
+     "y": 1360,
+     "scale": 0.65,
+     "onWord": "hole"
+    }
+   ],
+   "characters": [
+    {
+     "who": "saddam",
+     "x": 780,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "sad",
+     "onWord": "found",
+     "enter": "pop"
+    },
+    {
+     "who": "us1",
+     "x": 980,
+     "y": 1330,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "determined",
+     "onWord": "hole",
+     "enter": "pop"
+    }
+   ],
+   "stamp": {
+    "text": "FROM PALACES",
+    "onWord": "palaces",
+    "y": 440
+   },
+   "punch": {
+    "text": "TO A HOLE",
+    "onWord": "hole",
+    "y": 640
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "palaces"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "hole"
+    }
+   ],
+   "impactOnWord": "hole",
+   "delivery": "weighty"
+  }
+ ]
+}

@@ -54,6 +54,11 @@ export const BOX5: Record<string, [number, number]> = {
   capitalmap: [900, 1000],
   imperialcrown: [320, 320],
   proclamation: [420, 520],
+  ambassador: [760, 360],
+  spiderhole: [640, 520],
+  ironGate: [600, 460],
+  cash: [360, 200],
+  bigdoors: [640, 720],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -829,6 +834,152 @@ const Proclamation: React.FC<{t: number; text?: string}> = ({text}) => (
   </g>
 );
 
+
+/** White Ambassador car with a red beacon on the roof (flashes) and a windscreen sticker (`text`). Faces right. Box 760 x 360. */
+const Ambassador: React.FC<{t: number; text?: string}> = ({t, text}) => {
+  const on = Math.sin(t * 14) > 0;
+  return (
+    <g>
+      <ellipse cx={380} cy={350} rx={360} ry={12} fill="#000" opacity={0.18} />
+      <path d="M 30 300 L 30 220 Q 40 190 120 185 L 210 180 L 280 100 Q 300 85 340 85 L 480 85 Q 520 85 540 105 L 610 180 L 690 190 Q 740 200 740 240 L 740 300 Z" fill="#F4F1EA" {...S} />
+      <path d="M 300 110 L 360 110 L 360 180 L 245 180 Z" fill="#BFE3F0" stroke={INK} strokeWidth={5} />
+      <path d="M 385 110 L 500 110 Q 515 110 525 125 L 575 180 L 385 180 Z" fill="#BFE3F0" stroke={INK} strokeWidth={5} />
+      <path d="M 30 240 H 740" stroke="#C9C3B4" strokeWidth={6} />
+      <rect x={700} y={215} width={40} height={24} rx={6} fill="#FFE8A8" stroke={INK} strokeWidth={4} />
+      <rect x={20} y={265} width={60} height={18} rx={6} fill="#8A93A6" stroke={INK} strokeWidth={4} />
+      <rect x={690} y={265} width={60} height={18} rx={6} fill="#8A93A6" stroke={INK} strokeWidth={4} />
+      <rect x={395} y={50} width={60} height={38} rx={14} fill={on ? '#FF3B30' : '#A8221E'} {...S} strokeWidth={5} />
+      {on && <circle cx={425} cy={62} r={70} fill="#FF3B30" opacity={0.22} />}
+      {text && (
+        <g>
+          <rect x={400} y={125} width={150} height={40} rx={4} fill="#E2BE52" stroke={INK} strokeWidth={3} />
+          <text x={475} y={152} textAnchor="middle" fontFamily={HEAD} fontSize={20} fill={INK}>{text}</text>
+        </g>
+      )}
+      {[170, 600].map((x) => (
+        <g key={x} transform={`rotate(${t * 300} ${x} 300)`}>
+          <circle cx={x} cy={300} r={52} fill="#2A2A33" {...S} />
+          <circle cx={x} cy={300} r={22} fill="#C9C3B4" stroke={INK} strokeWidth={4} />
+          <path d={`M ${x - 18} 300 H ${x + 18}`} stroke={INK} strokeWidth={4} />
+        </g>
+      ))}
+    </g>
+  );
+};
+
+/** A narrow hidden hole in the ground. Default: seen at ground level (dark opening in a dirt ring, lid on top). variant 'cut' shows a cut-away of the ground with the deep shaft. variant 'covered' puts a rug and bricks on the lid. fireOnWord lifts the lid away and two raised hands rise out. Box 640 x 520. */
+const SpiderHole: React.FC<{t: number; fire?: number; covered?: boolean; cut?: boolean}> = ({t, fire, covered, cut}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.5) : 0;
+  const h = fire !== undefined && t >= fire + 0.4 ? clamp((t - fire - 0.4) / 0.6) : 0;
+  const top = cut ? 120 : 470;
+  const hands = h > 0 && (
+    <g transform={`translate(0 ${(1 - h) * 160 + (cut ? 0 : 300)})`}>
+      {[285, 355].map((x, i) => (
+        <g key={x}>
+          <rect x={x - 16} y={90} width={32} height={cut ? 120 : 90} fill="#C9946A" stroke={INK} strokeWidth={5} />
+          <ellipse cx={x} cy={84} rx={26} ry={30} fill="#C9946A" stroke={INK} strokeWidth={5} />
+          {[-14, -5, 4, 13].map((d) => <path key={d} d={`M ${x + d} 70 V ${50 + Math.abs(d) * 0.6}`} stroke={INK} strokeWidth={4} strokeLinecap="round" />)}
+          <path d={`M ${x - 18} ${100 + i * 6} H ${x + 18}`} stroke="#8A5E3A" strokeWidth={3} />
+        </g>
+      ))}
+    </g>
+  );
+  return (
+    <g>
+      {cut ? (
+        <g>
+          <rect x={0} y={120} width={640} height={400} fill="#9A7A52" {...S} />
+          {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${20 + i * 150} ${200 + (i % 2) * 120} q 40 -10 80 0`} stroke="#7A5E3A" strokeWidth={6} fill="none" />)}
+          <rect x={250} y={120} width={140} height={360} fill="#2A1E16" stroke={INK} strokeWidth={6} />
+          <ellipse cx={320} cy={470} rx={60} ry={10} fill="#1A120C" />
+          {hands}
+        </g>
+      ) : (
+        <g>
+          <ellipse cx={320} cy={480} rx={300} ry={40} fill="#8A6A44" {...S} />
+          <ellipse cx={320} cy={476} rx={110} ry={22} fill="#1A120C" stroke={INK} strokeWidth={5} />
+          <g clipPath="none">{hands}</g>
+          <path d="M 200 476 Q 320 520 440 476 L 440 500 Q 320 530 200 500 Z" fill="#8A6A44" />
+        </g>
+      )}
+      <g transform={`translate(${k * 260} ${-k * 120}) rotate(${k * 24} 320 ${top})`}>
+        <rect x={230} y={top - 20} width={180} height={28} rx={4} fill="#6A5A48" {...S} />
+        {covered && (
+          <g>
+            <path d={`M 150 ${top - 30} L 490 ${top - 30} L 500 ${top - 12} L 140 ${top - 12} Z`} fill="#B8322E" stroke={INK} strokeWidth={5} />
+            <path d={`M 170 ${top - 21} H 470`} stroke="#E2BE52" strokeWidth={5} strokeDasharray="14 10" />
+            {[200, 300, 400].map((x, i) => <rect key={x} x={x} y={top - 68 - (i % 2) * 6} width={70} height={38} fill="#B8623E" stroke={INK} strokeWidth={4} />)}
+          </g>
+        )}
+      </g>
+    </g>
+  );
+};
+
+/** Iron gate between two stone pillars. Open at first; fireOnWord swings it shut with a red flash. Box 600 x 460. */
+const IronGate: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.35) : 0;
+  const w = 20 + 180 * k;
+  return (
+    <g>
+      {[0, 520].map((x) => (
+        <g key={x}>
+          <rect x={x} y={40} width={80} height={420} fill="#D8CDB8" {...S} />
+          <rect x={x - 10} y={20} width={100} height={30} fill="#B8AE98" {...S} strokeWidth={5} />
+        </g>
+      ))}
+      {[0, 1].map((side) => {
+        const x0 = side ? 520 : 80;
+        const dir = side ? -1 : 1;
+        return (
+          <g key={side}>
+            <path d={`M ${x0} 100 H ${x0 + dir * w} M ${x0} 430 H ${x0 + dir * w}`} stroke="#3A3A44" strokeWidth={12} />
+            {Array.from({length: 6}, (_, i) => <path key={i} d={`M ${x0 + dir * (w * (i + 1)) / 6} 80 V 440`} stroke="#3A3A44" strokeWidth={9} strokeLinecap="round" />)}
+          </g>
+        );
+      })}
+      {k > 0 && k < 1 && <rect x={0} y={0} width={600} height={460} fill="#C8323A" opacity={0.25 * (1 - k)} />}
+    </g>
+  );
+};
+
+/** Stacks of banded US dollar bundles. Box 360 x 200. */
+const Cash: React.FC<{t: number}> = ({t}) => (
+  <g>
+    {[[20, 120], [130, 120], [240, 120], [75, 60], [185, 60], [130, 0]].map(([x, y], i) => (
+      <g key={i} transform={`translate(${x} ${y + Math.sin(t * 2 + i) * 1.5})`}>
+        <rect x={0} y={10} width={100} height={66} rx={6} fill="#7FB07A" {...S} strokeWidth={4} />
+        <rect x={40} y={10} width={20} height={66} fill="#E8E4DA" stroke={INK} strokeWidth={3} />
+        <text x={20} y={52} textAnchor="middle" fontFamily={HEAD} fontSize={26} fill="#2F5A2C">$</text>
+      </g>
+    ))}
+  </g>
+);
+
+/** Tall wooden double doors with brass studs. Open a crack at first; fireOnWord slams them shut. Box 640 x 720. */
+const BigDoors: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.3) : 0;
+  const gap = 140 * (1 - k);
+  const shake = k > 0 && k < 1 ? 0 : fire !== undefined && t >= fire && t < fire + 0.5 ? Math.sin(t * 80) * 4 : 0;
+  return (
+    <g transform={`translate(${shake} 0)`}>
+      <path d="M 0 720 L 0 120 Q 320 -60 640 120 L 640 720 Z" fill="#D8CDB8" {...S} />
+      <path d="M 50 720 L 50 150 Q 320 10 590 150 L 590 720 Z" fill="#1A1620" stroke={INK} strokeWidth={6} />
+      {[0, 1].map((side) => {
+        const x = side ? 320 + gap / 2 : 50;
+        const w = 270 - gap / 2;
+        return (
+          <g key={side}>
+            <rect x={x} y={160} width={w} height={560} fill="#7A4A2A" {...S} />
+            {[0, 1, 2].map((r) => <rect key={r} x={x + 24} y={200 + r * 170} width={Math.max(0, w - 48)} height={130} fill="#8E5A34" stroke={INK} strokeWidth={4} />)}
+            {[0, 1, 2, 3].map((r) => <circle key={r} cx={side ? x + 30 : x + w - 30} cy={260 + r * 120} r={8} fill="#E2BE52" stroke={INK} strokeWidth={3} />)}
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -908,6 +1059,16 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <ImperialCrown t={t} />;
     case 'proclamation':
       return <Proclamation t={t} text={o.text} />;
+    case 'ambassador':
+      return <Ambassador t={t} text={o.text} />;
+    case 'spiderhole':
+      return <SpiderHole t={t} fire={fire} covered={o.variant === 'covered'} cut={o.variant === 'cut'} />;
+    case 'ironGate':
+      return <IronGate t={t} fire={fire} />;
+    case 'cash':
+      return <Cash t={t} />;
+    case 'bigdoors':
+      return <BigDoors t={t} fire={fire} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

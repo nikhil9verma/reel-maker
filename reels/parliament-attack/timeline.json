@@ -1,0 +1,2523 @@
+{
+  "id": "parliament-attack",
+  "fps": 30,
+  "duration": 58.266666666666666,
+  "words": [
+    {
+      "text": "They",
+      "start": 0.147,
+      "end": 0.608
+    },
+    {
+      "text": "shot",
+      "start": 0.618,
+      "end": 1.078
+    },
+    {
+      "text": "her",
+      "start": 1.088,
+      "end": 1.392
+    },
+    {
+      "text": "eleven",
+      "start": 1.402,
+      "end": 2.343
+    },
+    {
+      "text": "times.",
+      "start": 2.343,
+      "end": 2.824
+    },
+    {
+      "text": "But",
+      "start": 3.111,
+      "end": 3.258
+    },
+    {
+      "text": "by",
+      "start": 3.268,
+      "end": 3.572
+    },
+    {
+      "text": "then,",
+      "start": 3.581,
+      "end": 3.915
+    },
+    {
+      "text": "she",
+      "start": 4.059,
+      "end": 4.284
+    },
+    {
+      "text": "had",
+      "start": 4.294,
+      "end": 4.51
+    },
+    {
+      "text": "already",
+      "start": 4.608,
+      "end": 5.225
+    },
+    {
+      "text": "raised",
+      "start": 5.235,
+      "end": 5.824
+    },
+    {
+      "text": "the",
+      "start": 5.863,
+      "end": 6.098
+    },
+    {
+      "text": "alarm.",
+      "start": 6.098,
+      "end": 6.588
+    },
+    {
+      "text": "December",
+      "start": 6.981,
+      "end": 7.599
+    },
+    {
+      "text": "13th,",
+      "start": 7.609,
+      "end": 8.354
+    },
+    {
+      "text": "2001.",
+      "start": 8.55,
+      "end": 9.56
+    },
+    {
+      "text": "Twenty-five",
+      "start": 9.812,
+      "end": 10.91
+    },
+    {
+      "text": "years",
+      "start": 10.91,
+      "end": 11.214
+    },
+    {
+      "text": "ago",
+      "start": 11.224,
+      "end": 11.763
+    },
+    {
+      "text": "today.",
+      "start": 11.773,
+      "end": 12.243
+    },
+    {
+      "text": "A",
+      "start": 12.675,
+      "end": 12.9
+    },
+    {
+      "text": "white",
+      "start": 12.91,
+      "end": 13.351
+    },
+    {
+      "text": "Ambassador",
+      "start": 13.38,
+      "end": 14.312
+    },
+    {
+      "text": "car,",
+      "start": 14.322,
+      "end": 14.586
+    },
+    {
+      "text": "with",
+      "start": 14.681,
+      "end": 14.794
+    },
+    {
+      "text": "a",
+      "start": 14.794,
+      "end": 14.951
+    },
+    {
+      "text": "red",
+      "start": 14.951,
+      "end": 15.284
+    },
+    {
+      "text": "beacon",
+      "start": 15.343,
+      "end": 15.765
+    },
+    {
+      "text": "and",
+      "start": 15.814,
+      "end": 16.039
+    },
+    {
+      "text": "a",
+      "start": 16.049,
+      "end": 16.196
+    },
+    {
+      "text": "fake",
+      "start": 16.206,
+      "end": 16.51
+    },
+    {
+      "text": "Home",
+      "start": 16.52,
+      "end": 16.912
+    },
+    {
+      "text": "Ministry",
+      "start": 16.912,
+      "end": 17.451
+    },
+    {
+      "text": "sticker,",
+      "start": 17.461,
+      "end": 18.225
+    },
+    {
+      "text": "drives",
+      "start": 18.245,
+      "end": 18.863
+    },
+    {
+      "text": "into",
+      "start": 18.873,
+      "end": 19.157
+    },
+    {
+      "text": "India's",
+      "start": 19.186,
+      "end": 19.686
+    },
+    {
+      "text": "Parliament.",
+      "start": 19.735,
+      "end": 20.314
+    },
+    {
+      "text": "Inside:",
+      "start": 20.5,
+      "end": 21.275
+    },
+    {
+      "text": "five",
+      "start": 21.49,
+      "end": 22.029
+    },
+    {
+      "text": "men,",
+      "start": 22.039,
+      "end": 22.5
+    },
+    {
+      "text": "rifles,",
+      "start": 22.638,
+      "end": 23.432
+    },
+    {
+      "text": "grenades,",
+      "start": 23.566,
+      "end": 24.419
+    },
+    {
+      "text": "and",
+      "start": 24.506,
+      "end": 24.709
+    },
+    {
+      "text": "explosives.",
+      "start": 24.719,
+      "end": 25.621
+    },
+    {
+      "text": "CRPF",
+      "start": 26.167,
+      "end": 27.157
+    },
+    {
+      "text": "constable",
+      "start": 27.186,
+      "end": 27.647
+    },
+    {
+      "text": "Kamlesh",
+      "start": 27.647,
+      "end": 28.306
+    },
+    {
+      "text": "Kumari",
+      "start": 28.363,
+      "end": 28.99
+    },
+    {
+      "text": "senses",
+      "start": 28.99,
+      "end": 29.608
+    },
+    {
+      "text": "something",
+      "start": 29.618,
+      "end": 29.843
+    },
+    {
+      "text": "is",
+      "start": 29.853,
+      "end": 30.078
+    },
+    {
+      "text": "wrong.",
+      "start": 30.088,
+      "end": 30.818
+    },
+    {
+      "text": "She",
+      "start": 30.827,
+      "end": 31.063
+    },
+    {
+      "text": "runs",
+      "start": 31.063,
+      "end": 31.445
+    },
+    {
+      "text": "to",
+      "start": 31.455,
+      "end": 31.68
+    },
+    {
+      "text": "seal",
+      "start": 31.69,
+      "end": 32.073
+    },
+    {
+      "text": "her",
+      "start": 32.082,
+      "end": 32.239
+    },
+    {
+      "text": "gate,",
+      "start": 32.239,
+      "end": 32.582
+    },
+    {
+      "text": "and",
+      "start": 32.71,
+      "end": 33.024
+    },
+    {
+      "text": "raises",
+      "start": 33.024,
+      "end": 33.563
+    },
+    {
+      "text": "the",
+      "start": 33.573,
+      "end": 33.798
+    },
+    {
+      "text": "alarm.",
+      "start": 33.808,
+      "end": 34.2
+    },
+    {
+      "text": "They",
+      "start": 34.575,
+      "end": 34.8
+    },
+    {
+      "text": "fire",
+      "start": 34.81,
+      "end": 35.349
+    },
+    {
+      "text": "at",
+      "start": 35.359,
+      "end": 35.584
+    },
+    {
+      "text": "her",
+      "start": 35.594,
+      "end": 35.829
+    },
+    {
+      "text": "eleven",
+      "start": 35.829,
+      "end": 36.839
+    },
+    {
+      "text": "times.",
+      "start": 36.849,
+      "end": 36.976
+    },
+    {
+      "text": "But",
+      "start": 37.477,
+      "end": 37.693
+    },
+    {
+      "text": "the",
+      "start": 37.713,
+      "end": 37.938
+    },
+    {
+      "text": "alarm",
+      "start": 37.948,
+      "end": 38.487
+    },
+    {
+      "text": "spreads.",
+      "start": 38.497,
+      "end": 39.085
+    },
+    {
+      "text": "Staff",
+      "start": 39.498,
+      "end": 40.037
+    },
+    {
+      "text": "slam",
+      "start": 40.047,
+      "end": 40.527
+    },
+    {
+      "text": "every",
+      "start": 40.675,
+      "end": 40.978
+    },
+    {
+      "text": "door",
+      "start": 40.988,
+      "end": 41.449
+    },
+    {
+      "text": "shut,",
+      "start": 41.459,
+      "end": 41.802
+    },
+    {
+      "text": "with",
+      "start": 41.975,
+      "end": 42.201
+    },
+    {
+      "text": "over",
+      "start": 42.211,
+      "end": 42.436
+    },
+    {
+      "text": "a",
+      "start": 42.446,
+      "end": 42.672
+    },
+    {
+      "text": "hundred",
+      "start": 42.681,
+      "end": 43.074
+    },
+    {
+      "text": "MPs",
+      "start": 43.152,
+      "end": 43.926
+    },
+    {
+      "text": "inside.",
+      "start": 43.936,
+      "end": 44.299
+    },
+    {
+      "text": "For",
+      "start": 44.459,
+      "end": 44.633
+    },
+    {
+      "text": "thirty",
+      "start": 44.643,
+      "end": 45.182
+    },
+    {
+      "text": "minutes,",
+      "start": 45.192,
+      "end": 45.575
+    },
+    {
+      "text": "the",
+      "start": 45.667,
+      "end": 45.814
+    },
+    {
+      "text": "guards",
+      "start": 45.824,
+      "end": 46.343
+    },
+    {
+      "text": "hold",
+      "start": 46.451,
+      "end": 46.912
+    },
+    {
+      "text": "the",
+      "start": 46.922,
+      "end": 47.147
+    },
+    {
+      "text": "line.",
+      "start": 47.157,
+      "end": 47.441
+    },
+    {
+      "text": "All",
+      "start": 47.606,
+      "end": 47.837
+    },
+    {
+      "text": "five",
+      "start": 47.847,
+      "end": 48.229
+    },
+    {
+      "text": "attackers",
+      "start": 48.239,
+      "end": 48.945
+    },
+    {
+      "text": "die.",
+      "start": 48.945,
+      "end": 49.483
+    },
+    {
+      "text": "So",
+      "start": 49.552,
+      "end": 49.777
+    },
+    {
+      "text": "do",
+      "start": 49.787,
+      "end": 49.915
+    },
+    {
+      "text": "eight",
+      "start": 50.023,
+      "end": 50.415
+    },
+    {
+      "text": "guards",
+      "start": 50.415,
+      "end": 50.846
+    },
+    {
+      "text": "and",
+      "start": 50.926,
+      "end": 51.037
+    },
+    {
+      "text": "a",
+      "start": 51.047,
+      "end": 51.194
+    },
+    {
+      "text": "gardener.",
+      "start": 51.204,
+      "end": 51.724
+    },
+    {
+      "text": "Kamlesh",
+      "start": 51.724,
+      "end": 52.363
+    },
+    {
+      "text": "Kumari",
+      "start": 52.528,
+      "end": 53.068
+    },
+    {
+      "text": "was",
+      "start": 53.077,
+      "end": 53.234
+    },
+    {
+      "text": "awarded",
+      "start": 53.234,
+      "end": 53.548
+    },
+    {
+      "text": "the",
+      "start": 53.548,
+      "end": 53.695
+    },
+    {
+      "text": "Ashoka",
+      "start": 53.705,
+      "end": 54.323
+    },
+    {
+      "text": "Chakra.",
+      "start": 54.332,
+      "end": 54.764
+    },
+    {
+      "text": "The",
+      "start": 54.913,
+      "end": 55.136
+    },
+    {
+      "text": "doors",
+      "start": 55.146,
+      "end": 55.695
+    },
+    {
+      "text": "held,",
+      "start": 55.695,
+      "end": 56.058
+    },
+    {
+      "text": "because",
+      "start": 56.143,
+      "end": 56.444
+    },
+    {
+      "text": "she",
+      "start": 56.454,
+      "end": 56.758
+    },
+    {
+      "text": "ran.",
+      "start": 56.768,
+      "end": 57.356
+    }
+  ],
+  "keywords": [
+    "shot",
+    "eleven",
+    "times.",
+    "alarm.",
+    "December",
+    "13th,",
+    "2001.",
+    "Twenty-five",
+    "today.",
+    "white",
+    "Ambassador",
+    "red",
+    "beacon",
+    "fake",
+    "Home",
+    "Ministry",
+    "sticker,",
+    "India's",
+    "Parliament.",
+    "five",
+    "men,",
+    "rifles,",
+    "grenades,",
+    "explosives.",
+    "CRPF",
+    "Kamlesh",
+    "Kumari",
+    "wrong.",
+    "runs",
+    "seal",
+    "gate,",
+    "alarm.",
+    "fire",
+    "eleven",
+    "alarm",
+    "slam",
+    "door",
+    "hundred",
+    "MPs",
+    "thirty",
+    "minutes,",
+    "guards",
+    "line.",
+    "five",
+    "attackers",
+    "die.",
+    "eight",
+    "gardener.",
+    "Ashoka",
+    "Chakra.",
+    "doors",
+    "held,",
+    "ran."
+  ],
+  "keywordsAlt": [
+    "already",
+    "raised",
+    "years",
+    "drives",
+    "Inside:",
+    "constable",
+    "senses",
+    "raises",
+    "spreads.",
+    "Staff",
+    "inside.",
+    "hold",
+    "awarded",
+    "because"
+  ],
+  "cast": {
+    "kamlesh": {
+      "name": "Kamlesh Kumari",
+      "role": "CRPF CONSTABLE",
+      "skin": "#B98058",
+      "outfit": "#8A7A4A",
+      "outfitDark": "#5E5232",
+      "trim": "#C8323A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "bun",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.94
+    },
+    "att": {
+      "name": "Attacker",
+      "skin": "#C9946A",
+      "outfit": "#4A5A3E",
+      "outfitDark": "#2E3A26",
+      "trim": "#2E3A26",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#2E2E36",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "height": 1,
+      "prop": "rifle"
+    },
+    "guard": {
+      "name": "Security guard",
+      "skin": "#B98058",
+      "outfit": "#6B6A44",
+      "outfitDark": "#4A4A2E",
+      "trim": "#4A4A2E",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#4A4A2E",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.98,
+      "prop": "rifle"
+    },
+    "staff": {
+      "name": "Parliament staff",
+      "skin": "#C69068",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#8A7244",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.96
+    },
+    "mp": {
+      "name": "MP",
+      "skin": "#D2A47A",
+      "outfit": "#E8E4DA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#E8822A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#B8B2A0",
+      "beard": "none",
+      "glasses": true,
+      "height": 0.98
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "They shot her eleven times. But by then, she had already raised the alarm.",
+      "background": {
+        "kind": "sky",
+        "color": "#D9E6EC",
+        "ground": "#B9B2A0",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1050
+        ],
+        "shakeOnWord": "shot"
+      },
+      "objects": [
+        {
+          "kind": "ironGate",
+          "x": 700,
+          "y": 1330,
+          "scale": 0.9,
+          "fireOnWord": "raised"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kamlesh",
+          "x": 330,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "pain",
+              "pop": false,
+              "onWord": "shot"
+            },
+            {
+              "expression": "determined",
+              "onWord": "But"
+            },
+            {
+              "expression": "determined",
+              "pose": "arms-up",
+              "onWord": "alarm."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "SHOT 11 TIMES",
+        "onWord": "eleven",
+        "y": 420
+      },
+      "punch": {
+        "text": "SHE RAISED THE ALARM",
+        "onWord": "alarm.",
+        "y": 790
+      },
+      "sfx": [
+        {
+          "sfx": "gunfire",
+          "gainDb": -6,
+          "onWord": "shot"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "eleven"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "But"
+        },
+        {
+          "sfx": "klaxon",
+          "gainDb": -10,
+          "onWord": "alarm."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.2,
+      "start": 0,
+      "end": 6.861,
+      "words": [
+        {
+          "text": "They",
+          "start": 0.147,
+          "end": 0.608
+        },
+        {
+          "text": "shot",
+          "start": 0.618,
+          "end": 1.078
+        },
+        {
+          "text": "her",
+          "start": 1.088,
+          "end": 1.392
+        },
+        {
+          "text": "eleven",
+          "start": 1.402,
+          "end": 2.343
+        },
+        {
+          "text": "times.",
+          "start": 2.343,
+          "end": 2.824
+        },
+        {
+          "text": "But",
+          "start": 3.111,
+          "end": 3.258
+        },
+        {
+          "text": "by",
+          "start": 3.268,
+          "end": 3.572
+        },
+        {
+          "text": "then,",
+          "start": 3.581,
+          "end": 3.915
+        },
+        {
+          "text": "she",
+          "start": 4.059,
+          "end": 4.284
+        },
+        {
+          "text": "had",
+          "start": 4.294,
+          "end": 4.51
+        },
+        {
+          "text": "already",
+          "start": 4.608,
+          "end": 5.225
+        },
+        {
+          "text": "raised",
+          "start": 5.235,
+          "end": 5.824
+        },
+        {
+          "text": "the",
+          "start": 5.863,
+          "end": 6.098
+        },
+        {
+          "text": "alarm.",
+          "start": 6.098,
+          "end": 6.588
+        }
+      ],
+      "t": {
+        "stamp": 1.402,
+        "punch": 6.098,
+        "react:0:0": 0.618,
+        "react:0:1": 3.111,
+        "react:0:2": 6.098,
+        "fire:0": 5.235,
+        "shake": 0.618
+      }
+    },
+    {
+      "id": "date",
+      "narration": "December 13th, 2001. Twenty-five years ago today.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#B9B2A0",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "parliament",
+          "x": 540,
+          "y": 1250,
+          "scale": 1
+        },
+        {
+          "kind": "flag",
+          "x": 880,
+          "y": 1000,
+          "variant": "india",
+          "scale": 0.55
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 13TH",
+          "title": "2001",
+          "onWord": "December",
+          "hold": 3,
+          "y": 370
+        }
+      ],
+      "stamp": {
+        "text": "25 YEARS AGO TODAY",
+        "onWord": "Twenty-five",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "gainDb": -18,
+          "onWord": "2001."
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Twenty-five"
+        }
+      ],
+      "delivery": "normal",
+      "start": 6.861,
+      "end": 12.555000000000001,
+      "words": [
+        {
+          "text": "December",
+          "start": 6.981,
+          "end": 7.599
+        },
+        {
+          "text": "13th,",
+          "start": 7.609,
+          "end": 8.354
+        },
+        {
+          "text": "2001.",
+          "start": 8.55,
+          "end": 9.56
+        },
+        {
+          "text": "Twenty-five",
+          "start": 9.812,
+          "end": 10.91
+        },
+        {
+          "text": "years",
+          "start": 10.91,
+          "end": 11.214
+        },
+        {
+          "text": "ago",
+          "start": 11.224,
+          "end": 11.763
+        },
+        {
+          "text": "today.",
+          "start": 11.773,
+          "end": 12.243
+        }
+      ],
+      "t": {
+        "label:0": 6.981,
+        "stamp": 9.812
+      }
+    },
+    {
+      "id": "car",
+      "narration": "A white Ambassador car, with a red beacon and a fake Home Ministry sticker, drives into India's Parliament.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#B9B2A0",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "parliament",
+          "x": 640,
+          "y": 1180,
+          "scale": 0.75
+        },
+        {
+          "kind": "ambassador",
+          "x": 330,
+          "y": 1340,
+          "scale": 0.95,
+          "text": "HOME MINISTRY",
+          "drift": 60
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "A RED BEACON",
+          "title": "A FAKE HOME MINISTRY STICKER",
+          "onWord": "sticker,",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "FAKE",
+        "onWord": "fake",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "gainDb": -16,
+          "onWord": "Ambassador"
+        },
+        {
+          "sfx": "blip",
+          "gainDb": -14,
+          "onWord": "beacon"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "fake"
+        }
+      ],
+      "delivery": "tense",
+      "start": 12.555000000000001,
+      "end": 20.38,
+      "words": [
+        {
+          "text": "A",
+          "start": 12.675,
+          "end": 12.9
+        },
+        {
+          "text": "white",
+          "start": 12.91,
+          "end": 13.351
+        },
+        {
+          "text": "Ambassador",
+          "start": 13.38,
+          "end": 14.312
+        },
+        {
+          "text": "car,",
+          "start": 14.322,
+          "end": 14.586
+        },
+        {
+          "text": "with",
+          "start": 14.681,
+          "end": 14.794
+        },
+        {
+          "text": "a",
+          "start": 14.794,
+          "end": 14.951
+        },
+        {
+          "text": "red",
+          "start": 14.951,
+          "end": 15.284
+        },
+        {
+          "text": "beacon",
+          "start": 15.343,
+          "end": 15.765
+        },
+        {
+          "text": "and",
+          "start": 15.814,
+          "end": 16.039
+        },
+        {
+          "text": "a",
+          "start": 16.049,
+          "end": 16.196
+        },
+        {
+          "text": "fake",
+          "start": 16.206,
+          "end": 16.51
+        },
+        {
+          "text": "Home",
+          "start": 16.52,
+          "end": 16.912
+        },
+        {
+          "text": "Ministry",
+          "start": 16.912,
+          "end": 17.451
+        },
+        {
+          "text": "sticker,",
+          "start": 17.461,
+          "end": 18.225
+        },
+        {
+          "text": "drives",
+          "start": 18.245,
+          "end": 18.863
+        },
+        {
+          "text": "into",
+          "start": 18.873,
+          "end": 19.157
+        },
+        {
+          "text": "India's",
+          "start": 19.186,
+          "end": 19.686
+        },
+        {
+          "text": "Parliament.",
+          "start": 19.735,
+          "end": 20.314
+        }
+      ],
+      "t": {
+        "label:0": 17.461,
+        "punch": 16.206
+      }
+    },
+    {
+      "id": "inside",
+      "narration": "Inside: five men, rifles, grenades, and explosives.",
+      "transition": "cut",
+      "background": {
+        "kind": "night",
+        "color": "#2A1A1A",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.16,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "crowds": [
+        {
+          "who": "att",
+          "x": 150,
+          "y": 1330,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 195,
+          "scale": 0.9,
+          "facing": "right",
+          "expression": "angry"
+        }
+      ],
+      "stamp": {
+        "text": "5 MEN",
+        "onWord": "five",
+        "y": 520
+      },
+      "punch": {
+        "text": "RIFLES. GRENADES. EXPLOSIVES.",
+        "onWord": "rifles,",
+        "y": 680
+      },
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -14,
+          "onWord": "Inside:"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "five"
+        },
+        {
+          "sfx": "chain-clank",
+          "gainDb": -16,
+          "onWord": "rifles,"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "explosives."
+        }
+      ],
+      "delivery": "tense",
+      "start": 20.38,
+      "end": 26.047,
+      "words": [
+        {
+          "text": "Inside:",
+          "start": 20.5,
+          "end": 21.275
+        },
+        {
+          "text": "five",
+          "start": 21.49,
+          "end": 22.029
+        },
+        {
+          "text": "men,",
+          "start": 22.039,
+          "end": 22.5
+        },
+        {
+          "text": "rifles,",
+          "start": 22.638,
+          "end": 23.432
+        },
+        {
+          "text": "grenades,",
+          "start": 23.566,
+          "end": 24.419
+        },
+        {
+          "text": "and",
+          "start": 24.506,
+          "end": 24.709
+        },
+        {
+          "text": "explosives.",
+          "start": 24.719,
+          "end": 25.621
+        }
+      ],
+      "t": {
+        "stamp": 21.49,
+        "punch": 22.638
+      }
+    },
+    {
+      "id": "senses",
+      "narration": "CRPF constable Kamlesh Kumari senses something is wrong.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#D9E6EC",
+        "ground": "#B9B2A0",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          420,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ironGate",
+          "x": 760,
+          "y": 1330,
+          "scale": 0.8
+        },
+        {
+          "kind": "ambassador",
+          "x": 780,
+          "y": 1000,
+          "scale": 0.45
+        }
+      ],
+      "characters": [
+        {
+          "who": "kamlesh",
+          "x": 330,
+          "y": 1330,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "scared",
+              "onWord": "something"
+            },
+            {
+              "expression": "determined",
+              "onWord": "wrong."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "CRPF CONSTABLE",
+          "title": "KAMLESH KUMARI",
+          "onWord": "Kamlesh",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "something"
+        }
+      ],
+      "delivery": "tense",
+      "start": 26.047,
+      "end": 30.707,
+      "words": [
+        {
+          "text": "CRPF",
+          "start": 26.167,
+          "end": 27.157
+        },
+        {
+          "text": "constable",
+          "start": 27.186,
+          "end": 27.647
+        },
+        {
+          "text": "Kamlesh",
+          "start": 27.647,
+          "end": 28.306
+        },
+        {
+          "text": "Kumari",
+          "start": 28.363,
+          "end": 28.99
+        },
+        {
+          "text": "senses",
+          "start": 28.99,
+          "end": 29.608
+        },
+        {
+          "text": "something",
+          "start": 29.618,
+          "end": 29.843
+        },
+        {
+          "text": "is",
+          "start": 29.853,
+          "end": 30.078
+        },
+        {
+          "text": "wrong.",
+          "start": 30.088,
+          "end": 30.818
+        }
+      ],
+      "t": {
+        "label:0": 27.647,
+        "react:0:0": 29.618,
+        "react:0:1": 30.088
+      }
+    },
+    {
+      "id": "runs",
+      "narration": "She runs to seal her gate, and raises the alarm.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#D9E6EC",
+        "ground": "#B9B2A0",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          600,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ironGate",
+          "x": 700,
+          "y": 1330,
+          "scale": 0.9,
+          "fireOnWord": "seal"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kamlesh",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "determined",
+          "walk": true,
+          "react": [
+            {
+              "expression": "determined",
+              "pose": "arms-up",
+              "onWord": "alarm."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "ALARM!",
+        "onWord": "alarm.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "footsteps",
+          "gainDb": -12,
+          "onWord": "runs"
+        },
+        {
+          "sfx": "cell-door",
+          "gainDb": -10,
+          "onWord": "gate,"
+        },
+        {
+          "sfx": "klaxon",
+          "gainDb": -9,
+          "onWord": "alarm."
+        }
+      ],
+      "delivery": "tense",
+      "start": 30.707,
+      "end": 34.455000000000005,
+      "words": [
+        {
+          "text": "She",
+          "start": 30.827,
+          "end": 31.063
+        },
+        {
+          "text": "runs",
+          "start": 31.063,
+          "end": 31.445
+        },
+        {
+          "text": "to",
+          "start": 31.455,
+          "end": 31.68
+        },
+        {
+          "text": "seal",
+          "start": 31.69,
+          "end": 32.073
+        },
+        {
+          "text": "her",
+          "start": 32.082,
+          "end": 32.239
+        },
+        {
+          "text": "gate,",
+          "start": 32.239,
+          "end": 32.582
+        },
+        {
+          "text": "and",
+          "start": 32.71,
+          "end": 33.024
+        },
+        {
+          "text": "raises",
+          "start": 33.024,
+          "end": 33.563
+        },
+        {
+          "text": "the",
+          "start": 33.573,
+          "end": 33.798
+        },
+        {
+          "text": "alarm.",
+          "start": 33.808,
+          "end": 34.2
+        }
+      ],
+      "t": {
+        "punch": 33.808,
+        "react:0:0": 33.808,
+        "fire:0": 31.69
+      }
+    },
+    {
+      "id": "fire",
+      "narration": "They fire at her eleven times.",
+      "transition": "cut",
+      "background": {
+        "kind": "night",
+        "color": "#3A1A1A",
+        "dressing": [
+          "smoke-far"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1000
+        ],
+        "shakeOnWord": "fire"
+      },
+      "objects": [
+        {
+          "kind": "burst",
+          "x": 760,
+          "y": 1080,
+          "scale": 0.6,
+          "onWord": "fire",
+          "enter": "pop"
+        },
+        {
+          "kind": "ironGate",
+          "x": 330,
+          "y": 1330,
+          "scale": 0.7
+        }
+      ],
+      "characters": [
+        {
+          "who": "kamlesh",
+          "x": 330,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "pain",
+              "pop": false,
+              "onWord": "fire"
+            },
+            {
+              "expression": "determined",
+              "onWord": "times."
+            }
+          ]
+        },
+        {
+          "who": "att",
+          "x": 860,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "angry"
+        }
+      ],
+      "stamp": {
+        "text": "11 TIMES",
+        "onWord": "eleven",
+        "y": 480
+      },
+      "sfx": [
+        {
+          "sfx": "gunfire",
+          "gainDb": -5,
+          "onWord": "fire"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -10,
+          "onWord": "eleven"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "times."
+        }
+      ],
+      "impactOnWord": "eleven",
+      "delivery": "weighty",
+      "pauseAfter": 0.4,
+      "start": 34.455000000000005,
+      "end": 37.357,
+      "words": [
+        {
+          "text": "They",
+          "start": 34.575,
+          "end": 34.8
+        },
+        {
+          "text": "fire",
+          "start": 34.81,
+          "end": 35.349
+        },
+        {
+          "text": "at",
+          "start": 35.359,
+          "end": 35.584
+        },
+        {
+          "text": "her",
+          "start": 35.594,
+          "end": 35.829
+        },
+        {
+          "text": "eleven",
+          "start": 35.829,
+          "end": 36.839
+        },
+        {
+          "text": "times.",
+          "start": 36.849,
+          "end": 36.976
+        }
+      ],
+      "t": {
+        "stamp": 35.829,
+        "react:0:0": 34.81,
+        "react:0:1": 36.849,
+        "obj:0": 34.81,
+        "impact": 35.829,
+        "shake": 34.81
+      }
+    },
+    {
+      "id": "doors",
+      "narration": "But the alarm spreads. Staff slam every door shut, with over a hundred MPs inside.",
+      "transition": "whip",
+      "background": {
+        "kind": "interior",
+        "color": "dim",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ],
+        "shakeOnWord": "slam"
+      },
+      "objects": [
+        {
+          "kind": "bigdoors",
+          "x": 540,
+          "y": 1330,
+          "scale": 0.85,
+          "fireOnWord": "slam"
+        }
+      ],
+      "characters": [
+        {
+          "who": "staff",
+          "x": 170,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "determined",
+              "pose": "arms-up",
+              "onWord": "slam"
+            }
+          ]
+        },
+        {
+          "who": "mp",
+          "x": 900,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "relieved",
+              "onWord": "inside."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "100+ MPS INSIDE",
+        "onWord": "hundred",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "klaxon",
+          "gainDb": -16,
+          "onWord": "spreads."
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -8,
+          "onWord": "slam"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "hundred"
+        }
+      ],
+      "delivery": "tense",
+      "start": 37.357,
+      "end": 44.339000000000006,
+      "words": [
+        {
+          "text": "But",
+          "start": 37.477,
+          "end": 37.693
+        },
+        {
+          "text": "the",
+          "start": 37.713,
+          "end": 37.938
+        },
+        {
+          "text": "alarm",
+          "start": 37.948,
+          "end": 38.487
+        },
+        {
+          "text": "spreads.",
+          "start": 38.497,
+          "end": 39.085
+        },
+        {
+          "text": "Staff",
+          "start": 39.498,
+          "end": 40.037
+        },
+        {
+          "text": "slam",
+          "start": 40.047,
+          "end": 40.527
+        },
+        {
+          "text": "every",
+          "start": 40.675,
+          "end": 40.978
+        },
+        {
+          "text": "door",
+          "start": 40.988,
+          "end": 41.449
+        },
+        {
+          "text": "shut,",
+          "start": 41.459,
+          "end": 41.802
+        },
+        {
+          "text": "with",
+          "start": 41.975,
+          "end": 42.201
+        },
+        {
+          "text": "over",
+          "start": 42.211,
+          "end": 42.436
+        },
+        {
+          "text": "a",
+          "start": 42.446,
+          "end": 42.672
+        },
+        {
+          "text": "hundred",
+          "start": 42.681,
+          "end": 43.074
+        },
+        {
+          "text": "MPs",
+          "start": 43.152,
+          "end": 43.926
+        },
+        {
+          "text": "inside.",
+          "start": 43.936,
+          "end": 44.299
+        }
+      ],
+      "t": {
+        "stamp": 42.681,
+        "react:0:0": 40.047,
+        "react:1:0": 43.936,
+        "fire:0": 40.047,
+        "shake": 40.047
+      }
+    },
+    {
+      "id": "hold",
+      "narration": "For thirty minutes, the guards hold the line.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#B9B2A0",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08,
+        "shakeOnWord": "hold"
+      },
+      "objects": [
+        {
+          "kind": "parliament",
+          "x": 540,
+          "y": 1150,
+          "scale": 0.8
+        }
+      ],
+      "crowds": [
+        {
+          "who": "guard",
+          "x": 130,
+          "y": 1330,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 270,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "determined"
+        }
+      ],
+      "stamp": {
+        "text": "30 MINUTES",
+        "onWord": "thirty",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "battle",
+          "gainDb": -16,
+          "at": 0
+        },
+        {
+          "sfx": "gunfire",
+          "gainDb": -10,
+          "onWord": "hold"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "thirty"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 44.339000000000006,
+      "end": 47.486000000000004,
+      "words": [
+        {
+          "text": "For",
+          "start": 44.459,
+          "end": 44.633
+        },
+        {
+          "text": "thirty",
+          "start": 44.643,
+          "end": 45.182
+        },
+        {
+          "text": "minutes,",
+          "start": 45.192,
+          "end": 45.575
+        },
+        {
+          "text": "the",
+          "start": 45.667,
+          "end": 45.814
+        },
+        {
+          "text": "guards",
+          "start": 45.824,
+          "end": 46.343
+        },
+        {
+          "text": "hold",
+          "start": 46.451,
+          "end": 46.912
+        },
+        {
+          "text": "the",
+          "start": 46.922,
+          "end": 47.147
+        },
+        {
+          "text": "line.",
+          "start": 47.157,
+          "end": 47.441
+        }
+      ],
+      "t": {
+        "stamp": 44.643,
+        "shake": 46.451
+      }
+    },
+    {
+      "id": "toll",
+      "narration": "All five attackers die. So do eight guards and a gardener.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "parliament",
+          "x": 540,
+          "y": 1150,
+          "scale": 0.8
+        }
+      ],
+      "crowds": [
+        {
+          "who": "guard",
+          "x": 110,
+          "y": 1330,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 200,
+          "scale": 0.85,
+          "facing": "right",
+          "expression": "sad"
+        },
+        {
+          "who": "guard",
+          "x": 780,
+          "y": 1330,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 200,
+          "scale": 0.85,
+          "facing": "left",
+          "expression": "sad"
+        }
+      ],
+      "characters": [
+        {
+          "who": "staff",
+          "x": 540,
+          "y": 1340,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "sad",
+          "tears": true,
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "gardener."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "ALL 5 ATTACKERS DIE",
+          "title": "8 GUARDS AND A GARDENER",
+          "onWord": "eight",
+          "hold": 3,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "die."
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -14,
+          "onWord": "gardener."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.4,
+      "start": 47.486000000000004,
+      "end": 51.604,
+      "words": [
+        {
+          "text": "All",
+          "start": 47.606,
+          "end": 47.837
+        },
+        {
+          "text": "five",
+          "start": 47.847,
+          "end": 48.229
+        },
+        {
+          "text": "attackers",
+          "start": 48.239,
+          "end": 48.945
+        },
+        {
+          "text": "die.",
+          "start": 48.945,
+          "end": 49.483
+        },
+        {
+          "text": "So",
+          "start": 49.552,
+          "end": 49.777
+        },
+        {
+          "text": "do",
+          "start": 49.787,
+          "end": 49.915
+        },
+        {
+          "text": "eight",
+          "start": 50.023,
+          "end": 50.415
+        },
+        {
+          "text": "guards",
+          "start": 50.415,
+          "end": 50.846
+        },
+        {
+          "text": "and",
+          "start": 50.926,
+          "end": 51.037
+        },
+        {
+          "text": "a",
+          "start": 51.047,
+          "end": 51.194
+        },
+        {
+          "text": "gardener.",
+          "start": 51.204,
+          "end": 51.724
+        }
+      ],
+      "t": {
+        "label:0": 50.023,
+        "react:0:0": 51.204
+      }
+    },
+    {
+      "id": "chakra",
+      "narration": "Kamlesh Kumari was awarded the Ashoka Chakra.",
+      "transition": "whiteout",
+      "background": {
+        "kind": "sky",
+        "color": "#E8DCC0",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ashoka",
+          "x": 720,
+          "y": 1050,
+          "scale": 1.1,
+          "fireOnWord": "Ashoka",
+          "onWord": "awarded",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kamlesh",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "Ashoka"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "ASHOKA CHAKRA",
+        "onWord": "Chakra.",
+        "y": 480
+      },
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "gainDb": -16,
+          "onWord": "awarded"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "Ashoka"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.604,
+      "end": 54.793,
+      "words": [
+        {
+          "text": "Kamlesh",
+          "start": 51.724,
+          "end": 52.363
+        },
+        {
+          "text": "Kumari",
+          "start": 52.528,
+          "end": 53.068
+        },
+        {
+          "text": "was",
+          "start": 53.077,
+          "end": 53.234
+        },
+        {
+          "text": "awarded",
+          "start": 53.234,
+          "end": 53.548
+        },
+        {
+          "text": "the",
+          "start": 53.548,
+          "end": 53.695
+        },
+        {
+          "text": "Ashoka",
+          "start": 53.705,
+          "end": 54.323
+        },
+        {
+          "text": "Chakra.",
+          "start": 54.332,
+          "end": 54.764
+        }
+      ],
+      "t": {
+        "punch": 54.332,
+        "react:0:0": 53.705,
+        "obj:0": 53.234,
+        "fire:0": 53.705
+      }
+    },
+    {
+      "id": "ran",
+      "narration": "The doors held, because she ran.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#B9B2A0",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "parliament",
+          "x": 540,
+          "y": 1150,
+          "scale": 0.85
+        },
+        {
+          "kind": "flag",
+          "x": 860,
+          "y": 960,
+          "variant": "india",
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "kamlesh",
+          "x": 540,
+          "y": 1340,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "determined",
+          "walk": true
+        }
+      ],
+      "stamp": {
+        "text": "THE DOORS HELD",
+        "onWord": "held,",
+        "y": 430
+      },
+      "punch": {
+        "text": "BECAUSE SHE RAN",
+        "onWord": "ran.",
+        "y": 620
+      },
+      "sfx": [
+        {
+          "sfx": "footsteps",
+          "gainDb": -14,
+          "onWord": "because"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "ran."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 54.793,
+      "end": 58.266666666666666,
+      "words": [
+        {
+          "text": "The",
+          "start": 54.913,
+          "end": 55.136
+        },
+        {
+          "text": "doors",
+          "start": 55.146,
+          "end": 55.695
+        },
+        {
+          "text": "held,",
+          "start": 55.695,
+          "end": 56.058
+        },
+        {
+          "text": "because",
+          "start": 56.143,
+          "end": 56.444
+        },
+        {
+          "text": "she",
+          "start": 56.454,
+          "end": 56.758
+        },
+        {
+          "text": "ran.",
+          "start": 56.768,
+          "end": 57.356
+        }
+      ],
+      "t": {
+        "stamp": 55.695,
+        "punch": 56.768
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gunfire",
+      "at": 0.618,
+      "gainDb": -6
+    },
+    {
+      "file": "stamp",
+      "at": 1.402,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 3.111,
+      "gainDb": -12
+    },
+    {
+      "file": "klaxon",
+      "at": 6.098,
+      "gainDb": -10
+    },
+    {
+      "file": "riser-short",
+      "at": 8.55,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 9.812,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh",
+      "at": 13.38,
+      "gainDb": -16
+    },
+    {
+      "file": "blip",
+      "at": 15.343,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 16.206,
+      "gainDb": -12
+    },
+    {
+      "file": "tension-drone",
+      "at": 20.5,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 21.49,
+      "gainDb": -12
+    },
+    {
+      "file": "chain-clank",
+      "at": 22.638,
+      "gainDb": -16
+    },
+    {
+      "file": "thud",
+      "at": 24.719,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 29.618,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps",
+      "at": 31.063,
+      "gainDb": -12
+    },
+    {
+      "file": "cell-door",
+      "at": 32.239,
+      "gainDb": -10
+    },
+    {
+      "file": "klaxon",
+      "at": 33.808,
+      "gainDb": -9
+    },
+    {
+      "file": "gunfire",
+      "at": 34.81,
+      "gainDb": -5
+    },
+    {
+      "file": "impact-boom",
+      "at": 35.829,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 36.849,
+      "gainDb": -10
+    },
+    {
+      "file": "klaxon",
+      "at": 38.497,
+      "gainDb": -16
+    },
+    {
+      "file": "impact-boom",
+      "at": 40.047,
+      "gainDb": -8
+    },
+    {
+      "file": "stamp",
+      "at": 42.681,
+      "gainDb": -12
+    },
+    {
+      "file": "battle",
+      "at": 44.339000000000006,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 44.643,
+      "gainDb": -12
+    },
+    {
+      "file": "gunfire",
+      "at": 46.451,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 48.945,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 51.204,
+      "gainDb": -14
+    },
+    {
+      "file": "riser-short",
+      "at": 53.234,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 53.705,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps",
+      "at": 56.143,
+      "gainDb": -14
+    },
+    {
+      "file": "impact-boom",
+      "at": 56.768,
+      "gainDb": -12
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "tension-drone",
+      "from": "hook",
+      "to": "date",
+      "gainDb": -19,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 12.555000000000001
+    },
+    {
+      "track": "spy-pulse",
+      "from": "car",
+      "to": "senses",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 12.555000000000001,
+      "end": 30.707
+    },
+    {
+      "track": "epic-tension",
+      "from": "runs",
+      "to": "hold",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 30.707,
+      "end": 47.486000000000004
+    },
+    {
+      "track": "requiem",
+      "from": "toll",
+      "to": "ran",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 47.486000000000004,
+      "end": 58.266666666666666
+    }
+  ],
+  "audio": "reels/parliament-attack/mix.wav",
+  "showSafeArea": false
+}

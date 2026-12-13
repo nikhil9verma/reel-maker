@@ -1,0 +1,591 @@
+{
+ "words": [
+  {
+   "text": "They",
+   "start": 0.24,
+   "end": 0.71
+  },
+  {
+   "text": "shot",
+   "start": 0.72,
+   "end": 1.19
+  },
+  {
+   "text": "her",
+   "start": 1.2,
+   "end": 1.51
+  },
+  {
+   "text": "eleven",
+   "start": 1.52,
+   "end": 2.48
+  },
+  {
+   "text": "times.",
+   "start": 2.48,
+   "end": 2.97
+  },
+  {
+   "text": "But",
+   "start": 3.76,
+   "end": 3.91
+  },
+  {
+   "text": "by",
+   "start": 3.92,
+   "end": 4.23
+  },
+  {
+   "text": "then,",
+   "start": 4.24,
+   "end": 4.58
+  },
+  {
+   "text": "she",
+   "start": 4.88,
+   "end": 5.11
+  },
+  {
+   "text": "had",
+   "start": 5.12,
+   "end": 5.34
+  },
+  {
+   "text": "already",
+   "start": 5.44,
+   "end": 6.07
+  },
+  {
+   "text": "raised",
+   "start": 6.08,
+   "end": 6.68
+  },
+  {
+   "text": "the",
+   "start": 6.72,
+   "end": 6.96
+  },
+  {
+   "text": "alarm.",
+   "start": 6.96,
+   "end": 7.46
+  },
+  {
+   "text": "December",
+   "start": 8.48,
+   "end": 9.11
+  },
+  {
+   "text": "13th,",
+   "start": 9.12,
+   "end": 9.88
+  },
+  {
+   "text": "2001.",
+   "start": 10.08,
+   "end": 11.11
+  },
+  {
+   "text": "Twenty-five",
+   "start": 11.76,
+   "end": 12.88
+  },
+  {
+   "text": "years",
+   "start": 12.88,
+   "end": 13.19
+  },
+  {
+   "text": "ago",
+   "start": 13.2,
+   "end": 13.75
+  },
+  {
+   "text": "today.",
+   "start": 13.76,
+   "end": 14.24
+  },
+  {
+   "text": "A",
+   "start": 15.12,
+   "end": 15.35
+  },
+  {
+   "text": "white",
+   "start": 15.36,
+   "end": 15.81
+  },
+  {
+   "text": "Ambassador",
+   "start": 15.84,
+   "end": 16.79
+  },
+  {
+   "text": "car,",
+   "start": 16.8,
+   "end": 17.07
+  },
+  {
+   "text": "with",
+   "start": 17.36,
+   "end": 17.6
+  },
+  {
+   "text": "a",
+   "start": 17.6,
+   "end": 17.76
+  },
+  {
+   "text": "red",
+   "start": 17.76,
+   "end": 18.1
+  },
+  {
+   "text": "beacon",
+   "start": 18.16,
+   "end": 18.59
+  },
+  {
+   "text": "and",
+   "start": 18.64,
+   "end": 18.87
+  },
+  {
+   "text": "a",
+   "start": 18.88,
+   "end": 19.03
+  },
+  {
+   "text": "fake",
+   "start": 19.04,
+   "end": 19.35
+  },
+  {
+   "text": "Home",
+   "start": 19.36,
+   "end": 19.76
+  },
+  {
+   "text": "Ministry",
+   "start": 19.76,
+   "end": 20.31
+  },
+  {
+   "text": "sticker,",
+   "start": 20.32,
+   "end": 21.1
+  },
+  {
+   "text": "drives",
+   "start": 21.12,
+   "end": 21.75
+  },
+  {
+   "text": "into",
+   "start": 21.76,
+   "end": 22.05
+  },
+  {
+   "text": "India's",
+   "start": 22.08,
+   "end": 22.59
+  },
+  {
+   "text": "Parliament.",
+   "start": 22.64,
+   "end": 23.23
+  },
+  {
+   "text": "Inside:",
+   "start": 24.0,
+   "end": 24.79
+  },
+  {
+   "text": "five",
+   "start": 25.52,
+   "end": 26.07
+  },
+  {
+   "text": "men,",
+   "start": 26.08,
+   "end": 26.55
+  },
+  {
+   "text": "rifles,",
+   "start": 27.36,
+   "end": 28.17
+  },
+  {
+   "text": "grenades,",
+   "start": 28.88,
+   "end": 29.75
+  },
+  {
+   "text": "and",
+   "start": 30.48,
+   "end": 30.71
+  },
+  {
+   "text": "explosives.",
+   "start": 30.72,
+   "end": 31.64
+  },
+  {
+   "text": "CRPF",
+   "start": 32.8,
+   "end": 33.81
+  },
+  {
+   "text": "constable",
+   "start": 33.84,
+   "end": 34.31
+  },
+  {
+   "text": "Kamlesh",
+   "start": 34.31,
+   "end": 34.982
+  },
+  {
+   "text": "Kumari",
+   "start": 35.04,
+   "end": 35.68
+  },
+  {
+   "text": "senses",
+   "start": 35.68,
+   "end": 36.31
+  },
+  {
+   "text": "something",
+   "start": 36.32,
+   "end": 36.55
+  },
+  {
+   "text": "is",
+   "start": 36.56,
+   "end": 36.79
+  },
+  {
+   "text": "wrong.",
+   "start": 36.8,
+   "end": 37.59
+  },
+  {
+   "text": "She",
+   "start": 37.6,
+   "end": 37.84
+  },
+  {
+   "text": "runs",
+   "start": 37.84,
+   "end": 38.23
+  },
+  {
+   "text": "to",
+   "start": 38.24,
+   "end": 38.47
+  },
+  {
+   "text": "seal",
+   "start": 38.48,
+   "end": 38.87
+  },
+  {
+   "text": "her",
+   "start": 38.88,
+   "end": 39.04
+  },
+  {
+   "text": "gate,",
+   "start": 39.04,
+   "end": 39.39
+  },
+  {
+   "text": "and",
+   "start": 39.52,
+   "end": 39.84
+  },
+  {
+   "text": "raises",
+   "start": 39.84,
+   "end": 40.39
+  },
+  {
+   "text": "the",
+   "start": 40.4,
+   "end": 40.63
+  },
+  {
+   "text": "alarm.",
+   "start": 40.64,
+   "end": 41.04
+  },
+  {
+   "text": "They",
+   "start": 41.92,
+   "end": 42.15
+  },
+  {
+   "text": "fire",
+   "start": 42.16,
+   "end": 42.71
+  },
+  {
+   "text": "at",
+   "start": 42.72,
+   "end": 42.95
+  },
+  {
+   "text": "her",
+   "start": 42.96,
+   "end": 43.2
+  },
+  {
+   "text": "eleven",
+   "start": 43.2,
+   "end": 44.23
+  },
+  {
+   "text": "times.",
+   "start": 44.24,
+   "end": 44.37
+  },
+  {
+   "text": "But",
+   "start": 45.6,
+   "end": 45.82
+  },
+  {
+   "text": "the",
+   "start": 45.84,
+   "end": 46.07
+  },
+  {
+   "text": "alarm",
+   "start": 46.08,
+   "end": 46.63
+  },
+  {
+   "text": "spreads.",
+   "start": 46.64,
+   "end": 47.24
+  },
+  {
+   "text": "Staff",
+   "start": 47.76,
+   "end": 48.31
+  },
+  {
+   "text": "slam",
+   "start": 48.32,
+   "end": 48.81
+  },
+  {
+   "text": "every",
+   "start": 48.96,
+   "end": 49.27
+  },
+  {
+   "text": "door",
+   "start": 49.28,
+   "end": 49.75
+  },
+  {
+   "text": "shut,",
+   "start": 49.76,
+   "end": 50.11
+  },
+  {
+   "text": "with",
+   "start": 50.32,
+   "end": 50.55
+  },
+  {
+   "text": "over",
+   "start": 50.56,
+   "end": 50.79
+  },
+  {
+   "text": "a",
+   "start": 50.8,
+   "end": 51.03
+  },
+  {
+   "text": "hundred",
+   "start": 51.04,
+   "end": 51.44
+  },
+  {
+   "text": "MPs",
+   "start": 51.52,
+   "end": 52.31
+  },
+  {
+   "text": "inside.",
+   "start": 52.32,
+   "end": 52.69
+  },
+  {
+   "text": "For",
+   "start": 53.68,
+   "end": 53.91
+  },
+  {
+   "text": "thirty",
+   "start": 53.92,
+   "end": 54.47
+  },
+  {
+   "text": "minutes,",
+   "start": 54.48,
+   "end": 54.87
+  },
+  {
+   "text": "the",
+   "start": 55.28,
+   "end": 55.43
+  },
+  {
+   "text": "guards",
+   "start": 55.44,
+   "end": 55.97
+  },
+  {
+   "text": "hold",
+   "start": 56.08,
+   "end": 56.55
+  },
+  {
+   "text": "the",
+   "start": 56.56,
+   "end": 56.79
+  },
+  {
+   "text": "line.",
+   "start": 56.8,
+   "end": 57.09
+  },
+  {
+   "text": "All",
+   "start": 58.24,
+   "end": 58.55
+  },
+  {
+   "text": "five",
+   "start": 58.56,
+   "end": 58.95
+  },
+  {
+   "text": "attackers",
+   "start": 58.96,
+   "end": 59.68
+  },
+  {
+   "text": "die.",
+   "start": 59.68,
+   "end": 60.57
+  },
+  {
+   "text": "So",
+   "start": 60.64,
+   "end": 60.87
+  },
+  {
+   "text": "do",
+   "start": 60.88,
+   "end": 61.01
+  },
+  {
+   "text": "eight",
+   "start": 61.12,
+   "end": 61.52
+  },
+  {
+   "text": "guards",
+   "start": 61.52,
+   "end": 61.96
+  },
+  {
+   "text": "and",
+   "start": 62.24,
+   "end": 62.55
+  },
+  {
+   "text": "a",
+   "start": 62.56,
+   "end": 62.71
+  },
+  {
+   "text": "gardener.",
+   "start": 62.72,
+   "end": 63.25
+  },
+  {
+   "text": "Kamlesh",
+   "start": 63.25,
+   "end": 65.191
+  },
+  {
+   "text": "Kumari",
+   "start": 65.36,
+   "end": 65.91
+  },
+  {
+   "text": "was",
+   "start": 65.92,
+   "end": 66.08
+  },
+  {
+   "text": "awarded",
+   "start": 66.08,
+   "end": 66.4
+  },
+  {
+   "text": "the",
+   "start": 66.4,
+   "end": 66.55
+  },
+  {
+   "text": "Ashoka",
+   "start": 66.56,
+   "end": 67.19
+  },
+  {
+   "text": "Chakra.",
+   "start": 67.2,
+   "end": 67.64
+  },
+  {
+   "text": "The",
+   "start": 69.2,
+   "end": 69.43
+  },
+  {
+   "text": "doors",
+   "start": 69.44,
+   "end": 70.0
+  },
+  {
+   "text": "held,",
+   "start": 70.0,
+   "end": 70.37
+  },
+  {
+   "text": "because",
+   "start": 71.52,
+   "end": 71.83
+  },
+  {
+   "text": "she",
+   "start": 71.84,
+   "end": 72.15
+  },
+  {
+   "text": "ran.",
+   "start": 72.16,
+   "end": 72.76
+  }
+ ],
+ "heard": "They shot her 11 times. But by then, she had already raised the alarm. December 13th, 2001, 25 years ago today. A white ambassador car with a red beacon and a fake home ministry sticker drives into India's parliament. Inside five men, rifles, grenades, and explosives. CRPF Constable Kumlesh Kumari senses something is wrong. She runs to seal her gate and raises the alarm. They fire at her 11 times but the alarm spreads. Staff slam every door shut with over a hundred MPs inside. For thirty minutes, the guards hold the line. All five attackers die. So do eight guards and a gardener. Kumlesh Kumari was awarded the Ashoka Chakra. The doors held because she ran.",
+ "missed": 2
+}
