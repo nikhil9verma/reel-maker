@@ -1,0 +1,2563 @@
+{
+  "id": "amundsen",
+  "fps": 30,
+  "duration": 56.666666666666664,
+  "words": [
+    {
+      "text": "At",
+      "start": 0.165,
+      "end": 0.392
+    },
+    {
+      "text": "the",
+      "start": 0.412,
+      "end": 0.577
+    },
+    {
+      "text": "South",
+      "start": 0.577,
+      "end": 1.062
+    },
+    {
+      "text": "Pole,",
+      "start": 1.072,
+      "end": 1.649
+    },
+    {
+      "text": "he",
+      "start": 1.76,
+      "end": 1.925
+    },
+    {
+      "text": "left",
+      "start": 1.925,
+      "end": 2.327
+    },
+    {
+      "text": "a",
+      "start": 2.337,
+      "end": 2.574
+    },
+    {
+      "text": "tent,",
+      "start": 2.585,
+      "end": 2.976
+    },
+    {
+      "text": "and",
+      "start": 3.07,
+      "end": 3.268
+    },
+    {
+      "text": "inside",
+      "start": 3.278,
+      "end": 3.845
+    },
+    {
+      "text": "it,",
+      "start": 3.856,
+      "end": 3.99
+    },
+    {
+      "text": "a",
+      "start": 4.078,
+      "end": 4.299
+    },
+    {
+      "text": "letter",
+      "start": 4.299,
+      "end": 4.814
+    },
+    {
+      "text": "for",
+      "start": 4.912,
+      "end": 5.142
+    },
+    {
+      "text": "the",
+      "start": 5.153,
+      "end": 5.318
+    },
+    {
+      "text": "man",
+      "start": 5.318,
+      "end": 5.637
+    },
+    {
+      "text": "who",
+      "start": 5.647,
+      "end": 5.812
+    },
+    {
+      "text": "would",
+      "start": 5.812,
+      "end": 6.049
+    },
+    {
+      "text": "arrive",
+      "start": 6.06,
+      "end": 6.802
+    },
+    {
+      "text": "second.",
+      "start": 6.802,
+      "end": 7.194
+    },
+    {
+      "text": "December",
+      "start": 7.585,
+      "end": 8.234
+    },
+    {
+      "text": "14th,",
+      "start": 8.244,
+      "end": 9.162
+    },
+    {
+      "text": "1911.",
+      "start": 9.399,
+      "end": 10.327
+    },
+    {
+      "text": "Five",
+      "start": 10.622,
+      "end": 11.024
+    },
+    {
+      "text": "Norwegians",
+      "start": 11.034,
+      "end": 11.931
+    },
+    {
+      "text": "on",
+      "start": 11.941,
+      "end": 12.096
+    },
+    {
+      "text": "skis",
+      "start": 12.106,
+      "end": 12.848
+    },
+    {
+      "text": "reach",
+      "start": 12.848,
+      "end": 13.168
+    },
+    {
+      "text": "the",
+      "start": 13.178,
+      "end": 13.333
+    },
+    {
+      "text": "bottom",
+      "start": 13.343,
+      "end": 13.838
+    },
+    {
+      "text": "of",
+      "start": 13.838,
+      "end": 14.075
+    },
+    {
+      "text": "the",
+      "start": 14.086,
+      "end": 14.24
+    },
+    {
+      "text": "world.",
+      "start": 14.251,
+      "end": 14.732
+    },
+    {
+      "text": "Roald",
+      "start": 14.742,
+      "end": 15.237
+    },
+    {
+      "text": "Amundsen",
+      "start": 15.237,
+      "end": 16.082
+    },
+    {
+      "text": "plants",
+      "start": 16.227,
+      "end": 16.711
+    },
+    {
+      "text": "the",
+      "start": 16.722,
+      "end": 17.041
+    },
+    {
+      "text": "flag.",
+      "start": 17.052,
+      "end": 17.351
+    },
+    {
+      "text": "Racing",
+      "start": 17.578,
+      "end": 18.228
+    },
+    {
+      "text": "them",
+      "start": 18.238,
+      "end": 18.403
+    },
+    {
+      "text": "is",
+      "start": 18.482,
+      "end": 18.591
+    },
+    {
+      "text": "a",
+      "start": 18.591,
+      "end": 18.745
+    },
+    {
+      "text": "British",
+      "start": 18.756,
+      "end": 19.209
+    },
+    {
+      "text": "team,",
+      "start": 19.251,
+      "end": 19.653
+    },
+    {
+      "text": "led",
+      "start": 19.752,
+      "end": 19.936
+    },
+    {
+      "text": "by",
+      "start": 19.946,
+      "end": 20.194
+    },
+    {
+      "text": "Robert",
+      "start": 20.194,
+      "end": 20.678
+    },
+    {
+      "text": "Falcon",
+      "start": 20.689,
+      "end": 21.338
+    },
+    {
+      "text": "Scott.",
+      "start": 21.348,
+      "end": 21.658
+    },
+    {
+      "text": "Amundsen",
+      "start": 21.955,
+      "end": 22.852
+    },
+    {
+      "text": "bet",
+      "start": 22.862,
+      "end": 23.274
+    },
+    {
+      "text": "everything",
+      "start": 23.274,
+      "end": 23.594
+    },
+    {
+      "text": "on",
+      "start": 23.604,
+      "end": 23.852
+    },
+    {
+      "text": "dogs.",
+      "start": 23.934,
+      "end": 24.491
+    },
+    {
+      "text": "Fifty-two",
+      "start": 24.709,
+      "end": 25.689
+    },
+    {
+      "text": "set",
+      "start": 25.699,
+      "end": 26.101
+    },
+    {
+      "text": "out.",
+      "start": 26.111,
+      "end": 26.153
+    },
+    {
+      "text": "Only",
+      "start": 26.332,
+      "end": 26.734
+    },
+    {
+      "text": "seventeen",
+      "start": 26.744,
+      "end": 27.476
+    },
+    {
+      "text": "reached",
+      "start": 27.476,
+      "end": 27.941
+    },
+    {
+      "text": "the",
+      "start": 27.981,
+      "end": 28.136
+    },
+    {
+      "text": "pole.",
+      "start": 28.146,
+      "end": 28.476
+    },
+    {
+      "text": "The",
+      "start": 28.642,
+      "end": 28.972
+    },
+    {
+      "text": "rest",
+      "start": 28.972,
+      "end": 29.281
+    },
+    {
+      "text": "became",
+      "start": 29.366,
+      "end": 29.996
+    },
+    {
+      "text": "food.",
+      "start": 29.996,
+      "end": 30.346
+    },
+    {
+      "text": "Before",
+      "start": 30.653,
+      "end": 31.065
+    },
+    {
+      "text": "heading",
+      "start": 31.065,
+      "end": 31.467
+    },
+    {
+      "text": "home,",
+      "start": 31.477,
+      "end": 31.797
+    },
+    {
+      "text": "he",
+      "start": 31.881,
+      "end": 31.881
+    },
+    {
+      "text": "pitches",
+      "start": 31.995,
+      "end": 32.572
+    },
+    {
+      "text": "a",
+      "start": 32.572,
+      "end": 32.737
+    },
+    {
+      "text": "small",
+      "start": 32.737,
+      "end": 33.139
+    },
+    {
+      "text": "tent.",
+      "start": 33.149,
+      "end": 33.438
+    },
+    {
+      "text": "Inside:",
+      "start": 33.638,
+      "end": 34.308
+    },
+    {
+      "text": "a",
+      "start": 34.405,
+      "end": 34.405
+    },
+    {
+      "text": "letter",
+      "start": 34.501,
+      "end": 34.821
+    },
+    {
+      "text": "for",
+      "start": 34.831,
+      "end": 35.068
+    },
+    {
+      "text": "Scott,",
+      "start": 35.078,
+      "end": 35.48
+    },
+    {
+      "text": "and",
+      "start": 35.571,
+      "end": 35.571
+    },
+    {
+      "text": "one",
+      "start": 35.657,
+      "end": 35.904
+    },
+    {
+      "text": "for",
+      "start": 35.904,
+      "end": 36.069
+    },
+    {
+      "text": "the",
+      "start": 36.069,
+      "end": 36.152
+    },
+    {
+      "text": "King",
+      "start": 36.234,
+      "end": 36.471
+    },
+    {
+      "text": "of",
+      "start": 36.481,
+      "end": 36.636
+    },
+    {
+      "text": "Norway.",
+      "start": 36.646,
+      "end": 37.162
+    },
+    {
+      "text": "If",
+      "start": 37.332,
+      "end": 37.516
+    },
+    {
+      "text": "we",
+      "start": 37.527,
+      "end": 37.764
+    },
+    {
+      "text": "die",
+      "start": 37.774,
+      "end": 38.176
+    },
+    {
+      "text": "on",
+      "start": 38.187,
+      "end": 38.341
+    },
+    {
+      "text": "the",
+      "start": 38.352,
+      "end": 38.558
+    },
+    {
+      "text": "way",
+      "start": 38.599,
+      "end": 38.836
+    },
+    {
+      "text": "back,",
+      "start": 38.846,
+      "end": 38.97
+    },
+    {
+      "text": "please",
+      "start": 39.055,
+      "end": 39.381
+    },
+    {
+      "text": "deliver",
+      "start": 39.392,
+      "end": 40.216
+    },
+    {
+      "text": "this.",
+      "start": 40.216,
+      "end": 40.268
+    },
+    {
+      "text": "Thirty-four",
+      "start": 40.381,
+      "end": 41.254
+    },
+    {
+      "text": "days",
+      "start": 41.264,
+      "end": 41.676
+    },
+    {
+      "text": "later,",
+      "start": 41.676,
+      "end": 42.037
+    },
+    {
+      "text": "Scott",
+      "start": 42.222,
+      "end": 42.789
+    },
+    {
+      "text": "arrives.",
+      "start": 42.799,
+      "end": 43.232
+    },
+    {
+      "text": "He",
+      "start": 43.395,
+      "end": 43.436
+    },
+    {
+      "text": "sees",
+      "start": 43.56,
+      "end": 43.962
+    },
+    {
+      "text": "the",
+      "start": 43.972,
+      "end": 44.127
+    },
+    {
+      "text": "Norwegian",
+      "start": 44.137,
+      "end": 44.962
+    },
+    {
+      "text": "flag.",
+      "start": 44.962,
+      "end": 45.292
+    },
+    {
+      "text": "Then",
+      "start": 45.454,
+      "end": 45.765
+    },
+    {
+      "text": "the",
+      "start": 45.775,
+      "end": 46.012
+    },
+    {
+      "text": "tent.",
+      "start": 46.023,
+      "end": 46.28
+    },
+    {
+      "text": "He",
+      "start": 46.437,
+      "end": 46.647
+    },
+    {
+      "text": "takes",
+      "start": 46.647,
+      "end": 47.132
+    },
+    {
+      "text": "the",
+      "start": 47.142,
+      "end": 47.39
+    },
+    {
+      "text": "letter.",
+      "start": 47.39,
+      "end": 47.565
+    },
+    {
+      "text": "Amundsen",
+      "start": 47.738,
+      "end": 48.486
+    },
+    {
+      "text": "makes",
+      "start": 48.516,
+      "end": 48.754
+    },
+    {
+      "text": "it",
+      "start": 48.764,
+      "end": 48.919
+    },
+    {
+      "text": "home.",
+      "start": 49.011,
+      "end": 49.104
+    },
+    {
+      "text": "Scott",
+      "start": 49.393,
+      "end": 49.836
+    },
+    {
+      "text": "and",
+      "start": 49.97,
+      "end": 50.125
+    },
+    {
+      "text": "his",
+      "start": 50.135,
+      "end": 50.259
+    },
+    {
+      "text": "four",
+      "start": 50.3,
+      "end": 50.712
+    },
+    {
+      "text": "men",
+      "start": 50.712,
+      "end": 50.877
+    },
+    {
+      "text": "never",
+      "start": 50.982,
+      "end": 51.273
+    },
+    {
+      "text": "do.",
+      "start": 51.428,
+      "end": 51.469
+    },
+    {
+      "text": "And",
+      "start": 51.663,
+      "end": 51.852
+    },
+    {
+      "text": "that",
+      "start": 51.862,
+      "end": 51.965
+    },
+    {
+      "text": "tent",
+      "start": 52.109,
+      "end": 52.491
+    },
+    {
+      "text": "is",
+      "start": 52.584,
+      "end": 52.781
+    },
+    {
+      "text": "still",
+      "start": 52.792,
+      "end": 53.287
+    },
+    {
+      "text": "down",
+      "start": 53.287,
+      "end": 53.606
+    },
+    {
+      "text": "there,",
+      "start": 53.616,
+      "end": 53.658
+    },
+    {
+      "text": "buried",
+      "start": 53.747,
+      "end": 54.225
+    },
+    {
+      "text": "under",
+      "start": 54.303,
+      "end": 54.545
+    },
+    {
+      "text": "a",
+      "start": 54.556,
+      "end": 54.71
+    },
+    {
+      "text": "century",
+      "start": 54.721,
+      "end": 55.205
+    },
+    {
+      "text": "of",
+      "start": 55.38,
+      "end": 55.535
+    },
+    {
+      "text": "snow.",
+      "start": 55.545,
+      "end": 55.782
+    }
+  ],
+  "keywords": [
+    "South",
+    "Pole,",
+    "tent,",
+    "letter",
+    "second.",
+    "December",
+    "14th,",
+    "1911.",
+    "Five",
+    "Norwegians",
+    "skis",
+    "bottom",
+    "world.",
+    "Roald",
+    "Amundsen",
+    "flag.",
+    "British",
+    "Robert",
+    "Falcon",
+    "Scott.",
+    "dogs.",
+    "Fifty-two",
+    "seventeen",
+    "pole.",
+    "food.",
+    "small",
+    "tent.",
+    "letter",
+    "Scott,",
+    "King",
+    "Norway.",
+    "die",
+    "deliver",
+    "Thirty-four",
+    "days",
+    "Scott",
+    "Norwegian",
+    "flag.",
+    "tent.",
+    "letter.",
+    "home.",
+    "four",
+    "never",
+    "tent",
+    "buried",
+    "century",
+    "snow."
+  ],
+  "keywordsAlt": [
+    "left",
+    "inside",
+    "arrive",
+    "reach",
+    "plants",
+    "Racing",
+    "team,",
+    "bet",
+    "everything",
+    "rest",
+    "pitches",
+    "back,",
+    "arrives.",
+    "sees",
+    "takes",
+    "makes",
+    "still"
+  ],
+  "cast": {
+    "amundsen": {
+      "name": "Roald Amundsen",
+      "role": "NORWAY",
+      "skin": "#F0C8A8",
+      "outfit": "#8A6A44",
+      "outfitDark": "#5E4A2E",
+      "trim": "#E8E4DA",
+      "eyeColor": "#2B2B33",
+      "headgear": "ushanka",
+      "headgearColor": "#6A5A48",
+      "hair": "short",
+      "hairColor": "#B8B2A0",
+      "beard": "none",
+      "height": 1.02
+    },
+    "nor": {
+      "name": "Norwegian",
+      "skin": "#F0C8A8",
+      "outfit": "#7A6A52",
+      "outfitDark": "#5A4A36",
+      "trim": "#E8E4DA",
+      "eyeColor": "#2B2B33",
+      "headgear": "ushanka",
+      "headgearColor": "#5A4A3E",
+      "hair": "short",
+      "hairColor": "#C9A86A",
+      "beard": "short",
+      "height": 0.98
+    },
+    "scott": {
+      "name": "Robert Falcon Scott",
+      "role": "BRITAIN",
+      "skin": "#F0C8A8",
+      "outfit": "#4E5A6E",
+      "outfitDark": "#34404E",
+      "trim": "#E8E4DA",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#C9C3B4",
+      "hair": "short",
+      "hairColor": "#6A4A2A",
+      "beard": "stubble",
+      "height": 1
+    },
+    "brit": {
+      "name": "British explorer",
+      "skin": "#F0C8A8",
+      "outfit": "#6E7A8A",
+      "outfitDark": "#4E5A6E",
+      "trim": "#E8E4DA",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#C9C3B4",
+      "hair": "short",
+      "hairColor": "#8A6A3A",
+      "beard": "short",
+      "height": 0.98
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "At the South Pole, he left a tent, and inside it, a letter for the man who would arrive second.",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1080
+        ]
+      },
+      "objects": [
+        {
+          "kind": "polartent",
+          "x": 640,
+          "y": 1330,
+          "scale": 1.15,
+          "fireOnWord": "letter"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amundsen",
+          "x": 230,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "skeptical",
+              "onWord": "second."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE SOUTH POLE",
+          "title": "A TENT AND A LETTER",
+          "onWord": "Pole,",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "stamp": {
+        "text": "FOR THE MAN WHO CAME SECOND",
+        "onWord": "second.",
+        "y": 470,
+        "qa": "said as \"the man who would arrive second\""
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -16,
+          "at": 0
+        },
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -12,
+          "onWord": "letter"
+        },
+        {
+          "sfx": "record-scratch",
+          "gainDb": -14,
+          "onWord": "second."
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 7.465,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.165,
+          "end": 0.392
+        },
+        {
+          "text": "the",
+          "start": 0.412,
+          "end": 0.577
+        },
+        {
+          "text": "South",
+          "start": 0.577,
+          "end": 1.062
+        },
+        {
+          "text": "Pole,",
+          "start": 1.072,
+          "end": 1.649
+        },
+        {
+          "text": "he",
+          "start": 1.76,
+          "end": 1.925
+        },
+        {
+          "text": "left",
+          "start": 1.925,
+          "end": 2.327
+        },
+        {
+          "text": "a",
+          "start": 2.337,
+          "end": 2.574
+        },
+        {
+          "text": "tent,",
+          "start": 2.585,
+          "end": 2.976
+        },
+        {
+          "text": "and",
+          "start": 3.07,
+          "end": 3.268
+        },
+        {
+          "text": "inside",
+          "start": 3.278,
+          "end": 3.845
+        },
+        {
+          "text": "it,",
+          "start": 3.856,
+          "end": 3.99
+        },
+        {
+          "text": "a",
+          "start": 4.078,
+          "end": 4.299
+        },
+        {
+          "text": "letter",
+          "start": 4.299,
+          "end": 4.814
+        },
+        {
+          "text": "for",
+          "start": 4.912,
+          "end": 5.142
+        },
+        {
+          "text": "the",
+          "start": 5.153,
+          "end": 5.318
+        },
+        {
+          "text": "man",
+          "start": 5.318,
+          "end": 5.637
+        },
+        {
+          "text": "who",
+          "start": 5.647,
+          "end": 5.812
+        },
+        {
+          "text": "would",
+          "start": 5.812,
+          "end": 6.049
+        },
+        {
+          "text": "arrive",
+          "start": 6.06,
+          "end": 6.802
+        },
+        {
+          "text": "second.",
+          "start": 6.802,
+          "end": 7.194
+        }
+      ],
+      "t": {
+        "label:0": 1.072,
+        "stamp": 6.802,
+        "react:0:0": 6.802,
+        "fire:0": 4.299
+      }
+    },
+    {
+      "id": "pole",
+      "narration": "December 14th, 1911. Five Norwegians on skis reach the bottom of the world. Roald Amundsen plants the flag.",
+      "transition": "ink",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "x": 560,
+          "y": 1150,
+          "variant": "no",
+          "scale": 0.9,
+          "onWord": "plants",
+          "enter": "rise"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "nor",
+          "x": 110,
+          "y": 1330,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 170,
+          "scale": 0.8,
+          "facing": "right",
+          "expression": "relieved"
+        },
+        {
+          "who": "nor",
+          "x": 800,
+          "y": 1330,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 170,
+          "scale": 0.8,
+          "facing": "left",
+          "expression": "relieved"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amundsen",
+          "x": 420,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "arms-up",
+              "onWord": "plants"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 14TH",
+          "title": "1911",
+          "onWord": "December",
+          "hold": 2.4,
+          "y": 370
+        },
+        {
+          "kicker": "LEADER OF THE NORWEGIANS",
+          "title": "ROALD AMUNDSEN",
+          "onWord": "Roald",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "stamp": {
+        "text": "5 NORWEGIANS",
+        "onWord": "Five",
+        "y": 600
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Five"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "plants"
+        },
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -14,
+          "onWord": "flag."
+        }
+      ],
+      "delivery": "normal",
+      "start": 7.465,
+      "end": 17.458,
+      "words": [
+        {
+          "text": "December",
+          "start": 7.585,
+          "end": 8.234
+        },
+        {
+          "text": "14th,",
+          "start": 8.244,
+          "end": 9.162
+        },
+        {
+          "text": "1911.",
+          "start": 9.399,
+          "end": 10.327
+        },
+        {
+          "text": "Five",
+          "start": 10.622,
+          "end": 11.024
+        },
+        {
+          "text": "Norwegians",
+          "start": 11.034,
+          "end": 11.931
+        },
+        {
+          "text": "on",
+          "start": 11.941,
+          "end": 12.096
+        },
+        {
+          "text": "skis",
+          "start": 12.106,
+          "end": 12.848
+        },
+        {
+          "text": "reach",
+          "start": 12.848,
+          "end": 13.168
+        },
+        {
+          "text": "the",
+          "start": 13.178,
+          "end": 13.333
+        },
+        {
+          "text": "bottom",
+          "start": 13.343,
+          "end": 13.838
+        },
+        {
+          "text": "of",
+          "start": 13.838,
+          "end": 14.075
+        },
+        {
+          "text": "the",
+          "start": 14.086,
+          "end": 14.24
+        },
+        {
+          "text": "world.",
+          "start": 14.251,
+          "end": 14.732
+        },
+        {
+          "text": "Roald",
+          "start": 14.742,
+          "end": 15.237
+        },
+        {
+          "text": "Amundsen",
+          "start": 15.237,
+          "end": 16.082
+        },
+        {
+          "text": "plants",
+          "start": 16.227,
+          "end": 16.711
+        },
+        {
+          "text": "the",
+          "start": 16.722,
+          "end": 17.041
+        },
+        {
+          "text": "flag.",
+          "start": 17.052,
+          "end": 17.351
+        }
+      ],
+      "t": {
+        "label:0": 7.585,
+        "label:1": 14.742,
+        "stamp": 10.622,
+        "react:0:0": 16.227,
+        "obj:0": 16.227
+      }
+    },
+    {
+      "id": "scott",
+      "narration": "Racing them is a British team, led by Robert Falcon Scott.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "x": 880,
+          "y": 1150,
+          "variant": "uk",
+          "scale": 0.6
+        }
+      ],
+      "crowds": [
+        {
+          "who": "brit",
+          "x": 110,
+          "y": 1330,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 170,
+          "scale": 0.8,
+          "facing": "right",
+          "expression": "determined"
+        }
+      ],
+      "characters": [
+        {
+          "who": "scott",
+          "x": 560,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "determined",
+          "sweat": true
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE BRITISH TEAM",
+          "title": "ROBERT FALCON SCOTT",
+          "onWord": "Robert",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "RACING THEM",
+        "onWord": "Racing",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -16,
+          "at": 0
+        },
+        {
+          "sfx": "footsteps",
+          "gainDb": -14,
+          "onWord": "team,"
+        }
+      ],
+      "delivery": "tense",
+      "start": 17.458,
+      "end": 21.834999999999997,
+      "words": [
+        {
+          "text": "Racing",
+          "start": 17.578,
+          "end": 18.228
+        },
+        {
+          "text": "them",
+          "start": 18.238,
+          "end": 18.403
+        },
+        {
+          "text": "is",
+          "start": 18.482,
+          "end": 18.591
+        },
+        {
+          "text": "a",
+          "start": 18.591,
+          "end": 18.745
+        },
+        {
+          "text": "British",
+          "start": 18.756,
+          "end": 19.209
+        },
+        {
+          "text": "team,",
+          "start": 19.251,
+          "end": 19.653
+        },
+        {
+          "text": "led",
+          "start": 19.752,
+          "end": 19.936
+        },
+        {
+          "text": "by",
+          "start": 19.946,
+          "end": 20.194
+        },
+        {
+          "text": "Robert",
+          "start": 20.194,
+          "end": 20.678
+        },
+        {
+          "text": "Falcon",
+          "start": 20.689,
+          "end": 21.338
+        },
+        {
+          "text": "Scott.",
+          "start": 21.348,
+          "end": 21.658
+        }
+      ],
+      "t": {
+        "label:0": 20.194,
+        "punch": 17.578
+      }
+    },
+    {
+      "id": "dogs",
+      "narration": "Amundsen bet everything on dogs. Fifty-two set out. Only seventeen reached the pole. The rest became food.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08,
+        "shakeOnWord": "food."
+      },
+      "objects": [
+        {
+          "kind": "dogsled",
+          "x": 560,
+          "y": 1200,
+          "scale": 0.95,
+          "drift": 25
+        }
+      ],
+      "characters": [
+        {
+          "who": "amundsen",
+          "x": 200,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "rest"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "52 DOGS",
+        "onWord": "Fifty-two",
+        "y": 600
+      },
+      "labels": [
+        {
+          "kicker": "ONLY 17",
+          "title": "REACHED THE POLE",
+          "onWord": "seventeen",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Fifty-two"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "food."
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "rest"
+        }
+      ],
+      "delivery": "normal",
+      "pauseAfter": 0.2,
+      "start": 21.834999999999997,
+      "end": 30.532999999999998,
+      "words": [
+        {
+          "text": "Amundsen",
+          "start": 21.955,
+          "end": 22.852
+        },
+        {
+          "text": "bet",
+          "start": 22.862,
+          "end": 23.274
+        },
+        {
+          "text": "everything",
+          "start": 23.274,
+          "end": 23.594
+        },
+        {
+          "text": "on",
+          "start": 23.604,
+          "end": 23.852
+        },
+        {
+          "text": "dogs.",
+          "start": 23.934,
+          "end": 24.491
+        },
+        {
+          "text": "Fifty-two",
+          "start": 24.709,
+          "end": 25.689
+        },
+        {
+          "text": "set",
+          "start": 25.699,
+          "end": 26.101
+        },
+        {
+          "text": "out.",
+          "start": 26.111,
+          "end": 26.153
+        },
+        {
+          "text": "Only",
+          "start": 26.332,
+          "end": 26.734
+        },
+        {
+          "text": "seventeen",
+          "start": 26.744,
+          "end": 27.476
+        },
+        {
+          "text": "reached",
+          "start": 27.476,
+          "end": 27.941
+        },
+        {
+          "text": "the",
+          "start": 27.981,
+          "end": 28.136
+        },
+        {
+          "text": "pole.",
+          "start": 28.146,
+          "end": 28.476
+        },
+        {
+          "text": "The",
+          "start": 28.642,
+          "end": 28.972
+        },
+        {
+          "text": "rest",
+          "start": 28.972,
+          "end": 29.281
+        },
+        {
+          "text": "became",
+          "start": 29.366,
+          "end": 29.996
+        },
+        {
+          "text": "food.",
+          "start": 29.996,
+          "end": 30.346
+        }
+      ],
+      "t": {
+        "label:0": 26.744,
+        "stamp": 24.709,
+        "react:0:0": 28.972,
+        "shake": 29.996
+      }
+    },
+    {
+      "id": "tent",
+      "narration": "Before heading home, he pitches a small tent. Inside: a letter for Scott, and one for the King of Norway.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          600,
+          1080
+        ]
+      },
+      "objects": [
+        {
+          "kind": "polartent",
+          "x": 700,
+          "y": 1330,
+          "scale": 1,
+          "onWord": "pitches",
+          "enter": "pop",
+          "fireOnWord": "letter"
+        },
+        {
+          "kind": "letter",
+          "x": 340,
+          "y": 1000,
+          "scale": 0.4,
+          "onWord": "King",
+          "enter": "pop",
+          "text": "TO THE KING"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amundsen",
+          "x": 250,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "letter"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "A LETTER FOR SCOTT",
+          "title": "AND ONE FOR THE KING OF NORWAY",
+          "onWord": "King",
+          "hold": 2.8,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -14,
+          "onWord": "tent."
+        },
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -12,
+          "onWord": "letter"
+        },
+        {
+          "sfx": "scribble",
+          "gainDb": -14,
+          "onWord": "King"
+        }
+      ],
+      "delivery": "normal",
+      "start": 30.532999999999998,
+      "end": 37.212,
+      "words": [
+        {
+          "text": "Before",
+          "start": 30.653,
+          "end": 31.065
+        },
+        {
+          "text": "heading",
+          "start": 31.065,
+          "end": 31.467
+        },
+        {
+          "text": "home,",
+          "start": 31.477,
+          "end": 31.797
+        },
+        {
+          "text": "he",
+          "start": 31.881,
+          "end": 31.881
+        },
+        {
+          "text": "pitches",
+          "start": 31.995,
+          "end": 32.572
+        },
+        {
+          "text": "a",
+          "start": 32.572,
+          "end": 32.737
+        },
+        {
+          "text": "small",
+          "start": 32.737,
+          "end": 33.139
+        },
+        {
+          "text": "tent.",
+          "start": 33.149,
+          "end": 33.438
+        },
+        {
+          "text": "Inside:",
+          "start": 33.638,
+          "end": 34.308
+        },
+        {
+          "text": "a",
+          "start": 34.405,
+          "end": 34.405
+        },
+        {
+          "text": "letter",
+          "start": 34.501,
+          "end": 34.821
+        },
+        {
+          "text": "for",
+          "start": 34.831,
+          "end": 35.068
+        },
+        {
+          "text": "Scott,",
+          "start": 35.078,
+          "end": 35.48
+        },
+        {
+          "text": "and",
+          "start": 35.571,
+          "end": 35.571
+        },
+        {
+          "text": "one",
+          "start": 35.657,
+          "end": 35.904
+        },
+        {
+          "text": "for",
+          "start": 35.904,
+          "end": 36.069
+        },
+        {
+          "text": "the",
+          "start": 36.069,
+          "end": 36.152
+        },
+        {
+          "text": "King",
+          "start": 36.234,
+          "end": 36.471
+        },
+        {
+          "text": "of",
+          "start": 36.481,
+          "end": 36.636
+        },
+        {
+          "text": "Norway.",
+          "start": 36.646,
+          "end": 37.162
+        }
+      ],
+      "t": {
+        "label:0": 36.234,
+        "react:0:0": 34.501,
+        "obj:0": 31.995,
+        "fire:0": 34.501,
+        "obj:1": 36.234
+      }
+    },
+    {
+      "id": "ifwedie",
+      "narration": "If we die on the way back, please deliver this.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "color": "night",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "letter",
+          "x": 760,
+          "y": 1150,
+          "scale": 0.6,
+          "text": "TO SCOTT"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amundsen",
+          "x": 340,
+          "y": 1330,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "deliver"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "IF WE DIE...",
+        "onWord": "die",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -14,
+          "at": 0
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "die"
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.3,
+      "start": 37.212,
+      "end": 40.261,
+      "words": [
+        {
+          "text": "If",
+          "start": 37.332,
+          "end": 37.516
+        },
+        {
+          "text": "we",
+          "start": 37.527,
+          "end": 37.764
+        },
+        {
+          "text": "die",
+          "start": 37.774,
+          "end": 38.176
+        },
+        {
+          "text": "on",
+          "start": 38.187,
+          "end": 38.341
+        },
+        {
+          "text": "the",
+          "start": 38.352,
+          "end": 38.558
+        },
+        {
+          "text": "way",
+          "start": 38.599,
+          "end": 38.836
+        },
+        {
+          "text": "back,",
+          "start": 38.846,
+          "end": 38.97
+        },
+        {
+          "text": "please",
+          "start": 39.055,
+          "end": 39.381
+        },
+        {
+          "text": "deliver",
+          "start": 39.392,
+          "end": 40.216
+        },
+        {
+          "text": "this.",
+          "start": 40.216,
+          "end": 40.268
+        }
+      ],
+      "t": {
+        "punch": 37.774,
+        "react:0:0": 39.392
+      }
+    },
+    {
+      "id": "arrives",
+      "narration": "Thirty-four days later, Scott arrives. He sees the Norwegian flag. Then the tent.",
+      "transition": "whip",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          640,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "polartent",
+          "x": 780,
+          "y": 1330,
+          "scale": 0.9,
+          "onWord": "tent.",
+          "enter": "pop"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "brit",
+          "x": 90,
+          "y": 1330,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 150,
+          "scale": 0.75,
+          "facing": "right",
+          "expression": "shocked"
+        }
+      ],
+      "characters": [
+        {
+          "who": "scott",
+          "x": 420,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "flag."
+            },
+            {
+              "expression": "grief",
+              "onWord": "tent."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "34 DAYS LATER",
+        "onWord": "Thirty-four",
+        "y": 430
+      },
+      "punch": {
+        "text": "THE FLAG WAS ALREADY THERE",
+        "onWord": "flag.",
+        "y": 780,
+        "qa": "said as \"He sees the Norwegian flag\""
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -14,
+          "at": 0
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Thirty-four"
+        },
+        {
+          "sfx": "record-scratch",
+          "gainDb": -12,
+          "onWord": "flag."
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -14,
+          "onWord": "tent."
+        }
+      ],
+      "impactOnWord": "flag.",
+      "delivery": "weighty",
+      "start": 40.261,
+      "end": 46.317,
+      "words": [
+        {
+          "text": "Thirty-four",
+          "start": 40.381,
+          "end": 41.254
+        },
+        {
+          "text": "days",
+          "start": 41.264,
+          "end": 41.676
+        },
+        {
+          "text": "later,",
+          "start": 41.676,
+          "end": 42.037
+        },
+        {
+          "text": "Scott",
+          "start": 42.222,
+          "end": 42.789
+        },
+        {
+          "text": "arrives.",
+          "start": 42.799,
+          "end": 43.232
+        },
+        {
+          "text": "He",
+          "start": 43.395,
+          "end": 43.436
+        },
+        {
+          "text": "sees",
+          "start": 43.56,
+          "end": 43.962
+        },
+        {
+          "text": "the",
+          "start": 43.972,
+          "end": 44.127
+        },
+        {
+          "text": "Norwegian",
+          "start": 44.137,
+          "end": 44.962
+        },
+        {
+          "text": "flag.",
+          "start": 44.962,
+          "end": 45.292
+        },
+        {
+          "text": "Then",
+          "start": 45.454,
+          "end": 45.765
+        },
+        {
+          "text": "the",
+          "start": 45.775,
+          "end": 46.012
+        },
+        {
+          "text": "tent.",
+          "start": 46.023,
+          "end": 46.28
+        }
+      ],
+      "t": {
+        "stamp": 40.381,
+        "punch": 44.962,
+        "react:0:0": 44.962,
+        "react:0:1": 46.023,
+        "obj:0": 46.023,
+        "impact": 44.962,
+        "shake": 44.962
+      }
+    },
+    {
+      "id": "takes",
+      "narration": "He takes the letter.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "letter",
+          "x": 700,
+          "y": 1060,
+          "scale": 0.55,
+          "text": "TO THE KING"
+        }
+      ],
+      "characters": [
+        {
+          "who": "scott",
+          "x": 420,
+          "y": 1330,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "grief",
+          "pose": "hold"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -12,
+          "onWord": "takes"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "letter."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.3,
+      "start": 46.317,
+      "end": 47.618,
+      "words": [
+        {
+          "text": "He",
+          "start": 46.437,
+          "end": 46.647
+        },
+        {
+          "text": "takes",
+          "start": 46.647,
+          "end": 47.132
+        },
+        {
+          "text": "the",
+          "start": 47.142,
+          "end": 47.39
+        },
+        {
+          "text": "letter.",
+          "start": 47.39,
+          "end": 47.565
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "home",
+      "narration": "Amundsen makes it home. Scott and his four men never do.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "color": "night",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "crowds": [
+        {
+          "who": "brit",
+          "x": 420,
+          "y": 1330,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 150,
+          "scale": 0.75,
+          "facing": "left",
+          "expression": "grief"
+        }
+      ],
+      "characters": [
+        {
+          "who": "amundsen",
+          "x": 170,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "relieved",
+          "react": [
+            {
+              "expression": "sad",
+              "onWord": "never"
+            }
+          ]
+        },
+        {
+          "who": "scott",
+          "x": 920,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "grief",
+          "onWord": "Scott",
+          "enter": "pop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "SCOTT AND HIS 4 MEN",
+          "title": "NEVER MAKE IT HOME",
+          "onWord": "never",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -12,
+          "at": 0
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "never"
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.3,
+      "start": 47.618,
+      "end": 51.543,
+      "words": [
+        {
+          "text": "Amundsen",
+          "start": 47.738,
+          "end": 48.486
+        },
+        {
+          "text": "makes",
+          "start": 48.516,
+          "end": 48.754
+        },
+        {
+          "text": "it",
+          "start": 48.764,
+          "end": 48.919
+        },
+        {
+          "text": "home.",
+          "start": 49.011,
+          "end": 49.104
+        },
+        {
+          "text": "Scott",
+          "start": 49.393,
+          "end": 49.836
+        },
+        {
+          "text": "and",
+          "start": 49.97,
+          "end": 50.125
+        },
+        {
+          "text": "his",
+          "start": 50.135,
+          "end": 50.259
+        },
+        {
+          "text": "four",
+          "start": 50.3,
+          "end": 50.712
+        },
+        {
+          "text": "men",
+          "start": 50.712,
+          "end": 50.877
+        },
+        {
+          "text": "never",
+          "start": 50.982,
+          "end": 51.273
+        },
+        {
+          "text": "do.",
+          "start": 51.428,
+          "end": 51.469
+        }
+      ],
+      "t": {
+        "label:0": 50.982,
+        "react:0:0": 50.982,
+        "char:1": 49.393
+      }
+    },
+    {
+      "id": "buried",
+      "narration": "And that tent is still down there, buried under a century of snow.",
+      "transition": "whiteout",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "polartent",
+          "x": 540,
+          "y": 1420,
+          "scale": 0.8
+        },
+        {
+          "kind": "flag",
+          "x": 760,
+          "y": 1420,
+          "variant": "no",
+          "scale": 0.5
+        }
+      ],
+      "punch": {
+        "text": "STILL DOWN THERE",
+        "onWord": "still",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -12,
+          "at": 0
+        },
+        {
+          "sfx": "wind",
+          "gainDb": -8,
+          "onWord": "buried"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.543,
+      "end": 56.666666666666664,
+      "words": [
+        {
+          "text": "And",
+          "start": 51.663,
+          "end": 51.852
+        },
+        {
+          "text": "that",
+          "start": 51.862,
+          "end": 51.965
+        },
+        {
+          "text": "tent",
+          "start": 52.109,
+          "end": 52.491
+        },
+        {
+          "text": "is",
+          "start": 52.584,
+          "end": 52.781
+        },
+        {
+          "text": "still",
+          "start": 52.792,
+          "end": 53.287
+        },
+        {
+          "text": "down",
+          "start": 53.287,
+          "end": 53.606
+        },
+        {
+          "text": "there,",
+          "start": 53.616,
+          "end": 53.658
+        },
+        {
+          "text": "buried",
+          "start": 53.747,
+          "end": 54.225
+        },
+        {
+          "text": "under",
+          "start": 54.303,
+          "end": 54.545
+        },
+        {
+          "text": "a",
+          "start": 54.556,
+          "end": 54.71
+        },
+        {
+          "text": "century",
+          "start": 54.721,
+          "end": 55.205
+        },
+        {
+          "text": "of",
+          "start": 55.38,
+          "end": 55.535
+        },
+        {
+          "text": "snow.",
+          "start": 55.545,
+          "end": 55.782
+        }
+      ],
+      "t": {
+        "punch": 52.792
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "wind",
+      "at": 0,
+      "gainDb": -16
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 4.299,
+      "gainDb": -12
+    },
+    {
+      "file": "record-scratch",
+      "at": 6.802,
+      "gainDb": -14
+    },
+    {
+      "file": "wind",
+      "at": 7.465,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 10.622,
+      "gainDb": -12
+    },
+    {
+      "file": "thud",
+      "at": 16.227,
+      "gainDb": -10
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 17.052,
+      "gainDb": -14
+    },
+    {
+      "file": "wind",
+      "at": 17.458,
+      "gainDb": -16
+    },
+    {
+      "file": "footsteps",
+      "at": 19.251,
+      "gainDb": -14
+    },
+    {
+      "file": "wind",
+      "at": 21.834999999999997,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 24.709,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 28.972,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 29.996,
+      "gainDb": -10
+    },
+    {
+      "file": "wind",
+      "at": 30.532999999999998,
+      "gainDb": -18
+    },
+    {
+      "file": "pop",
+      "at": 33.149,
+      "gainDb": -14
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 34.501,
+      "gainDb": -12
+    },
+    {
+      "file": "scribble",
+      "at": 36.234,
+      "gainDb": -14
+    },
+    {
+      "file": "wind",
+      "at": 37.212,
+      "gainDb": -14
+    },
+    {
+      "file": "heartbeat",
+      "at": 37.774,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 40.261,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 40.381,
+      "gainDb": -12
+    },
+    {
+      "file": "record-scratch",
+      "at": 44.962,
+      "gainDb": -12
+    },
+    {
+      "file": "impact-boom",
+      "at": 46.023,
+      "gainDb": -14
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 46.647,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 47.39,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 47.618,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 50.982,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 51.543,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 53.747,
+      "gainDb": -8
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "tension-drone",
+      "from": "hook",
+      "to": "hook",
+      "gainDb": -19,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 7.465
+    },
+    {
+      "track": "wonder",
+      "from": "pole",
+      "to": "scott",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 7.465,
+      "end": 21.834999999999997
+    },
+    {
+      "track": "mountain",
+      "from": "dogs",
+      "to": "tent",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 21.834999999999997,
+      "end": 37.212
+    },
+    {
+      "track": "somber",
+      "from": "ifwedie",
+      "to": "buried",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 37.212,
+      "end": 56.666666666666664
+    }
+  ],
+  "audio": "reels/amundsen/mix.wav",
+  "showSafeArea": false
+}

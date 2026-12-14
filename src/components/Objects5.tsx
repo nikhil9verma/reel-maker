@@ -59,6 +59,10 @@ export const BOX5: Record<string, [number, number]> = {
   ironGate: [600, 460],
   cash: [360, 200],
   bigdoors: [640, 720],
+  jet: [520, 220],
+  polartent: [420, 460],
+  dogsled: [900, 260],
+  runway: [1080, 200],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -980,6 +984,117 @@ const BigDoors: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   );
 };
 
+/** Swept-wing jet fighter seen side-on, nose right. variant 'sabre' = silver F-86 with green tail band; default = small camouflage Folland Gnat with an IAF roundel. fireOnWord sets it smoking and burning. Box 520 x 220. */
+const Jet: React.FC<{t: number; fire?: number; sabre?: boolean}> = ({t, fire, sabre}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.3) : 0;
+  const body = sabre ? '#C9CED6' : '#7A8A5A';
+  const dark = sabre ? '#8A93A6' : '#55603E';
+  const sc = sabre ? 1 : 0.82;
+  return (
+    <g transform={`translate(${sabre ? 0 : 46} ${sabre ? 0 : 30}) scale(${sc})`}>
+      {k > 0 && [0, 1, 2, 3, 4].map((i) => {
+        const p = (t * 1.6 + i * 0.2) % 1;
+        return <circle key={i} cx={60 - p * 260} cy={110 - p * 40} r={18 + p * 40} fill="#4A4A52" opacity={0.7 * (1 - p) * k} />;
+      })}
+      <path d={`M 40 110 Q 40 ${sabre ? 80 : 86} 120 86 L 420 80 Q 500 90 510 110 Q 500 130 420 136 L 120 134 Q 40 134 40 110 Z`} fill={body} {...S} />
+      <path d="M 70 90 L 20 10 L 80 10 L 150 88 Z" fill={dark} {...S} strokeWidth={5} />
+      <path d="M 200 120 L 120 210 L 190 210 L 300 124 Z" fill={dark} {...S} strokeWidth={5} />
+      <path d="M 330 86 Q 360 50 410 70 L 420 84 Z" fill="#BFE3F0" {...S} strokeWidth={4} />
+      {sabre ? (
+        <g>
+          <ellipse cx={500} cy={110} rx={14} ry={20} fill="#2A2A33" stroke={INK} strokeWidth={4} />
+          <rect x={34} y={20} width={44} height={22} fill="#2F7A3E" stroke={INK} strokeWidth={3} />
+        </g>
+      ) : (
+        <g>
+          {[[150, 104, 0], [260, 116, 1]].map(([x, y, i]) => <path key={i} d={`M ${x} ${y} q 30 -12 60 0`} stroke="#9AA67A" strokeWidth={10} fill="none" />)}
+          <circle cx={230} cy={110} r={18} fill="#FF9933" stroke={INK} strokeWidth={3} />
+          <circle cx={230} cy={110} r={12} fill="#FFFFFF" />
+          <circle cx={230} cy={110} r={6} fill="#138808" />
+        </g>
+      )}
+      {k > 0 && (
+        <g opacity={k}>
+          {[0, 1, 2].map((i) => <path key={i} d={`M ${170 + i * 40} 90 q ${10 + Math.sin(t * 20 + i) * 8} ${-30 - i * 6} 0 ${-50 - i * 8} q -12 20 -20 40 Z`} fill={i % 2 ? '#FFB300' : '#E8461E'} stroke={INK} strokeWidth={3} />)}
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Small polar tent (dark canvas cone) with a flag on top (`variant` passed to the pennant colour: 'no' = Norway red). fireOnWord pulls a letter out of the door flap. Box 420 x 460. */
+const PolarTent: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.6) : 0;
+  const wave = Math.sin(t * 5) * 6;
+  return (
+    <g>
+      <path d="M 210 100 L 210 20" stroke={INK} strokeWidth={6} />
+      <path d={`M 210 22 L 300 ${30 + wave} L 300 ${80 + wave} L 210 76 Z`} fill="#BA0C2F" stroke={INK} strokeWidth={4} />
+      <path d={`M 236 22 L 236 76 M 210 46 L 300 ${52 + wave}`} stroke="#FFFFFF" strokeWidth={9} />
+      <path d={`M 236 22 L 236 76 M 210 46 L 300 ${52 + wave}`} stroke="#00205B" strokeWidth={4} />
+      <path d="M 210 100 L 40 440 L 380 440 Z" fill="#6A5A48" {...S} />
+      <path d="M 210 100 L 150 440 M 210 100 L 270 440" stroke="#4A3E30" strokeWidth={5} />
+      <path d="M 210 260 L 170 440 L 250 440 Z" fill="#2A2018" stroke={INK} strokeWidth={4} />
+      <ellipse cx={210} cy={446} rx={210} ry={16} fill="#EEF3F7" stroke={INK} strokeWidth={4} />
+      {k > 0 && (
+        <g transform={`translate(${210 + k * 60} ${400 - k * 140}) rotate(${-8 * k})`} opacity={k}>
+          <rect x={-50} y={-34} width={100} height={68} fill="#F4E7C8" stroke={INK} strokeWidth={4} />
+          <path d="M -50 -34 L 0 6 L 50 -34" fill="none" stroke={INK} strokeWidth={4} />
+          <circle cx={0} cy={10} r={10} fill="#C8323A" stroke={INK} strokeWidth={3} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Sledge pulled by a team of huskies, running right. Box 900 x 260. */
+const DogSled: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 20 200 L 260 200 Q 290 200 296 180" fill="none" stroke="#8A5E3A" strokeWidth={10} strokeLinecap="round" />
+    <rect x={40} y={120} width={210} height={70} rx={8} fill="#C9A86A" {...S} />
+    <path d="M 60 120 L 90 80 L 200 80 L 230 120" fill="#7A8A9A" {...S} strokeWidth={4} />
+    <path d="M 250 160 L 840 140" stroke={INK} strokeWidth={4} />
+    {[0, 1, 2, 3, 4, 5].map((i) => {
+      const x = 330 + i * 92 + (i % 2) * 6;
+      const b = Math.sin(t * 14 + i * 1.3) * 6;
+      return (
+        <g key={i} transform={`translate(${x} ${150 + b})`}>
+          <ellipse cx={0} cy={0} rx={38} ry={20} fill={i % 2 ? '#E8E4DA' : '#8A8F94'} stroke={INK} strokeWidth={4} />
+          <circle cx={34} cy={-18} r={16} fill={i % 2 ? '#E8E4DA' : '#8A8F94'} stroke={INK} strokeWidth={4} />
+          <path d="M 28 -34 l 4 -12 l 8 10 M 40 -32 l 6 -10 l 4 12" fill="#5A5248" stroke={INK} strokeWidth={3} />
+          <circle cx={40} cy={-20} r={3} fill={INK} />
+          <path d={`M -26 14 l ${-6 + b} 26 M -10 16 l ${6 - b} 26 M 14 16 l ${-6 - b} 26 M 26 14 l ${6 + b} 26`} stroke={INK} strokeWidth={6} strokeLinecap="round" />
+          <path d="M -36 -6 q -20 -20 -10 -30" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+        </g>
+      );
+    })}
+  </g>
+);
+
+/** Airfield runway strip with dashed centre line and a control tower. fireOnWord throws up bomb bursts and dust along it. Box 1080 x 200. */
+const Runway: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? t - fire : -1;
+  return (
+    <g>
+      <rect x={860} y={20} width={60} height={140} fill="#D8CDB8" {...S} strokeWidth={4} />
+      <rect x={840} y={0} width={100} height={40} rx={6} fill="#7EC3E0" {...S} strokeWidth={4} />
+      <path d="M 0 150 L 1080 150 L 1080 200 L 0 200 Z" fill="#5A5E62" {...S} />
+      <path d="M 20 175 H 1060" stroke="#F4F1EA" strokeWidth={6} strokeDasharray="40 30" />
+      {k >= 0 && [0, 1, 2].map((i) => {
+        const p = clamp((k - i * 0.35) / 1.2);
+        if (p <= 0) return null;
+        return (
+          <g key={i} transform={`translate(${200 + i * 300} 160)`} opacity={1 - p * 0.6}>
+            <circle r={40 + p * 110} fill="#C9B48A" opacity={0.75} />
+            <circle r={(40 + p * 110) * 0.6} cy={-20} fill="#E8D6B4" opacity={0.8} />
+            {p < 0.3 && <circle r={60} fill="#FFB300" stroke={INK} strokeWidth={4} />}
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -1069,6 +1184,14 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <Cash t={t} />;
     case 'bigdoors':
       return <BigDoors t={t} fire={fire} />;
+    case 'jet':
+      return <Jet t={t} fire={fire} sabre={o.variant === 'sabre'} />;
+    case 'polartent':
+      return <PolarTent t={t} fire={fire} />;
+    case 'dogsled':
+      return <DogSled t={t} />;
+    case 'runway':
+      return <Runway t={t} fire={fire} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

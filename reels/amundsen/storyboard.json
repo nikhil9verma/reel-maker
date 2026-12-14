@@ -1,0 +1,942 @@
+{
+ "id": "amundsen",
+ "title": "The letter at the South Pole",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "South",
+  "Pole,",
+  "tent,",
+  "letter",
+  "second.",
+  "December",
+  "14th,",
+  "1911.",
+  "Five",
+  "Norwegians",
+  "skis",
+  "bottom",
+  "world.",
+  "Roald",
+  "Amundsen",
+  "flag.",
+  "British",
+  "Robert",
+  "Falcon",
+  "Scott.",
+  "dogs.",
+  "Fifty-two",
+  "seventeen",
+  "pole.",
+  "food.",
+  "small",
+  "tent.",
+  "letter",
+  "Scott,",
+  "King",
+  "Norway.",
+  "die",
+  "deliver",
+  "Thirty-four",
+  "days",
+  "Scott",
+  "Norwegian",
+  "flag.",
+  "tent.",
+  "letter.",
+  "home.",
+  "four",
+  "never",
+  "tent",
+  "buried",
+  "century",
+  "snow."
+ ],
+ "keywordsAlt": [
+  "left",
+  "inside",
+  "arrive",
+  "reach",
+  "plants",
+  "Racing",
+  "team,",
+  "bet",
+  "everything",
+  "rest",
+  "pitches",
+  "back,",
+  "arrives.",
+  "sees",
+  "takes",
+  "makes",
+  "still"
+ ],
+ "score": [
+  {
+   "track": "tension-drone",
+   "from": "hook",
+   "to": "hook",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "wonder",
+   "from": "pole",
+   "to": "scott",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mountain",
+   "from": "dogs",
+   "to": "tent",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "ifwedie",
+   "to": "buried",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "amundsen": {
+   "name": "Roald Amundsen",
+   "role": "NORWAY",
+   "skin": "#F0C8A8",
+   "outfit": "#8A6A44",
+   "outfitDark": "#5E4A2E",
+   "trim": "#E8E4DA",
+   "eyeColor": "#2B2B33",
+   "headgear": "ushanka",
+   "headgearColor": "#6A5A48",
+   "hair": "short",
+   "hairColor": "#B8B2A0",
+   "beard": "none",
+   "height": 1.02
+  },
+  "nor": {
+   "name": "Norwegian",
+   "skin": "#F0C8A8",
+   "outfit": "#7A6A52",
+   "outfitDark": "#5A4A36",
+   "trim": "#E8E4DA",
+   "eyeColor": "#2B2B33",
+   "headgear": "ushanka",
+   "headgearColor": "#5A4A3E",
+   "hair": "short",
+   "hairColor": "#C9A86A",
+   "beard": "short",
+   "height": 0.98
+  },
+  "scott": {
+   "name": "Robert Falcon Scott",
+   "role": "BRITAIN",
+   "skin": "#F0C8A8",
+   "outfit": "#4E5A6E",
+   "outfitDark": "#34404E",
+   "trim": "#E8E4DA",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#C9C3B4",
+   "hair": "short",
+   "hairColor": "#6A4A2A",
+   "beard": "stubble",
+   "height": 1.0
+  },
+  "brit": {
+   "name": "British explorer",
+   "skin": "#F0C8A8",
+   "outfit": "#6E7A8A",
+   "outfitDark": "#4E5A6E",
+   "trim": "#E8E4DA",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#C9C3B4",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "short",
+   "height": 0.98
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "At the South Pole, he left a tent, and inside it, a letter for the man who would arrive second.",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1080
+    ]
+   },
+   "objects": [
+    {
+     "kind": "polartent",
+     "x": 640,
+     "y": 1330,
+     "scale": 1.15,
+     "fireOnWord": "letter"
+    }
+   ],
+   "characters": [
+    {
+     "who": "amundsen",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "second."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE SOUTH POLE",
+     "title": "A TENT AND A LETTER",
+     "onWord": "Pole,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "FOR THE MAN WHO CAME SECOND",
+    "onWord": "second.",
+    "y": 470,
+    "qa": "said as \"the man who would arrive second\""
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -12,
+     "onWord": "letter"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "second."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "pole",
+   "narration": "December 14th, 1911. Five Norwegians on skis reach the bottom of the world. Roald Amundsen plants the flag.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 560,
+     "y": 1150,
+     "variant": "no",
+     "scale": 0.9,
+     "onWord": "plants",
+     "enter": "rise"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "nor",
+     "x": 110,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "relieved"
+    },
+    {
+     "who": "nor",
+     "x": 800,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "relieved"
+    }
+   ],
+   "characters": [
+    {
+     "who": "amundsen",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "plants"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 14TH",
+     "title": "1911",
+     "onWord": "December",
+     "hold": 2.4,
+     "y": 370
+    },
+    {
+     "kicker": "LEADER OF THE NORWEGIANS",
+     "title": "ROALD AMUNDSEN",
+     "onWord": "Roald",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "5 NORWEGIANS",
+    "onWord": "Five",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Five"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "plants"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "onWord": "flag."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "scott",
+   "narration": "Racing them is a British team, led by Robert Falcon Scott.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 880,
+     "y": 1150,
+     "variant": "uk",
+     "scale": 0.6
+    }
+   ],
+   "crowds": [
+    {
+     "who": "brit",
+     "x": 110,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "characters": [
+    {
+     "who": "scott",
+     "x": 560,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "sweat": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE BRITISH TEAM",
+     "title": "ROBERT FALCON SCOTT",
+     "onWord": "Robert",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "RACING THEM",
+    "onWord": "Racing",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "footsteps",
+     "gainDb": -14,
+     "onWord": "team,"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "dogs",
+   "narration": "Amundsen bet everything on dogs. Fifty-two set out. Only seventeen reached the pole. The rest became food.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08,
+    "shakeOnWord": "food."
+   },
+   "objects": [
+    {
+     "kind": "dogsled",
+     "x": 560,
+     "y": 1200,
+     "scale": 0.95,
+     "drift": 25
+    }
+   ],
+   "characters": [
+    {
+     "who": "amundsen",
+     "x": 200,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "rest"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "52 DOGS",
+    "onWord": "Fifty-two",
+    "y": 600
+   },
+   "labels": [
+    {
+     "kicker": "ONLY 17",
+     "title": "REACHED THE POLE",
+     "onWord": "seventeen",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Fifty-two"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "food."
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "rest"
+    }
+   ],
+   "delivery": "normal",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "tent",
+   "narration": "Before heading home, he pitches a small tent. Inside: a letter for Scott, and one for the King of Norway.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     600,
+     1080
+    ]
+   },
+   "objects": [
+    {
+     "kind": "polartent",
+     "x": 700,
+     "y": 1330,
+     "scale": 1.0,
+     "onWord": "pitches",
+     "enter": "pop",
+     "fireOnWord": "letter"
+    },
+    {
+     "kind": "letter",
+     "x": 340,
+     "y": 1000,
+     "scale": 0.4,
+     "onWord": "King",
+     "enter": "pop",
+     "text": "TO THE KING"
+    }
+   ],
+   "characters": [
+    {
+     "who": "amundsen",
+     "x": 250,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "letter"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A LETTER FOR SCOTT",
+     "title": "AND ONE FOR THE KING OF NORWAY",
+     "onWord": "King",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "tent."
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -12,
+     "onWord": "letter"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "King"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "ifwedie",
+   "narration": "If we die on the way back, please deliver this.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 760,
+     "y": 1150,
+     "scale": 0.6,
+     "text": "TO SCOTT"
+    }
+   ],
+   "characters": [
+    {
+     "who": "amundsen",
+     "x": 340,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "deliver"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "IF WE DIE...",
+    "onWord": "die",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -14,
+     "at": 0
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "die"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "arrives",
+   "narration": "Thirty-four days later, Scott arrives. He sees the Norwegian flag. Then the tent.",
+   "transition": "whip",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     640,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "polartent",
+     "x": 780,
+     "y": 1330,
+     "scale": 0.9,
+     "onWord": "tent.",
+     "enter": "pop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "brit",
+     "x": 90,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 150,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "shocked"
+    }
+   ],
+   "characters": [
+    {
+     "who": "scott",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "flag."
+      },
+      {
+       "expression": "grief",
+       "onWord": "tent."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "34 DAYS LATER",
+    "onWord": "Thirty-four",
+    "y": 430
+   },
+   "punch": {
+    "text": "THE FLAG WAS ALREADY THERE",
+    "onWord": "flag.",
+    "y": 780,
+    "qa": "said as \"He sees the Norwegian flag\""
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -14,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Thirty-four"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -12,
+     "onWord": "flag."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "tent."
+    }
+   ],
+   "impactOnWord": "flag.",
+   "delivery": "weighty"
+  },
+  {
+   "id": "takes",
+   "narration": "He takes the letter.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 700,
+     "y": 1060,
+     "scale": 0.55,
+     "text": "TO THE KING"
+    }
+   ],
+   "characters": [
+    {
+     "who": "scott",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "grief",
+     "pose": "hold"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -12,
+     "onWord": "takes"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "letter."
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "home",
+   "narration": "Amundsen makes it home. Scott and his four men never do.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "crowds": [
+    {
+     "who": "brit",
+     "x": 420,
+     "y": 1330,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 150,
+     "scale": 0.75,
+     "facing": "left",
+     "expression": "grief"
+    }
+   ],
+   "characters": [
+    {
+     "who": "amundsen",
+     "x": 170,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "relieved",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "never"
+      }
+     ]
+    },
+    {
+     "who": "scott",
+     "x": 920,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "grief",
+     "onWord": "Scott",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SCOTT AND HIS 4 MEN",
+     "title": "NEVER MAKE IT HOME",
+     "onWord": "never",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -12,
+     "at": 0
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "never"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "buried",
+   "narration": "And that tent is still down there, buried under a century of snow.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "polartent",
+     "x": 540,
+     "y": 1420,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 760,
+     "y": 1420,
+     "variant": "no",
+     "scale": 0.5
+    }
+   ],
+   "punch": {
+    "text": "STILL DOWN THERE",
+    "onWord": "still",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -12,
+     "at": 0
+    },
+    {
+     "sfx": "wind",
+     "gainDb": -8,
+     "onWord": "buried"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

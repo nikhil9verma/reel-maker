@@ -1,0 +1,652 @@
+[
+ {
+  "text": "One",
+  "start": 0.24,
+  "end": 0.64
+ },
+ {
+  "text": "Indian",
+  "start": 0.64,
+  "end": 1.36
+ },
+ {
+  "text": "pilot,",
+  "start": 1.36,
+  "end": 2.26
+ },
+ {
+  "text": "six",
+  "start": 2.48,
+  "end": 2.96
+ },
+ {
+  "text": "enemy",
+  "start": 2.96,
+  "end": 3.68
+ },
+ {
+  "text": "jets,",
+  "start": 3.68,
+  "end": 4.56
+ },
+ {
+  "text": "and",
+  "start": 4.56,
+  "end": 4.72
+ },
+ {
+  "text": "he",
+  "start": 4.72,
+  "end": 4.96
+ },
+ {
+  "text": "took",
+  "start": 4.96,
+  "end": 5.28
+ },
+ {
+  "text": "off",
+  "start": 5.28,
+  "end": 5.6
+ },
+ {
+  "text": "while",
+  "start": 5.6,
+  "end": 5.92
+ },
+ {
+  "text": "the",
+  "start": 5.92,
+  "end": 6.08
+ },
+ {
+  "text": "bombs",
+  "start": 6.08,
+  "end": 6.72
+ },
+ {
+  "text": "were",
+  "start": 6.72,
+  "end": 6.96
+ },
+ {
+  "text": "still",
+  "start": 6.96,
+  "end": 7.2
+ },
+ {
+  "text": "falling.",
+  "start": 7.2,
+  "end": 8.1
+ },
+ {
+  "text": "December",
+  "start": 8.24,
+  "end": 8.8
+ },
+ {
+  "text": "14th,",
+  "start": 8.8,
+  "end": 9.68
+ },
+ {
+  "text": "1971.",
+  "start": 9.68,
+  "end": 10.58
+ },
+ {
+  "text": "Srinagar",
+  "start": 11.44,
+  "end": 12.32
+ },
+ {
+  "text": "Air",
+  "start": 12.32,
+  "end": 12.56
+ },
+ {
+  "text": "Base,",
+  "start": 12.56,
+  "end": 12.96
+ },
+ {
+  "text": "Kashmir.",
+  "start": 12.96,
+  "end": 13.86
+ },
+ {
+  "text": "Six",
+  "start": 14.08,
+  "end": 14.48
+ },
+ {
+  "text": "Pakistani",
+  "start": 14.48,
+  "end": 15.36
+ },
+ {
+  "text": "saber",
+  "start": 15.36,
+  "end": 15.84
+ },
+ {
+  "text": "jets",
+  "start": 15.84,
+  "end": 16.24
+ },
+ {
+  "text": "dive",
+  "start": 16.24,
+  "end": 16.64
+ },
+ {
+  "text": "in,",
+  "start": 16.64,
+  "end": 17.12
+ },
+ {
+  "text": "bombing",
+  "start": 17.12,
+  "end": 17.6
+ },
+ {
+  "text": "the",
+  "start": 17.6,
+  "end": 17.76
+ },
+ {
+  "text": "runway.",
+  "start": 17.76,
+  "end": 18.56
+ },
+ {
+  "text": "Flying",
+  "start": 18.56,
+  "end": 19.04
+ },
+ {
+  "text": "Officer",
+  "start": 19.04,
+  "end": 19.44
+ },
+ {
+  "text": "Nirmal",
+  "start": 19.44,
+  "end": 20.08
+ },
+ {
+  "text": "Jeet",
+  "start": 20.08,
+  "end": 20.48
+ },
+ {
+  "text": "Singh",
+  "start": 20.48,
+  "end": 20.8
+ },
+ {
+  "text": "Sikhon",
+  "start": 20.8,
+  "end": 21.52
+ },
+ {
+  "text": "is",
+  "start": 21.52,
+  "end": 21.68
+ },
+ {
+  "text": "on",
+  "start": 21.68,
+  "end": 21.84
+ },
+ {
+  "text": "duty",
+  "start": 21.84,
+  "end": 22.32
+ },
+ {
+  "text": "in",
+  "start": 22.32,
+  "end": 22.48
+ },
+ {
+  "text": "a",
+  "start": 22.48,
+  "end": 22.64
+ },
+ {
+  "text": "tiny",
+  "start": 22.64,
+  "end": 23.04
+ },
+ {
+  "text": "gnat",
+  "start": 23.04,
+  "end": 23.6
+ },
+ {
+  "text": "fighter.",
+  "start": 23.6,
+  "end": 24.32
+ },
+ {
+  "text": "Dust",
+  "start": 24.32,
+  "end": 24.8
+ },
+ {
+  "text": "from",
+  "start": 24.8,
+  "end": 24.96
+ },
+ {
+  "text": "the",
+  "start": 24.96,
+  "end": 25.12
+ },
+ {
+  "text": "bombs",
+  "start": 25.12,
+  "end": 25.6
+ },
+ {
+  "text": "covers",
+  "start": 25.6,
+  "end": 26.0
+ },
+ {
+  "text": "the",
+  "start": 26.0,
+  "end": 26.16
+ },
+ {
+  "text": "runway.",
+  "start": 26.16,
+  "end": 26.88
+ },
+ {
+  "text": "He",
+  "start": 26.88,
+  "end": 27.04
+ },
+ {
+  "text": "can",
+  "start": 27.04,
+  "end": 27.28
+ },
+ {
+  "text": "barely",
+  "start": 27.28,
+  "end": 27.84
+ },
+ {
+  "text": "see.",
+  "start": 27.84,
+  "end": 28.48
+ },
+ {
+  "text": "He",
+  "start": 28.48,
+  "end": 28.8
+ },
+ {
+  "text": "takes",
+  "start": 28.8,
+  "end": 29.28
+ },
+ {
+  "text": "off",
+  "start": 29.28,
+  "end": 29.68
+ },
+ {
+  "text": "anyway.",
+  "start": 29.68,
+  "end": 30.56
+ },
+ {
+  "text": "His",
+  "start": 30.56,
+  "end": 30.8
+ },
+ {
+  "text": "leader",
+  "start": 30.8,
+  "end": 31.28
+ },
+ {
+  "text": "loses",
+  "start": 31.28,
+  "end": 31.68
+ },
+ {
+  "text": "sight",
+  "start": 31.68,
+  "end": 31.92
+ },
+ {
+  "text": "of",
+  "start": 31.92,
+  "end": 32.08
+ },
+ {
+  "text": "him.",
+  "start": 32.08,
+  "end": 32.48
+ },
+ {
+  "text": "Now",
+  "start": 32.48,
+  "end": 32.88
+ },
+ {
+  "text": "he",
+  "start": 32.88,
+  "end": 33.12
+ },
+ {
+  "text": "is",
+  "start": 33.12,
+  "end": 33.36
+ },
+ {
+  "text": "alone.",
+  "start": 33.36,
+  "end": 34.24
+ },
+ {
+  "text": "He",
+  "start": 34.24,
+  "end": 34.48
+ },
+ {
+  "text": "hits",
+  "start": 34.48,
+  "end": 34.88
+ },
+ {
+  "text": "one",
+  "start": 34.88,
+  "end": 35.12
+ },
+ {
+  "text": "saber",
+  "start": 35.12,
+  "end": 35.76
+ },
+ {
+  "text": "and",
+  "start": 35.76,
+  "end": 36.0
+ },
+ {
+  "text": "damages",
+  "start": 36.0,
+  "end": 36.72
+ },
+ {
+  "text": "another.",
+  "start": 36.72,
+  "end": 37.36
+ },
+ {
+  "text": "But",
+  "start": 37.36,
+  "end": 37.6
+ },
+ {
+  "text": "more",
+  "start": 37.6,
+  "end": 37.92
+ },
+ {
+  "text": "sabres",
+  "start": 37.92,
+  "end": 38.64
+ },
+ {
+  "text": "close",
+  "start": 38.64,
+  "end": 39.12
+ },
+ {
+  "text": "in",
+  "start": 39.12,
+  "end": 39.28
+ },
+ {
+  "text": "around",
+  "start": 39.28,
+  "end": 39.52
+ },
+ {
+  "text": "him.",
+  "start": 39.52,
+  "end": 39.92
+ },
+ {
+  "text": "His",
+  "start": 39.92,
+  "end": 40.16
+ },
+ {
+  "text": "gnat",
+  "start": 40.16,
+  "end": 40.64
+ },
+ {
+  "text": "is",
+  "start": 40.64,
+  "end": 40.8
+ },
+ {
+  "text": "hit.",
+  "start": 40.8,
+  "end": 41.44
+ },
+ {
+  "text": "He",
+  "start": 41.44,
+  "end": 41.6
+ },
+ {
+  "text": "tries",
+  "start": 41.6,
+  "end": 41.92
+ },
+ {
+  "text": "to",
+  "start": 41.92,
+  "end": 42.16
+ },
+ {
+  "text": "eject.",
+  "start": 42.16,
+  "end": 42.88
+ },
+ {
+  "text": "The",
+  "start": 42.88,
+  "end": 43.04
+ },
+ {
+  "text": "jet",
+  "start": 43.04,
+  "end": 43.44
+ },
+ {
+  "text": "goes",
+  "start": 43.44,
+  "end": 43.84
+ },
+ {
+  "text": "down",
+  "start": 43.84,
+  "end": 44.08
+ },
+ {
+  "text": "in",
+  "start": 44.08,
+  "end": 44.24
+ },
+ {
+  "text": "the",
+  "start": 44.24,
+  "end": 44.32
+ },
+ {
+  "text": "mountains.",
+  "start": 44.32,
+  "end": 45.12
+ },
+ {
+  "text": "He",
+  "start": 45.12,
+  "end": 45.28
+ },
+ {
+  "text": "was",
+  "start": 45.28,
+  "end": 45.52
+ },
+ {
+  "text": "26.",
+  "start": 45.52,
+  "end": 46.42
+ },
+ {
+  "text": "His",
+  "start": 46.72,
+  "end": 46.96
+ },
+ {
+  "text": "body",
+  "start": 46.96,
+  "end": 47.36
+ },
+ {
+  "text": "was",
+  "start": 47.36,
+  "end": 47.6
+ },
+ {
+  "text": "never",
+  "start": 47.6,
+  "end": 47.84
+ },
+ {
+  "text": "found.",
+  "start": 47.84,
+  "end": 48.48
+ },
+ {
+  "text": "The",
+  "start": 48.48,
+  "end": 48.64
+ },
+ {
+  "text": "sabers",
+  "start": 48.64,
+  "end": 49.28
+ },
+ {
+  "text": "turned",
+  "start": 49.28,
+  "end": 49.68
+ },
+ {
+  "text": "back",
+  "start": 49.68,
+  "end": 49.92
+ },
+ {
+  "text": "without",
+  "start": 49.92,
+  "end": 50.24
+ },
+ {
+  "text": "finishing",
+  "start": 50.24,
+  "end": 50.72
+ },
+ {
+  "text": "their",
+  "start": 50.72,
+  "end": 50.88
+ },
+ {
+  "text": "attack.",
+  "start": 50.88,
+  "end": 51.6
+ },
+ {
+  "text": "He",
+  "start": 51.6,
+  "end": 51.76
+ },
+ {
+  "text": "is",
+  "start": 51.76,
+  "end": 52.08
+ },
+ {
+  "text": "still",
+  "start": 52.08,
+  "end": 52.32
+ },
+ {
+  "text": "the",
+  "start": 52.32,
+  "end": 52.64
+ },
+ {
+  "text": "only",
+  "start": 52.64,
+  "end": 53.12
+ },
+ {
+  "text": "Air",
+  "start": 53.12,
+  "end": 53.44
+ },
+ {
+  "text": "Force",
+  "start": 53.44,
+  "end": 53.84
+ },
+ {
+  "text": "officer",
+  "start": 53.84,
+  "end": 54.4
+ },
+ {
+  "text": "ever",
+  "start": 54.4,
+  "end": 54.72
+ },
+ {
+  "text": "awarded",
+  "start": 54.72,
+  "end": 55.28
+ },
+ {
+  "text": "the",
+  "start": 55.28,
+  "end": 55.44
+ },
+ {
+  "text": "Param",
+  "start": 55.44,
+  "end": 56.16
+ },
+ {
+  "text": "Fear",
+  "start": 56.16,
+  "end": 56.48
+ },
+ {
+  "text": "Chakra.",
+  "start": 56.48,
+  "end": 57.29
+ }
+]

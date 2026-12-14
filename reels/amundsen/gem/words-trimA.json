@@ -1,0 +1,687 @@
+[
+{
+"text": "At",
+"start": 0.16,
+"end": 0.38
+},
+{
+"text": "the",
+"start": 0.4,
+"end": 0.56
+},
+{
+"text": "South",
+"start": 0.56,
+"end": 1.03
+},
+{
+"text": "Pole,",
+"start": 1.04,
+"end": 1.6
+},
+{
+"text": "he",
+"start": 1.707,
+"end": 1.867
+},
+{
+"text": "left",
+"start": 1.867,
+"end": 2.257
+},
+{
+"text": "a",
+"start": 2.267,
+"end": 2.497
+},
+{
+"text": "tent,",
+"start": 2.507,
+"end": 2.887
+},
+{
+"text": "and",
+"start": 2.978,
+"end": 3.17
+},
+{
+"text": "inside",
+"start": 3.18,
+"end": 3.73
+},
+{
+"text": "it,",
+"start": 3.74,
+"end": 3.87
+},
+{
+"text": "a",
+"start": 3.956,
+"end": 4.17
+},
+{
+"text": "letter",
+"start": 4.17,
+"end": 4.67
+},
+{
+"text": "for",
+"start": 4.765,
+"end": 4.988
+},
+{
+"text": "the",
+"start": 4.998,
+"end": 5.158
+},
+{
+"text": "man",
+"start": 5.158,
+"end": 5.468
+},
+{
+"text": "who",
+"start": 5.478,
+"end": 5.638
+},
+{
+"text": "would",
+"start": 5.638,
+"end": 5.868
+},
+{
+"text": "arrive",
+"start": 5.878,
+"end": 6.598
+},
+{
+"text": "second.",
+"start": 6.598,
+"end": 6.978
+},
+{
+"text": "December",
+"start": 7.357,
+"end": 7.987
+},
+{
+"text": "14th,",
+"start": 7.997,
+"end": 8.887
+},
+{
+"text": "1911.",
+"start": 9.117,
+"end": 10.017
+},
+{
+"text": "Five",
+"start": 10.303,
+"end": 10.693
+},
+{
+"text": "Norwegians",
+"start": 10.703,
+"end": 11.573
+},
+{
+"text": "on",
+"start": 11.583,
+"end": 11.733
+},
+{
+"text": "skis",
+"start": 11.743,
+"end": 12.463
+},
+{
+"text": "reach",
+"start": 12.463,
+"end": 12.773
+},
+{
+"text": "the",
+"start": 12.783,
+"end": 12.933
+},
+{
+"text": "bottom",
+"start": 12.943,
+"end": 13.423
+},
+{
+"text": "of",
+"start": 13.423,
+"end": 13.653
+},
+{
+"text": "the",
+"start": 13.663,
+"end": 13.813
+},
+{
+"text": "world.",
+"start": 13.823,
+"end": 14.29
+},
+{
+"text": "Roald",
+"start": 14.3,
+"end": 14.78
+},
+{
+"text": "Amundsen",
+"start": 14.78,
+"end": 15.6
+},
+{
+"text": "plants",
+"start": 15.74,
+"end": 16.21
+},
+{
+"text": "the",
+"start": 16.22,
+"end": 16.53
+},
+{
+"text": "flag.",
+"start": 16.54,
+"end": 16.83
+},
+{
+"text": "Racing",
+"start": 17.051,
+"end": 17.681
+},
+{
+"text": "them",
+"start": 17.691,
+"end": 17.851
+},
+{
+"text": "is",
+"start": 17.928,
+"end": 18.033
+},
+{
+"text": "a",
+"start": 18.033,
+"end": 18.183
+},
+{
+"text": "British",
+"start": 18.193,
+"end": 18.633
+},
+{
+"text": "team,",
+"start": 18.673,
+"end": 19.063
+},
+{
+"text": "led",
+"start": 19.159,
+"end": 19.338
+},
+{
+"text": "by",
+"start": 19.348,
+"end": 19.588
+},
+{
+"text": "Robert",
+"start": 19.588,
+"end": 20.058
+},
+{
+"text": "Falcon",
+"start": 20.068,
+"end": 20.698
+},
+{
+"text": "Scott.",
+"start": 20.708,
+"end": 21.008
+},
+{
+"text": "Amundsen",
+"start": 21.296,
+"end": 22.166
+},
+{
+"text": "bet",
+"start": 22.176,
+"end": 22.576
+},
+{
+"text": "everything",
+"start": 22.576,
+"end": 22.886
+},
+{
+"text": "on",
+"start": 22.896,
+"end": 23.136
+},
+{
+"text": "dogs.",
+"start": 23.216,
+"end": 23.756
+},
+{
+"text": "Fifty-two",
+"start": 23.968,
+"end": 24.918
+},
+{
+"text": "set",
+"start": 24.928,
+"end": 25.318
+},
+{
+"text": "out.",
+"start": 25.328,
+"end": 25.368
+},
+{
+"text": "Only",
+"start": 25.542,
+"end": 25.932
+},
+{
+"text": "seventeen",
+"start": 25.942,
+"end": 26.652
+},
+{
+"text": "reached",
+"start": 26.652,
+"end": 27.103
+},
+{
+"text": "the",
+"start": 27.142,
+"end": 27.292
+},
+{
+"text": "pole.",
+"start": 27.302,
+"end": 27.622
+},
+{
+"text": "The",
+"start": 27.783,
+"end": 28.103
+},
+{
+"text": "rest",
+"start": 28.103,
+"end": 28.403
+},
+{
+"text": "became",
+"start": 28.485,
+"end": 29.096
+},
+{
+"text": "food.",
+"start": 29.096,
+"end": 29.436
+},
+{
+"text": "Before",
+"start": 29.733,
+"end": 30.133
+},
+{
+"text": "heading",
+"start": 30.133,
+"end": 30.523
+},
+{
+"text": "home,",
+"start": 30.533,
+"end": 30.843
+},
+{
+"text": "he",
+"start": 30.925,
+"end": 30.925
+},
+{
+"text": "pitches",
+"start": 31.035,
+"end": 31.595
+},
+{
+"text": "a",
+"start": 31.595,
+"end": 31.755
+},
+{
+"text": "small",
+"start": 31.755,
+"end": 32.145
+},
+{
+"text": "tent.",
+"start": 32.155,
+"end": 32.435
+},
+{
+"text": "Inside:",
+"start": 32.629,
+"end": 33.279
+},
+{
+"text": "a",
+"start": 33.373,
+"end": 33.373
+},
+{
+"text": "letter",
+"start": 33.466,
+"end": 33.776
+},
+{
+"text": "for",
+"start": 33.786,
+"end": 34.016
+},
+{
+"text": "Scott,",
+"start": 34.026,
+"end": 34.416
+},
+{
+"text": "and",
+"start": 34.504,
+"end": 34.504
+},
+{
+"text": "one",
+"start": 34.587,
+"end": 34.827
+},
+{
+"text": "for",
+"start": 34.827,
+"end": 34.987
+},
+{
+"text": "the",
+"start": 34.987,
+"end": 35.067
+},
+{
+"text": "King",
+"start": 35.147,
+"end": 35.377
+},
+{
+"text": "of",
+"start": 35.387,
+"end": 35.537
+},
+{
+"text": "Norway.",
+"start": 35.547,
+"end": 36.047
+},
+{
+"text": "If",
+"start": 36.212,
+"end": 36.391
+},
+{
+"text": "we",
+"start": 36.401,
+"end": 36.631
+},
+{
+"text": "die",
+"start": 36.641,
+"end": 37.031
+},
+{
+"text": "on",
+"start": 37.041,
+"end": 37.191
+},
+{
+"text": "the",
+"start": 37.201,
+"end": 37.401
+},
+{
+"text": "way",
+"start": 37.441,
+"end": 37.671
+},
+{
+"text": "back,",
+"start": 37.681,
+"end": 37.801
+},
+{
+"text": "please",
+"start": 37.883,
+"end": 38.2
+},
+{
+"text": "deliver",
+"start": 38.21,
+"end": 39.01
+},
+{
+"text": "this.",
+"start": 39.01,
+"end": 39.06
+},
+{
+"text": "Thirty-four",
+"start": 39.17,
+"end": 40.016
+},
+{
+"text": "days",
+"start": 40.026,
+"end": 40.426
+},
+{
+"text": "later,",
+"start": 40.426,
+"end": 40.776
+},
+{
+"text": "Scott",
+"start": 40.955,
+"end": 41.505
+},
+{
+"text": "arrives.",
+"start": 41.515,
+"end": 41.935
+},
+{
+"text": "He",
+"start": 42.093,
+"end": 42.133
+},
+{
+"text": "sees",
+"start": 42.253,
+"end": 42.643
+},
+{
+"text": "the",
+"start": 42.653,
+"end": 42.803
+},
+{
+"text": "Norwegian",
+"start": 42.813,
+"end": 43.613
+},
+{
+"text": "flag.",
+"start": 43.613,
+"end": 43.933
+},
+{
+"text": "Then",
+"start": 44.09,
+"end": 44.392
+},
+{
+"text": "the",
+"start": 44.402,
+"end": 44.632
+},
+{
+"text": "tent.",
+"start": 44.642,
+"end": 44.892
+},
+{
+"text": "He",
+"start": 45.044,
+"end": 45.248
+},
+{
+"text": "takes",
+"start": 45.248,
+"end": 45.718
+},
+{
+"text": "the",
+"start": 45.728,
+"end": 45.968
+},
+{
+"text": "letter.",
+"start": 45.968,
+"end": 46.138
+},
+{
+"text": "Amundsen",
+"start": 46.306,
+"end": 47.031
+},
+{
+"text": "makes",
+"start": 47.061,
+"end": 47.291
+},
+{
+"text": "it",
+"start": 47.301,
+"end": 47.451
+},
+{
+"text": "home.",
+"start": 47.541,
+"end": 47.631
+},
+{
+"text": "Scott",
+"start": 47.911,
+"end": 48.341
+},
+{
+"text": "and",
+"start": 48.471,
+"end": 48.621
+},
+{
+"text": "his",
+"start": 48.631,
+"end": 48.751
+},
+{
+"text": "four",
+"start": 48.791,
+"end": 49.191
+},
+{
+"text": "men",
+"start": 49.191,
+"end": 49.351
+},
+{
+"text": "never",
+"start": 49.453,
+"end": 49.735
+},
+{
+"text": "do.",
+"start": 49.885,
+"end": 49.925
+},
+{
+"text": "And",
+"start": 50.113,
+"end": 50.296
+},
+{
+"text": "that",
+"start": 50.306,
+"end": 50.406
+},
+{
+"text": "tent",
+"start": 50.546,
+"end": 50.916
+},
+{
+"text": "is",
+"start": 51.006,
+"end": 51.198
+},
+{
+"text": "still",
+"start": 51.208,
+"end": 51.688
+},
+{
+"text": "down",
+"start": 51.688,
+"end": 51.998
+},
+{
+"text": "there,",
+"start": 52.008,
+"end": 52.048
+},
+{
+"text": "buried",
+"start": 52.135,
+"end": 52.598
+},
+{
+"text": "under",
+"start": 52.674,
+"end": 52.909
+},
+{
+"text": "a",
+"start": 52.919,
+"end": 53.069
+},
+{
+"text": "century",
+"start": 53.079,
+"end": 53.549
+},
+{
+"text": "of",
+"start": 53.719,
+"end": 53.869
+},
+{
+"text": "snow.",
+"start": 53.879,
+"end": 54.109
+}
+]

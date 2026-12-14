@@ -1,0 +1,1061 @@
+{
+ "id": "sekhon",
+ "title": "14 Dec 1971: one Gnat against six Sabres",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "One",
+  "pilot.",
+  "Six",
+  "jets.",
+  "took",
+  "bombs",
+  "falling.",
+  "December",
+  "14th,",
+  "1971.",
+  "Srinagar",
+  "Kashmir.",
+  "Six",
+  "Pakistani",
+  "Sabre",
+  "bombing",
+  "runway.",
+  "Nirmal",
+  "Sekhon",
+  "tiny",
+  "Gnat",
+  "Dust",
+  "barely",
+  "takes",
+  "anyway.",
+  "leader",
+  "alone.",
+  "hits",
+  "Sabre,",
+  "damages",
+  "more",
+  "Sabres",
+  "Gnat",
+  "hit.",
+  "eject.",
+  "mountains.",
+  "twenty-six.",
+  "body",
+  "never",
+  "found.",
+  "turned",
+  "back",
+  "only",
+  "Air",
+  "Force",
+  "Param",
+  "Vir",
+  "Chakra."
+ ],
+ "keywordsAlt": [
+  "Indian",
+  "enemy",
+  "airbase,",
+  "dive",
+  "Flying",
+  "Officer",
+  "duty,",
+  "fighter.",
+  "covers",
+  "sight",
+  "close",
+  "jet",
+  "attack.",
+  "officer",
+  "awarded"
+ ],
+ "score": [
+  {
+   "track": "tension-drone",
+   "from": "hook",
+   "to": "date",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "battle",
+   "from": "sabres",
+   "to": "sabres",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "epic-tension",
+   "from": "sekhon",
+   "to": "down",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "requiem",
+   "from": "never",
+   "to": "turned",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "pvc",
+   "to": "pvc",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "sekhon": {
+   "name": "Nirmal Jit Singh Sekhon",
+   "role": "FLYING OFFICER, 18 SQN",
+   "skin": "#C69068",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#E8822A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#3E5A8A",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 1.0
+  },
+  "crew": {
+   "name": "Ground crew",
+   "skin": "#B98058",
+   "outfit": "#4E5A62",
+   "outfitDark": "#344048",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#344048",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.96
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "One Indian pilot. Six enemy jets. And he took off while the bombs were still falling.",
+   "background": {
+    "kind": "sky",
+    "color": "#BFD6E6",
+    "ground": "#C9C3B4",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ],
+    "shakeOnWord": "bombs"
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.0
+    },
+    {
+     "kind": "runway",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "fireOnWord": "bombs"
+    },
+    {
+     "kind": "jet",
+     "x": 380,
+     "y": 1180,
+     "scale": 0.9,
+     "drift": 50,
+     "onWord": "took",
+     "enter": "slide-right"
+    },
+    {
+     "kind": "jet",
+     "x": 250,
+     "y": 700,
+     "scale": 0.45,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -30,
+     "onWord": "Six",
+     "enter": "pop"
+    },
+    {
+     "kind": "jet",
+     "x": 560,
+     "y": 620,
+     "scale": 0.45,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -30,
+     "onWord": "Six",
+     "enter": "pop"
+    },
+    {
+     "kind": "jet",
+     "x": 850,
+     "y": 740,
+     "scale": 0.45,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -30,
+     "onWord": "Six",
+     "enter": "pop"
+    }
+   ],
+   "stamp": {
+    "text": "1 PILOT",
+    "onWord": "One",
+    "y": 430
+   },
+   "punch": {
+    "text": "6 ENEMY JETS",
+    "onWord": "Six",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "One"
+    },
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -12,
+     "onWord": "Six"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "bombs"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "took"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "December 14th, 1971. Srinagar airbase, Kashmir.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.0
+    },
+    {
+     "kind": "runway",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0
+    },
+    {
+     "kind": "jet",
+     "x": 300,
+     "y": 1180,
+     "scale": 0.7
+    },
+    {
+     "kind": "flag",
+     "x": 900,
+     "y": 1150,
+     "variant": "india",
+     "scale": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 14TH",
+     "title": "1971",
+     "onWord": "December",
+     "hold": 2.2,
+     "y": 370
+    },
+    {
+     "kicker": "SRINAGAR AIRBASE",
+     "title": "KASHMIR",
+     "onWord": "Srinagar",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "1971."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "sabres",
+   "narration": "Six Pakistani Sabre jets dive in, bombing the runway.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFD6E6",
+    "ground": "#C9C3B4",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "bombing"
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.0
+    },
+    {
+     "kind": "runway",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "fireOnWord": "bombing"
+    },
+    {
+     "kind": "jet",
+     "x": 820,
+     "y": 560,
+     "scale": 0.55,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -60
+    },
+    {
+     "kind": "jet",
+     "x": 560,
+     "y": 720,
+     "scale": 0.55,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -60
+    },
+    {
+     "kind": "jet",
+     "x": 900,
+     "y": 860,
+     "scale": 0.55,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -60
+    }
+   ],
+   "stamp": {
+    "text": "6 SABRES",
+    "onWord": "Six",
+    "y": 430
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -10,
+     "onWord": "dive"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Six"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "bombing"
+    },
+    {
+     "sfx": "shell",
+     "gainDb": -10,
+     "onWord": "runway."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "sekhon",
+   "narration": "Flying Officer Nirmal Jit Singh Sekhon is on duty, in a tiny Gnat fighter.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     420,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1200,
+     "scale": 1.0
+    },
+    {
+     "kind": "jet",
+     "x": 760,
+     "y": 1320,
+     "scale": 0.9,
+     "onWord": "Gnat",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sekhon",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "Gnat"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FLYING OFFICER",
+     "title": "NIRMAL JIT SINGH SEKHON",
+     "onWord": "Nirmal",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "A TINY GNAT",
+    "onWord": "tiny",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "Gnat"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "takeoff",
+   "narration": "Dust from the bombs covers the runway. He can barely see. He takes off anyway.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFD6E6",
+    "ground": "#C9C3B4",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1150
+    ],
+    "shakeOnWord": "Dust"
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.0
+    },
+    {
+     "kind": "runway",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "fireOnWord": "Dust"
+    },
+    {
+     "kind": "jet",
+     "x": 300,
+     "y": 1190,
+     "scale": 0.9,
+     "drift": 140,
+     "onWord": "takes"
+    }
+   ],
+   "characters": [
+    {
+     "who": "crew",
+     "x": 900,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "anyway."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HE TAKES OFF ANYWAY",
+    "onWord": "anyway.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "shell",
+     "gainDb": -10,
+     "onWord": "Dust"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "barely"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -10,
+     "onWord": "takes"
+    },
+    {
+     "sfx": "plane-drone",
+     "gainDb": -12,
+     "onWord": "takes"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "alone",
+   "narration": "His leader loses sight of him. Now he is alone.",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#A9C8E0",
+    "ground": "#DDE8EF",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "jet",
+     "x": 540,
+     "y": 1100,
+     "scale": 1.0,
+     "bob": true
+    },
+    {
+     "kind": "jet",
+     "x": 950,
+     "y": 520,
+     "scale": 0.3,
+     "drift": 80
+    }
+   ],
+   "punch": {
+    "text": "ALONE",
+    "onWord": "alone.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "radio-static",
+     "gainDb": -16,
+     "onWord": "leader"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "alone."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "hits",
+   "narration": "He hits one Sabre, and damages another.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#A9C8E0",
+    "ground": "#DDE8EF",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "hits"
+   },
+   "objects": [
+    {
+     "kind": "jet",
+     "x": 300,
+     "y": 1150,
+     "scale": 0.9,
+     "bob": true
+    },
+    {
+     "kind": "jet",
+     "x": 760,
+     "y": 760,
+     "scale": 0.6,
+     "variant": "sabre",
+     "facing": "left",
+     "fireOnWord": "hits"
+    },
+    {
+     "kind": "jet",
+     "x": 820,
+     "y": 1000,
+     "scale": 0.55,
+     "variant": "sabre",
+     "facing": "left",
+     "fireOnWord": "damages"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -8,
+     "onWord": "hits"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "Sabre,"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -10,
+     "onWord": "damages"
+    }
+   ],
+   "impactOnWord": "hits",
+   "delivery": "tense"
+  },
+  {
+   "id": "closein",
+   "narration": "But more Sabres close in around him.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#A9C8E0",
+    "ground": "#DDE8EF",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "jet",
+     "x": 540,
+     "y": 1080,
+     "scale": 0.8,
+     "bob": true
+    },
+    {
+     "kind": "jet",
+     "x": 180,
+     "y": 700,
+     "scale": 0.5,
+     "variant": "sabre",
+     "drift": 30
+    },
+    {
+     "kind": "jet",
+     "x": 900,
+     "y": 700,
+     "scale": 0.5,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -30
+    },
+    {
+     "kind": "jet",
+     "x": 160,
+     "y": 1300,
+     "scale": 0.5,
+     "variant": "sabre",
+     "drift": 30
+    },
+    {
+     "kind": "jet",
+     "x": 920,
+     "y": 1300,
+     "scale": 0.5,
+     "variant": "sabre",
+     "facing": "left",
+     "drift": -30
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -12,
+     "onWord": "But"
+    },
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -12,
+     "onWord": "close"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "down",
+   "narration": "His Gnat is hit. He tries to eject. The jet goes down in the mountains.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "hit."
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.1
+    },
+    {
+     "kind": "jet",
+     "x": 420,
+     "y": 800,
+     "scale": 0.8,
+     "fireOnWord": "hit.",
+     "fall": 110,
+     "facing": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -10,
+     "onWord": "Gnat"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "hit."
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "eject."
+    },
+    {
+     "sfx": "ship-explosion",
+     "gainDb": -12,
+     "onWord": "mountains."
+    }
+   ],
+   "impactOnWord": "hit.",
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "never",
+   "narration": "He was twenty-six. His body was never found.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.1
+    },
+    {
+     "kind": "smoke",
+     "x": 700,
+     "y": 1150,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "crew",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "grief"
+    }
+   ],
+   "stamp": {
+    "text": "AGE 26",
+    "onWord": "twenty-six.",
+    "y": 430
+   },
+   "punch": {
+    "text": "NEVER FOUND",
+    "onWord": "never",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -14,
+     "at": 0
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "body"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "turned",
+   "narration": "The Sabres turned back without finishing their attack.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFD6E6",
+    "ground": "#C9C3B4",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "mountains",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.0
+    },
+    {
+     "kind": "runway",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0
+    },
+    {
+     "kind": "jet",
+     "x": 700,
+     "y": 620,
+     "scale": 0.5,
+     "variant": "sabre",
+     "drift": 90
+    },
+    {
+     "kind": "jet",
+     "x": 420,
+     "y": 760,
+     "scale": 0.5,
+     "variant": "sabre",
+     "drift": 90
+    }
+   ],
+   "characters": [
+    {
+     "who": "crew",
+     "x": 260,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "relieved",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "attack."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "THEY TURNED BACK",
+    "onWord": "turned",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "turned"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "pvc",
+   "narration": "He is still the only Air Force officer ever awarded the Param Vir Chakra.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sky",
+    "color": "#E8DCC0",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "pvc",
+     "x": 760,
+     "y": 1180,
+     "scale": 0.8,
+     "fireOnWord": "Param",
+     "onWord": "awarded",
+     "enter": "pop"
+    },
+    {
+     "kind": "flag",
+     "x": 160,
+     "y": 1000,
+     "variant": "india",
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "sekhon",
+     "x": 380,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "stamp": {
+    "text": "STILL THE ONLY",
+    "onWord": "only",
+    "y": 400
+   },
+   "punch": {
+    "text": "PARAM VIR CHAKRA",
+    "onWord": "Chakra.",
+    "y": 660
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "awarded"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -10,
+     "onWord": "Param"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "Chakra."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

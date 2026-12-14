@@ -1,0 +1,2646 @@
+{
+  "id": "sekhon",
+  "fps": 30,
+  "duration": 57.86666666666667,
+  "words": [
+    {
+      "text": "One",
+      "start": 0.142,
+      "end": 0.585
+    },
+    {
+      "text": "Indian",
+      "start": 0.594,
+      "end": 1.34
+    },
+    {
+      "text": "pilot.",
+      "start": 1.349,
+      "end": 2.028
+    },
+    {
+      "text": "Six",
+      "start": 2.415,
+      "end": 2.934
+    },
+    {
+      "text": "enemy",
+      "start": 2.943,
+      "end": 3.613
+    },
+    {
+      "text": "jets.",
+      "start": 3.623,
+      "end": 4.179
+    },
+    {
+      "text": "And",
+      "start": 4.555,
+      "end": 4.772
+    },
+    {
+      "text": "he",
+      "start": 4.781,
+      "end": 4.904
+    },
+    {
+      "text": "took",
+      "start": 4.932,
+      "end": 5.3
+    },
+    {
+      "text": "off",
+      "start": 5.309,
+      "end": 5.526
+    },
+    {
+      "text": "while",
+      "start": 5.536,
+      "end": 5.904
+    },
+    {
+      "text": "the",
+      "start": 5.913,
+      "end": 5.989
+    },
+    {
+      "text": "bombs",
+      "start": 6.064,
+      "end": 6.809
+    },
+    {
+      "text": "were",
+      "start": 6.819,
+      "end": 7.036
+    },
+    {
+      "text": "still",
+      "start": 7.045,
+      "end": 7.319
+    },
+    {
+      "text": "falling.",
+      "start": 7.347,
+      "end": 7.828
+    },
+    {
+      "text": "December",
+      "start": 8.193,
+      "end": 8.759
+    },
+    {
+      "text": "14th,",
+      "start": 8.797,
+      "end": 9.693
+    },
+    {
+      "text": "1971.",
+      "start": 9.703,
+      "end": 10.533
+    },
+    {
+      "text": "Srinagar",
+      "start": 11.392,
+      "end": 12.193
+    },
+    {
+      "text": "airbase,",
+      "start": 12.193,
+      "end": 12.914
+    },
+    {
+      "text": "Kashmir.",
+      "start": 12.976,
+      "end": 13.618
+    },
+    {
+      "text": "Six",
+      "start": 14.055,
+      "end": 14.498
+    },
+    {
+      "text": "Pakistani",
+      "start": 14.508,
+      "end": 15.338
+    },
+    {
+      "text": "Sabre",
+      "start": 15.338,
+      "end": 15.781
+    },
+    {
+      "text": "jets",
+      "start": 15.791,
+      "end": 16.196
+    },
+    {
+      "text": "dive",
+      "start": 16.243,
+      "end": 16.611
+    },
+    {
+      "text": "in,",
+      "start": 16.621,
+      "end": 16.904
+    },
+    {
+      "text": "bombing",
+      "start": 17.074,
+      "end": 17.602
+    },
+    {
+      "text": "the",
+      "start": 17.602,
+      "end": 17.753
+    },
+    {
+      "text": "runway.",
+      "start": 17.753,
+      "end": 18.149
+    },
+    {
+      "text": "Flying",
+      "start": 18.539,
+      "end": 19.067
+    },
+    {
+      "text": "Officer",
+      "start": 19.067,
+      "end": 19.444
+    },
+    {
+      "text": "Nirmal",
+      "start": 19.444,
+      "end": 20.039
+    },
+    {
+      "text": "Jit",
+      "start": 20.039,
+      "end": 20.394
+    },
+    {
+      "text": "Singh",
+      "start": 20.425,
+      "end": 20.793
+    },
+    {
+      "text": "Sekhon",
+      "start": 20.793,
+      "end": 21.496
+    },
+    {
+      "text": "is",
+      "start": 21.558,
+      "end": 21.699
+    },
+    {
+      "text": "on",
+      "start": 21.708,
+      "end": 21.784
+    },
+    {
+      "text": "duty,",
+      "start": 21.859,
+      "end": 22.303
+    },
+    {
+      "text": "in",
+      "start": 22.312,
+      "end": 22.454
+    },
+    {
+      "text": "a",
+      "start": 22.463,
+      "end": 22.567
+    },
+    {
+      "text": "tiny",
+      "start": 22.69,
+      "end": 23.067
+    },
+    {
+      "text": "Gnat",
+      "start": 23.067,
+      "end": 23.501
+    },
+    {
+      "text": "fighter.",
+      "start": 23.595,
+      "end": 23.907
+    },
+    {
+      "text": "Dust",
+      "start": 24.308,
+      "end": 24.76
+    },
+    {
+      "text": "from",
+      "start": 24.76,
+      "end": 24.977
+    },
+    {
+      "text": "the",
+      "start": 24.987,
+      "end": 25.128
+    },
+    {
+      "text": "bombs",
+      "start": 25.138,
+      "end": 25.553
+    },
+    {
+      "text": "covers",
+      "start": 25.591,
+      "end": 26.034
+    },
+    {
+      "text": "the",
+      "start": 26.043,
+      "end": 26.185
+    },
+    {
+      "text": "runway.",
+      "start": 26.194,
+      "end": 26.822
+    },
+    {
+      "text": "He",
+      "start": 26.859,
+      "end": 27.001
+    },
+    {
+      "text": "can",
+      "start": 27.01,
+      "end": 27.199
+    },
+    {
+      "text": "barely",
+      "start": 27.312,
+      "end": 27.982
+    },
+    {
+      "text": "see.",
+      "start": 27.992,
+      "end": 28.218
+    },
+    {
+      "text": "He",
+      "start": 28.417,
+      "end": 28.606
+    },
+    {
+      "text": "takes",
+      "start": 28.719,
+      "end": 29.323
+    },
+    {
+      "text": "off",
+      "start": 29.323,
+      "end": 29.647
+    },
+    {
+      "text": "anyway.",
+      "start": 29.657,
+      "end": 30.242
+    },
+    {
+      "text": "His",
+      "start": 30.539,
+      "end": 30.756
+    },
+    {
+      "text": "leader",
+      "start": 30.765,
+      "end": 31.208
+    },
+    {
+      "text": "loses",
+      "start": 31.218,
+      "end": 31.661
+    },
+    {
+      "text": "sight",
+      "start": 31.671,
+      "end": 32.039
+    },
+    {
+      "text": "of",
+      "start": 32.048,
+      "end": 32.19
+    },
+    {
+      "text": "him.",
+      "start": 32.264,
+      "end": 32.424
+    },
+    {
+      "text": "Now",
+      "start": 32.424,
+      "end": 32.848
+    },
+    {
+      "text": "he",
+      "start": 32.876,
+      "end": 33.169
+    },
+    {
+      "text": "is",
+      "start": 33.178,
+      "end": 33.471
+    },
+    {
+      "text": "alone.",
+      "start": 33.48,
+      "end": 33.924
+    },
+    {
+      "text": "He",
+      "start": 34.226,
+      "end": 34.443
+    },
+    {
+      "text": "hits",
+      "start": 34.453,
+      "end": 34.811
+    },
+    {
+      "text": "one",
+      "start": 34.83,
+      "end": 35.123
+    },
+    {
+      "text": "Sabre,",
+      "start": 35.123,
+      "end": 35.725
+    },
+    {
+      "text": "and",
+      "start": 35.768,
+      "end": 35.985
+    },
+    {
+      "text": "damages",
+      "start": 35.994,
+      "end": 36.815
+    },
+    {
+      "text": "another.",
+      "start": 36.825,
+      "end": 36.957
+    },
+    {
+      "text": "But",
+      "start": 37.297,
+      "end": 37.476
+    },
+    {
+      "text": "more",
+      "start": 37.524,
+      "end": 37.967
+    },
+    {
+      "text": "Sabres",
+      "start": 37.976,
+      "end": 38.646
+    },
+    {
+      "text": "close",
+      "start": 38.656,
+      "end": 39.108
+    },
+    {
+      "text": "in",
+      "start": 39.108,
+      "end": 39.41
+    },
+    {
+      "text": "around",
+      "start": 39.41,
+      "end": 39.759
+    },
+    {
+      "text": "him.",
+      "start": 39.838,
+      "end": 39.838
+    },
+    {
+      "text": "His",
+      "start": 39.838,
+      "end": 40.111
+    },
+    {
+      "text": "Gnat",
+      "start": 40.111,
+      "end": 40.498
+    },
+    {
+      "text": "is",
+      "start": 40.564,
+      "end": 40.781
+    },
+    {
+      "text": "hit.",
+      "start": 40.791,
+      "end": 41.064
+    },
+    {
+      "text": "He",
+      "start": 41.368,
+      "end": 41.575
+    },
+    {
+      "text": "tries",
+      "start": 41.594,
+      "end": 42.038
+    },
+    {
+      "text": "to",
+      "start": 42.047,
+      "end": 42.189
+    },
+    {
+      "text": "eject.",
+      "start": 42.198,
+      "end": 42.623
+    },
+    {
+      "text": "The",
+      "start": 42.767,
+      "end": 42.96
+    },
+    {
+      "text": "jet",
+      "start": 42.96,
+      "end": 43.347
+    },
+    {
+      "text": "goes",
+      "start": 43.413,
+      "end": 43.706
+    },
+    {
+      "text": "down",
+      "start": 43.791,
+      "end": 44.008
+    },
+    {
+      "text": "in",
+      "start": 44.017,
+      "end": 44.234
+    },
+    {
+      "text": "the",
+      "start": 44.243,
+      "end": 44.385
+    },
+    {
+      "text": "mountains.",
+      "start": 44.394,
+      "end": 44.828
+    },
+    {
+      "text": "He",
+      "start": 45.008,
+      "end": 45.225
+    },
+    {
+      "text": "was",
+      "start": 45.234,
+      "end": 45.423
+    },
+    {
+      "text": "twenty-six.",
+      "start": 45.46,
+      "end": 46.451
+    },
+    {
+      "text": "His",
+      "start": 46.611,
+      "end": 46.875
+    },
+    {
+      "text": "body",
+      "start": 46.913,
+      "end": 47.357
+    },
+    {
+      "text": "was",
+      "start": 47.366,
+      "end": 47.809
+    },
+    {
+      "text": "never",
+      "start": 47.819,
+      "end": 48.036
+    },
+    {
+      "text": "found.",
+      "start": 48.045,
+      "end": 48.253
+    },
+    {
+      "text": "The",
+      "start": 48.41,
+      "end": 48.419
+    },
+    {
+      "text": "Sabres",
+      "start": 48.532,
+      "end": 49.136
+    },
+    {
+      "text": "turned",
+      "start": 49.211,
+      "end": 49.664
+    },
+    {
+      "text": "back",
+      "start": 49.664,
+      "end": 49.881
+    },
+    {
+      "text": "without",
+      "start": 49.891,
+      "end": 50.24
+    },
+    {
+      "text": "finishing",
+      "start": 50.268,
+      "end": 50.787
+    },
+    {
+      "text": "their",
+      "start": 50.796,
+      "end": 51.089
+    },
+    {
+      "text": "attack.",
+      "start": 51.098,
+      "end": 51.296
+    },
+    {
+      "text": "He",
+      "start": 51.442,
+      "end": 51.733
+    },
+    {
+      "text": "is",
+      "start": 51.742,
+      "end": 52.035
+    },
+    {
+      "text": "still",
+      "start": 52.044,
+      "end": 52.29
+    },
+    {
+      "text": "the",
+      "start": 52.346,
+      "end": 52.787
+    },
+    {
+      "text": "only",
+      "start": 52.787,
+      "end": 53.079
+    },
+    {
+      "text": "Air",
+      "start": 53.089,
+      "end": 53.428
+    },
+    {
+      "text": "Force",
+      "start": 53.466,
+      "end": 53.777
+    },
+    {
+      "text": "officer",
+      "start": 53.843,
+      "end": 54.277
+    },
+    {
+      "text": "ever",
+      "start": 54.355,
+      "end": 54.71
+    },
+    {
+      "text": "awarded",
+      "start": 54.71,
+      "end": 55.276
+    },
+    {
+      "text": "the",
+      "start": 55.314,
+      "end": 55.444
+    },
+    {
+      "text": "Param",
+      "start": 55.454,
+      "end": 56.057
+    },
+    {
+      "text": "Vir",
+      "start": 56.057,
+      "end": 56.447
+    },
+    {
+      "text": "Chakra.",
+      "start": 56.481,
+      "end": 56.962
+    }
+  ],
+  "keywords": [
+    "One",
+    "pilot.",
+    "Six",
+    "jets.",
+    "took",
+    "bombs",
+    "falling.",
+    "December",
+    "14th,",
+    "1971.",
+    "Srinagar",
+    "Kashmir.",
+    "Six",
+    "Pakistani",
+    "Sabre",
+    "bombing",
+    "runway.",
+    "Nirmal",
+    "Sekhon",
+    "tiny",
+    "Gnat",
+    "Dust",
+    "barely",
+    "takes",
+    "anyway.",
+    "leader",
+    "alone.",
+    "hits",
+    "Sabre,",
+    "damages",
+    "more",
+    "Sabres",
+    "Gnat",
+    "hit.",
+    "eject.",
+    "mountains.",
+    "twenty-six.",
+    "body",
+    "never",
+    "found.",
+    "turned",
+    "back",
+    "only",
+    "Air",
+    "Force",
+    "Param",
+    "Vir",
+    "Chakra."
+  ],
+  "keywordsAlt": [
+    "Indian",
+    "enemy",
+    "airbase,",
+    "dive",
+    "Flying",
+    "Officer",
+    "duty,",
+    "fighter.",
+    "covers",
+    "sight",
+    "close",
+    "jet",
+    "attack.",
+    "officer",
+    "awarded"
+  ],
+  "cast": {
+    "sekhon": {
+      "name": "Nirmal Jit Singh Sekhon",
+      "role": "FLYING OFFICER, 18 SQN",
+      "skin": "#C69068",
+      "outfit": "#6B6A44",
+      "outfitDark": "#4A4A2E",
+      "trim": "#E8822A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#3E5A8A",
+      "hair": "none",
+      "hairColor": "#1A1620",
+      "beard": "long",
+      "height": 1
+    },
+    "crew": {
+      "name": "Ground crew",
+      "skin": "#B98058",
+      "outfit": "#4E5A62",
+      "outfitDark": "#344048",
+      "trim": "#E2BE52",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#344048",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.96
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "One Indian pilot. Six enemy jets. And he took off while the bombs were still falling.",
+      "background": {
+        "kind": "sky",
+        "color": "#BFD6E6",
+        "ground": "#C9C3B4",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ],
+        "shakeOnWord": "bombs"
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1180,
+          "scale": 1
+        },
+        {
+          "kind": "runway",
+          "x": 540,
+          "y": 1330,
+          "scale": 1,
+          "fireOnWord": "bombs"
+        },
+        {
+          "kind": "jet",
+          "x": 380,
+          "y": 1180,
+          "scale": 0.9,
+          "drift": 50,
+          "onWord": "took",
+          "enter": "slide-right"
+        },
+        {
+          "kind": "jet",
+          "x": 250,
+          "y": 700,
+          "scale": 0.45,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -30,
+          "onWord": "Six",
+          "enter": "pop"
+        },
+        {
+          "kind": "jet",
+          "x": 560,
+          "y": 620,
+          "scale": 0.45,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -30,
+          "onWord": "Six",
+          "enter": "pop"
+        },
+        {
+          "kind": "jet",
+          "x": 850,
+          "y": 740,
+          "scale": 0.45,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -30,
+          "onWord": "Six",
+          "enter": "pop"
+        }
+      ],
+      "stamp": {
+        "text": "1 PILOT",
+        "onWord": "One",
+        "y": 430
+      },
+      "punch": {
+        "text": "6 ENEMY JETS",
+        "onWord": "Six",
+        "y": 560
+      },
+      "sfx": [
+        {
+          "sfx": "plane-drone",
+          "gainDb": -16,
+          "at": 0
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "One"
+        },
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -12,
+          "onWord": "Six"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -8,
+          "onWord": "bombs"
+        },
+        {
+          "sfx": "whoosh",
+          "gainDb": -12,
+          "onWord": "took"
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 8.073,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.142,
+          "end": 0.585
+        },
+        {
+          "text": "Indian",
+          "start": 0.594,
+          "end": 1.34
+        },
+        {
+          "text": "pilot.",
+          "start": 1.349,
+          "end": 2.028
+        },
+        {
+          "text": "Six",
+          "start": 2.415,
+          "end": 2.934
+        },
+        {
+          "text": "enemy",
+          "start": 2.943,
+          "end": 3.613
+        },
+        {
+          "text": "jets.",
+          "start": 3.623,
+          "end": 4.179
+        },
+        {
+          "text": "And",
+          "start": 4.555,
+          "end": 4.772
+        },
+        {
+          "text": "he",
+          "start": 4.781,
+          "end": 4.904
+        },
+        {
+          "text": "took",
+          "start": 4.932,
+          "end": 5.3
+        },
+        {
+          "text": "off",
+          "start": 5.309,
+          "end": 5.526
+        },
+        {
+          "text": "while",
+          "start": 5.536,
+          "end": 5.904
+        },
+        {
+          "text": "the",
+          "start": 5.913,
+          "end": 5.989
+        },
+        {
+          "text": "bombs",
+          "start": 6.064,
+          "end": 6.809
+        },
+        {
+          "text": "were",
+          "start": 6.819,
+          "end": 7.036
+        },
+        {
+          "text": "still",
+          "start": 7.045,
+          "end": 7.319
+        },
+        {
+          "text": "falling.",
+          "start": 7.347,
+          "end": 7.828
+        }
+      ],
+      "t": {
+        "stamp": 0.142,
+        "punch": 2.415,
+        "fire:1": 6.064,
+        "obj:2": 4.932,
+        "obj:3": 2.415,
+        "obj:4": 2.415,
+        "obj:5": 2.415,
+        "shake": 6.064
+      }
+    },
+    {
+      "id": "date",
+      "narration": "December 14th, 1971. Srinagar airbase, Kashmir.",
+      "transition": "ink",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1200,
+          "scale": 1
+        },
+        {
+          "kind": "runway",
+          "x": 540,
+          "y": 1330,
+          "scale": 1
+        },
+        {
+          "kind": "jet",
+          "x": 300,
+          "y": 1180,
+          "scale": 0.7
+        },
+        {
+          "kind": "flag",
+          "x": 900,
+          "y": 1150,
+          "variant": "india",
+          "scale": 0.6
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 14TH",
+          "title": "1971",
+          "onWord": "December",
+          "hold": 2.2,
+          "y": 370
+        },
+        {
+          "kicker": "SRINAGAR AIRBASE",
+          "title": "KASHMIR",
+          "onWord": "Srinagar",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -18,
+          "onWord": "1971."
+        }
+      ],
+      "delivery": "normal",
+      "start": 8.073,
+      "end": 13.935,
+      "words": [
+        {
+          "text": "December",
+          "start": 8.193,
+          "end": 8.759
+        },
+        {
+          "text": "14th,",
+          "start": 8.797,
+          "end": 9.693
+        },
+        {
+          "text": "1971.",
+          "start": 9.703,
+          "end": 10.533
+        },
+        {
+          "text": "Srinagar",
+          "start": 11.392,
+          "end": 12.193
+        },
+        {
+          "text": "airbase,",
+          "start": 12.193,
+          "end": 12.914
+        },
+        {
+          "text": "Kashmir.",
+          "start": 12.976,
+          "end": 13.618
+        }
+      ],
+      "t": {
+        "label:0": 8.193,
+        "label:1": 11.392
+      }
+    },
+    {
+      "id": "sabres",
+      "narration": "Six Pakistani Sabre jets dive in, bombing the runway.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFD6E6",
+        "ground": "#C9C3B4",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "bombing"
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1180,
+          "scale": 1
+        },
+        {
+          "kind": "runway",
+          "x": 540,
+          "y": 1330,
+          "scale": 1,
+          "fireOnWord": "bombing"
+        },
+        {
+          "kind": "jet",
+          "x": 820,
+          "y": 560,
+          "scale": 0.55,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -60
+        },
+        {
+          "kind": "jet",
+          "x": 560,
+          "y": 720,
+          "scale": 0.55,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -60
+        },
+        {
+          "kind": "jet",
+          "x": 900,
+          "y": 860,
+          "scale": 0.55,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -60
+        }
+      ],
+      "stamp": {
+        "text": "6 SABRES",
+        "onWord": "Six",
+        "y": 430
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -10,
+          "onWord": "dive"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Six"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -8,
+          "onWord": "bombing"
+        },
+        {
+          "sfx": "shell",
+          "gainDb": -10,
+          "onWord": "runway."
+        }
+      ],
+      "delivery": "tense",
+      "start": 13.935,
+      "end": 18.419,
+      "words": [
+        {
+          "text": "Six",
+          "start": 14.055,
+          "end": 14.498
+        },
+        {
+          "text": "Pakistani",
+          "start": 14.508,
+          "end": 15.338
+        },
+        {
+          "text": "Sabre",
+          "start": 15.338,
+          "end": 15.781
+        },
+        {
+          "text": "jets",
+          "start": 15.791,
+          "end": 16.196
+        },
+        {
+          "text": "dive",
+          "start": 16.243,
+          "end": 16.611
+        },
+        {
+          "text": "in,",
+          "start": 16.621,
+          "end": 16.904
+        },
+        {
+          "text": "bombing",
+          "start": 17.074,
+          "end": 17.602
+        },
+        {
+          "text": "the",
+          "start": 17.602,
+          "end": 17.753
+        },
+        {
+          "text": "runway.",
+          "start": 17.753,
+          "end": 18.149
+        }
+      ],
+      "t": {
+        "stamp": 14.055,
+        "fire:1": 17.074,
+        "shake": 17.074
+      }
+    },
+    {
+      "id": "sekhon",
+      "narration": "Flying Officer Nirmal Jit Singh Sekhon is on duty, in a tiny Gnat fighter.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          420,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1200,
+          "scale": 1
+        },
+        {
+          "kind": "jet",
+          "x": 760,
+          "y": 1320,
+          "scale": 0.9,
+          "onWord": "Gnat",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sekhon",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "angry",
+          "react": [
+            {
+              "expression": "determined",
+              "pose": "point",
+              "onWord": "Gnat"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "FLYING OFFICER",
+          "title": "NIRMAL JIT SINGH SEKHON",
+          "onWord": "Nirmal",
+          "hold": 3,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "A TINY GNAT",
+        "onWord": "tiny",
+        "y": 560
+      },
+      "sfx": [
+        {
+          "sfx": "plane-drone",
+          "gainDb": -20,
+          "at": 0
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -14,
+          "onWord": "Gnat"
+        }
+      ],
+      "delivery": "normal",
+      "start": 18.419,
+      "end": 24.188,
+      "words": [
+        {
+          "text": "Flying",
+          "start": 18.539,
+          "end": 19.067
+        },
+        {
+          "text": "Officer",
+          "start": 19.067,
+          "end": 19.444
+        },
+        {
+          "text": "Nirmal",
+          "start": 19.444,
+          "end": 20.039
+        },
+        {
+          "text": "Jit",
+          "start": 20.039,
+          "end": 20.394
+        },
+        {
+          "text": "Singh",
+          "start": 20.425,
+          "end": 20.793
+        },
+        {
+          "text": "Sekhon",
+          "start": 20.793,
+          "end": 21.496
+        },
+        {
+          "text": "is",
+          "start": 21.558,
+          "end": 21.699
+        },
+        {
+          "text": "on",
+          "start": 21.708,
+          "end": 21.784
+        },
+        {
+          "text": "duty,",
+          "start": 21.859,
+          "end": 22.303
+        },
+        {
+          "text": "in",
+          "start": 22.312,
+          "end": 22.454
+        },
+        {
+          "text": "a",
+          "start": 22.463,
+          "end": 22.567
+        },
+        {
+          "text": "tiny",
+          "start": 22.69,
+          "end": 23.067
+        },
+        {
+          "text": "Gnat",
+          "start": 23.067,
+          "end": 23.501
+        },
+        {
+          "text": "fighter.",
+          "start": 23.595,
+          "end": 23.907
+        }
+      ],
+      "t": {
+        "label:0": 19.444,
+        "punch": 22.69,
+        "react:0:0": 23.067,
+        "obj:1": 23.067
+      }
+    },
+    {
+      "id": "takeoff",
+      "narration": "Dust from the bombs covers the runway. He can barely see. He takes off anyway.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFD6E6",
+        "ground": "#C9C3B4",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1150
+        ],
+        "shakeOnWord": "Dust"
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1180,
+          "scale": 1
+        },
+        {
+          "kind": "runway",
+          "x": 540,
+          "y": 1330,
+          "scale": 1,
+          "fireOnWord": "Dust"
+        },
+        {
+          "kind": "jet",
+          "x": 300,
+          "y": 1190,
+          "scale": 0.9,
+          "drift": 140,
+          "onWord": "takes"
+        }
+      ],
+      "characters": [
+        {
+          "who": "crew",
+          "x": 900,
+          "y": 1330,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "terrified",
+              "onWord": "anyway."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "HE TAKES OFF ANYWAY",
+        "onWord": "anyway.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "shell",
+          "gainDb": -10,
+          "onWord": "Dust"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "barely"
+        },
+        {
+          "sfx": "whoosh",
+          "gainDb": -10,
+          "onWord": "takes"
+        },
+        {
+          "sfx": "plane-drone",
+          "gainDb": -12,
+          "onWord": "takes"
+        }
+      ],
+      "delivery": "tense",
+      "start": 24.188,
+      "end": 30.419,
+      "words": [
+        {
+          "text": "Dust",
+          "start": 24.308,
+          "end": 24.76
+        },
+        {
+          "text": "from",
+          "start": 24.76,
+          "end": 24.977
+        },
+        {
+          "text": "the",
+          "start": 24.987,
+          "end": 25.128
+        },
+        {
+          "text": "bombs",
+          "start": 25.138,
+          "end": 25.553
+        },
+        {
+          "text": "covers",
+          "start": 25.591,
+          "end": 26.034
+        },
+        {
+          "text": "the",
+          "start": 26.043,
+          "end": 26.185
+        },
+        {
+          "text": "runway.",
+          "start": 26.194,
+          "end": 26.822
+        },
+        {
+          "text": "He",
+          "start": 26.859,
+          "end": 27.001
+        },
+        {
+          "text": "can",
+          "start": 27.01,
+          "end": 27.199
+        },
+        {
+          "text": "barely",
+          "start": 27.312,
+          "end": 27.982
+        },
+        {
+          "text": "see.",
+          "start": 27.992,
+          "end": 28.218
+        },
+        {
+          "text": "He",
+          "start": 28.417,
+          "end": 28.606
+        },
+        {
+          "text": "takes",
+          "start": 28.719,
+          "end": 29.323
+        },
+        {
+          "text": "off",
+          "start": 29.323,
+          "end": 29.647
+        },
+        {
+          "text": "anyway.",
+          "start": 29.657,
+          "end": 30.242
+        }
+      ],
+      "t": {
+        "punch": 29.657,
+        "react:0:0": 29.657,
+        "fire:1": 24.308,
+        "obj:2": 28.719,
+        "shake": 24.308
+      }
+    },
+    {
+      "id": "alone",
+      "narration": "His leader loses sight of him. Now he is alone.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "color": "#A9C8E0",
+        "ground": "#DDE8EF",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "jet",
+          "x": 540,
+          "y": 1100,
+          "scale": 1,
+          "bob": true
+        },
+        {
+          "kind": "jet",
+          "x": 950,
+          "y": 520,
+          "scale": 0.3,
+          "drift": 80
+        }
+      ],
+      "punch": {
+        "text": "ALONE",
+        "onWord": "alone.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "radio-static",
+          "gainDb": -16,
+          "onWord": "leader"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "alone."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 30.419,
+      "end": 34.106,
+      "words": [
+        {
+          "text": "His",
+          "start": 30.539,
+          "end": 30.756
+        },
+        {
+          "text": "leader",
+          "start": 30.765,
+          "end": 31.208
+        },
+        {
+          "text": "loses",
+          "start": 31.218,
+          "end": 31.661
+        },
+        {
+          "text": "sight",
+          "start": 31.671,
+          "end": 32.039
+        },
+        {
+          "text": "of",
+          "start": 32.048,
+          "end": 32.19
+        },
+        {
+          "text": "him.",
+          "start": 32.264,
+          "end": 32.424
+        },
+        {
+          "text": "Now",
+          "start": 32.424,
+          "end": 32.848
+        },
+        {
+          "text": "he",
+          "start": 32.876,
+          "end": 33.169
+        },
+        {
+          "text": "is",
+          "start": 33.178,
+          "end": 33.471
+        },
+        {
+          "text": "alone.",
+          "start": 33.48,
+          "end": 33.924
+        }
+      ],
+      "t": {
+        "punch": 33.48
+      }
+    },
+    {
+      "id": "hits",
+      "narration": "He hits one Sabre, and damages another.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#A9C8E0",
+        "ground": "#DDE8EF",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "hits"
+      },
+      "objects": [
+        {
+          "kind": "jet",
+          "x": 300,
+          "y": 1150,
+          "scale": 0.9,
+          "bob": true
+        },
+        {
+          "kind": "jet",
+          "x": 760,
+          "y": 760,
+          "scale": 0.6,
+          "variant": "sabre",
+          "facing": "left",
+          "fireOnWord": "hits"
+        },
+        {
+          "kind": "jet",
+          "x": 820,
+          "y": 1000,
+          "scale": 0.55,
+          "variant": "sabre",
+          "facing": "left",
+          "fireOnWord": "damages"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "gunfire",
+          "gainDb": -8,
+          "onWord": "hits"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -10,
+          "onWord": "Sabre,"
+        },
+        {
+          "sfx": "gunfire",
+          "gainDb": -10,
+          "onWord": "damages"
+        }
+      ],
+      "impactOnWord": "hits",
+      "delivery": "tense",
+      "start": 34.106,
+      "end": 37.177,
+      "words": [
+        {
+          "text": "He",
+          "start": 34.226,
+          "end": 34.443
+        },
+        {
+          "text": "hits",
+          "start": 34.453,
+          "end": 34.811
+        },
+        {
+          "text": "one",
+          "start": 34.83,
+          "end": 35.123
+        },
+        {
+          "text": "Sabre,",
+          "start": 35.123,
+          "end": 35.725
+        },
+        {
+          "text": "and",
+          "start": 35.768,
+          "end": 35.985
+        },
+        {
+          "text": "damages",
+          "start": 35.994,
+          "end": 36.815
+        },
+        {
+          "text": "another.",
+          "start": 36.825,
+          "end": 36.957
+        }
+      ],
+      "t": {
+        "fire:1": 34.453,
+        "fire:2": 35.994,
+        "impact": 34.453,
+        "shake": 34.453
+      }
+    },
+    {
+      "id": "closein",
+      "narration": "But more Sabres close in around him.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#A9C8E0",
+        "ground": "#DDE8EF",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "jet",
+          "x": 540,
+          "y": 1080,
+          "scale": 0.8,
+          "bob": true
+        },
+        {
+          "kind": "jet",
+          "x": 180,
+          "y": 700,
+          "scale": 0.5,
+          "variant": "sabre",
+          "drift": 30
+        },
+        {
+          "kind": "jet",
+          "x": 900,
+          "y": 700,
+          "scale": 0.5,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -30
+        },
+        {
+          "kind": "jet",
+          "x": 160,
+          "y": 1300,
+          "scale": 0.5,
+          "variant": "sabre",
+          "drift": 30
+        },
+        {
+          "kind": "jet",
+          "x": 920,
+          "y": 1300,
+          "scale": 0.5,
+          "variant": "sabre",
+          "facing": "left",
+          "drift": -30
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -12,
+          "onWord": "But"
+        },
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -12,
+          "onWord": "close"
+        }
+      ],
+      "delivery": "tense",
+      "start": 37.177,
+      "end": 39.718,
+      "words": [
+        {
+          "text": "But",
+          "start": 37.297,
+          "end": 37.476
+        },
+        {
+          "text": "more",
+          "start": 37.524,
+          "end": 37.967
+        },
+        {
+          "text": "Sabres",
+          "start": 37.976,
+          "end": 38.646
+        },
+        {
+          "text": "close",
+          "start": 38.656,
+          "end": 39.108
+        },
+        {
+          "text": "in",
+          "start": 39.108,
+          "end": 39.41
+        },
+        {
+          "text": "around",
+          "start": 39.41,
+          "end": 39.759
+        },
+        {
+          "text": "him.",
+          "start": 39.838,
+          "end": 39.838
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "down",
+      "narration": "His Gnat is hit. He tries to eject. The jet goes down in the mountains.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "hit."
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1250,
+          "scale": 1.1
+        },
+        {
+          "kind": "jet",
+          "x": 420,
+          "y": 800,
+          "scale": 0.8,
+          "fireOnWord": "hit.",
+          "fall": 110,
+          "facing": "right"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "gunfire",
+          "gainDb": -10,
+          "onWord": "Gnat"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -8,
+          "onWord": "hit."
+        },
+        {
+          "sfx": "whoosh",
+          "gainDb": -12,
+          "onWord": "eject."
+        },
+        {
+          "sfx": "ship-explosion",
+          "gainDb": -12,
+          "onWord": "mountains."
+        }
+      ],
+      "impactOnWord": "hit.",
+      "delivery": "weighty",
+      "pauseAfter": 0.3,
+      "start": 39.718,
+      "end": 44.888000000000005,
+      "words": [
+        {
+          "text": "His",
+          "start": 39.838,
+          "end": 40.111
+        },
+        {
+          "text": "Gnat",
+          "start": 40.111,
+          "end": 40.498
+        },
+        {
+          "text": "is",
+          "start": 40.564,
+          "end": 40.781
+        },
+        {
+          "text": "hit.",
+          "start": 40.791,
+          "end": 41.064
+        },
+        {
+          "text": "He",
+          "start": 41.368,
+          "end": 41.575
+        },
+        {
+          "text": "tries",
+          "start": 41.594,
+          "end": 42.038
+        },
+        {
+          "text": "to",
+          "start": 42.047,
+          "end": 42.189
+        },
+        {
+          "text": "eject.",
+          "start": 42.198,
+          "end": 42.623
+        },
+        {
+          "text": "The",
+          "start": 42.767,
+          "end": 42.96
+        },
+        {
+          "text": "jet",
+          "start": 42.96,
+          "end": 43.347
+        },
+        {
+          "text": "goes",
+          "start": 43.413,
+          "end": 43.706
+        },
+        {
+          "text": "down",
+          "start": 43.791,
+          "end": 44.008
+        },
+        {
+          "text": "in",
+          "start": 44.017,
+          "end": 44.234
+        },
+        {
+          "text": "the",
+          "start": 44.243,
+          "end": 44.385
+        },
+        {
+          "text": "mountains.",
+          "start": 44.394,
+          "end": 44.828
+        }
+      ],
+      "t": {
+        "fire:1": 40.791,
+        "impact": 40.791,
+        "shake": 40.791
+      }
+    },
+    {
+      "id": "never",
+      "narration": "He was twenty-six. His body was never found.",
+      "transition": "ink",
+      "background": {
+        "kind": "snow",
+        "color": "night",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1250,
+          "scale": 1.1
+        },
+        {
+          "kind": "smoke",
+          "x": 700,
+          "y": 1150,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "crew",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "grief"
+        }
+      ],
+      "stamp": {
+        "text": "AGE 26",
+        "onWord": "twenty-six.",
+        "y": 430
+      },
+      "punch": {
+        "text": "NEVER FOUND",
+        "onWord": "never",
+        "y": 620
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -14,
+          "at": 0
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "body"
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.4,
+      "start": 44.888000000000005,
+      "end": 48.29,
+      "words": [
+        {
+          "text": "He",
+          "start": 45.008,
+          "end": 45.225
+        },
+        {
+          "text": "was",
+          "start": 45.234,
+          "end": 45.423
+        },
+        {
+          "text": "twenty-six.",
+          "start": 45.46,
+          "end": 46.451
+        },
+        {
+          "text": "His",
+          "start": 46.611,
+          "end": 46.875
+        },
+        {
+          "text": "body",
+          "start": 46.913,
+          "end": 47.357
+        },
+        {
+          "text": "was",
+          "start": 47.366,
+          "end": 47.809
+        },
+        {
+          "text": "never",
+          "start": 47.819,
+          "end": 48.036
+        },
+        {
+          "text": "found.",
+          "start": 48.045,
+          "end": 48.253
+        }
+      ],
+      "t": {
+        "stamp": 45.46,
+        "punch": 47.819
+      }
+    },
+    {
+      "id": "turned",
+      "narration": "The Sabres turned back without finishing their attack.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFD6E6",
+        "ground": "#C9C3B4",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1180,
+          "scale": 1
+        },
+        {
+          "kind": "runway",
+          "x": 540,
+          "y": 1330,
+          "scale": 1
+        },
+        {
+          "kind": "jet",
+          "x": 700,
+          "y": 620,
+          "scale": 0.5,
+          "variant": "sabre",
+          "drift": 90
+        },
+        {
+          "kind": "jet",
+          "x": 420,
+          "y": 760,
+          "scale": 0.5,
+          "variant": "sabre",
+          "drift": 90
+        }
+      ],
+      "characters": [
+        {
+          "who": "crew",
+          "x": 260,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "relieved",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "attack."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "THEY TURNED BACK",
+        "onWord": "turned",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "gainDb": -12,
+          "onWord": "turned"
+        }
+      ],
+      "delivery": "normal",
+      "start": 48.29,
+      "end": 51.322,
+      "words": [
+        {
+          "text": "The",
+          "start": 48.41,
+          "end": 48.419
+        },
+        {
+          "text": "Sabres",
+          "start": 48.532,
+          "end": 49.136
+        },
+        {
+          "text": "turned",
+          "start": 49.211,
+          "end": 49.664
+        },
+        {
+          "text": "back",
+          "start": 49.664,
+          "end": 49.881
+        },
+        {
+          "text": "without",
+          "start": 49.891,
+          "end": 50.24
+        },
+        {
+          "text": "finishing",
+          "start": 50.268,
+          "end": 50.787
+        },
+        {
+          "text": "their",
+          "start": 50.796,
+          "end": 51.089
+        },
+        {
+          "text": "attack.",
+          "start": 51.098,
+          "end": 51.296
+        }
+      ],
+      "t": {
+        "punch": 49.211,
+        "react:0:0": 51.098
+      }
+    },
+    {
+      "id": "pvc",
+      "narration": "He is still the only Air Force officer ever awarded the Param Vir Chakra.",
+      "transition": "whiteout",
+      "background": {
+        "kind": "sky",
+        "color": "#E8DCC0",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "pvc",
+          "x": 760,
+          "y": 1180,
+          "scale": 0.8,
+          "fireOnWord": "Param",
+          "onWord": "awarded",
+          "enter": "pop"
+        },
+        {
+          "kind": "flag",
+          "x": 160,
+          "y": 1000,
+          "variant": "india",
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "sekhon",
+          "x": 380,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "determined"
+        }
+      ],
+      "stamp": {
+        "text": "STILL THE ONLY",
+        "onWord": "only",
+        "y": 400
+      },
+      "punch": {
+        "text": "PARAM VIR CHAKRA",
+        "onWord": "Chakra.",
+        "y": 660
+      },
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "gainDb": -14,
+          "onWord": "awarded"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -10,
+          "onWord": "Param"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "Chakra."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.322,
+      "end": 57.86666666666667,
+      "words": [
+        {
+          "text": "He",
+          "start": 51.442,
+          "end": 51.733
+        },
+        {
+          "text": "is",
+          "start": 51.742,
+          "end": 52.035
+        },
+        {
+          "text": "still",
+          "start": 52.044,
+          "end": 52.29
+        },
+        {
+          "text": "the",
+          "start": 52.346,
+          "end": 52.787
+        },
+        {
+          "text": "only",
+          "start": 52.787,
+          "end": 53.079
+        },
+        {
+          "text": "Air",
+          "start": 53.089,
+          "end": 53.428
+        },
+        {
+          "text": "Force",
+          "start": 53.466,
+          "end": 53.777
+        },
+        {
+          "text": "officer",
+          "start": 53.843,
+          "end": 54.277
+        },
+        {
+          "text": "ever",
+          "start": 54.355,
+          "end": 54.71
+        },
+        {
+          "text": "awarded",
+          "start": 54.71,
+          "end": 55.276
+        },
+        {
+          "text": "the",
+          "start": 55.314,
+          "end": 55.444
+        },
+        {
+          "text": "Param",
+          "start": 55.454,
+          "end": 56.057
+        },
+        {
+          "text": "Vir",
+          "start": 56.057,
+          "end": 56.447
+        },
+        {
+          "text": "Chakra.",
+          "start": 56.481,
+          "end": 56.962
+        }
+      ],
+      "t": {
+        "stamp": 52.787,
+        "punch": 56.481,
+        "obj:0": 54.71,
+        "fire:0": 55.454
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "plane-drone",
+      "at": 0,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 0.142,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 2.415,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh",
+      "at": 4.932,
+      "gainDb": -12
+    },
+    {
+      "file": "impact-boom",
+      "at": 6.064,
+      "gainDb": -8
+    },
+    {
+      "file": "wind",
+      "at": 8.073,
+      "gainDb": -18
+    },
+    {
+      "file": "riser-short",
+      "at": 9.703,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 14.055,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 16.243,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 17.074,
+      "gainDb": -8
+    },
+    {
+      "file": "shell",
+      "at": 17.753,
+      "gainDb": -10
+    },
+    {
+      "file": "plane-drone",
+      "at": 18.419,
+      "gainDb": -20
+    },
+    {
+      "file": "pop",
+      "at": 23.067,
+      "gainDb": -14
+    },
+    {
+      "file": "shell",
+      "at": 24.308,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 27.312,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh",
+      "at": 28.719,
+      "gainDb": -10
+    },
+    {
+      "file": "plane-drone",
+      "at": 28.719,
+      "gainDb": -12
+    },
+    {
+      "file": "radio-static",
+      "at": 30.765,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 33.48,
+      "gainDb": -12
+    },
+    {
+      "file": "gunfire",
+      "at": 34.453,
+      "gainDb": -8
+    },
+    {
+      "file": "impact-boom",
+      "at": 35.123,
+      "gainDb": -10
+    },
+    {
+      "file": "gunfire",
+      "at": 35.994,
+      "gainDb": -10
+    },
+    {
+      "file": "tension-drone",
+      "at": 37.297,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 38.656,
+      "gainDb": -12
+    },
+    {
+      "file": "gunfire",
+      "at": 40.111,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 40.791,
+      "gainDb": -8
+    },
+    {
+      "file": "whoosh",
+      "at": 42.198,
+      "gainDb": -12
+    },
+    {
+      "file": "ship-explosion",
+      "at": 44.394,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 44.888000000000005,
+      "gainDb": -14
+    },
+    {
+      "file": "heartbeat",
+      "at": 46.913,
+      "gainDb": -14
+    },
+    {
+      "file": "whoosh",
+      "at": 49.211,
+      "gainDb": -12
+    },
+    {
+      "file": "riser-short",
+      "at": 54.71,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 55.454,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 56.481,
+      "gainDb": -12
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "tension-drone",
+      "from": "hook",
+      "to": "date",
+      "gainDb": -19,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 13.935
+    },
+    {
+      "track": "battle",
+      "from": "sabres",
+      "to": "sabres",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 13.935,
+      "end": 18.419
+    },
+    {
+      "track": "epic-tension",
+      "from": "sekhon",
+      "to": "down",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 18.419,
+      "end": 44.888000000000005
+    },
+    {
+      "track": "requiem",
+      "from": "never",
+      "to": "turned",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 44.888000000000005,
+      "end": 51.322
+    },
+    {
+      "track": "triumph",
+      "from": "pvc",
+      "to": "pvc",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 51.322,
+      "end": 57.86666666666667
+    }
+  ],
+  "audio": "reels/sekhon/mix.wav",
+  "showSafeArea": false
+}
