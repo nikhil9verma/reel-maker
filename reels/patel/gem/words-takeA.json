@@ -1,0 +1,571 @@
+{
+ "words": [
+  {
+   "text": "When",
+   "start": 0.16,
+   "end": 0.47
+  },
+  {
+   "text": "the",
+   "start": 0.48,
+   "end": 0.63
+  },
+  {
+   "text": "British",
+   "start": 0.64,
+   "end": 1.36
+  },
+  {
+   "text": "left",
+   "start": 1.36,
+   "end": 1.72
+  },
+  {
+   "text": "in",
+   "start": 1.84,
+   "end": 2.07
+  },
+  {
+   "text": "1947,",
+   "start": 2.08,
+   "end": 3.45
+  },
+  {
+   "text": "India",
+   "start": 4.16,
+   "end": 4.79
+  },
+  {
+   "text": "wasn't",
+   "start": 4.88,
+   "end": 5.75
+  },
+  {
+   "text": "one",
+   "start": 5.76,
+   "end": 6.07
+  },
+  {
+   "text": "country.",
+   "start": 6.08,
+   "end": 6.37
+  },
+  {
+   "text": "It",
+   "start": 7.28,
+   "end": 7.59
+  },
+  {
+   "text": "was",
+   "start": 7.6,
+   "end": 7.82
+  },
+  {
+   "text": "five",
+   "start": 7.82,
+   "end": 8.265
+  },
+  {
+   "text": "hundred",
+   "start": 8.304,
+   "end": 9.082
+  },
+  {
+   "text": "and",
+   "start": 9.15,
+   "end": 9.484
+  },
+  {
+   "text": "sixty-two",
+   "start": 9.513,
+   "end": 10.403
+  },
+  {
+   "text": "pieces.",
+   "start": 10.48,
+   "end": 11.21
+  },
+  {
+   "text": "Kings,",
+   "start": 12.0,
+   "end": 12.79
+  },
+  {
+   "text": "nawabs",
+   "start": 12.8,
+   "end": 13.75
+  },
+  {
+   "text": "and",
+   "start": 13.76,
+   "end": 13.92
+  },
+  {
+   "text": "maharajas,",
+   "start": 13.92,
+   "end": 14.84
+  },
+  {
+   "text": "each",
+   "start": 15.2,
+   "end": 15.51
+  },
+  {
+   "text": "free",
+   "start": 15.52,
+   "end": 15.91
+  },
+  {
+   "text": "to",
+   "start": 15.92,
+   "end": 16.15
+  },
+  {
+   "text": "choose:",
+   "start": 16.16,
+   "end": 16.69
+  },
+  {
+   "text": "India,",
+   "start": 17.12,
+   "end": 17.6
+  },
+  {
+   "text": "Pakistan,",
+   "start": 18.08,
+   "end": 19.01
+  },
+  {
+   "text": "or",
+   "start": 19.44,
+   "end": 19.68
+  },
+  {
+   "text": "neither.",
+   "start": 19.68,
+   "end": 20.08
+  },
+  {
+   "text": "One",
+   "start": 21.2,
+   "end": 21.76
+  },
+  {
+   "text": "man",
+   "start": 21.76,
+   "end": 22.07
+  },
+  {
+   "text": "took",
+   "start": 22.08,
+   "end": 22.43
+  },
+  {
+   "text": "the",
+   "start": 22.48,
+   "end": 22.71
+  },
+  {
+   "text": "job",
+   "start": 22.72,
+   "end": 23.03
+  },
+  {
+   "text": "of",
+   "start": 23.04,
+   "end": 23.19
+  },
+  {
+   "text": "joining",
+   "start": 23.2,
+   "end": 23.82
+  },
+  {
+   "text": "them.",
+   "start": 23.84,
+   "end": 24.33
+  },
+  {
+   "text": "Sardar",
+   "start": 24.4,
+   "end": 25.27
+  },
+  {
+   "text": "Vallabhbhai",
+   "start": 25.27,
+   "end": 26.089
+  },
+  {
+   "text": "Patel.",
+   "start": 26.16,
+   "end": 26.54
+  },
+  {
+   "text": "With",
+   "start": 27.76,
+   "end": 28.0
+  },
+  {
+   "text": "his",
+   "start": 28.0,
+   "end": 28.23
+  },
+  {
+   "text": "secretary,",
+   "start": 28.24,
+   "end": 29.03
+  },
+  {
+   "text": "V",
+   "start": 29.03,
+   "end": 29.292
+  },
+  {
+   "text": "P",
+   "start": 29.315,
+   "end": 29.577
+  },
+  {
+   "text": "Menon,",
+   "start": 29.6,
+   "end": 30.24
+  },
+  {
+   "text": "he",
+   "start": 30.32,
+   "end": 30.55
+  },
+  {
+   "text": "gave",
+   "start": 30.56,
+   "end": 31.03
+  },
+  {
+   "text": "every",
+   "start": 31.04,
+   "end": 31.35
+  },
+  {
+   "text": "ruler",
+   "start": 31.36,
+   "end": 32.15
+  },
+  {
+   "text": "one",
+   "start": 32.16,
+   "end": 32.47
+  },
+  {
+   "text": "paper",
+   "start": 32.48,
+   "end": 33.2
+  },
+  {
+   "text": "to",
+   "start": 33.2,
+   "end": 33.46
+  },
+  {
+   "text": "sign.",
+   "start": 33.52,
+   "end": 33.57
+  },
+  {
+   "text": "Most",
+   "start": 34.64,
+   "end": 35.11
+  },
+  {
+   "text": "signed.",
+   "start": 35.12,
+   "end": 35.67
+  },
+  {
+   "text": "Some",
+   "start": 36.72,
+   "end": 37.27
+  },
+  {
+   "text": "did",
+   "start": 37.28,
+   "end": 37.51
+  },
+  {
+   "text": "not.",
+   "start": 37.6,
+   "end": 37.79
+  },
+  {
+   "text": "The",
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "text": "Nawab",
+   "start": 39.2,
+   "end": 39.84
+  },
+  {
+   "text": "of",
+   "start": 39.84,
+   "end": 39.91
+  },
+  {
+   "text": "Junagadh",
+   "start": 39.91,
+   "end": 40.802
+  },
+  {
+   "text": "chose",
+   "start": 40.88,
+   "end": 41.15
+  },
+  {
+   "text": "Pakistan,",
+   "start": 41.2,
+   "end": 41.72
+  },
+  {
+   "text": "then",
+   "start": 42.24,
+   "end": 42.47
+  },
+  {
+   "text": "fled",
+   "start": 42.48,
+   "end": 42.79
+  },
+  {
+   "text": "to",
+   "start": 42.8,
+   "end": 42.95
+  },
+  {
+   "text": "Karachi.",
+   "start": 42.96,
+   "end": 43.47
+  },
+  {
+   "text": "His",
+   "start": 44.08,
+   "end": 44.34
+  },
+  {
+   "text": "people",
+   "start": 44.4,
+   "end": 44.71
+  },
+  {
+   "text": "voted.",
+   "start": 44.72,
+   "end": 45.15
+  },
+  {
+   "text": "Pakistan",
+   "start": 45.76,
+   "end": 46.62
+  },
+  {
+   "text": "got",
+   "start": 46.72,
+   "end": 46.95
+  },
+  {
+   "text": "just",
+   "start": 46.96,
+   "end": 47.27
+  },
+  {
+   "text": "ninety-one",
+   "start": 47.28,
+   "end": 48.2
+  },
+  {
+   "text": "votes.",
+   "start": 48.32,
+   "end": 49.01
+  },
+  {
+   "text": "Hyderabad's",
+   "start": 50.0,
+   "end": 50.95
+  },
+  {
+   "text": "Nizam",
+   "start": 50.96,
+   "end": 51.68
+  },
+  {
+   "text": "held",
+   "start": 51.68,
+   "end": 52.0
+  },
+  {
+   "text": "out",
+   "start": 52.0,
+   "end": 52.07
+  },
+  {
+   "text": "for",
+   "start": 52.16,
+   "end": 52.47
+  },
+  {
+   "text": "a",
+   "start": 52.48,
+   "end": 52.76
+  },
+  {
+   "text": "year.",
+   "start": 52.88,
+   "end": 52.92
+  },
+  {
+   "text": "Then",
+   "start": 53.68,
+   "end": 53.91
+  },
+  {
+   "text": "the",
+   "start": 53.92,
+   "end": 54.12
+  },
+  {
+   "text": "army",
+   "start": 54.16,
+   "end": 54.71
+  },
+  {
+   "text": "moved",
+   "start": 54.72,
+   "end": 55.19
+  },
+  {
+   "text": "in.",
+   "start": 55.2,
+   "end": 55.24
+  },
+  {
+   "text": "It",
+   "start": 55.92,
+   "end": 56.23
+  },
+  {
+   "text": "was",
+   "start": 56.24,
+   "end": 56.55
+  },
+  {
+   "text": "over",
+   "start": 56.56,
+   "end": 56.79
+  },
+  {
+   "text": "in",
+   "start": 56.88,
+   "end": 57.39
+  },
+  {
+   "text": "days.",
+   "start": 57.52,
+   "end": 57.88
+  },
+  {
+   "text": "The",
+   "start": 59.44,
+   "end": 59.68
+  },
+  {
+   "text": "Iron",
+   "start": 59.68,
+   "end": 60.15
+  },
+  {
+   "text": "Man",
+   "start": 60.16,
+   "end": 60.58
+  },
+  {
+   "text": "died",
+   "start": 60.64,
+   "end": 61.18
+  },
+  {
+   "text": "on",
+   "start": 61.2,
+   "end": 61.43
+  },
+  {
+   "text": "this",
+   "start": 61.52,
+   "end": 61.73
+  },
+  {
+   "text": "day,",
+   "start": 61.76,
+   "end": 61.88
+  },
+  {
+   "text": "December",
+   "start": 62.4,
+   "end": 62.94
+  },
+  {
+   "text": "15th,",
+   "start": 62.94,
+   "end": 63.842
+  },
+  {
+   "text": "1950.",
+   "start": 63.92,
+   "end": 64.73
+  },
+  {
+   "text": "Today,",
+   "start": 66.0,
+   "end": 66.55
+  },
+  {
+   "text": "his",
+   "start": 67.04,
+   "end": 67.36
+  },
+  {
+   "text": "statue",
+   "start": 67.36,
+   "end": 67.85
+  },
+  {
+   "text": "is",
+   "start": 68.08,
+   "end": 68.31
+  },
+  {
+   "text": "the",
+   "start": 68.32,
+   "end": 68.43
+  },
+  {
+   "text": "tallest",
+   "start": 68.56,
+   "end": 69.27
+  },
+  {
+   "text": "in",
+   "start": 69.44,
+   "end": 69.72
+  },
+  {
+   "text": "the",
+   "start": 69.76,
+   "end": 69.92
+  },
+  {
+   "text": "world.",
+   "start": 70.0,
+   "end": 70.39
+  }
+ ],
+ "heard": "When the British left in 1947, India wasn't one country. It was 562 pieces. Kings, Nawabs, and Maharajas, each free to choose, India, Pakistan, or neither. One man took the job of joining them, Sardar Valabhai Patel. With his secretary, V.P. Menon, he gave every ruler one paper to sign. Most signed. Some did not. The Nawab of Junagad chose Pakistan, then fled to Karachi. His people voted. Pakistan got just 91 votes. Hyderabad's Nizam held out for a year. Then the army moved in. It was over in days. The Iron Man died on this day, December 15, 1950. Today, his statue is the tallest in the world.",
+ "missed": 9
+}

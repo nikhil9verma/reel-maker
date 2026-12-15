@@ -1,0 +1,965 @@
+{
+ "id": "sriramulu",
+ "title": "Potti Sriramulu: 58 days that redrew India",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "stopped",
+  "eating",
+  "fifty-eight",
+  "days.",
+  "died,",
+  "India's",
+  "map",
+  "redrawn.",
+  "Potti",
+  "Sriramulu,",
+  "Gandhi.",
+  "demand:",
+  "separate",
+  "state",
+  "Telugu-speaking",
+  "Madras",
+  "State.",
+  "Delhi",
+  "not",
+  "yet.",
+  "October",
+  "19th,",
+  "1952,",
+  "fast",
+  "death.",
+  "weaker.",
+  "stop.",
+  "refused.",
+  "December",
+  "15th,",
+  "1952,",
+  "died.",
+  "Andhra",
+  "erupted.",
+  "Protests,",
+  "strikes,",
+  "stones",
+  "fire.",
+  "Four",
+  "days",
+  "Nehru",
+  "Parliament:",
+  "Andhra",
+  "State.",
+  "born",
+  "October",
+  "1st,",
+  "1953,",
+  "first",
+  "language.",
+  "whole",
+  "map",
+  "redrawn"
+ ],
+ "keywordsAlt": [
+  "quiet",
+  "follower",
+  "carved",
+  "began",
+  "Day",
+  "Leaders",
+  "Prime",
+  "Minister",
+  "Within",
+  "years,",
+  "same"
+ ],
+ "score": [
+  {
+   "track": "somber",
+   "from": "hook",
+   "to": "demand",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tension-drone",
+   "from": "fast",
+   "to": "weaker",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "requiem",
+   "from": "died",
+   "to": "died",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "epic-tension",
+   "from": "erupted",
+   "to": "nehru",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "born",
+   "to": "redrawn",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "sri": {
+   "name": "Potti Sriramulu",
+   "role": "AMARAJEEVI",
+   "skin": "#B98058",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "none",
+   "hairColor": "#4A4A4A",
+   "beard": "none",
+   "glasses": true,
+   "height": 0.95
+  },
+  "official": {
+   "name": "Official",
+   "skin": "#B98058",
+   "outfit": "#3E4A5E",
+   "outfitDark": "#2A3444",
+   "trim": "#8A7A66",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.95,
+   "glasses": true
+  },
+  "leader": {
+   "name": "Congress leader",
+   "skin": "#B98058",
+   "outfit": "#E8E4DA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#8A7A66",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#B8B2A0",
+   "beard": "mustache",
+   "height": 0.95
+  },
+  "mourner": {
+   "name": "Citizen",
+   "skin": "#B98058",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#8A7A66",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.95
+  },
+  "protester": {
+   "name": "Citizen",
+   "skin": "#B98058",
+   "outfit": "#E8822A",
+   "outfitDark": "#B8621A",
+   "trim": "#8A7A66",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.95
+  },
+  "nehru": {
+   "name": "Jawaharlal Nehru",
+   "role": "PRIME MINISTER",
+   "skin": "#E0B48A",
+   "outfit": "#E8E4DA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#B8B2A0",
+   "beard": "none",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "He stopped eating for fifty-eight days. And when he died, India's map was redrawn.",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "puzzlemap",
+     "x": 700,
+     "y": 1300,
+     "scale": 0.6,
+     "variant": "redraw",
+     "fireOnWord": "redrawn."
+    }
+   ],
+   "characters": [
+    {
+     "who": "sri",
+     "x": 260,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "map"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "58 DAYS",
+    "onWord": "fifty-eight",
+    "y": 430
+   },
+   "punch": {
+    "text": "THE MAP WAS REDRAWN",
+    "onWord": "redrawn.",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "stopped"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "fifty-eight"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "redrawn."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "name",
+   "narration": "His name was Potti Sriramulu, a quiet follower of Gandhi.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#E8DCC0",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     420,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "portrait",
+     "x": 780,
+     "y": 1150,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "sri",
+     "x": 350,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Gandhi."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A FOLLOWER OF GANDHI",
+     "title": "POTTI SRIRAMULU",
+     "onWord": "Potti",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -20,
+     "onWord": "name"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "demand",
+   "narration": "His demand: a separate state for Telugu-speaking people, carved out of Madras State.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     620,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "puzzlemap",
+     "x": 700,
+     "y": 1450,
+     "scale": 0.6,
+     "variant": "redraw"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sri",
+     "x": 250,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "carved"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A SEPARATE STATE",
+     "title": "FOR TELUGU PEOPLE",
+     "onWord": "Telugu-speaking",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "carved"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "fast",
+   "narration": "Delhi kept saying, not yet. So on October 19th, 1952, he began a fast unto death.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     400,
+     1080
+    ]
+   },
+   "objects": [
+    {
+     "kind": "charpoy",
+     "x": 380,
+     "y": 1330,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "official",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pose": "arms-crossed",
+       "onWord": "not"
+      },
+      {
+       "expression": "shocked",
+       "onWord": "fast"
+      }
+     ]
+    },
+    {
+     "who": "sri",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "fast"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "OCTOBER 19TH, 1952",
+     "title": "A FAST UNTO DEATH",
+     "onWord": "October",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "NOT YET",
+    "onWord": "not",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "not"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "fast"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "weaker",
+   "narration": "Day after day, he grew weaker. Leaders asked him to stop. He refused.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     420,
+     1080
+    ]
+   },
+   "objects": [
+    {
+     "kind": "charpoy",
+     "x": 400,
+     "y": 1330,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "sri",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "exhausted",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "refused."
+      }
+     ]
+    },
+    {
+     "who": "leader",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "hopeful",
+       "pose": "point",
+       "onWord": "stop."
+      },
+      {
+       "expression": "grief",
+       "onWord": "refused."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HE REFUSED",
+    "onWord": "refused.",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "Day"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "weaker."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "refused."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "died",
+   "narration": "On December 15th, 1952, he died.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "charpoy",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "mourner",
+     "x": 130,
+     "y": 1330,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "died."
+      }
+     ]
+    },
+    {
+     "who": "leader",
+     "x": 300,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "terrified",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "died."
+      }
+     ]
+    },
+    {
+     "who": "protester",
+     "x": 790,
+     "y": 1330,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "died."
+      }
+     ]
+    },
+    {
+     "who": "official",
+     "x": 950,
+     "y": 1330,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "died."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 15TH, 1952",
+     "title": "HE DIED",
+     "onWord": "December",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "December"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "died."
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "erupted",
+   "narration": "Andhra erupted. Protests, strikes, stones and fire.",
+   "transition": "whip",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "erupted."
+   },
+   "objects": [
+    {
+     "kind": "smoke",
+     "x": 800,
+     "y": 1150,
+     "scale": 0.8
+    },
+    {
+     "kind": "burst",
+     "x": 260,
+     "y": 1000,
+     "scale": 0.6,
+     "onWord": "fire.",
+     "enter": "pop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "protester",
+     "x": 120,
+     "y": 1330,
+     "rows": 2,
+     "cols": 5,
+     "spacingX": 200,
+     "spacingY": 90,
+     "scale": 0.75,
+     "facing": "right",
+     "expression": "angry"
+    }
+   ],
+   "stamp": {
+    "text": "ANDHRA ERUPTED",
+    "onWord": "erupted.",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -12,
+     "at": 0
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "erupted."
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "strikes,"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "stones"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "nehru",
+   "narration": "Four days later, Prime Minister Nehru told Parliament: there will be an Andhra State.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#B9B2A0",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "parliament",
+     "x": 620,
+     "y": 1180,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "nehru",
+     "x": 280,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "Parliament:"
+      },
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "Andhra"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "4 DAYS LATER",
+     "title": "PRIME MINISTER NEHRU",
+     "onWord": "Nehru",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "THERE WILL BE AN ANDHRA STATE",
+    "onWord": "Andhra",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "onWord": "Parliament:"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Andhra"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "born",
+   "narration": "It was born on October 1st, 1953, India's first state made for a language.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "puzzlemap",
+     "x": 600,
+     "y": 1460,
+     "scale": 0.65,
+     "variant": "redraw",
+     "fireAt": 0.1
+    },
+    {
+     "kind": "flag",
+     "x": 180,
+     "y": 1150,
+     "variant": "india",
+     "scale": 0.6
+    },
+    {
+     "kind": "portrait",
+     "x": 890,
+     "y": 1080,
+     "scale": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "OCTOBER 1ST, 1953",
+     "title": "ANDHRA STATE IS BORN",
+     "onWord": "October",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "THE FIRST",
+    "onWord": "first",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "born"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "1953,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "first"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "redrawn",
+   "narration": "Within a few years, the whole map was redrawn the same way.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "puzzlemap",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.6,
+     "variant": "redraw",
+     "fireOnWord": "redrawn"
+    }
+   ],
+   "characters": [
+    {
+     "who": "protester",
+     "x": 170,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "redrawn"
+      }
+     ]
+    },
+    {
+     "who": "mourner",
+     "x": 910,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "same"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "THE WHOLE MAP REDRAWN",
+    "onWord": "redrawn",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "redrawn"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "same"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

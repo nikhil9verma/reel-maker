@@ -1,0 +1,970 @@
+{
+ "id": "patel",
+ "title": "Sardar Patel: 562 pieces into one India",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "British",
+  "1947,",
+  "wasn't",
+  "one",
+  "country.",
+  "five",
+  "hundred",
+  "sixty-two",
+  "pieces.",
+  "Kings,",
+  "nawabs",
+  "maharajas,",
+  "choose:",
+  "India,",
+  "Pakistan,",
+  "neither.",
+  "One",
+  "man",
+  "joining",
+  "Sardar",
+  "Vallabhbhai",
+  "Patel.",
+  "Menon,",
+  "every",
+  "ruler",
+  "paper",
+  "sign.",
+  "Most",
+  "signed.",
+  "Some",
+  "not.",
+  "Nawab",
+  "Junagadh",
+  "Pakistan,",
+  "fled",
+  "Karachi.",
+  "voted.",
+  "ninety-one",
+  "votes.",
+  "Hyderabad's",
+  "Nizam",
+  "year.",
+  "army",
+  "days.",
+  "Iron",
+  "Man",
+  "died",
+  "December",
+  "15th,",
+  "1950.",
+  "statue",
+  "tallest",
+  "world."
+ ],
+ "keywordsAlt": [
+  "left",
+  "free",
+  "took",
+  "job",
+  "secretary,",
+  "gave",
+  "chose",
+  "people",
+  "held",
+  "moved",
+  "over",
+  "this",
+  "Today,"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "kings",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "patel",
+   "to": "signed",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mischief",
+   "from": "junagadh",
+   "to": "junagadh",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "epic-tension",
+   "from": "hyderabad",
+   "to": "hyderabad",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "died",
+   "to": "died",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "statue",
+   "to": "statue",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "patel": {
+   "name": "Sardar Vallabhbhai Patel",
+   "role": "THE IRON MAN",
+   "skin": "#C69068",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#8A7A66",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "none",
+   "hairColor": "#B8B2A0",
+   "beard": "none",
+   "height": 1.0
+  },
+  "menon": {
+   "name": "V P Menon",
+   "role": "SECRETARY",
+   "skin": "#B98058",
+   "outfit": "#3E4A5E",
+   "outfitDark": "#2A3444",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#4A4A4A",
+   "beard": "none",
+   "glasses": true,
+   "height": 0.96
+  },
+  "raja": {
+   "name": "Maharaja",
+   "skin": "#C99A70",
+   "outfit": "#2F6B45",
+   "outfitDark": "#1F4B30",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "raja2": {
+   "name": "Maharaja",
+   "skin": "#C99A70",
+   "outfit": "#B8322E",
+   "outfitDark": "#8A1F2A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "nawab": {
+   "name": "Nawab of Junagadh",
+   "skin": "#C99A70",
+   "outfit": "#2E5A4A",
+   "outfitDark": "#1E3A30",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "fez",
+   "headgearColor": "#8A1F2A",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 1.0,
+   "role": "NAWAB"
+  },
+  "nizam": {
+   "name": "Nizam of Hyderabad",
+   "skin": "#C99A70",
+   "outfit": "#E8E4DA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "fez",
+   "headgearColor": "#E8E4DA",
+   "hair": "none",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0,
+   "role": "NIZAM",
+   "glasses": true
+  },
+  "jawan": {
+   "name": "Indian soldier",
+   "skin": "#B98058",
+   "outfit": "#6B6A44",
+   "outfitDark": "#4A4A2E",
+   "trim": "#4A4A2E",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#55553A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.96,
+   "prop": "rifle"
+  },
+  "brit": {
+   "name": "British officer",
+   "skin": "#F0C8A8",
+   "outfit": "#B8322E",
+   "outfitDark": "#8A1F2A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#2E2E36",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "voter": {
+   "name": "Citizen",
+   "skin": "#C69068",
+   "outfit": "#E8822A",
+   "outfitDark": "#B8621A",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "When the British left in 1947, India wasn't one country. It was five hundred and sixty-two pieces.",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "puzzlemap",
+     "x": 600,
+     "y": 1560,
+     "scale": 0.95
+    }
+   ],
+   "characters": [
+    {
+     "who": "brit",
+     "x": 150,
+     "y": 1340,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "happy",
+     "walk": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1947",
+     "title": "THE BRITISH LEFT",
+     "onWord": "1947,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "562 PIECES",
+    "onWord": "five",
+    "y": 430
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "left"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "wasn't"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "five"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "kings",
+   "narration": "Kings, nawabs and maharajas, each free to choose: India, Pakistan, or neither.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.8
+    }
+   ],
+   "crowds": [
+    {
+     "who": "raja",
+     "x": 130,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 180,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "skeptical"
+    }
+   ],
+   "characters": [
+    {
+     "who": "nawab",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pose": "shrug",
+       "onWord": "choose:"
+      },
+      {
+       "expression": "happy",
+       "pose": "arms-crossed",
+       "onWord": "neither."
+      }
+     ]
+    },
+    {
+     "who": "raja2",
+     "x": 880,
+     "y": 1330,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "punch": {
+    "text": "INDIA? PAKISTAN? NEITHER?",
+    "onWord": "India,",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -16,
+     "onWord": "neither."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "patel",
+   "narration": "One man took the job of joining them. Sardar Vallabhbhai Patel.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     400,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "puzzlemap",
+     "x": 780,
+     "y": 1380,
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "patel",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "arms-crossed",
+       "onWord": "Sardar"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE IRON MAN",
+     "title": "SARDAR VALLABHBHAI PATEL",
+     "onWord": "Sardar",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "ONE MAN",
+    "onWord": "One",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "One"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "Patel."
+    }
+   ],
+   "impactOnWord": "Patel.",
+   "delivery": "weighty"
+  },
+  {
+   "id": "paper",
+   "narration": "With his secretary, V P Menon, he gave every ruler one paper to sign.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "proclamation",
+     "x": 540,
+     "y": 1130,
+     "scale": 0.55,
+     "text": "ONE|PAPER",
+     "onWord": "paper",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "patel",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "sign."
+      }
+     ]
+    },
+    {
+     "who": "menon",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS SECRETARY",
+     "title": "V P MENON",
+     "onWord": "Menon,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "paper"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "sign."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "signed",
+   "narration": "Most signed. Some did not.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "proclamation",
+     "x": 540,
+     "y": 1130,
+     "scale": 0.5,
+     "text": "SIGNED"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "raja",
+     "x": 110,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "nawab",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-crossed",
+       "onWord": "Some"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "signed."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "Some"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "junagadh",
+   "narration": "The Nawab of Junagadh chose Pakistan, then fled to Karachi. His people voted. Pakistan got just ninety-one votes.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "plane",
+     "x": 760,
+     "y": 700,
+     "scale": 0.7,
+     "onWord": "fled",
+     "drift": 160
+    },
+    {
+     "kind": "crates",
+     "x": 820,
+     "y": 1300,
+     "scale": 0.7,
+     "text": "VOTES",
+     "onWord": "voted.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "nawab",
+     "x": 260,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "angry",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "walk": true,
+       "onWord": "fled"
+      },
+      {
+       "expression": "shocked",
+       "onWord": "ninety-one"
+      }
+     ]
+    },
+    {
+     "who": "voter",
+     "x": 560,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "people",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE NAWAB OF JUNAGADH",
+     "title": "FLED TO KARACHI",
+     "onWord": "Junagadh",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "JUST 91 VOTES",
+    "onWord": "ninety-one",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "fled"
+    },
+    {
+     "sfx": "plane-drone",
+     "gainDb": -16,
+     "onWord": "Karachi."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "ninety-one"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -18,
+     "onWord": "votes."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "hyderabad",
+   "narration": "Hyderabad's Nizam held out for a year. Then the army moved in. It was over in days.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#B8B4A8",
+    "ground": "#8A7A5A",
+    "dressing": [
+     "smoke"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "moved"
+   },
+   "objects": [
+    {
+     "kind": "truck",
+     "x": 780,
+     "y": 1300,
+     "scale": 0.8,
+     "onWord": "army",
+     "enter": "slide-left"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "jawan",
+     "x": 600,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.8,
+     "facing": "left",
+     "expression": "determined",
+     "onWord": "army"
+    }
+   ],
+   "characters": [
+    {
+     "who": "nizam",
+     "x": 260,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "angry",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "army"
+      },
+      {
+       "expression": "shocked",
+       "onWord": "over"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HYDERABAD'S NIZAM",
+     "title": "HELD OUT FOR A YEAR",
+     "onWord": "Nizam",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "OVER IN DAYS",
+    "onWord": "over",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -9,
+     "onWord": "army"
+    },
+    {
+     "sfx": "drums-war",
+     "gainDb": -14,
+     "onWord": "moved"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "moved"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "over"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "died",
+   "narration": "The Iron Man died on this day, December 15th, 1950.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "puzzlemap",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.5,
+     "variant": "redraw"
+    },
+    {
+     "kind": "flag",
+     "x": 860,
+     "y": 1120,
+     "variant": "india",
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "patel",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ON THIS DAY",
+     "title": "DECEMBER 15TH, 1950",
+     "onWord": "December",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "died"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -20,
+     "onWord": "December"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "statue",
+   "narration": "Today, his statue is the tallest in the world.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#8AA86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.14,
+    "focus": [
+     540,
+     900
+    ]
+   },
+   "objects": [
+    {
+     "kind": "unitystatue",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.85
+    }
+   ],
+   "crowds": [
+    {
+     "who": "voter",
+     "x": 120,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 150,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "voter",
+     "x": 820,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 150,
+     "scale": 0.6,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "punch": {
+    "text": "THE TALLEST IN THE WORLD",
+    "onWord": "tallest",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "statue"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "world."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

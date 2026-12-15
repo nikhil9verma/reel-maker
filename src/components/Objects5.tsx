@@ -63,6 +63,9 @@ export const BOX5: Record<string, [number, number]> = {
   polartent: [420, 460],
   dogsled: [900, 260],
   runway: [1080, 200],
+  puzzlemap: [900, 1000],
+  unitystatue: [360, 1000],
+  charpoy: [560, 260],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -1095,6 +1098,71 @@ const Runway: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   );
 };
 
+const INDIA_OUTLINE = 'M 300 40 L 380 60 L 420 140 L 400 200 L 470 250 L 560 290 L 640 330 L 720 300 L 820 280 L 860 330 L 780 380 L 720 440 L 660 500 L 600 560 L 560 640 L 520 720 L 480 820 L 430 960 L 400 960 L 360 840 L 320 720 L 270 600 L 200 560 L 120 520 L 80 470 L 150 430 L 180 360 L 230 300 L 240 220 L 260 120 Z';
+
+/** India as a patchwork of princely pieces. Default: many coloured pieces with seams; fireOnWord fuses them into one saffron country.
+ *  variant 'redraw': starts as one country; fireOnWord draws new state borders and lights up ANDHRA on the south-east coast. Box 900 x 1000. */
+const PuzzleMap: React.FC<{t: number; fire?: number; redraw?: boolean}> = ({t, fire, redraw}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 1.2) : 0;
+  const cols = ['#E8A87C', '#C8D6A0', '#E2BE52', '#9FC3D8', '#D89AB0', '#B8A0D8', '#F0D8A0', '#A8D0B0', '#E89A7A', '#C0C8E0'];
+  const cells: React.ReactNode[] = [];
+  for (let r = 0; r < 10; r++) for (let c = 0; c < 9; c++) {
+    const x = c * 100 + ((r * 37) % 23), y = r * 100 + ((c * 53) % 29);
+    const col = cols[(r * 7 + c * 3) % cols.length];
+    const fill = redraw ? '#E8C27A' : col;
+    cells.push(<path key={`${r}-${c}`} d={`M ${x - 10} ${y - 8} L ${x + 104} ${y - 2} L ${x + 98} ${y + 106} L ${x - 4} ${y + 100} Z`} fill={fill} opacity={redraw ? 1 : 1 - k} stroke={INK} strokeWidth={redraw ? 0 : 4 * (1 - k)} strokeDasharray="10 6" />);
+  }
+  const borders = ['M 240 220 L 520 300', 'M 180 420 L 640 420', 'M 300 560 L 600 560', 'M 380 300 L 360 840', 'M 560 290 L 640 500', 'M 260 650 L 540 700'];
+  return (
+    <g>
+      <defs><clipPath id="indclip"><path d={INDIA_OUTLINE} /></clipPath></defs>
+      <path d={INDIA_OUTLINE} fill={redraw ? '#E8C27A' : '#F0A040'} />
+      <g clipPath="url(#indclip)">{cells}</g>
+      {redraw && k > 0 && (
+        <g clipPath="url(#indclip)">
+          {borders.map((d, i) => <path key={i} d={d} stroke="#8A1F2A" strokeWidth={8} strokeDasharray="20 12" fill="none" pathLength={1} strokeDashoffset={0} opacity={clamp(k * 1.5 - i * 0.12)} />)}
+          <path d="M 470 610 L 600 560 L 560 690 L 500 720 Z" fill="#C8323A" opacity={0.75 * k} />
+        </g>
+      )}
+      <path d={INDIA_OUTLINE} fill="none" {...S} strokeWidth={8} />
+      {redraw && k > 0.6 && <text x={610} y={660} fontFamily={HEAD} fontSize={52} fill="#8A1F2A" stroke="#FFFFFF" strokeWidth={8} paintOrder="stroke">ANDHRA</text>}
+      {!redraw && k >= 1 && <circle cx={360} cy={420} r={20 + Math.sin(t * 5) * 4} fill="#138808" stroke={INK} strokeWidth={4} />}
+    </g>
+  );
+};
+
+/** A towering bronze statue of a man in a shawl and dhoti on a stepped base (Statue of Unity style, simplified). Box 360 x 1000. */
+const UnityStatue: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <path d="M 20 1000 L 340 1000 L 320 930 L 40 930 Z" fill="#B8AE98" {...S} />
+    <path d="M 60 930 L 300 930 L 285 880 L 75 880 Z" fill="#D8CDB8" {...S} />
+    <path d="M 120 880 L 130 560 L 230 560 L 240 880 Z" fill="#8A5E3A" {...S} />
+    <path d="M 100 600 Q 90 360 180 300 Q 270 360 260 600 Z" fill="#9A6A42" {...S} />
+    <path d="M 110 380 Q 180 470 250 380 L 255 560 Q 180 600 105 560 Z" fill="#7A4E2E" {...S} strokeWidth={5} />
+    <path d="M 120 430 L 90 640 M 240 430 L 270 640" stroke={INK} strokeWidth={6} />
+    <ellipse cx={180} cy={250} rx={52} ry={60} fill="#9A6A42" {...S} />
+    <path d="M 158 272 Q 180 268 202 272" stroke={INK} strokeWidth={5} fill="none" />
+    <path d="M 146 228 L 172 234 M 214 228 L 188 234" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+    <circle cx={161} cy={244} r={5} fill={INK} />
+    <circle cx={199} cy={244} r={5} fill={INK} />
+    <path d="M 176 246 L 172 262 L 182 262" stroke={INK} strokeWidth={3} fill="none" />
+    <path d="M 132 300 Q 180 330 228 300" stroke="#7A4E2E" strokeWidth={10} fill="none" />
+    <path d="M 0 0" />
+    {[0, 1, 2].map((i) => <circle key={i} cx={60 + i * 120} cy={120 + Math.sin(t * 2 + i) * 6} r={4} fill="#FFFFFF" opacity={0.6} />)}
+  </g>
+);
+
+/** A simple charpoy (rope cot) with a thin white sheet and pillow. Box 560 x 260. */
+const Charpoy: React.FC<{t: number}> = () => (
+  <g>
+    {[40, 520].map((x) => <rect key={x} x={x - 14} y={120} width={28} height={140} fill="#8A5E3A" {...S} strokeWidth={5} />)}
+    <rect x={20} y={100} width={520} height={40} rx={8} fill="#A8784A" {...S} />
+    <path d="M 40 110 L 520 130 M 40 130 L 520 110" stroke="#D8B88A" strokeWidth={4} />
+    <rect x={40} y={78} width={480} height={30} rx={8} fill="#F4F1EA" {...S} strokeWidth={4} />
+    <rect x={40} y={56} width={110} height={36} rx={14} fill="#FFFFFF" {...S} strokeWidth={4} />
+  </g>
+);
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -1192,6 +1260,12 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <DogSled t={t} />;
     case 'runway':
       return <Runway t={t} fire={fire} />;
+    case 'puzzlemap':
+      return <PuzzleMap t={t} fire={fire} redraw={o.variant === 'redraw'} />;
+    case 'unitystatue':
+      return <UnityStatue t={t} />;
+    case 'charpoy':
+      return <Charpoy t={t} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

@@ -1,0 +1,567 @@
+[
+{
+"text": "When",
+"start": 0.152,
+"end": 0.448
+},
+{
+"text": "the",
+"start": 0.457,
+"end": 0.6
+},
+{
+"text": "British",
+"start": 0.61,
+"end": 1.295
+},
+{
+"text": "left",
+"start": 1.295,
+"end": 1.638
+},
+{
+"text": "in",
+"start": 1.752,
+"end": 1.971
+},
+{
+"text": "1947,",
+"start": 1.981,
+"end": 3.286
+},
+{
+"text": "India",
+"start": 3.685,
+"end": 4.285
+},
+{
+"text": "wasn't",
+"start": 4.37,
+"end": 5.199
+},
+{
+"text": "one",
+"start": 5.209,
+"end": 5.504
+},
+{
+"text": "country.",
+"start": 5.513,
+"end": 5.79
+},
+{
+"text": "It",
+"start": 6.43,
+"end": 6.726
+},
+{
+"text": "was",
+"start": 6.735,
+"end": 6.945
+},
+{
+"text": "five",
+"start": 6.945,
+"end": 7.369
+},
+{
+"text": "hundred",
+"start": 7.406,
+"end": 8.147
+},
+{
+"text": "and",
+"start": 8.211,
+"end": 8.53
+},
+{
+"text": "sixty-two",
+"start": 8.557,
+"end": 9.401
+},
+{
+"text": "pieces.",
+"start": 9.434,
+"end": 10.13
+},
+{
+"text": "Kings,",
+"start": 10.595,
+"end": 11.348
+},
+{
+"text": "nawabs",
+"start": 11.357,
+"end": 12.262
+},
+{
+"text": "and",
+"start": 12.271,
+"end": 12.424
+},
+{
+"text": "maharajas,",
+"start": 12.424,
+"end": 13.3
+},
+{
+"text": "each",
+"start": 13.643,
+"end": 13.938
+},
+{
+"text": "free",
+"start": 13.948,
+"end": 14.319
+},
+{
+"text": "to",
+"start": 14.329,
+"end": 14.548
+},
+{
+"text": "choose:",
+"start": 14.557,
+"end": 15.063
+},
+{
+"text": "India,",
+"start": 15.309,
+"end": 15.766
+},
+{
+"text": "Pakistan,",
+"start": 15.887,
+"end": 16.704
+},
+{
+"text": "or",
+"start": 16.86,
+"end": 17.089
+},
+{
+"text": "neither.",
+"start": 17.089,
+"end": 17.47
+},
+{
+"text": "One",
+"start": 17.976,
+"end": 18.51
+},
+{
+"text": "man",
+"start": 18.51,
+"end": 18.805
+},
+{
+"text": "took",
+"start": 18.814,
+"end": 19.148
+},
+{
+"text": "the",
+"start": 19.195,
+"end": 19.414
+},
+{
+"text": "job",
+"start": 19.424,
+"end": 19.719
+},
+{
+"text": "of",
+"start": 19.729,
+"end": 19.871
+},
+{
+"text": "joining",
+"start": 19.881,
+"end": 20.471
+},
+{
+"text": "them.",
+"start": 20.49,
+"end": 20.834
+},
+{
+"text": "Sardar",
+"start": 20.901,
+"end": 21.73
+},
+{
+"text": "Vallabhbhai",
+"start": 21.73,
+"end": 22.51
+},
+{
+"text": "Patel.",
+"start": 22.577,
+"end": 22.939
+},
+{
+"text": "With",
+"start": 23.489,
+"end": 23.717
+},
+{
+"text": "his",
+"start": 23.717,
+"end": 23.936
+},
+{
+"text": "secretary,",
+"start": 23.946,
+"end": 24.698
+},
+{
+"text": "V",
+"start": 24.698,
+"end": 24.948
+},
+{
+"text": "P",
+"start": 24.97,
+"end": 25.219
+},
+{
+"text": "Menon,",
+"start": 25.241,
+"end": 25.85
+},
+{
+"text": "he",
+"start": 25.927,
+"end": 26.146
+},
+{
+"text": "gave",
+"start": 26.155,
+"end": 26.603
+},
+{
+"text": "every",
+"start": 26.612,
+"end": 26.908
+},
+{
+"text": "ruler",
+"start": 26.917,
+"end": 27.67
+},
+{
+"text": "one",
+"start": 27.679,
+"end": 27.974
+},
+{
+"text": "paper",
+"start": 27.984,
+"end": 28.67
+},
+{
+"text": "to",
+"start": 28.67,
+"end": 28.917
+},
+{
+"text": "sign.",
+"start": 28.974,
+"end": 29.022
+},
+{
+"text": "Most",
+"start": 29.362,
+"end": 29.81
+},
+{
+"text": "signed.",
+"start": 29.819,
+"end": 30.343
+},
+{
+"text": "Some",
+"start": 30.906,
+"end": 31.43
+},
+{
+"text": "did",
+"start": 31.439,
+"end": 31.658
+},
+{
+"text": "not.",
+"start": 31.744,
+"end": 31.925
+},
+{
+"text": "The",
+"start": 32.25,
+"end": 32.479
+},
+{
+"text": "Nawab",
+"start": 32.479,
+"end": 33.089
+},
+{
+"text": "of",
+"start": 33.089,
+"end": 33.155
+},
+{
+"text": "Junagadh",
+"start": 33.155,
+"end": 34.005
+},
+{
+"text": "chose",
+"start": 34.079,
+"end": 34.336
+},
+{
+"text": "Pakistan,",
+"start": 34.384,
+"end": 34.879
+},
+{
+"text": "then",
+"start": 35.098,
+"end": 35.317
+},
+{
+"text": "fled",
+"start": 35.327,
+"end": 35.622
+},
+{
+"text": "to",
+"start": 35.631,
+"end": 35.774
+},
+{
+"text": "Karachi.",
+"start": 35.784,
+"end": 36.27
+},
+{
+"text": "His",
+"start": 36.678,
+"end": 36.926
+},
+{
+"text": "people",
+"start": 36.983,
+"end": 37.278
+},
+{
+"text": "voted.",
+"start": 37.288,
+"end": 37.697
+},
+{
+"text": "Pakistan",
+"start": 37.879,
+"end": 38.676
+},
+{
+"text": "got",
+"start": 38.771,
+"end": 38.99
+},
+{
+"text": "just",
+"start": 39.0,
+"end": 39.295
+},
+{
+"text": "ninety-one",
+"start": 39.305,
+"end": 40.181
+},
+{
+"text": "votes.",
+"start": 40.295,
+"end": 40.917
+},
+{
+"text": "Hyderabad's",
+"start": 41.26,
+"end": 42.165
+},
+{
+"text": "Nizam",
+"start": 42.174,
+"end": 42.86
+},
+{
+"text": "held",
+"start": 42.86,
+"end": 43.165
+},
+{
+"text": "out",
+"start": 43.165,
+"end": 43.231
+},
+{
+"text": "for",
+"start": 43.317,
+"end": 43.612
+},
+{
+"text": "a",
+"start": 43.622,
+"end": 43.889
+},
+{
+"text": "year.",
+"start": 44.003,
+"end": 44.041
+},
+{
+"text": "Then",
+"start": 44.272,
+"end": 44.491
+},
+{
+"text": "the",
+"start": 44.501,
+"end": 44.691
+},
+{
+"text": "army",
+"start": 44.73,
+"end": 45.253
+},
+{
+"text": "moved",
+"start": 45.263,
+"end": 45.71
+},
+{
+"text": "in.",
+"start": 45.72,
+"end": 45.758
+},
+{
+"text": "It",
+"start": 45.969,
+"end": 46.264
+},
+{
+"text": "was",
+"start": 46.273,
+"end": 46.569
+},
+{
+"text": "over",
+"start": 46.578,
+"end": 46.797
+},
+{
+"text": "in",
+"start": 46.883,
+"end": 47.369
+},
+{
+"text": "days.",
+"start": 47.469,
+"end": 47.677
+},
+{
+"text": "The",
+"start": 48.093,
+"end": 48.322
+},
+{
+"text": "Iron",
+"start": 48.322,
+"end": 48.77
+},
+{
+"text": "Man",
+"start": 48.779,
+"end": 49.179
+},
+{
+"text": "died",
+"start": 49.236,
+"end": 49.75
+},
+{
+"text": "on",
+"start": 49.77,
+"end": 49.989
+},
+{
+"text": "this",
+"start": 50.074,
+"end": 50.274
+},
+{
+"text": "day,",
+"start": 50.303,
+"end": 50.417
+},
+{
+"text": "December",
+"start": 50.645,
+"end": 51.159
+},
+{
+"text": "15th,",
+"start": 51.159,
+"end": 52.018
+},
+{
+"text": "1950.",
+"start": 52.092,
+"end": 52.864
+},
+{
+"text": "Today,",
+"start": 53.148,
+"end": 53.638
+},
+{
+"text": "his",
+"start": 53.809,
+"end": 54.113
+},
+{
+"text": "statue",
+"start": 54.113,
+"end": 54.58
+},
+{
+"text": "is",
+"start": 54.665,
+"end": 54.86
+},
+{
+"text": "the",
+"start": 54.87,
+"end": 54.974
+},
+{
+"text": "tallest",
+"start": 55.057,
+"end": 55.733
+},
+{
+"text": "in",
+"start": 55.895,
+"end": 56.162
+},
+{
+"text": "the",
+"start": 56.2,
+"end": 56.352
+},
+{
+"text": "world.",
+"start": 56.429,
+"end": 56.8
+}
+]
