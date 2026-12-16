@@ -1,0 +1,1182 @@
+{
+ "id": "jacob",
+ "title": "16 Dec 1971: the bluff that took Dhaka",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "three",
+  "thousand",
+  "twenty-six",
+  "surrender.",
+  "December",
+  "16th,",
+  "1971.",
+  "Dhaka.",
+  "Jacob",
+  "surrender",
+  "paper",
+  "himself.",
+  "Niazi,",
+  "who",
+  "surrendering?",
+  "thirty",
+  "miles",
+  "nothing.",
+  "surrender,",
+  "restarts.",
+  "thirty",
+  "minutes.",
+  "pipe,",
+  "calm.",
+  "sick",
+  "worry.",
+  "silent.",
+  "three",
+  "times.",
+  "No",
+  "answer.",
+  "lifts",
+  "accepted.",
+  "signed",
+  "public.",
+  "Ninety-three",
+  "prisoners.",
+  "Bangladesh",
+  "free.",
+  "Vijay",
+  "Diwas."
+ ],
+ "keywordsAlt": [
+  "soldiers",
+  "city.",
+  "enemy",
+  "inside.",
+  "Major",
+  "General",
+  "lands",
+  "wrote",
+  "commander,",
+  "Indian",
+  "troops",
+  "walks",
+  "outside,",
+  "Thirty",
+  "room",
+  "asks",
+  "afternoon,",
+  "soldiers",
+  "India",
+  "day"
+ ],
+ "score": [
+  {
+   "track": "tension-drone",
+   "from": "hook",
+   "to": "date",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "spy-pulse",
+   "from": "lands",
+   "to": "ultimatum",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "stealth",
+   "from": "outside",
+   "to": "silent",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "epic-tension",
+   "from": "accepted",
+   "to": "accepted",
+   "gainDb": -20,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "triumph",
+   "from": "signed",
+   "to": "vijay",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "jacob": {
+   "name": "J F R Jacob",
+   "role": "MAJOR GENERAL",
+   "skin": "#E0B48A",
+   "outfit": "#6B7044",
+   "outfitDark": "#4A4E2E",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#5A6038",
+   "hair": "short",
+   "hairColor": "#9A9488",
+   "beard": "none",
+   "height": 1.0
+  },
+  "jacob2": {
+   "name": "J F R Jacob",
+   "role": "MAJOR GENERAL",
+   "skin": "#E0B48A",
+   "outfit": "#6B7044",
+   "outfitDark": "#4A4E2E",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#5A6038",
+   "hair": "short",
+   "hairColor": "#9A9488",
+   "beard": "none",
+   "height": 1.0,
+   "prop": "pipe"
+  },
+  "niazi": {
+   "name": "A A K Niazi",
+   "role": "PAKISTANI COMMANDER",
+   "skin": "#D2A07A",
+   "outfit": "#A8956A",
+   "outfitDark": "#7A6A48",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#2F4A30",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.05,
+   "girth": 1.15
+  },
+  "aurora": {
+   "name": "Jagjit Singh Aurora",
+   "role": "LT GENERAL",
+   "skin": "#C69068",
+   "outfit": "#6B7044",
+   "outfitDark": "#4A4E2E",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#3E4A6A",
+   "hair": "none",
+   "hairColor": "#9A9488",
+   "beard": "long",
+   "height": 1.0
+  },
+  "jawan": {
+   "name": "Indian soldier",
+   "skin": "#B98058",
+   "outfit": "#6B7044",
+   "outfitDark": "#4A4E2E",
+   "trim": "#C9A86A",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#5A6038",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.92,
+   "prop": "rifle"
+  },
+  "paksol": {
+   "name": "Pakistani soldier",
+   "skin": "#B98058",
+   "outfit": "#A8956A",
+   "outfitDark": "#7A6A48",
+   "trim": "#C9A86A",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#7A6A48",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.92,
+   "prop": "rifle"
+  },
+  "bengali": {
+   "name": "Bengali citizen",
+   "skin": "#A8704A",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#2F7A3E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "He had three thousand soldiers outside the city. The enemy had twenty-six thousand inside. He still made them surrender.",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "crowds": [
+    {
+     "who": "jawan",
+     "x": 90,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 130,
+     "scale": 0.65,
+     "facing": "right",
+     "expression": "determined",
+     "onWord": "three"
+    },
+    {
+     "who": "paksol",
+     "x": 560,
+     "y": 1330,
+     "rows": 2,
+     "cols": 4,
+     "spacingX": 130,
+     "spacingY": 80,
+     "scale": 0.62,
+     "facing": "left",
+     "expression": "angry",
+     "onWord": "twenty-six"
+    }
+   ],
+   "characters": [
+    {
+     "who": "jacob",
+     "x": 380,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "prop": "scroll",
+     "react": [
+      {
+       "expression": "sly",
+       "pose": "hold",
+       "onWord": "surrender."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "3,000",
+    "onWord": "three",
+    "y": 420
+   },
+   "punch": {
+    "text": "VS 26,000",
+    "onWord": "twenty-six",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "three"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "twenty-six"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "surrender."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "December 16th, 1971. Dhaka.",
+   "transition": "ink",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "smoke",
+     "x": 820,
+     "y": 1080,
+     "scale": 0.7
+    },
+    {
+     "kind": "smoke",
+     "x": 220,
+     "y": 1120,
+     "scale": 0.5
+    },
+    {
+     "kind": "flag",
+     "x": 900,
+     "y": 1000,
+     "variant": "pak",
+     "scale": 0.5
+    }
+   ],
+   "crowds": [
+    {
+     "who": "bengali",
+     "x": 150,
+     "y": 1340,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 150,
+     "scale": 0.7,
+     "facing": "right",
+     "expression": "terrified"
+    },
+    {
+     "who": "paksol",
+     "x": 700,
+     "y": 1330,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 150,
+     "scale": 0.7,
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 16TH, 1971",
+     "title": "DHAKA",
+     "onWord": "December",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "1971."
+    },
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "at": 0
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "lands",
+   "narration": "Major General Jacob lands with a surrender paper he wrote himself.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#9AA86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     420,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "plane",
+     "x": 760,
+     "y": 1180,
+     "scale": 0.9,
+     "onWord": "lands",
+     "enter": "slide-left"
+    }
+   ],
+   "characters": [
+    {
+     "who": "jacob",
+     "x": 320,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "prop": "scroll",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "hold",
+       "onWord": "paper"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MAJOR GENERAL",
+     "title": "J F R JACOB",
+     "onWord": "Jacob",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "HE WROTE IT HIMSELF",
+    "onWord": "himself.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "lands"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "wrote"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "niazi",
+   "narration": "Pakistan's commander, General Niazi, reads it and says: who said I am surrendering?",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     700,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 560,
+     "y": 1330,
+     "scale": 0.9
+    },
+    {
+     "kind": "proclamation",
+     "x": 560,
+     "y": 1060,
+     "scale": 0.5,
+     "text": "SURRENDER"
+    }
+   ],
+   "characters": [
+    {
+     "who": "niazi",
+     "x": 820,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-crossed",
+       "anger": true,
+       "onWord": "surrendering?"
+      }
+     ]
+    },
+    {
+     "who": "jacob",
+     "x": 250,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "surrendering?"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "PAKISTAN'S COMMANDER",
+     "title": "GENERAL NIAZI",
+     "onWord": "Niazi,",
+     "hold": 1.4,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "\"WHO SAID I AM SURRENDERING?\"",
+    "onWord": "who",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "who"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "surrendering?"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "nothing",
+   "narration": "Indian troops are still thirty miles away. If Niazi says no, Jacob has nothing.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#B8B4A8",
+    "ground": "#8A9A5A",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "truck",
+     "x": 860,
+     "y": 1320,
+     "scale": 0.6,
+     "drift": -20
+    },
+    {
+     "kind": "stationsign",
+     "x": 520,
+     "y": 1300,
+     "scale": 0.6,
+     "text": "DHAKA 30 MILES"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "jawan",
+     "x": 700,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 120,
+     "scale": 0.55,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "characters": [
+    {
+     "who": "jacob",
+     "x": 250,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "sad",
+     "sweat": true,
+     "prop": "scroll",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "nothing."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HE HAS NOTHING",
+    "onWord": "nothing.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "If"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "nothing."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "ultimatum",
+   "narration": "So he says: surrender, or the war restarts. You have thirty minutes.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     540,
+     1000
+    ],
+    "shakeOnWord": "restarts."
+   },
+   "objects": [
+    {
+     "kind": "clock30",
+     "x": 540,
+     "y": 1060,
+     "scale": 0.75,
+     "fireOnWord": "thirty"
+    }
+   ],
+   "characters": [
+    {
+     "who": "jacob",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "thirty"
+      }
+     ]
+    },
+    {
+     "who": "niazi",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "shocked",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "thirty"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "30 MINUTES",
+    "onWord": "thirty",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "restarts."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "thirty"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "minutes."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "outside",
+   "narration": "He walks outside, puffing his pipe, looking calm. Inside, he is sick with worry.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#9AA86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     440,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "smoke",
+     "x": 520,
+     "y": 960,
+     "scale": 0.25,
+     "onWord": "pipe,",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "jacob2",
+     "x": 400,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "walk": true,
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "calm."
+      },
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "sick"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "SICK WITH WORRY",
+    "onWord": "worry.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps",
+     "gainDb": -14,
+     "onWord": "walks"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "Inside,"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "worry."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "silent",
+   "narration": "Thirty minutes later, the room is silent. Jacob asks three times. No answer.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     600,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 560,
+     "y": 1330,
+     "scale": 0.9
+    },
+    {
+     "kind": "proclamation",
+     "x": 560,
+     "y": 1060,
+     "scale": 0.5,
+     "text": "SURRENDER"
+    },
+    {
+     "kind": "clock30",
+     "x": 900,
+     "y": 700,
+     "scale": 0.45,
+     "fireAt": 0
+    }
+   ],
+   "characters": [
+    {
+     "who": "jacob",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "asks"
+      }
+     ]
+    },
+    {
+     "who": "niazi",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "answer."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "3 TIMES",
+    "onWord": "three",
+    "y": 440
+   },
+   "punch": {
+    "text": "NO ANSWER",
+    "onWord": "No",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "silent."
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -14,
+     "onWord": "three"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "No"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "accepted",
+   "narration": "So he lifts the paper and says: I take it as accepted.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     400,
+     1000
+    ],
+    "shakeOnWord": "accepted."
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 620,
+     "y": 1330,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "jacob",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "prop": "scroll",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "accepted."
+      }
+     ]
+    },
+    {
+     "who": "niazi",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "accepted."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "\"I TAKE IT AS ACCEPTED\"",
+    "onWord": "accepted.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "lifts"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "accepted."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "accepted."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "signed",
+   "narration": "That afternoon, Niazi signed in public. Ninety-three thousand soldiers became prisoners. Bangladesh was free.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sky",
+    "color": "#E8D8B8",
+    "ground": "#8AA86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "signtable",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.75,
+     "fireOnWord": "signed"
+    },
+    {
+     "kind": "flag",
+     "x": 120,
+     "y": 1000,
+     "variant": "india",
+     "scale": 0.55
+    },
+    {
+     "kind": "flag",
+     "x": 960,
+     "y": 1000,
+     "variant": "bd",
+     "scale": 0.55,
+     "onWord": "Bangladesh",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "niazi",
+     "x": 240,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "prisoners."
+      }
+     ]
+    },
+    {
+     "who": "aurora",
+     "x": 840,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "free."
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "bengali",
+     "x": 70,
+     "y": 1360,
+     "rows": 1,
+     "cols": 1,
+     "spacingX": 110,
+     "scale": 0.5,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "Bangladesh"
+    },
+    {
+     "who": "bengali",
+     "x": 1010,
+     "y": 1360,
+     "rows": 1,
+     "cols": 1,
+     "spacingX": 110,
+     "scale": 0.5,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "Bangladesh"
+    }
+   ],
+   "stamp": {
+    "text": "93,000 PRISONERS",
+    "onWord": "Ninety-three",
+    "y": 420
+   },
+   "punch": {
+    "text": "BANGLADESH WAS FREE",
+    "onWord": "Bangladesh",
+    "y": 700
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "signed"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "Ninety-three"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -12,
+     "onWord": "free."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "vijay",
+   "narration": "India calls this day Vijay Diwas.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#F2E2C0",
+    "ground": "#C9A86A",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 540,
+     "y": 1000,
+     "variant": "india",
+     "scale": 0.9
+    }
+   ],
+   "crowds": [
+    {
+     "who": "jawan",
+     "x": 170,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 150,
+     "scale": 0.7,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "jawan",
+     "x": 760,
+     "y": 1340,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 150,
+     "scale": 0.7,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "punch": {
+    "text": "VIJAY DIWAS",
+    "onWord": "Vijay",
+    "y": 500
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "calls"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "Vijay"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

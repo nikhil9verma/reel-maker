@@ -1,0 +1,667 @@
+[
+{
+"text": "Thirty",
+"start": 0.15,
+"end": 0.95
+},
+{
+"text": "years",
+"start": 0.95,
+"end": 1.26
+},
+{
+"text": "after",
+"start": 1.27,
+"end": 1.58
+},
+{
+"text": "the",
+"start": 1.59,
+"end": 1.9
+},
+{
+"text": "war,",
+"start": 1.91,
+"end": 2.35
+},
+{
+"text": "a",
+"start": 2.438,
+"end": 2.624
+},
+{
+"text": "Pakistani",
+"start": 2.644,
+"end": 3.754
+},
+{
+"text": "officer",
+"start": 3.764,
+"end": 4.264
+},
+{
+"text": "told",
+"start": 4.324,
+"end": 4.714
+},
+{
+"text": "an",
+"start": 4.724,
+"end": 4.904
+},
+{
+"text": "Indian",
+"start": 4.964,
+"end": 5.674
+},
+{
+"text": "father:",
+"start": 5.684,
+"end": 6.204
+},
+{
+"text": "Sir,",
+"start": 6.449,
+"end": 6.869
+},
+{
+"text": "I",
+"start": 6.948,
+"end": 7.178
+},
+{
+"text": "am",
+"start": 7.188,
+"end": 7.578
+},
+{
+"text": "the",
+"start": 7.588,
+"end": 7.818
+},
+{
+"text": "man",
+"start": 7.828,
+"end": 8.148
+},
+{
+"text": "who",
+"start": 8.148,
+"end": 8.328
+},
+{
+"text": "killed",
+"start": 8.388,
+"end": 9.108
+},
+{
+"text": "your",
+"start": 9.108,
+"end": 9.258
+},
+{
+"text": "son.",
+"start": 9.268,
+"end": 9.608
+},
+{
+"text": "December",
+"start": 9.834,
+"end": 10.544
+},
+{
+"text": "16th,",
+"start": 10.554,
+"end": 11.354
+},
+{
+"text": "1971.",
+"start": 11.57,
+"end": 13.13
+},
+{
+"text": "Basantar,",
+"start": 13.281,
+"end": 14.371
+},
+{
+"text": "on",
+"start": 14.401,
+"end": 14.561
+},
+{
+"text": "the",
+"start": 14.561,
+"end": 14.661
+},
+{
+"text": "Punjab",
+"start": 14.721,
+"end": 15.511
+},
+{
+"text": "border.",
+"start": 15.521,
+"end": 15.841
+},
+{
+"text": "Second",
+"start": 16.102,
+"end": 16.572
+},
+{
+"text": "Lieutenant",
+"start": 16.582,
+"end": 17.212
+},
+{
+"text": "Arun",
+"start": 17.222,
+"end": 17.702
+},
+{
+"text": "Khetarpal",
+"start": 17.702,
+"end": 18.659
+},
+{
+"text": "is",
+"start": 18.742,
+"end": 18.892
+},
+{
+"text": "twenty-one,",
+"start": 18.902,
+"end": 19.692
+},
+{
+"text": "six",
+"start": 19.983,
+"end": 20.373
+},
+{
+"text": "months",
+"start": 20.383,
+"end": 20.933
+},
+{
+"text": "into",
+"start": 20.943,
+"end": 21.163
+},
+{
+"text": "the",
+"start": 21.183,
+"end": 21.333
+},
+{
+"text": "army.",
+"start": 21.343,
+"end": 21.713
+},
+{
+"text": "Pakistani",
+"start": 21.894,
+"end": 22.804
+},
+{
+"text": "tanks",
+"start": 22.904,
+"end": 23.334
+},
+{
+"text": "attack.",
+"start": 23.384,
+"end": 23.814
+},
+{
+"text": "He",
+"start": 24.102,
+"end": 24.252
+},
+{
+"text": "rushes",
+"start": 24.262,
+"end": 24.812
+},
+{
+"text": "in",
+"start": 24.822,
+"end": 25.062
+},
+{
+"text": "with",
+"start": 25.062,
+"end": 25.212
+},
+{
+"text": "his",
+"start": 25.222,
+"end": 25.432
+},
+{
+"text": "tank,",
+"start": 25.462,
+"end": 25.852
+},
+{
+"text": "Famagusta.",
+"start": 25.942,
+"end": 26.972
+},
+{
+"text": "Ten",
+"start": 27.167,
+"end": 27.637
+},
+{
+"text": "enemy",
+"start": 27.647,
+"end": 28.147
+},
+{
+"text": "tanks",
+"start": 28.207,
+"end": 28.597
+},
+{
+"text": "are",
+"start": 28.607,
+"end": 28.757
+},
+{
+"text": "destroyed.",
+"start": 28.767,
+"end": 29.407
+},
+{
+"text": "He",
+"start": 29.647,
+"end": 29.797
+},
+{
+"text": "gets",
+"start": 29.807,
+"end": 30.367
+},
+{
+"text": "four",
+"start": 30.367,
+"end": 30.667
+},
+{
+"text": "of",
+"start": 30.687,
+"end": 30.947
+},
+{
+"text": "them.",
+"start": 31.007,
+"end": 31.047
+},
+{
+"text": "Then",
+"start": 31.171,
+"end": 31.681
+},
+{
+"text": "his",
+"start": 31.763,
+"end": 31.965
+},
+{
+"text": "tank",
+"start": 31.975,
+"end": 32.445
+},
+{
+"text": "is",
+"start": 32.455,
+"end": 32.605
+},
+{
+"text": "hit",
+"start": 32.615,
+"end": 32.945
+},
+{
+"text": "and",
+"start": 33.015,
+"end": 33.195
+},
+{
+"text": "catches",
+"start": 33.255,
+"end": 33.965
+},
+{
+"text": "fire.",
+"start": 33.975,
+"end": 34.275
+},
+{
+"text": "He",
+"start": 34.48,
+"end": 34.64
+},
+{
+"text": "is",
+"start": 34.64,
+"end": 34.87
+},
+{
+"text": "ordered",
+"start": 34.88,
+"end": 35.43
+},
+{
+"text": "to",
+"start": 35.44,
+"end": 35.67
+},
+{
+"text": "get",
+"start": 35.68,
+"end": 36.0
+},
+{
+"text": "out.",
+"start": 36.0,
+"end": 36.05
+},
+{
+"text": "He",
+"start": 36.168,
+"end": 36.398
+},
+{
+"text": "says:",
+"start": 36.408,
+"end": 36.898
+},
+{
+"text": "No",
+"start": 36.983,
+"end": 37.383
+},
+{
+"text": "sir.",
+"start": 37.383,
+"end": 37.663
+},
+{
+"text": "My",
+"start": 37.862,
+"end": 38.092
+},
+{
+"text": "gun",
+"start": 38.102,
+"end": 38.572
+},
+{
+"text": "is",
+"start": 38.582,
+"end": 38.892
+},
+{
+"text": "still",
+"start": 38.902,
+"end": 39.322
+},
+{
+"text": "working.",
+"start": 39.382,
+"end": 39.612
+},
+{
+"text": "He",
+"start": 39.786,
+"end": 40.016
+},
+{
+"text": "destroys",
+"start": 40.026,
+"end": 40.976
+},
+{
+"text": "one",
+"start": 40.986,
+"end": 41.226
+},
+{
+"text": "more",
+"start": 41.226,
+"end": 41.476
+},
+{
+"text": "tank.",
+"start": 41.546,
+"end": 41.946
+},
+{
+"text": "Then",
+"start": 42.238,
+"end": 42.648
+},
+{
+"text": "a",
+"start": 42.743,
+"end": 42.966
+},
+{
+"text": "second",
+"start": 42.976,
+"end": 43.446
+},
+{
+"text": "shell",
+"start": 43.456,
+"end": 43.876
+},
+{
+"text": "kills",
+"start": 43.936,
+"end": 44.586
+},
+{
+"text": "him.",
+"start": 44.736,
+"end": 44.75
+},
+{
+"text": "The",
+"start": 44.754,
+"end": 44.984
+},
+{
+"text": "enemy",
+"start": 44.994,
+"end": 45.704
+},
+{
+"text": "never",
+"start": 45.714,
+"end": 45.944
+},
+{
+"text": "broke",
+"start": 45.954,
+"end": 46.744
+},
+{
+"text": "through.",
+"start": 46.754,
+"end": 46.924
+},
+{
+"text": "In",
+"start": 47.073,
+"end": 47.347
+},
+{
+"text": "2001,",
+"start": 47.427,
+"end": 48.637
+},
+{
+"text": "his",
+"start": 48.73,
+"end": 48.932
+},
+{
+"text": "father",
+"start": 48.942,
+"end": 49.412
+},
+{
+"text": "visited",
+"start": 49.422,
+"end": 49.932
+},
+{
+"text": "Pakistan.",
+"start": 49.982,
+"end": 50.742
+},
+{
+"text": "His",
+"start": 50.986,
+"end": 51.216
+},
+{
+"text": "host,",
+"start": 51.226,
+"end": 51.706
+},
+{
+"text": "Brigadier",
+"start": 51.786,
+"end": 52.333
+},
+{
+"text": "Naser,",
+"start": 52.333,
+"end": 53.005
+},
+{
+"text": "made",
+"start": 53.063,
+"end": 53.223
+},
+{
+"text": "a",
+"start": 53.223,
+"end": 53.373
+},
+{
+"text": "confession:",
+"start": 53.383,
+"end": 53.953
+},
+{
+"text": "it",
+"start": 54.051,
+"end": 54.245
+},
+{
+"text": "was",
+"start": 54.285,
+"end": 54.595
+},
+{
+"text": "his",
+"start": 54.605,
+"end": 54.915
+},
+{
+"text": "shell.",
+"start": 54.925,
+"end": 55.465
+},
+{
+"text": "Naser",
+"start": 55.465,
+"end": 56.359
+},
+{
+"text": "said:",
+"start": 56.533,
+"end": 56.663
+},
+{
+"text": "I",
+"start": 56.748,
+"end": 56.941
+},
+{
+"text": "salute",
+"start": 56.951,
+"end": 57.741
+},
+{
+"text": "your",
+"start": 57.751,
+"end": 58.061
+},
+{
+"text": "son.",
+"start": 58.071,
+"end": 58.301
+},
+{
+"text": "He",
+"start": 58.637,
+"end": 58.867
+},
+{
+"text": "is",
+"start": 58.877,
+"end": 59.187
+},
+{
+"text": "the",
+"start": 59.197,
+"end": 59.427
+},
+{
+"text": "youngest",
+"start": 59.437,
+"end": 59.977
+},
+{
+"text": "officer",
+"start": 59.997,
+"end": 60.577
+},
+{
+"text": "ever",
+"start": 60.676,
+"end": 60.986
+},
+{
+"text": "awarded",
+"start": 60.996,
+"end": 61.626
+},
+{
+"text": "the",
+"start": 61.636,
+"end": 61.833
+},
+{
+"text": "Param",
+"start": 61.833,
+"end": 62.463
+},
+{
+"text": "Vir",
+"start": 62.473,
+"end": 62.943
+},
+{
+"text": "Chakra.",
+"start": 62.953,
+"end": 63.463
+}
+]

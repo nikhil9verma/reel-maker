@@ -66,6 +66,9 @@ export const BOX5: Record<string, [number, number]> = {
   puzzlemap: [900, 1000],
   unitystatue: [360, 1000],
   charpoy: [560, 260],
+  armortank: [600, 300],
+  signtable: [640, 320],
+  clock30: [300, 340],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -1163,6 +1166,86 @@ const Charpoy: React.FC<{t: number}> = () => (
   </g>
 );
 
+
+/** Battle tank facing right. Default: Indian Centurion (olive) with a name plate (`text`, e.g. FAMAGUSTA); variant 'patton' = sand-grey enemy Patton. fireOnWord sets it burning (flames + black smoke). Box 600 x 300. */
+const ArmorTank: React.FC<{t: number; fire?: number; patton?: boolean; text?: string}> = ({t, fire, patton, text}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.3) : 0;
+  const body = patton ? '#B8AE8A' : '#6E7A4A';
+  const dark = patton ? '#8A8064' : '#4E5834';
+  const bob = Math.sin(t * 9) * 1.5;
+  return (
+    <g>
+      {k > 0 && [0, 1, 2, 3, 4].map((i) => {
+        const p = (t * 0.9 + i * 0.2) % 1;
+        return <circle key={i} cx={250 - p * 60} cy={90 - p * 220} r={22 + p * 50} fill="#3A3A40" opacity={0.65 * (1 - p) * k} />;
+      })}
+      <g transform={`translate(0 ${bob})`}>
+        <rect x={30} y={190} width={500} height={90} rx={45} fill="#3A3A3A" {...S} />
+        {[0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={85 + i * 78} cy={235} r={28} fill="#5A5A5A" stroke={INK} strokeWidth={5} />)}
+        <path d="M 20 196 L 60 140 L 500 140 L 550 196 Z" fill={body} {...S} />
+        <path d="M 150 140 Q 160 70 260 64 L 360 64 Q 420 70 430 140 Z" fill={dark} {...S} />
+        <rect x={420} y={88} width={170} height={20} rx={6} fill={dark} {...S} strokeWidth={5} />
+        <rect x={570} y={82} width={28} height={32} rx={4} fill={dark} {...S} strokeWidth={4} />
+        <rect x={240} y={44} width={44} height={24} rx={6} fill={dark} {...S} strokeWidth={4} />
+        {!patton && (
+          <g>
+            <circle cx={200} cy={110} r={16} fill="#FF9933" stroke={INK} strokeWidth={3} />
+            <circle cx={200} cy={110} r={10} fill="#FFFFFF" />
+            <circle cx={200} cy={110} r={5} fill="#138808" />
+          </g>
+        )}
+        {text && (
+          <g>
+            <rect x={110} y={150} width={340} height={36} rx={6} fill="#F4F1EA" stroke={INK} strokeWidth={4} />
+            <text x={280} y={178} textAnchor="middle" fontFamily={HEAD} fontSize={28} fill={INK}>{text}</text>
+          </g>
+        )}
+      </g>
+      {k > 0 && (
+        <g opacity={k}>
+          {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${200 + i * 50} 140 q ${12 + Math.sin(t * 18 + i) * 10} ${-40 - i * 8} 0 ${-70 - i * 10} q -16 26 -26 52 Z`} fill={i % 2 ? '#FFB300' : '#E8461E'} stroke={INK} strokeWidth={3} />)}
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Small wooden table with a white paper on it (paper title = `text`). fireOnWord: a pen line signs the paper. Box 640 x 320. */
+const SignTable: React.FC<{t: number; fire?: number; text?: string}> = ({t, fire, text}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.8) : 0;
+  return (
+    <g>
+      <rect x={60} y={150} width={24} height={170} fill="#7A4E2E" {...S} strokeWidth={5} />
+      <rect x={556} y={150} width={24} height={170} fill="#7A4E2E" {...S} strokeWidth={5} />
+      <rect x={20} y={120} width={600} height={40} rx={6} fill="#A8784A" {...S} />
+      <path d="M 210 124 L 230 40 L 430 40 L 410 124 Z" fill="#FFFFFF" stroke={INK} strokeWidth={4} />
+      <text x={320} y={68} textAnchor="middle" fontFamily={CHALK} fontSize={18} fill={INK}>{text ?? 'INSTRUMENT OF SURRENDER'}</text>
+      {[80, 92, 104].map((y) => <path key={y} d={`M ${246 - (y - 80) * 0.2} ${y} L ${400 - (y - 80) * 0.2} ${y}`} stroke="#9A9A9A" strokeWidth={3} />)}
+      {k > 0 && <path d={`M 300 116 q 12 -14 24 0 t 24 0 t 24 0`} stroke="#1F3A8A" strokeWidth={4} fill="none" strokeDasharray={120} strokeDashoffset={120 * (1 - k)} />}
+    </g>
+  );
+};
+
+/** Wall clock whose red sweep fills a 30-minute sector after fireOnWord. Box 300 x 340. */
+const Clock30: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 3) : 0;
+  const a = -Math.PI / 2 + k * Math.PI;
+  const x = 150 + 110 * Math.cos(a), y = 170 + 110 * Math.sin(a);
+  return (
+    <g>
+      <circle cx={150} cy={170} r={140} fill="#F4F1EA" {...S} strokeWidth={8} />
+      {k > 0 && <path d={`M 150 170 L 150 60 A 110 110 0 0 1 ${x} ${y} Z`} fill="#E8461E" opacity={0.55} />}
+      {Array.from({length: 12}).map((_, i) => {
+        const b = (i / 12) * Math.PI * 2;
+        return <path key={i} d={`M ${150 + 118 * Math.cos(b)} ${170 + 118 * Math.sin(b)} L ${150 + 130 * Math.cos(b)} ${170 + 130 * Math.sin(b)}`} stroke={INK} strokeWidth={6} />;
+      })}
+      <path d={`M 150 170 L ${150 + 95 * Math.cos(a)} ${170 + 95 * Math.sin(a)}`} stroke={INK} strokeWidth={8} strokeLinecap="round" />
+      <path d="M 150 170 L 150 100" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+      <circle cx={150} cy={170} r={10} fill={INK} />
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -1266,6 +1349,12 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <UnityStatue t={t} />;
     case 'charpoy':
       return <Charpoy t={t} />;
+    case 'armortank':
+      return <ArmorTank t={t} fire={fire} patton={o.variant === 'patton'} text={o.text} />;
+    case 'signtable':
+      return <SignTable t={t} fire={fire} text={o.text} />;
+    case 'clock30':
+      return <Clock30 t={t} fire={fire} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

@@ -1,0 +1,652 @@
+[
+{
+"text": "He",
+"start": 0.15,
+"end": 0.46
+},
+{
+"text": "had",
+"start": 0.47,
+"end": 1.02
+},
+{
+"text": "three",
+"start": 1.02,
+"end": 1.533
+},
+{
+"text": "thousand",
+"start": 1.578,
+"end": 2.399
+},
+{
+"text": "soldiers",
+"start": 2.47,
+"end": 3.33
+},
+{
+"text": "outside",
+"start": 3.35,
+"end": 3.98
+},
+{
+"text": "the",
+"start": 3.99,
+"end": 4.14
+},
+{
+"text": "city.",
+"start": 4.15,
+"end": 4.857
+},
+{
+"text": "The",
+"start": 4.867,
+"end": 5.027
+},
+{
+"text": "enemy",
+"start": 5.107,
+"end": 5.667
+},
+{
+"text": "had",
+"start": 5.667,
+"end": 5.897
+},
+{
+"text": "twenty-six",
+"start": 5.897,
+"end": 6.876
+},
+{
+"text": "thousand",
+"start": 6.961,
+"end": 7.831
+},
+{
+"text": "inside.",
+"start": 7.907,
+"end": 8.567
+},
+{
+"text": "He",
+"start": 8.897,
+"end": 9.447
+},
+{
+"text": "still",
+"start": 9.457,
+"end": 10.097
+},
+{
+"text": "made",
+"start": 10.097,
+"end": 10.407
+},
+{
+"text": "them",
+"start": 10.417,
+"end": 10.887
+},
+{
+"text": "surrender.",
+"start": 10.897,
+"end": 11.727
+},
+{
+"text": "December",
+"start": 12.063,
+"end": 12.693
+},
+{
+"text": "16th,",
+"start": 12.693,
+"end": 13.585
+},
+{
+"text": "1971.",
+"start": 13.663,
+"end": 14.893
+},
+{
+"text": "Dhaka.",
+"start": 15.359,
+"end": 16.019
+},
+{
+"text": "Major",
+"start": 16.302,
+"end": 16.932
+},
+{
+"text": "General",
+"start": 16.942,
+"end": 17.422
+},
+{
+"text": "Jacob",
+"start": 17.422,
+"end": 18.052
+},
+{
+"text": "lands",
+"start": 18.062,
+"end": 18.532
+},
+{
+"text": "with",
+"start": 18.542,
+"end": 18.682
+},
+{
+"text": "a",
+"start": 18.702,
+"end": 18.852
+},
+{
+"text": "surrender",
+"start": 18.862,
+"end": 19.422
+},
+{
+"text": "paper",
+"start": 19.422,
+"end": 19.892
+},
+{
+"text": "he",
+"start": 19.902,
+"end": 20.052
+},
+{
+"text": "wrote",
+"start": 20.062,
+"end": 20.612
+},
+{
+"text": "himself.",
+"start": 20.622,
+"end": 21.202
+},
+{
+"text": "Pakistan's",
+"start": 21.395,
+"end": 22.305
+},
+{
+"text": "commander,",
+"start": 22.355,
+"end": 22.985
+},
+{
+"text": "General",
+"start": 23.155,
+"end": 23.625
+},
+{
+"text": "Niazi,",
+"start": 23.635,
+"end": 24.585
+},
+{
+"text": "reads",
+"start": 24.595,
+"end": 24.915
+},
+{
+"text": "it",
+"start": 24.915,
+"end": 25.155
+},
+{
+"text": "and",
+"start": 25.155,
+"end": 25.305
+},
+{
+"text": "says:",
+"start": 25.315,
+"end": 25.765
+},
+{
+"text": "who",
+"start": 25.92,
+"end": 26.23
+},
+{
+"text": "said",
+"start": 26.24,
+"end": 26.55
+},
+{
+"text": "I",
+"start": 26.56,
+"end": 26.79
+},
+{
+"text": "am",
+"start": 26.8,
+"end": 27.04
+},
+{
+"text": "surrendering?",
+"start": 27.04,
+"end": 27.91
+},
+{
+"text": "His",
+"start": 28.093,
+"end": 28.413
+},
+{
+"text": "troops",
+"start": 28.413,
+"end": 28.983
+},
+{
+"text": "are",
+"start": 29.053,
+"end": 29.283
+},
+{
+"text": "miles",
+"start": 29.293,
+"end": 29.933
+},
+{
+"text": "away.",
+"start": 29.933,
+"end": 30.549
+},
+{
+"text": "If",
+"start": 30.559,
+"end": 30.709
+},
+{
+"text": "Niazi",
+"start": 30.709,
+"end": 31.454
+},
+{
+"text": "says",
+"start": 31.519,
+"end": 31.829
+},
+{
+"text": "no,",
+"start": 31.839,
+"end": 32.399
+},
+{
+"text": "Jacob",
+"start": 32.399,
+"end": 33.189
+},
+{
+"text": "has",
+"start": 33.199,
+"end": 33.439
+},
+{
+"text": "nothing.",
+"start": 33.439,
+"end": 33.909
+},
+{
+"text": "So",
+"start": 34.155,
+"end": 34.465
+},
+{
+"text": "he",
+"start": 34.475,
+"end": 34.715
+},
+{
+"text": "says:",
+"start": 34.715,
+"end": 35.115
+},
+{
+"text": "surrender,",
+"start": 35.233,
+"end": 36.103
+},
+{
+"text": "or",
+"start": 36.113,
+"end": 36.343
+},
+{
+"text": "the",
+"start": 36.353,
+"end": 36.503
+},
+{
+"text": "war",
+"start": 36.513,
+"end": 36.913
+},
+{
+"text": "restarts.",
+"start": 36.913,
+"end": 37.823
+},
+{
+"text": "You",
+"start": 38.085,
+"end": 38.315
+},
+{
+"text": "have",
+"start": 38.325,
+"end": 38.635
+},
+{
+"text": "thirty",
+"start": 38.645,
+"end": 39.355
+},
+{
+"text": "minutes.",
+"start": 39.365,
+"end": 39.925
+},
+{
+"text": "He",
+"start": 40.056,
+"end": 40.28
+},
+{
+"text": "walks",
+"start": 40.28,
+"end": 40.83
+},
+{
+"text": "outside,",
+"start": 40.84,
+"end": 41.52
+},
+{
+"text": "puffing",
+"start": 41.56,
+"end": 42.19
+},
+{
+"text": "his",
+"start": 42.2,
+"end": 42.33
+},
+{
+"text": "pipe,",
+"start": 42.36,
+"end": 42.99
+},
+{
+"text": "looking",
+"start": 43.0,
+"end": 43.35
+},
+{
+"text": "calm.",
+"start": 43.4,
+"end": 43.97
+},
+{
+"text": "Inside,",
+"start": 44.173,
+"end": 45.103
+},
+{
+"text": "he",
+"start": 45.133,
+"end": 45.343
+},
+{
+"text": "is",
+"start": 45.373,
+"end": 45.693
+},
+{
+"text": "sick",
+"start": 45.693,
+"end": 46.193
+},
+{
+"text": "with",
+"start": 46.253,
+"end": 46.563
+},
+{
+"text": "worry.",
+"start": 46.573,
+"end": 47.083
+},
+{
+"text": "Thirty",
+"start": 47.284,
+"end": 47.844
+},
+{
+"text": "minutes",
+"start": 47.844,
+"end": 48.374
+},
+{
+"text": "later,",
+"start": 48.404,
+"end": 48.774
+},
+{
+"text": "the",
+"start": 48.875,
+"end": 49.075
+},
+{
+"text": "room",
+"start": 49.105,
+"end": 49.665
+},
+{
+"text": "is",
+"start": 49.665,
+"end": 49.985
+},
+{
+"text": "silent.",
+"start": 49.985,
+"end": 50.595
+},
+{
+"text": "Jacob",
+"start": 50.765,
+"end": 51.475
+},
+{
+"text": "asks",
+"start": 51.485,
+"end": 52.115
+},
+{
+"text": "three",
+"start": 52.125,
+"end": 52.675
+},
+{
+"text": "times.",
+"start": 52.685,
+"end": 53.115
+},
+{
+"text": "No",
+"start": 53.424,
+"end": 53.654
+},
+{
+"text": "answer.",
+"start": 53.664,
+"end": 54.284
+},
+{
+"text": "So",
+"start": 54.489,
+"end": 54.649
+},
+{
+"text": "he",
+"start": 54.649,
+"end": 54.879
+},
+{
+"text": "lifts",
+"start": 54.889,
+"end": 55.319
+},
+{
+"text": "the",
+"start": 55.369,
+"end": 55.519
+},
+{
+"text": "paper",
+"start": 55.529,
+"end": 56.009
+},
+{
+"text": "and",
+"start": 56.009,
+"end": 56.249
+},
+{
+"text": "says:",
+"start": 56.249,
+"end": 56.599
+},
+{
+"text": "I",
+"start": 56.684,
+"end": 56.901
+},
+{
+"text": "take",
+"start": 56.911,
+"end": 57.381
+},
+{
+"text": "it",
+"start": 57.391,
+"end": 57.611
+},
+{
+"text": "as",
+"start": 57.631,
+"end": 58.021
+},
+{
+"text": "accepted.",
+"start": 58.031,
+"end": 58.621
+},
+{
+"text": "That",
+"start": 58.928,
+"end": 59.328
+},
+{
+"text": "afternoon,",
+"start": 59.328,
+"end": 59.968
+},
+{
+"text": "Niazi",
+"start": 59.968,
+"end": 60.704
+},
+{
+"text": "signed",
+"start": 60.768,
+"end": 61.158
+},
+{
+"text": "in",
+"start": 61.168,
+"end": 61.398
+},
+{
+"text": "public.",
+"start": 61.408,
+"end": 62.171
+},
+{
+"text": "Ninety-three",
+"start": 62.171,
+"end": 63.066
+},
+{
+"text": "thousand",
+"start": 63.144,
+"end": 63.794
+},
+{
+"text": "soldiers",
+"start": 63.851,
+"end": 64.561
+},
+{
+"text": "became",
+"start": 64.571,
+"end": 64.871
+},
+{
+"text": "prisoners.",
+"start": 64.891,
+"end": 65.661
+},
+{
+"text": "Bangladesh",
+"start": 66.011,
+"end": 67.071
+},
+{
+"text": "was",
+"start": 67.211,
+"end": 67.321
+},
+{
+"text": "free.",
+"start": 67.451,
+"end": 67.991
+},
+{
+"text": "India",
+"start": 68.156,
+"end": 69.026
+},
+{
+"text": "calls",
+"start": 69.036,
+"end": 69.506
+},
+{
+"text": "this",
+"start": 69.516,
+"end": 69.746
+},
+{
+"text": "day",
+"start": 69.756,
+"end": 70.076
+},
+{
+"text": "Vijay",
+"start": 70.164,
+"end": 71.06
+},
+{
+"text": "Diwas.",
+"start": 71.1,
+"end": 71.97
+}
+]

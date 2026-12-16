@@ -1,0 +1,671 @@
+{
+ "words": [
+  {
+   "text": "Thirty",
+   "start": 0.32,
+   "end": 1.12
+  },
+  {
+   "text": "years",
+   "start": 1.12,
+   "end": 1.43
+  },
+  {
+   "text": "after",
+   "start": 1.44,
+   "end": 1.75
+  },
+  {
+   "text": "the",
+   "start": 1.76,
+   "end": 2.07
+  },
+  {
+   "text": "war,",
+   "start": 2.08,
+   "end": 2.52
+  },
+  {
+   "text": "a",
+   "start": 2.96,
+   "end": 3.18
+  },
+  {
+   "text": "Pakistani",
+   "start": 3.2,
+   "end": 4.31
+  },
+  {
+   "text": "officer",
+   "start": 4.32,
+   "end": 4.82
+  },
+  {
+   "text": "told",
+   "start": 4.88,
+   "end": 5.27
+  },
+  {
+   "text": "an",
+   "start": 5.28,
+   "end": 5.46
+  },
+  {
+   "text": "Indian",
+   "start": 5.52,
+   "end": 6.23
+  },
+  {
+   "text": "father:",
+   "start": 6.24,
+   "end": 6.76
+  },
+  {
+   "text": "Sir,",
+   "start": 7.52,
+   "end": 7.94
+  },
+  {
+   "text": "I",
+   "start": 8.8,
+   "end": 9.03
+  },
+  {
+   "text": "am",
+   "start": 9.04,
+   "end": 9.43
+  },
+  {
+   "text": "the",
+   "start": 9.44,
+   "end": 9.67
+  },
+  {
+   "text": "man",
+   "start": 9.68,
+   "end": 10.0
+  },
+  {
+   "text": "who",
+   "start": 10.0,
+   "end": 10.18
+  },
+  {
+   "text": "killed",
+   "start": 10.24,
+   "end": 10.96
+  },
+  {
+   "text": "your",
+   "start": 10.96,
+   "end": 11.11
+  },
+  {
+   "text": "son.",
+   "start": 11.12,
+   "end": 11.46
+  },
+  {
+   "text": "December",
+   "start": 12.56,
+   "end": 13.27
+  },
+  {
+   "text": "16th,",
+   "start": 13.28,
+   "end": 14.08
+  },
+  {
+   "text": "1971.",
+   "start": 14.4,
+   "end": 15.96
+  },
+  {
+   "text": "Basantar,",
+   "start": 16.48,
+   "end": 17.57
+  },
+  {
+   "text": "on",
+   "start": 17.6,
+   "end": 17.76
+  },
+  {
+   "text": "the",
+   "start": 17.76,
+   "end": 17.86
+  },
+  {
+   "text": "Punjab",
+   "start": 17.92,
+   "end": 18.71
+  },
+  {
+   "text": "border.",
+   "start": 18.72,
+   "end": 19.04
+  },
+  {
+   "text": "Second",
+   "start": 20.0,
+   "end": 20.47
+  },
+  {
+   "text": "Lieutenant",
+   "start": 20.48,
+   "end": 21.11
+  },
+  {
+   "text": "Arun",
+   "start": 21.12,
+   "end": 21.6
+  },
+  {
+   "text": "Khetarpal",
+   "start": 21.6,
+   "end": 22.557
+  },
+  {
+   "text": "is",
+   "start": 22.64,
+   "end": 22.79
+  },
+  {
+   "text": "twenty-one,",
+   "start": 22.8,
+   "end": 23.59
+  },
+  {
+   "text": "six",
+   "start": 24.16,
+   "end": 24.55
+  },
+  {
+   "text": "months",
+   "start": 24.56,
+   "end": 25.11
+  },
+  {
+   "text": "into",
+   "start": 25.12,
+   "end": 25.34
+  },
+  {
+   "text": "the",
+   "start": 25.36,
+   "end": 25.51
+  },
+  {
+   "text": "army.",
+   "start": 25.52,
+   "end": 25.89
+  },
+  {
+   "text": "Pakistani",
+   "start": 26.64,
+   "end": 27.58
+  },
+  {
+   "text": "tanks",
+   "start": 27.68,
+   "end": 28.11
+  },
+  {
+   "text": "attack.",
+   "start": 28.16,
+   "end": 28.59
+  },
+  {
+   "text": "He",
+   "start": 28.96,
+   "end": 29.11
+  },
+  {
+   "text": "rushes",
+   "start": 29.12,
+   "end": 29.67
+  },
+  {
+   "text": "in",
+   "start": 29.68,
+   "end": 29.92
+  },
+  {
+   "text": "with",
+   "start": 29.92,
+   "end": 30.07
+  },
+  {
+   "text": "his",
+   "start": 30.08,
+   "end": 30.29
+  },
+  {
+   "text": "tank,",
+   "start": 30.32,
+   "end": 30.71
+  },
+  {
+   "text": "Famagusta.",
+   "start": 30.8,
+   "end": 31.83
+  },
+  {
+   "text": "Ten",
+   "start": 32.8,
+   "end": 33.27
+  },
+  {
+   "text": "enemy",
+   "start": 33.28,
+   "end": 33.78
+  },
+  {
+   "text": "tanks",
+   "start": 33.84,
+   "end": 34.23
+  },
+  {
+   "text": "are",
+   "start": 34.24,
+   "end": 34.39
+  },
+  {
+   "text": "destroyed.",
+   "start": 34.4,
+   "end": 35.04
+  },
+  {
+   "text": "He",
+   "start": 35.28,
+   "end": 35.43
+  },
+  {
+   "text": "gets",
+   "start": 35.44,
+   "end": 36.0
+  },
+  {
+   "text": "four",
+   "start": 36.0,
+   "end": 36.3
+  },
+  {
+   "text": "of",
+   "start": 36.32,
+   "end": 36.58
+  },
+  {
+   "text": "them.",
+   "start": 36.64,
+   "end": 36.68
+  },
+  {
+   "text": "Then",
+   "start": 37.6,
+   "end": 38.11
+  },
+  {
+   "text": "his",
+   "start": 38.32,
+   "end": 38.63
+  },
+  {
+   "text": "tank",
+   "start": 38.64,
+   "end": 39.11
+  },
+  {
+   "text": "is",
+   "start": 39.12,
+   "end": 39.27
+  },
+  {
+   "text": "hit",
+   "start": 39.28,
+   "end": 39.61
+  },
+  {
+   "text": "and",
+   "start": 39.68,
+   "end": 39.86
+  },
+  {
+   "text": "catches",
+   "start": 39.92,
+   "end": 40.63
+  },
+  {
+   "text": "fire.",
+   "start": 40.64,
+   "end": 40.94
+  },
+  {
+   "text": "He",
+   "start": 41.68,
+   "end": 41.84
+  },
+  {
+   "text": "is",
+   "start": 41.84,
+   "end": 42.07
+  },
+  {
+   "text": "ordered",
+   "start": 42.08,
+   "end": 42.63
+  },
+  {
+   "text": "to",
+   "start": 42.64,
+   "end": 42.87
+  },
+  {
+   "text": "get",
+   "start": 42.88,
+   "end": 43.2
+  },
+  {
+   "text": "out.",
+   "start": 43.2,
+   "end": 43.25
+  },
+  {
+   "text": "He",
+   "start": 44.16,
+   "end": 44.39
+  },
+  {
+   "text": "says:",
+   "start": 44.4,
+   "end": 44.89
+  },
+  {
+   "text": "No",
+   "start": 45.6,
+   "end": 46.0
+  },
+  {
+   "text": "sir.",
+   "start": 46.0,
+   "end": 46.28
+  },
+  {
+   "text": "My",
+   "start": 47.04,
+   "end": 47.27
+  },
+  {
+   "text": "gun",
+   "start": 47.28,
+   "end": 47.75
+  },
+  {
+   "text": "is",
+   "start": 47.76,
+   "end": 48.07
+  },
+  {
+   "text": "still",
+   "start": 48.08,
+   "end": 48.5
+  },
+  {
+   "text": "working.",
+   "start": 48.56,
+   "end": 48.79
+  },
+  {
+   "text": "He",
+   "start": 50.08,
+   "end": 50.31
+  },
+  {
+   "text": "destroys",
+   "start": 50.32,
+   "end": 51.27
+  },
+  {
+   "text": "one",
+   "start": 51.28,
+   "end": 51.52
+  },
+  {
+   "text": "more",
+   "start": 51.52,
+   "end": 51.77
+  },
+  {
+   "text": "tank.",
+   "start": 51.84,
+   "end": 52.24
+  },
+  {
+   "text": "Then",
+   "start": 53.12,
+   "end": 53.53
+  },
+  {
+   "text": "a",
+   "start": 53.92,
+   "end": 54.23
+  },
+  {
+   "text": "second",
+   "start": 54.24,
+   "end": 54.71
+  },
+  {
+   "text": "shell",
+   "start": 54.72,
+   "end": 55.14
+  },
+  {
+   "text": "kills",
+   "start": 55.2,
+   "end": 55.85
+  },
+  {
+   "text": "him.",
+   "start": 56.0,
+   "end": 56.05
+  },
+  {
+   "text": "The",
+   "start": 56.96,
+   "end": 57.19
+  },
+  {
+   "text": "enemy",
+   "start": 57.2,
+   "end": 57.91
+  },
+  {
+   "text": "never",
+   "start": 57.92,
+   "end": 58.15
+  },
+  {
+   "text": "broke",
+   "start": 58.16,
+   "end": 58.95
+  },
+  {
+   "text": "through.",
+   "start": 58.96,
+   "end": 59.13
+  },
+  {
+   "text": "In",
+   "start": 60.4,
+   "end": 60.72
+  },
+  {
+   "text": "2001,",
+   "start": 60.8,
+   "end": 62.01
+  },
+  {
+   "text": "his",
+   "start": 62.48,
+   "end": 62.71
+  },
+  {
+   "text": "father",
+   "start": 62.72,
+   "end": 63.19
+  },
+  {
+   "text": "visited",
+   "start": 63.2,
+   "end": 63.71
+  },
+  {
+   "text": "Pakistan.",
+   "start": 63.76,
+   "end": 64.52
+  },
+  {
+   "text": "His",
+   "start": 65.04,
+   "end": 65.27
+  },
+  {
+   "text": "host,",
+   "start": 65.28,
+   "end": 65.76
+  },
+  {
+   "text": "Brigadier",
+   "start": 65.84,
+   "end": 66.47
+  },
+  {
+   "text": "Naser,",
+   "start": 66.47,
+   "end": 67.142
+  },
+  {
+   "text": "made",
+   "start": 67.2,
+   "end": 67.36
+  },
+  {
+   "text": "a",
+   "start": 67.36,
+   "end": 67.51
+  },
+  {
+   "text": "confession:",
+   "start": 67.52,
+   "end": 68.09
+  },
+  {
+   "text": "it",
+   "start": 69.04,
+   "end": 69.24
+  },
+  {
+   "text": "was",
+   "start": 69.28,
+   "end": 69.59
+  },
+  {
+   "text": "his",
+   "start": 69.6,
+   "end": 69.91
+  },
+  {
+   "text": "shell.",
+   "start": 69.92,
+   "end": 70.46
+  },
+  {
+   "text": "Naser",
+   "start": 70.46,
+   "end": 72.466
+  },
+  {
+   "text": "said:",
+   "start": 72.64,
+   "end": 72.77
+  },
+  {
+   "text": "I",
+   "start": 73.6,
+   "end": 73.83
+  },
+  {
+   "text": "salute",
+   "start": 73.84,
+   "end": 74.63
+  },
+  {
+   "text": "your",
+   "start": 74.64,
+   "end": 74.95
+  },
+  {
+   "text": "son.",
+   "start": 74.96,
+   "end": 75.19
+  },
+  {
+   "text": "He",
+   "start": 76.72,
+   "end": 76.95
+  },
+  {
+   "text": "is",
+   "start": 76.96,
+   "end": 77.27
+  },
+  {
+   "text": "the",
+   "start": 77.28,
+   "end": 77.51
+  },
+  {
+   "text": "youngest",
+   "start": 77.52,
+   "end": 78.06
+  },
+  {
+   "text": "officer",
+   "start": 78.08,
+   "end": 78.66
+  },
+  {
+   "text": "ever",
+   "start": 78.8,
+   "end": 79.11
+  },
+  {
+   "text": "awarded",
+   "start": 79.12,
+   "end": 79.75
+  },
+  {
+   "text": "the",
+   "start": 79.76,
+   "end": 80.0
+  },
+  {
+   "text": "Param",
+   "start": 80.0,
+   "end": 80.63
+  },
+  {
+   "text": "Vir",
+   "start": 80.64,
+   "end": 81.11
+  },
+  {
+   "text": "Chakra.",
+   "start": 81.12,
+   "end": 81.63
+  }
+ ],
+ "heard": "30 years after the war, a Pakistani officer told an Indian father, Sir, I am the man who killed your son. December 16th, 1971. Basantar on the Punjab border. 2nd Lieutenant Arun Katarpal is 21, six months into the army. Pakistani tanks attack. He rushes in with his tank, Famagusta. Ten enemy tanks are destroyed. He gets four of them. Then, his tank is hit and catches fire. He is ordered to get out. He says, No, sir, my gun is still working. He destroys one more tank. Then a second shell kills him. The enemy never broke through. In 2001, his father visited Pakistan. His host, Brigadier Nasser, made a confession. It was his shell. Nasser said, I salute your son. He is the youngest officer ever awarded the Param Vir Chakra.",
+ "missed": 3
+}

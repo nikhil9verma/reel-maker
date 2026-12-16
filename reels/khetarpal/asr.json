@@ -1,0 +1,667 @@
+[
+ {
+  "text": "30",
+  "start": 0.16,
+  "end": 0.8
+ },
+ {
+  "text": "years",
+  "start": 0.8,
+  "end": 1.12
+ },
+ {
+  "text": "after",
+  "start": 1.12,
+  "end": 1.44
+ },
+ {
+  "text": "the",
+  "start": 1.44,
+  "end": 1.68
+ },
+ {
+  "text": "war,",
+  "start": 1.68,
+  "end": 2.24
+ },
+ {
+  "text": "a",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "text": "Pakistani",
+  "start": 2.4,
+  "end": 3.3
+ },
+ {
+  "text": "officer",
+  "start": 3.44,
+  "end": 3.92
+ },
+ {
+  "text": "told",
+  "start": 3.92,
+  "end": 4.32
+ },
+ {
+  "text": "an",
+  "start": 4.32,
+  "end": 4.56
+ },
+ {
+  "text": "Indian",
+  "start": 4.56,
+  "end": 5.12
+ },
+ {
+  "text": "father,",
+  "start": 5.12,
+  "end": 5.92
+ },
+ {
+  "text": "Sir,",
+  "start": 5.92,
+  "end": 6.48
+ },
+ {
+  "text": "I",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "text": "am",
+  "start": 6.64,
+  "end": 6.88
+ },
+ {
+  "text": "the",
+  "start": 6.88,
+  "end": 7.12
+ },
+ {
+  "text": "man",
+  "start": 7.12,
+  "end": 7.36
+ },
+ {
+  "text": "who",
+  "start": 7.36,
+  "end": 7.6
+ },
+ {
+  "text": "killed",
+  "start": 7.6,
+  "end": 8.08
+ },
+ {
+  "text": "your",
+  "start": 8.08,
+  "end": 8.32
+ },
+ {
+  "text": "son.",
+  "start": 8.32,
+  "end": 9.04
+ },
+ {
+  "text": "December",
+  "start": 9.04,
+  "end": 9.6
+ },
+ {
+  "text": "16th,",
+  "start": 9.6,
+  "end": 10.5
+ },
+ {
+  "text": "1971.",
+  "start": 10.56,
+  "end": 11.46
+ },
+ {
+  "text": "Basantar",
+  "start": 12.16,
+  "end": 13.06
+ },
+ {
+  "text": "on",
+  "start": 13.12,
+  "end": 13.28
+ },
+ {
+  "text": "the",
+  "start": 13.28,
+  "end": 13.36
+ },
+ {
+  "text": "Punjab",
+  "start": 13.36,
+  "end": 14.08
+ },
+ {
+  "text": "border.",
+  "start": 14.08,
+  "end": 14.72
+ },
+ {
+  "text": "2nd",
+  "start": 14.72,
+  "end": 15.12
+ },
+ {
+  "text": "Lieutenant",
+  "start": 15.12,
+  "end": 15.6
+ },
+ {
+  "text": "Arun",
+  "start": 15.6,
+  "end": 16.16
+ },
+ {
+  "text": "Katarpal",
+  "start": 16.16,
+  "end": 17.04
+ },
+ {
+  "text": "is",
+  "start": 17.04,
+  "end": 17.2
+ },
+ {
+  "text": "21,",
+  "start": 17.2,
+  "end": 18.1
+ },
+ {
+  "text": "six",
+  "start": 18.24,
+  "end": 18.56
+ },
+ {
+  "text": "months",
+  "start": 18.56,
+  "end": 19.04
+ },
+ {
+  "text": "into",
+  "start": 19.04,
+  "end": 19.2
+ },
+ {
+  "text": "the",
+  "start": 19.2,
+  "end": 19.36
+ },
+ {
+  "text": "army.",
+  "start": 19.36,
+  "end": 20.0
+ },
+ {
+  "text": "Pakistani",
+  "start": 20.0,
+  "end": 20.8
+ },
+ {
+  "text": "tanks",
+  "start": 20.8,
+  "end": 21.2
+ },
+ {
+  "text": "attack.",
+  "start": 21.2,
+  "end": 21.92
+ },
+ {
+  "text": "He",
+  "start": 21.92,
+  "end": 22.08
+ },
+ {
+  "text": "rushes",
+  "start": 22.08,
+  "end": 22.64
+ },
+ {
+  "text": "in",
+  "start": 22.64,
+  "end": 22.8
+ },
+ {
+  "text": "with",
+  "start": 22.8,
+  "end": 22.96
+ },
+ {
+  "text": "his",
+  "start": 22.96,
+  "end": 23.12
+ },
+ {
+  "text": "tank,",
+  "start": 23.12,
+  "end": 23.6
+ },
+ {
+  "text": "Famagusta.",
+  "start": 23.6,
+  "end": 24.5
+ },
+ {
+  "text": "Ten",
+  "start": 24.8,
+  "end": 25.2
+ },
+ {
+  "text": "enemy",
+  "start": 25.2,
+  "end": 25.6
+ },
+ {
+  "text": "tanks",
+  "start": 25.6,
+  "end": 26.0
+ },
+ {
+  "text": "are",
+  "start": 26.0,
+  "end": 26.16
+ },
+ {
+  "text": "destroyed.",
+  "start": 26.16,
+  "end": 26.96
+ },
+ {
+  "text": "He",
+  "start": 26.96,
+  "end": 27.12
+ },
+ {
+  "text": "gets",
+  "start": 27.12,
+  "end": 27.44
+ },
+ {
+  "text": "four",
+  "start": 27.44,
+  "end": 27.76
+ },
+ {
+  "text": "of",
+  "start": 27.76,
+  "end": 27.92
+ },
+ {
+  "text": "them.",
+  "start": 27.92,
+  "end": 28.48
+ },
+ {
+  "text": "Then,",
+  "start": 28.48,
+  "end": 28.88
+ },
+ {
+  "text": "his",
+  "start": 28.88,
+  "end": 29.12
+ },
+ {
+  "text": "tank",
+  "start": 29.12,
+  "end": 29.52
+ },
+ {
+  "text": "is",
+  "start": 29.52,
+  "end": 29.68
+ },
+ {
+  "text": "hit",
+  "start": 29.68,
+  "end": 30.0
+ },
+ {
+  "text": "and",
+  "start": 30.0,
+  "end": 30.24
+ },
+ {
+  "text": "catches",
+  "start": 30.24,
+  "end": 30.72
+ },
+ {
+  "text": "fire.",
+  "start": 30.72,
+  "end": 31.44
+ },
+ {
+  "text": "He",
+  "start": 31.44,
+  "end": 31.6
+ },
+ {
+  "text": "is",
+  "start": 31.6,
+  "end": 31.76
+ },
+ {
+  "text": "ordered",
+  "start": 31.76,
+  "end": 32.16
+ },
+ {
+  "text": "to",
+  "start": 32.16,
+  "end": 32.32
+ },
+ {
+  "text": "get",
+  "start": 32.32,
+  "end": 32.48
+ },
+ {
+  "text": "out.",
+  "start": 32.48,
+  "end": 33.04
+ },
+ {
+  "text": "He",
+  "start": 33.04,
+  "end": 33.2
+ },
+ {
+  "text": "says,",
+  "start": 33.2,
+  "end": 33.68
+ },
+ {
+  "text": "no,",
+  "start": 33.68,
+  "end": 34.0
+ },
+ {
+  "text": "sir,",
+  "start": 34.0,
+  "end": 34.48
+ },
+ {
+  "text": "my",
+  "start": 34.48,
+  "end": 34.72
+ },
+ {
+  "text": "gun",
+  "start": 34.72,
+  "end": 35.12
+ },
+ {
+  "text": "is",
+  "start": 35.12,
+  "end": 35.28
+ },
+ {
+  "text": "still",
+  "start": 35.28,
+  "end": 35.52
+ },
+ {
+  "text": "working.",
+  "start": 35.52,
+  "end": 36.32
+ },
+ {
+  "text": "He",
+  "start": 36.32,
+  "end": 36.48
+ },
+ {
+  "text": "destroys",
+  "start": 36.48,
+  "end": 37.2
+ },
+ {
+  "text": "one",
+  "start": 37.2,
+  "end": 37.44
+ },
+ {
+  "text": "more",
+  "start": 37.44,
+  "end": 37.68
+ },
+ {
+  "text": "tank.",
+  "start": 37.68,
+  "end": 38.48
+ },
+ {
+  "text": "Then,",
+  "start": 38.48,
+  "end": 38.88
+ },
+ {
+  "text": "a",
+  "start": 38.88,
+  "end": 39.12
+ },
+ {
+  "text": "second",
+  "start": 39.12,
+  "end": 39.52
+ },
+ {
+  "text": "shell",
+  "start": 39.52,
+  "end": 40.0
+ },
+ {
+  "text": "kills",
+  "start": 40.0,
+  "end": 40.32
+ },
+ {
+  "text": "him.",
+  "start": 40.32,
+  "end": 40.8
+ },
+ {
+  "text": "The",
+  "start": 40.8,
+  "end": 40.96
+ },
+ {
+  "text": "enemy",
+  "start": 40.96,
+  "end": 41.52
+ },
+ {
+  "text": "never",
+  "start": 41.52,
+  "end": 41.84
+ },
+ {
+  "text": "broke",
+  "start": 41.84,
+  "end": 42.32
+ },
+ {
+  "text": "through.",
+  "start": 42.32,
+  "end": 42.88
+ },
+ {
+  "text": "In",
+  "start": 42.88,
+  "end": 43.12
+ },
+ {
+  "text": "2001,",
+  "start": 43.12,
+  "end": 44.02
+ },
+ {
+  "text": "his",
+  "start": 44.32,
+  "end": 44.56
+ },
+ {
+  "text": "father",
+  "start": 44.56,
+  "end": 44.96
+ },
+ {
+  "text": "visited",
+  "start": 44.96,
+  "end": 45.44
+ },
+ {
+  "text": "Pakistan.",
+  "start": 45.44,
+  "end": 46.34
+ },
+ {
+  "text": "His",
+  "start": 46.4,
+  "end": 46.56
+ },
+ {
+  "text": "host,",
+  "start": 46.56,
+  "end": 47.04
+ },
+ {
+  "text": "Brigadier",
+  "start": 47.04,
+  "end": 47.6
+ },
+ {
+  "text": "Nasser,",
+  "start": 47.6,
+  "end": 48.24
+ },
+ {
+  "text": "made",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "text": "a",
+  "start": 48.4,
+  "end": 48.48
+ },
+ {
+  "text": "confession.",
+  "start": 48.48,
+  "end": 49.28
+ },
+ {
+  "text": "It",
+  "start": 49.28,
+  "end": 49.44
+ },
+ {
+  "text": "was",
+  "start": 49.44,
+  "end": 49.6
+ },
+ {
+  "text": "his",
+  "start": 49.6,
+  "end": 49.92
+ },
+ {
+  "text": "shell.",
+  "start": 49.92,
+  "end": 50.72
+ },
+ {
+  "text": "Nasser",
+  "start": 50.72,
+  "end": 51.28
+ },
+ {
+  "text": "said,",
+  "start": 51.28,
+  "end": 51.68
+ },
+ {
+  "text": "I",
+  "start": 51.68,
+  "end": 51.84
+ },
+ {
+  "text": "salute",
+  "start": 51.84,
+  "end": 52.4
+ },
+ {
+  "text": "your",
+  "start": 52.4,
+  "end": 52.64
+ },
+ {
+  "text": "son.",
+  "start": 52.64,
+  "end": 53.36
+ },
+ {
+  "text": "He",
+  "start": 53.36,
+  "end": 53.6
+ },
+ {
+  "text": "is",
+  "start": 53.6,
+  "end": 53.84
+ },
+ {
+  "text": "the",
+  "start": 53.84,
+  "end": 54.0
+ },
+ {
+  "text": "youngest",
+  "start": 54.0,
+  "end": 54.56
+ },
+ {
+  "text": "officer",
+  "start": 54.56,
+  "end": 55.2
+ },
+ {
+  "text": "ever",
+  "start": 55.2,
+  "end": 55.52
+ },
+ {
+  "text": "awarded",
+  "start": 55.52,
+  "end": 56.0
+ },
+ {
+  "text": "the",
+  "start": 56.0,
+  "end": 56.24
+ },
+ {
+  "text": "Param",
+  "start": 56.24,
+  "end": 56.88
+ },
+ {
+  "text": "Vir",
+  "start": 56.88,
+  "end": 57.2
+ },
+ {
+  "text": "Chakra.",
+  "start": 57.2,
+  "end": 58.01
+ }
+]
