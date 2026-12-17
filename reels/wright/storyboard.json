@@ -1,0 +1,981 @@
+{
+ "id": "wright",
+ "title": "17 Dec 1903: twelve seconds at Kitty Hawk",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "first",
+  "airplane",
+  "twelve",
+  "seconds.",
+  "lunchtime,",
+  "wind",
+  "wrecked",
+  "forever.",
+  "December",
+  "17th,",
+  "1903.",
+  "Kitty",
+  "Hawk.",
+  "bicycles,",
+  "Wilbur",
+  "Orville",
+  "flying",
+  "machine.",
+  "coin.",
+  "won,",
+  "crashed",
+  "sand.",
+  "Orville's",
+  "turn.",
+  "Five",
+  "watch.",
+  "engine",
+  "roars.",
+  "lifts",
+  "Twelve",
+  "hundred",
+  "twenty",
+  "feet.",
+  "flown.",
+  "fourth",
+  "fifty-nine",
+  "gust",
+  "flips",
+  "never",
+  "again.",
+  "telegram:",
+  "home",
+  "Christmas."
+ ],
+ "keywordsAlt": [
+  "history",
+  "cold,",
+  "windy",
+  "beach",
+  "brothers",
+  "Wright,",
+  "built",
+  "tossed",
+  "locals",
+  "rail.",
+  "turns.",
+  "flight",
+  "father",
+  "town"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "brothers",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mischief",
+   "from": "coin",
+   "to": "coin",
+   "gainDb": -22,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tension-drone",
+   "from": "turn",
+   "to": "liftoff",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "triumph",
+   "from": "flown",
+   "to": "fourth",
+   "gainDb": -19,
+   "fadeIn": 0.1,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "gust",
+   "to": "gust",
+   "gainDb": -20,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tender",
+   "from": "telegram",
+   "to": "telegram",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "wilbur": {
+   "name": "Wilbur Wright",
+   "skin": "#E8C09A",
+   "outfit": "#3E3A36",
+   "outfitDark": "#2A2622",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#3E3A36",
+   "hair": "none",
+   "hairColor": "#4A3A2A",
+   "beard": "none",
+   "height": 1.0,
+   "role": "THE ELDER BROTHER"
+  },
+  "orville": {
+   "name": "Orville Wright",
+   "skin": "#E8C09A",
+   "outfit": "#3E3A36",
+   "outfitDark": "#2A2622",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#3E3A36",
+   "hair": "short",
+   "hairColor": "#4A3A2A",
+   "beard": "mustache",
+   "height": 1.0,
+   "role": "THE PILOT"
+  },
+  "local": {
+   "name": "Lifesaving station man",
+   "skin": "#D8A880",
+   "outfit": "#2E3A5A",
+   "outfitDark": "#1E2A44",
+   "trim": "#C9A86A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#3A2E22",
+   "hair": "short",
+   "hairColor": "#4A3A2A",
+   "beard": "short",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "The first airplane in history flew for twelve seconds. By lunchtime, the wind had wrecked it forever.",
+   "background": {
+    "kind": "sky",
+    "color": "#C9D8E2",
+    "ground": "#E2D2A8",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ],
+    "shakeOnWord": "wrecked"
+   },
+   "objects": [
+    {
+     "kind": "flyer",
+     "x": 540,
+     "y": 980,
+     "scale": 0.85,
+     "drift": 40,
+     "fireOnWord": "wrecked"
+    }
+   ],
+   "characters": [
+    {
+     "who": "orville",
+     "x": 200,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "shocked",
+       "pose": "arms-up",
+       "onWord": "wind"
+      },
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "wrecked"
+      }
+     ]
+    },
+    {
+     "who": "wilbur",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "wind"
+      },
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "wrecked"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "12 SECONDS",
+    "onWord": "twelve",
+    "y": 420
+   },
+   "punch": {
+    "text": "WRECKED FOREVER",
+    "onWord": "wrecked",
+    "y": 640
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "twelve"
+    },
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -12,
+     "onWord": "wind"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "wrecked"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "December 17th, 1903. A cold, windy beach at Kitty Hawk.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#B8C2CA",
+    "ground": "#D8C8A0",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "cabin",
+     "x": 780,
+     "y": 1300,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 200,
+     "y": 1120,
+     "variant": "us",
+     "scale": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 17TH",
+     "title": "1903",
+     "onWord": "December",
+     "hold": 1.8,
+     "y": 370
+    },
+    {
+     "kicker": "A WINDY BEACH",
+     "title": "KITTY HAWK",
+     "onWord": "Kitty",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -14,
+     "at": 0
+    },
+    {
+     "sfx": "gulls",
+     "gainDb": -20,
+     "onWord": "beach"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "brothers",
+   "narration": "Two brothers who fixed bicycles, Wilbur and Orville Wright, have built a flying machine.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "bicycle",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.8
+    },
+    {
+     "kind": "flyer",
+     "x": 540,
+     "y": 820,
+     "scale": 0.5,
+     "onWord": "flying",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "wilbur",
+     "x": 220,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "point",
+       "onWord": "flying"
+      }
+     ]
+    },
+    {
+     "who": "orville",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "flying"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "WILBUR AND ORVILLE",
+     "title": "THE WRIGHT BROTHERS",
+     "onWord": "Wilbur",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "bicycles,"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "flying"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "coin",
+   "narration": "Three days earlier, they tossed a coin. Wilbur won, and crashed it into the sand.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9D8E2",
+    "ground": "#E2D2A8",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "crashed"
+   },
+   "objects": [
+    {
+     "kind": "coin",
+     "x": 540,
+     "y": 900,
+     "scale": 0.6,
+     "onWord": "coin.",
+     "enter": "pop"
+    },
+    {
+     "kind": "flyer",
+     "x": 640,
+     "y": 1280,
+     "scale": 0.6,
+     "onWord": "crashed",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "wilbur",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "coin."
+      },
+      {
+       "expression": "terrified",
+       "pose": "idle",
+       "sweat": true,
+       "onWord": "crashed"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "CRASH",
+    "onWord": "crashed",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "coin."
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -20,
+     "onWord": "won,"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "crashed"
+    },
+    {
+     "sfx": "sad-trombone",
+     "gainDb": -18,
+     "onWord": "sand."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "turn",
+   "narration": "Now it is Orville's turn. Five locals come to watch.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9D8E2",
+    "ground": "#E2D2A8",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "flyer",
+     "x": 600,
+     "y": 1250,
+     "scale": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "who": "orville",
+     "x": 180,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "turn."
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "local",
+     "x": 700,
+     "y": 1360,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 120,
+     "scale": 0.55,
+     "facing": "left",
+     "expression": "skeptical",
+     "onWord": "Five"
+    }
+   ],
+   "stamp": {
+    "text": "5 LOCALS",
+    "onWord": "Five",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "onWord": "watch."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "liftoff",
+   "narration": "The engine roars. The machine lifts off the rail.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9D8E2",
+    "ground": "#E2D2A8",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "shakeOnWord": "roars."
+   },
+   "objects": [
+    {
+     "kind": "flyer",
+     "x": 420,
+     "y": 1180,
+     "scale": 0.8,
+     "drift": 160,
+     "onWord": "lifts",
+     "enter": "rise"
+    }
+   ],
+   "characters": [
+    {
+     "who": "wilbur",
+     "x": 200,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "terrified",
+     "react": [
+      {
+       "expression": "shocked",
+       "walk": true,
+       "onWord": "lifts"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "local",
+     "x": 780,
+     "y": 1360,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 120,
+     "scale": 0.55,
+     "facing": "left",
+     "expression": "shocked",
+     "onWord": "lifts"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -10,
+     "onWord": "engine"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -12,
+     "onWord": "lifts"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "lifts"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "flown",
+   "narration": "Twelve seconds. One hundred and twenty feet. A man had flown.",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#BFD6E6",
+    "ground": "#E2D2A8",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "flyer",
+     "x": 540,
+     "y": 950,
+     "scale": 0.9,
+     "drift": 80,
+     "bob": true
+    }
+   ],
+   "crowds": [
+    {
+     "who": "local",
+     "x": 160,
+     "y": 1360,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 130,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "flown."
+    },
+    {
+     "who": "local",
+     "x": 780,
+     "y": 1360,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 130,
+     "scale": 0.55,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "flown."
+    }
+   ],
+   "stamp": {
+    "text": "12 SECONDS",
+    "onWord": "Twelve",
+    "y": 420
+   },
+   "punch": {
+    "text": "120 FEET",
+    "onWord": "hundred",
+    "y": 580
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "Twelve"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "hundred"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -12,
+     "onWord": "flown."
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "fourth",
+   "narration": "They take turns. The fourth flight lasts fifty-nine seconds.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFD6E6",
+    "ground": "#E2D2A8",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "flyer",
+     "x": 300,
+     "y": 980,
+     "scale": 0.7,
+     "drift": 300
+    }
+   ],
+   "characters": [
+    {
+     "who": "orville",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "fifty-nine"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "59 SECONDS",
+    "onWord": "fifty-nine",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "gainDb": -14,
+     "onWord": "take"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "fifty-nine"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "gust",
+   "narration": "Then a gust of wind flips the machine over and over. It never flies again.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#B8C2CA",
+    "ground": "#D8C8A0",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "shakeOnWord": "flips"
+   },
+   "objects": [
+    {
+     "kind": "flyer",
+     "x": 560,
+     "y": 1200,
+     "scale": 0.8,
+     "fireOnWord": "flips"
+    }
+   ],
+   "characters": [
+    {
+     "who": "wilbur",
+     "x": 190,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "flips"
+      },
+      {
+       "expression": "sad",
+       "onWord": "never"
+      }
+     ]
+    },
+    {
+     "who": "orville",
+     "x": 900,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "flips"
+      },
+      {
+       "expression": "sad",
+       "onWord": "never"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "NEVER FLIES AGAIN",
+    "onWord": "never",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -10,
+     "onWord": "gust"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "over"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "over."
+    },
+    {
+     "sfx": "sad-trombone",
+     "gainDb": -20,
+     "onWord": "again."
+    }
+   ],
+   "impactOnWord": "flips",
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "telegram",
+   "narration": "The brothers walk to town and send their father a telegram: home for Christmas.",
+   "transition": "ink",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 540,
+     "y": 1020,
+     "scale": 0.6,
+     "variant": "telegram",
+     "text": "SUCCESS. HOME FOR CHRISTMAS.",
+     "onWord": "telegram:",
+     "enter": "pop"
+    },
+    {
+     "kind": "xmastree",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.6,
+     "onWord": "Christmas.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "wilbur",
+     "x": 220,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "walk": true
+    },
+    {
+     "who": "orville",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Christmas."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HOME FOR CHRISTMAS",
+    "onWord": "Christmas.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps",
+     "gainDb": -16,
+     "onWord": "walk"
+    },
+    {
+     "sfx": "morse",
+     "gainDb": -14,
+     "onWord": "telegram:"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "Christmas."
+    }
+   ],
+   "delivery": "normal"
+  }
+ ]
+}

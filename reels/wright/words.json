@@ -1,0 +1,622 @@
+[
+{
+"text": "The",
+"start": 0.15,
+"end": 0.38
+},
+{
+"text": "first",
+"start": 0.39,
+"end": 0.86
+},
+{
+"text": "airplane",
+"start": 0.87,
+"end": 1.82
+},
+{
+"text": "in",
+"start": 1.83,
+"end": 2.06
+},
+{
+"text": "history",
+"start": 2.07,
+"end": 2.55
+},
+{
+"text": "flew",
+"start": 2.673,
+"end": 3.172
+},
+{
+"text": "for",
+"start": 3.202,
+"end": 3.352
+},
+{
+"text": "twelve",
+"start": 3.442,
+"end": 4.162
+},
+{
+"text": "seconds.",
+"start": 4.162,
+"end": 4.692
+},
+{
+"text": "By",
+"start": 4.846,
+"end": 5.075
+},
+{
+"text": "lunchtime,",
+"start": 5.085,
+"end": 5.845
+},
+{
+"text": "the",
+"start": 5.942,
+"end": 6.182
+},
+{
+"text": "wind",
+"start": 6.182,
+"end": 6.572
+},
+{
+"text": "had",
+"start": 6.582,
+"end": 6.812
+},
+{
+"text": "wrecked",
+"start": 6.822,
+"end": 7.332
+},
+{
+"text": "it",
+"start": 7.382,
+"end": 7.532
+},
+{
+"text": "forever.",
+"start": 7.542,
+"end": 7.882
+},
+{
+"text": "December",
+"start": 8.132,
+"end": 8.772
+},
+{
+"text": "17th,",
+"start": 8.772,
+"end": 9.562
+},
+{
+"text": "1903.",
+"start": 9.932,
+"end": 10.852
+},
+{
+"text": "A",
+"start": 11.407,
+"end": 11.527
+},
+{
+"text": "cold,",
+"start": 11.647,
+"end": 12.277
+},
+{
+"text": "windy",
+"start": 12.287,
+"end": 12.757
+},
+{
+"text": "beach",
+"start": 12.767,
+"end": 13.237
+},
+{
+"text": "at",
+"start": 13.247,
+"end": 13.347
+},
+{
+"text": "Kitty",
+"start": 13.407,
+"end": 13.877
+},
+{
+"text": "Hawk.",
+"start": 13.887,
+"end": 14.157
+},
+{
+"text": "Two",
+"start": 14.399,
+"end": 14.629
+},
+{
+"text": "brothers",
+"start": 14.639,
+"end": 15.109
+},
+{
+"text": "who",
+"start": 15.119,
+"end": 15.229
+},
+{
+"text": "fixed",
+"start": 15.279,
+"end": 15.679
+},
+{
+"text": "bicycles,",
+"start": 15.679,
+"end": 16.329
+},
+{
+"text": "Wilbur",
+"start": 16.439,
+"end": 17.069
+},
+{
+"text": "and",
+"start": 17.079,
+"end": 17.219
+},
+{
+"text": "Orville",
+"start": 17.239,
+"end": 17.799
+},
+{
+"text": "Wright,",
+"start": 17.799,
+"end": 18.289
+},
+{
+"text": "have",
+"start": 18.519,
+"end": 18.669
+},
+{
+"text": "built",
+"start": 18.679,
+"end": 19.069
+},
+{
+"text": "a",
+"start": 19.079,
+"end": 19.239
+},
+{
+"text": "flying",
+"start": 19.319,
+"end": 20.029
+},
+{
+"text": "machine.",
+"start": 20.039,
+"end": 20.309
+},
+{
+"text": "Three",
+"start": 20.738,
+"end": 21.048
+},
+{
+"text": "days",
+"start": 21.058,
+"end": 21.378
+},
+{
+"text": "earlier,",
+"start": 21.378,
+"end": 21.848
+},
+{
+"text": "they",
+"start": 21.858,
+"end": 21.958
+},
+{
+"text": "tossed",
+"start": 22.018,
+"end": 22.368
+},
+{
+"text": "a",
+"start": 22.418,
+"end": 22.648
+},
+{
+"text": "coin.",
+"start": 22.658,
+"end": 23.008
+},
+{
+"text": "Wilbur",
+"start": 23.177,
+"end": 23.887
+},
+{
+"text": "won,",
+"start": 23.897,
+"end": 24.187
+},
+{
+"text": "and",
+"start": 24.28,
+"end": 24.497
+},
+{
+"text": "crashed",
+"start": 24.517,
+"end": 25.227
+},
+{
+"text": "it",
+"start": 25.237,
+"end": 25.387
+},
+{
+"text": "into",
+"start": 25.397,
+"end": 25.627
+},
+{
+"text": "the",
+"start": 25.637,
+"end": 25.867
+},
+{
+"text": "sand.",
+"start": 25.877,
+"end": 26.127
+},
+{
+"text": "Now",
+"start": 26.366,
+"end": 26.836
+},
+{
+"text": "it",
+"start": 26.846,
+"end": 26.886
+},
+{
+"text": "is",
+"start": 27.011,
+"end": 27.241
+},
+{
+"text": "Orville's",
+"start": 27.251,
+"end": 28.091
+},
+{
+"text": "turn.",
+"start": 28.131,
+"end": 28.171
+},
+{
+"text": "Five",
+"start": 28.72,
+"end": 29.2
+},
+{
+"text": "locals",
+"start": 29.2,
+"end": 29.84
+},
+{
+"text": "come",
+"start": 29.84,
+"end": 30.07
+},
+{
+"text": "to",
+"start": 30.08,
+"end": 30.39
+},
+{
+"text": "watch.",
+"start": 30.4,
+"end": 30.54
+},
+{
+"text": "The",
+"start": 30.768,
+"end": 30.918
+},
+{
+"text": "engine",
+"start": 31.008,
+"end": 31.728
+},
+{
+"text": "roars.",
+"start": 31.728,
+"end": 32.348
+},
+{
+"text": "The",
+"start": 32.627,
+"end": 32.757
+},
+{
+"text": "machine",
+"start": 32.787,
+"end": 33.417
+},
+{
+"text": "lifts",
+"start": 33.427,
+"end": 33.977
+},
+{
+"text": "off",
+"start": 33.987,
+"end": 34.197
+},
+{
+"text": "the",
+"start": 34.227,
+"end": 34.457
+},
+{
+"text": "rail.",
+"start": 34.467,
+"end": 34.667
+},
+{
+"text": "Twelve",
+"start": 35.067,
+"end": 35.707
+},
+{
+"text": "seconds.",
+"start": 35.707,
+"end": 36.247
+},
+{
+"text": "One",
+"start": 36.247,
+"end": 36.405
+},
+{
+"text": "hundred",
+"start": 36.405,
+"end": 36.99
+},
+{
+"text": "and",
+"start": 37.054,
+"end": 37.371
+},
+{
+"text": "twenty",
+"start": 37.399,
+"end": 38.032
+},
+{
+"text": "feet.",
+"start": 38.087,
+"end": 38.367
+},
+{
+"text": "A",
+"start": 38.864,
+"end": 39.264
+},
+{
+"text": "man",
+"start": 39.264,
+"end": 39.734
+},
+{
+"text": "had",
+"start": 39.744,
+"end": 40.044
+},
+{
+"text": "flown.",
+"start": 40.064,
+"end": 40.664
+},
+{
+"text": "They",
+"start": 40.822,
+"end": 41.039
+},
+{
+"text": "take",
+"start": 41.049,
+"end": 41.229
+},
+{
+"text": "turns.",
+"start": 41.289,
+"end": 41.809
+},
+{
+"text": "The",
+"start": 41.996,
+"end": 42.156
+},
+{
+"text": "fourth",
+"start": 42.156,
+"end": 42.546
+},
+{
+"text": "flight",
+"start": 42.556,
+"end": 42.946
+},
+{
+"text": "lasts",
+"start": 42.956,
+"end": 43.316
+},
+{
+"text": "fifty-nine",
+"start": 43.436,
+"end": 44.356
+},
+{
+"text": "seconds.",
+"start": 44.556,
+"end": 44.866
+},
+{
+"text": "Then",
+"start": 45.166,
+"end": 45.463
+},
+{
+"text": "a",
+"start": 45.463,
+"end": 45.553
+},
+{
+"text": "gust",
+"start": 45.623,
+"end": 45.903
+},
+{
+"text": "of",
+"start": 45.943,
+"end": 46.173
+},
+{
+"text": "wind",
+"start": 46.183,
+"end": 46.483
+},
+{
+"text": "flips",
+"start": 46.503,
+"end": 47.033
+},
+{
+"text": "the",
+"start": 47.063,
+"end": 47.213
+},
+{
+"text": "machine",
+"start": 47.223,
+"end": 47.853
+},
+{
+"text": "over",
+"start": 47.863,
+"end": 48.173
+},
+{
+"text": "and",
+"start": 48.183,
+"end": 48.703
+},
+{
+"text": "over.",
+"start": 48.743,
+"end": 49.023
+},
+{
+"text": "It",
+"start": 49.302,
+"end": 49.618
+},
+{
+"text": "never",
+"start": 49.618,
+"end": 49.928
+},
+{
+"text": "flies",
+"start": 49.938,
+"end": 50.768
+},
+{
+"text": "again.",
+"start": 50.818,
+"end": 50.858
+},
+{
+"text": "The",
+"start": 50.927,
+"end": 50.927
+},
+{
+"text": "brothers",
+"start": 51.09,
+"end": 51.56
+},
+{
+"text": "walk",
+"start": 51.57,
+"end": 51.78
+},
+{
+"text": "to",
+"start": 51.81,
+"end": 52.05
+},
+{
+"text": "town",
+"start": 52.05,
+"end": 52.33
+},
+{
+"text": "and",
+"start": 52.417,
+"end": 52.577
+},
+{
+"text": "send",
+"start": 52.587,
+"end": 52.897
+},
+{
+"text": "their",
+"start": 52.907,
+"end": 53.027
+},
+{
+"text": "father",
+"start": 53.067,
+"end": 53.377
+},
+{
+"text": "a",
+"start": 53.387,
+"end": 53.457
+},
+{
+"text": "telegram:",
+"start": 53.547,
+"end": 53.957
+},
+{
+"text": "home",
+"start": 54.217,
+"end": 54.742
+},
+{
+"text": "for",
+"start": 54.772,
+"end": 54.882
+},
+{
+"text": "Christmas.",
+"start": 54.932,
+"end": 55.572
+}
+]

@@ -1,0 +1,626 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "start": 0.24,
+   "end": 0.47
+  },
+  {
+   "text": "first",
+   "start": 0.48,
+   "end": 0.95
+  },
+  {
+   "text": "airplane",
+   "start": 0.96,
+   "end": 1.91
+  },
+  {
+   "text": "in",
+   "start": 1.92,
+   "end": 2.15
+  },
+  {
+   "text": "history",
+   "start": 2.16,
+   "end": 2.64
+  },
+  {
+   "text": "flew",
+   "start": 2.88,
+   "end": 3.41
+  },
+  {
+   "text": "for",
+   "start": 3.44,
+   "end": 3.59
+  },
+  {
+   "text": "twelve",
+   "start": 3.68,
+   "end": 4.4
+  },
+  {
+   "text": "seconds.",
+   "start": 4.4,
+   "end": 4.93
+  },
+  {
+   "text": "By",
+   "start": 5.44,
+   "end": 5.67
+  },
+  {
+   "text": "lunchtime,",
+   "start": 5.68,
+   "end": 6.44
+  },
+  {
+   "text": "the",
+   "start": 6.72,
+   "end": 6.96
+  },
+  {
+   "text": "wind",
+   "start": 6.96,
+   "end": 7.35
+  },
+  {
+   "text": "had",
+   "start": 7.36,
+   "end": 7.59
+  },
+  {
+   "text": "wrecked",
+   "start": 7.6,
+   "end": 8.11
+  },
+  {
+   "text": "it",
+   "start": 8.16,
+   "end": 8.31
+  },
+  {
+   "text": "forever.",
+   "start": 8.32,
+   "end": 8.66
+  },
+  {
+   "text": "December",
+   "start": 9.36,
+   "end": 10.0
+  },
+  {
+   "text": "17th,",
+   "start": 10.0,
+   "end": 10.79
+  },
+  {
+   "text": "1903.",
+   "start": 11.2,
+   "end": 12.12
+  },
+  {
+   "text": "A",
+   "start": 12.88,
+   "end": 13.0
+  },
+  {
+   "text": "cold,",
+   "start": 13.12,
+   "end": 13.75
+  },
+  {
+   "text": "windy",
+   "start": 13.76,
+   "end": 14.23
+  },
+  {
+   "text": "beach",
+   "start": 14.24,
+   "end": 14.71
+  },
+  {
+   "text": "at",
+   "start": 14.72,
+   "end": 14.82
+  },
+  {
+   "text": "Kitty",
+   "start": 14.88,
+   "end": 15.35
+  },
+  {
+   "text": "Hawk.",
+   "start": 15.36,
+   "end": 15.63
+  },
+  {
+   "text": "Two",
+   "start": 16.32,
+   "end": 16.55
+  },
+  {
+   "text": "brothers",
+   "start": 16.56,
+   "end": 17.03
+  },
+  {
+   "text": "who",
+   "start": 17.04,
+   "end": 17.15
+  },
+  {
+   "text": "fixed",
+   "start": 17.2,
+   "end": 17.6
+  },
+  {
+   "text": "bicycles,",
+   "start": 17.6,
+   "end": 18.25
+  },
+  {
+   "text": "Wilbur",
+   "start": 18.48,
+   "end": 19.11
+  },
+  {
+   "text": "and",
+   "start": 19.12,
+   "end": 19.26
+  },
+  {
+   "text": "Orville",
+   "start": 19.28,
+   "end": 19.84
+  },
+  {
+   "text": "Wright,",
+   "start": 19.84,
+   "end": 20.33
+  },
+  {
+   "text": "have",
+   "start": 20.56,
+   "end": 20.71
+  },
+  {
+   "text": "built",
+   "start": 20.72,
+   "end": 21.11
+  },
+  {
+   "text": "a",
+   "start": 21.12,
+   "end": 21.28
+  },
+  {
+   "text": "flying",
+   "start": 21.36,
+   "end": 22.07
+  },
+  {
+   "text": "machine.",
+   "start": 22.08,
+   "end": 22.35
+  },
+  {
+   "text": "Three",
+   "start": 23.12,
+   "end": 23.43
+  },
+  {
+   "text": "days",
+   "start": 23.44,
+   "end": 23.76
+  },
+  {
+   "text": "earlier,",
+   "start": 23.76,
+   "end": 24.23
+  },
+  {
+   "text": "they",
+   "start": 24.24,
+   "end": 24.34
+  },
+  {
+   "text": "tossed",
+   "start": 24.4,
+   "end": 24.75
+  },
+  {
+   "text": "a",
+   "start": 24.8,
+   "end": 25.03
+  },
+  {
+   "text": "coin.",
+   "start": 25.04,
+   "end": 25.39
+  },
+  {
+   "text": "Wilbur",
+   "start": 25.76,
+   "end": 26.47
+  },
+  {
+   "text": "won,",
+   "start": 26.48,
+   "end": 26.77
+  },
+  {
+   "text": "and",
+   "start": 27.2,
+   "end": 27.42
+  },
+  {
+   "text": "crashed",
+   "start": 27.44,
+   "end": 28.15
+  },
+  {
+   "text": "it",
+   "start": 28.16,
+   "end": 28.31
+  },
+  {
+   "text": "into",
+   "start": 28.32,
+   "end": 28.55
+  },
+  {
+   "text": "the",
+   "start": 28.56,
+   "end": 28.79
+  },
+  {
+   "text": "sand.",
+   "start": 28.8,
+   "end": 29.05
+  },
+  {
+   "text": "Now",
+   "start": 29.76,
+   "end": 30.23
+  },
+  {
+   "text": "it",
+   "start": 30.24,
+   "end": 30.28
+  },
+  {
+   "text": "is",
+   "start": 30.48,
+   "end": 30.71
+  },
+  {
+   "text": "Orville's",
+   "start": 30.72,
+   "end": 31.56
+  },
+  {
+   "text": "turn.",
+   "start": 31.6,
+   "end": 31.64
+  },
+  {
+   "text": "Five",
+   "start": 32.4,
+   "end": 32.88
+  },
+  {
+   "text": "locals",
+   "start": 32.88,
+   "end": 33.52
+  },
+  {
+   "text": "come",
+   "start": 33.52,
+   "end": 33.75
+  },
+  {
+   "text": "to",
+   "start": 33.76,
+   "end": 34.07
+  },
+  {
+   "text": "watch.",
+   "start": 34.08,
+   "end": 34.22
+  },
+  {
+   "text": "The",
+   "start": 35.04,
+   "end": 35.19
+  },
+  {
+   "text": "engine",
+   "start": 35.28,
+   "end": 36.0
+  },
+  {
+   "text": "roars.",
+   "start": 36.0,
+   "end": 36.62
+  },
+  {
+   "text": "The",
+   "start": 37.12,
+   "end": 37.25
+  },
+  {
+   "text": "machine",
+   "start": 37.28,
+   "end": 37.91
+  },
+  {
+   "text": "lifts",
+   "start": 37.92,
+   "end": 38.47
+  },
+  {
+   "text": "off",
+   "start": 38.48,
+   "end": 38.69
+  },
+  {
+   "text": "the",
+   "start": 38.72,
+   "end": 38.95
+  },
+  {
+   "text": "rail.",
+   "start": 38.96,
+   "end": 39.16
+  },
+  {
+   "text": "Twelve",
+   "start": 40.88,
+   "end": 41.52
+  },
+  {
+   "text": "seconds.",
+   "start": 41.52,
+   "end": 42.06
+  },
+  {
+   "text": "One",
+   "start": 42.06,
+   "end": 42.377
+  },
+  {
+   "text": "hundred",
+   "start": 42.404,
+   "end": 43.143
+  },
+  {
+   "text": "and",
+   "start": 43.207,
+   "end": 43.524
+  },
+  {
+   "text": "twenty",
+   "start": 43.552,
+   "end": 44.185
+  },
+  {
+   "text": "feet.",
+   "start": 44.24,
+   "end": 44.52
+  },
+  {
+   "text": "A",
+   "start": 45.28,
+   "end": 45.68
+  },
+  {
+   "text": "man",
+   "start": 45.68,
+   "end": 46.15
+  },
+  {
+   "text": "had",
+   "start": 46.16,
+   "end": 46.46
+  },
+  {
+   "text": "flown.",
+   "start": 46.48,
+   "end": 47.08
+  },
+  {
+   "text": "They",
+   "start": 47.92,
+   "end": 48.15
+  },
+  {
+   "text": "take",
+   "start": 48.16,
+   "end": 48.34
+  },
+  {
+   "text": "turns.",
+   "start": 48.4,
+   "end": 48.92
+  },
+  {
+   "text": "The",
+   "start": 49.36,
+   "end": 49.52
+  },
+  {
+   "text": "fourth",
+   "start": 49.52,
+   "end": 49.91
+  },
+  {
+   "text": "flight",
+   "start": 49.92,
+   "end": 50.31
+  },
+  {
+   "text": "lasts",
+   "start": 50.32,
+   "end": 50.68
+  },
+  {
+   "text": "fifty-nine",
+   "start": 50.8,
+   "end": 51.72
+  },
+  {
+   "text": "seconds.",
+   "start": 51.92,
+   "end": 52.23
+  },
+  {
+   "text": "Then",
+   "start": 53.2,
+   "end": 53.52
+  },
+  {
+   "text": "a",
+   "start": 53.52,
+   "end": 53.61
+  },
+  {
+   "text": "gust",
+   "start": 53.68,
+   "end": 53.96
+  },
+  {
+   "text": "of",
+   "start": 54.0,
+   "end": 54.23
+  },
+  {
+   "text": "wind",
+   "start": 54.24,
+   "end": 54.54
+  },
+  {
+   "text": "flips",
+   "start": 54.56,
+   "end": 55.09
+  },
+  {
+   "text": "the",
+   "start": 55.12,
+   "end": 55.27
+  },
+  {
+   "text": "machine",
+   "start": 55.28,
+   "end": 55.91
+  },
+  {
+   "text": "over",
+   "start": 55.92,
+   "end": 56.23
+  },
+  {
+   "text": "and",
+   "start": 56.24,
+   "end": 56.76
+  },
+  {
+   "text": "over.",
+   "start": 56.8,
+   "end": 57.08
+  },
+  {
+   "text": "It",
+   "start": 57.68,
+   "end": 58.0
+  },
+  {
+   "text": "never",
+   "start": 58.0,
+   "end": 58.31
+  },
+  {
+   "text": "flies",
+   "start": 58.32,
+   "end": 59.15
+  },
+  {
+   "text": "again.",
+   "start": 59.2,
+   "end": 59.24
+  },
+  {
+   "text": "The",
+   "start": 60.48,
+   "end": 60.52
+  },
+  {
+   "text": "brothers",
+   "start": 60.72,
+   "end": 61.19
+  },
+  {
+   "text": "walk",
+   "start": 61.2,
+   "end": 61.41
+  },
+  {
+   "text": "to",
+   "start": 61.44,
+   "end": 61.68
+  },
+  {
+   "text": "town",
+   "start": 61.68,
+   "end": 61.96
+  },
+  {
+   "text": "and",
+   "start": 62.16,
+   "end": 62.39
+  },
+  {
+   "text": "send",
+   "start": 62.4,
+   "end": 62.71
+  },
+  {
+   "text": "their",
+   "start": 62.72,
+   "end": 62.84
+  },
+  {
+   "text": "father",
+   "start": 62.88,
+   "end": 63.19
+  },
+  {
+   "text": "a",
+   "start": 63.2,
+   "end": 63.27
+  },
+  {
+   "text": "telegram:",
+   "start": 63.36,
+   "end": 63.77
+  },
+  {
+   "text": "home",
+   "start": 65.12,
+   "end": 65.65
+  },
+  {
+   "text": "for",
+   "start": 65.68,
+   "end": 65.79
+  },
+  {
+   "text": "Christmas.",
+   "start": 65.84,
+   "end": 66.48
+  }
+ ],
+ "heard": "The first airplane in history flew for 12 seconds. By lunchtime, the wind had wrecked it forever. December 17th, 1903. A cold, windy beach at Kitty Hawk. Two brothers who fixed bicycles, Wilbur and Orville Wright, have built a flying machine. Three days earlier, they tossed a coin. Wilbur won and crashed it into the sand. Now it is Orville's turn. Five locals come to watch. The engine roars. The machine lifts off the rail. 12 seconds, 120 feet. A man had flown. They take turns. The fourth flight lasts 59 seconds. Then a gust of wind flips the machine over and over. It never flies again. The brothers walk to town and send their father a telegram. Home for Christmas.",
+ "missed": 4
+}

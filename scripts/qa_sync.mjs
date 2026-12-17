@@ -232,7 +232,7 @@ function screenTexts(scene) {
 
 // ---------------------------------------------------------------- visual coverage lexicon
 const LEX = [
-  {re: /\b(planes?|aircraft|airliner|airplane|bombers?|flight|jet)\b/, any: ['obj:plane'], what: 'a plane'},
+  {re: /\b(planes?|aircraft|airliner|airplane|bombers?|flight|jet)\b/, any: ['obj:plane', 'obj:flyer', 'obj:jet', 'obj:airliner'], what: 'a plane'},
   {re: /\b(lightning)\b/, any: ['obj:lightning'], what: 'lightning'},
   {re: /\b(storm|thunderstorm|thunder)\b/, any: ['obj:stormclouds', 'obj:lightning', 'dress:rain', 'obj:wave'], what: 'a storm'},
   {re: /\b(rain|raining|rained|monsoon|downpour)\b/, any: ['dress:rain'], what: 'rain'},

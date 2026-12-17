@@ -1,0 +1,2485 @@
+{
+  "id": "wright",
+  "fps": 30,
+  "duration": 56.46666666666667,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.15,
+      "end": 0.38
+    },
+    {
+      "text": "first",
+      "start": 0.39,
+      "end": 0.86
+    },
+    {
+      "text": "airplane",
+      "start": 0.87,
+      "end": 1.82
+    },
+    {
+      "text": "in",
+      "start": 1.83,
+      "end": 2.06
+    },
+    {
+      "text": "history",
+      "start": 2.07,
+      "end": 2.55
+    },
+    {
+      "text": "flew",
+      "start": 2.673,
+      "end": 3.172
+    },
+    {
+      "text": "for",
+      "start": 3.202,
+      "end": 3.352
+    },
+    {
+      "text": "twelve",
+      "start": 3.442,
+      "end": 4.162
+    },
+    {
+      "text": "seconds.",
+      "start": 4.162,
+      "end": 4.692
+    },
+    {
+      "text": "By",
+      "start": 4.846,
+      "end": 5.075
+    },
+    {
+      "text": "lunchtime,",
+      "start": 5.085,
+      "end": 5.845
+    },
+    {
+      "text": "the",
+      "start": 5.942,
+      "end": 6.182
+    },
+    {
+      "text": "wind",
+      "start": 6.182,
+      "end": 6.572
+    },
+    {
+      "text": "had",
+      "start": 6.582,
+      "end": 6.812
+    },
+    {
+      "text": "wrecked",
+      "start": 6.822,
+      "end": 7.332
+    },
+    {
+      "text": "it",
+      "start": 7.382,
+      "end": 7.532
+    },
+    {
+      "text": "forever.",
+      "start": 7.542,
+      "end": 7.882
+    },
+    {
+      "text": "December",
+      "start": 8.132,
+      "end": 8.772
+    },
+    {
+      "text": "17th,",
+      "start": 8.772,
+      "end": 9.562
+    },
+    {
+      "text": "1903.",
+      "start": 9.932,
+      "end": 10.852
+    },
+    {
+      "text": "A",
+      "start": 11.407,
+      "end": 11.527
+    },
+    {
+      "text": "cold,",
+      "start": 11.647,
+      "end": 12.277
+    },
+    {
+      "text": "windy",
+      "start": 12.287,
+      "end": 12.757
+    },
+    {
+      "text": "beach",
+      "start": 12.767,
+      "end": 13.237
+    },
+    {
+      "text": "at",
+      "start": 13.247,
+      "end": 13.347
+    },
+    {
+      "text": "Kitty",
+      "start": 13.407,
+      "end": 13.877
+    },
+    {
+      "text": "Hawk.",
+      "start": 13.887,
+      "end": 14.157
+    },
+    {
+      "text": "Two",
+      "start": 14.399,
+      "end": 14.629
+    },
+    {
+      "text": "brothers",
+      "start": 14.639,
+      "end": 15.109
+    },
+    {
+      "text": "who",
+      "start": 15.119,
+      "end": 15.229
+    },
+    {
+      "text": "fixed",
+      "start": 15.279,
+      "end": 15.679
+    },
+    {
+      "text": "bicycles,",
+      "start": 15.679,
+      "end": 16.329
+    },
+    {
+      "text": "Wilbur",
+      "start": 16.439,
+      "end": 17.069
+    },
+    {
+      "text": "and",
+      "start": 17.079,
+      "end": 17.219
+    },
+    {
+      "text": "Orville",
+      "start": 17.239,
+      "end": 17.799
+    },
+    {
+      "text": "Wright,",
+      "start": 17.799,
+      "end": 18.289
+    },
+    {
+      "text": "have",
+      "start": 18.519,
+      "end": 18.669
+    },
+    {
+      "text": "built",
+      "start": 18.679,
+      "end": 19.069
+    },
+    {
+      "text": "a",
+      "start": 19.079,
+      "end": 19.239
+    },
+    {
+      "text": "flying",
+      "start": 19.319,
+      "end": 20.029
+    },
+    {
+      "text": "machine.",
+      "start": 20.039,
+      "end": 20.309
+    },
+    {
+      "text": "Three",
+      "start": 20.738,
+      "end": 21.048
+    },
+    {
+      "text": "days",
+      "start": 21.058,
+      "end": 21.378
+    },
+    {
+      "text": "earlier,",
+      "start": 21.378,
+      "end": 21.848
+    },
+    {
+      "text": "they",
+      "start": 21.858,
+      "end": 21.958
+    },
+    {
+      "text": "tossed",
+      "start": 22.018,
+      "end": 22.368
+    },
+    {
+      "text": "a",
+      "start": 22.418,
+      "end": 22.648
+    },
+    {
+      "text": "coin.",
+      "start": 22.658,
+      "end": 23.008
+    },
+    {
+      "text": "Wilbur",
+      "start": 23.177,
+      "end": 23.887
+    },
+    {
+      "text": "won,",
+      "start": 23.897,
+      "end": 24.187
+    },
+    {
+      "text": "and",
+      "start": 24.28,
+      "end": 24.497
+    },
+    {
+      "text": "crashed",
+      "start": 24.517,
+      "end": 25.227
+    },
+    {
+      "text": "it",
+      "start": 25.237,
+      "end": 25.387
+    },
+    {
+      "text": "into",
+      "start": 25.397,
+      "end": 25.627
+    },
+    {
+      "text": "the",
+      "start": 25.637,
+      "end": 25.867
+    },
+    {
+      "text": "sand.",
+      "start": 25.877,
+      "end": 26.127
+    },
+    {
+      "text": "Now",
+      "start": 26.366,
+      "end": 26.836
+    },
+    {
+      "text": "it",
+      "start": 26.846,
+      "end": 26.886
+    },
+    {
+      "text": "is",
+      "start": 27.011,
+      "end": 27.241
+    },
+    {
+      "text": "Orville's",
+      "start": 27.251,
+      "end": 28.091
+    },
+    {
+      "text": "turn.",
+      "start": 28.131,
+      "end": 28.171
+    },
+    {
+      "text": "Five",
+      "start": 28.72,
+      "end": 29.2
+    },
+    {
+      "text": "locals",
+      "start": 29.2,
+      "end": 29.84
+    },
+    {
+      "text": "come",
+      "start": 29.84,
+      "end": 30.07
+    },
+    {
+      "text": "to",
+      "start": 30.08,
+      "end": 30.39
+    },
+    {
+      "text": "watch.",
+      "start": 30.4,
+      "end": 30.54
+    },
+    {
+      "text": "The",
+      "start": 30.768,
+      "end": 30.918
+    },
+    {
+      "text": "engine",
+      "start": 31.008,
+      "end": 31.728
+    },
+    {
+      "text": "roars.",
+      "start": 31.728,
+      "end": 32.348
+    },
+    {
+      "text": "The",
+      "start": 32.627,
+      "end": 32.757
+    },
+    {
+      "text": "machine",
+      "start": 32.787,
+      "end": 33.417
+    },
+    {
+      "text": "lifts",
+      "start": 33.427,
+      "end": 33.977
+    },
+    {
+      "text": "off",
+      "start": 33.987,
+      "end": 34.197
+    },
+    {
+      "text": "the",
+      "start": 34.227,
+      "end": 34.457
+    },
+    {
+      "text": "rail.",
+      "start": 34.467,
+      "end": 34.667
+    },
+    {
+      "text": "Twelve",
+      "start": 35.067,
+      "end": 35.707
+    },
+    {
+      "text": "seconds.",
+      "start": 35.707,
+      "end": 36.247
+    },
+    {
+      "text": "One",
+      "start": 36.247,
+      "end": 36.405
+    },
+    {
+      "text": "hundred",
+      "start": 36.405,
+      "end": 36.99
+    },
+    {
+      "text": "and",
+      "start": 37.054,
+      "end": 37.371
+    },
+    {
+      "text": "twenty",
+      "start": 37.399,
+      "end": 38.032
+    },
+    {
+      "text": "feet.",
+      "start": 38.087,
+      "end": 38.367
+    },
+    {
+      "text": "A",
+      "start": 38.864,
+      "end": 39.264
+    },
+    {
+      "text": "man",
+      "start": 39.264,
+      "end": 39.734
+    },
+    {
+      "text": "had",
+      "start": 39.744,
+      "end": 40.044
+    },
+    {
+      "text": "flown.",
+      "start": 40.064,
+      "end": 40.664
+    },
+    {
+      "text": "They",
+      "start": 40.822,
+      "end": 41.039
+    },
+    {
+      "text": "take",
+      "start": 41.049,
+      "end": 41.229
+    },
+    {
+      "text": "turns.",
+      "start": 41.289,
+      "end": 41.809
+    },
+    {
+      "text": "The",
+      "start": 41.996,
+      "end": 42.156
+    },
+    {
+      "text": "fourth",
+      "start": 42.156,
+      "end": 42.546
+    },
+    {
+      "text": "flight",
+      "start": 42.556,
+      "end": 42.946
+    },
+    {
+      "text": "lasts",
+      "start": 42.956,
+      "end": 43.316
+    },
+    {
+      "text": "fifty-nine",
+      "start": 43.436,
+      "end": 44.356
+    },
+    {
+      "text": "seconds.",
+      "start": 44.556,
+      "end": 44.866
+    },
+    {
+      "text": "Then",
+      "start": 45.166,
+      "end": 45.463
+    },
+    {
+      "text": "a",
+      "start": 45.463,
+      "end": 45.553
+    },
+    {
+      "text": "gust",
+      "start": 45.623,
+      "end": 45.903
+    },
+    {
+      "text": "of",
+      "start": 45.943,
+      "end": 46.173
+    },
+    {
+      "text": "wind",
+      "start": 46.183,
+      "end": 46.483
+    },
+    {
+      "text": "flips",
+      "start": 46.503,
+      "end": 47.033
+    },
+    {
+      "text": "the",
+      "start": 47.063,
+      "end": 47.213
+    },
+    {
+      "text": "machine",
+      "start": 47.223,
+      "end": 47.853
+    },
+    {
+      "text": "over",
+      "start": 47.863,
+      "end": 48.173
+    },
+    {
+      "text": "and",
+      "start": 48.183,
+      "end": 48.703
+    },
+    {
+      "text": "over.",
+      "start": 48.743,
+      "end": 49.023
+    },
+    {
+      "text": "It",
+      "start": 49.302,
+      "end": 49.618
+    },
+    {
+      "text": "never",
+      "start": 49.618,
+      "end": 49.928
+    },
+    {
+      "text": "flies",
+      "start": 49.938,
+      "end": 50.768
+    },
+    {
+      "text": "again.",
+      "start": 50.818,
+      "end": 50.858
+    },
+    {
+      "text": "The",
+      "start": 50.927,
+      "end": 50.927
+    },
+    {
+      "text": "brothers",
+      "start": 51.09,
+      "end": 51.56
+    },
+    {
+      "text": "walk",
+      "start": 51.57,
+      "end": 51.78
+    },
+    {
+      "text": "to",
+      "start": 51.81,
+      "end": 52.05
+    },
+    {
+      "text": "town",
+      "start": 52.05,
+      "end": 52.33
+    },
+    {
+      "text": "and",
+      "start": 52.417,
+      "end": 52.577
+    },
+    {
+      "text": "send",
+      "start": 52.587,
+      "end": 52.897
+    },
+    {
+      "text": "their",
+      "start": 52.907,
+      "end": 53.027
+    },
+    {
+      "text": "father",
+      "start": 53.067,
+      "end": 53.377
+    },
+    {
+      "text": "a",
+      "start": 53.387,
+      "end": 53.457
+    },
+    {
+      "text": "telegram:",
+      "start": 53.547,
+      "end": 53.957
+    },
+    {
+      "text": "home",
+      "start": 54.217,
+      "end": 54.742
+    },
+    {
+      "text": "for",
+      "start": 54.772,
+      "end": 54.882
+    },
+    {
+      "text": "Christmas.",
+      "start": 54.932,
+      "end": 55.572
+    }
+  ],
+  "keywords": [
+    "first",
+    "airplane",
+    "twelve",
+    "seconds.",
+    "lunchtime,",
+    "wind",
+    "wrecked",
+    "forever.",
+    "December",
+    "17th,",
+    "1903.",
+    "Kitty",
+    "Hawk.",
+    "bicycles,",
+    "Wilbur",
+    "Orville",
+    "flying",
+    "machine.",
+    "coin.",
+    "won,",
+    "crashed",
+    "sand.",
+    "Orville's",
+    "turn.",
+    "Five",
+    "watch.",
+    "engine",
+    "roars.",
+    "lifts",
+    "Twelve",
+    "hundred",
+    "twenty",
+    "feet.",
+    "flown.",
+    "fourth",
+    "fifty-nine",
+    "gust",
+    "flips",
+    "never",
+    "again.",
+    "telegram:",
+    "home",
+    "Christmas."
+  ],
+  "keywordsAlt": [
+    "history",
+    "cold,",
+    "windy",
+    "beach",
+    "brothers",
+    "Wright,",
+    "built",
+    "tossed",
+    "locals",
+    "rail.",
+    "turns.",
+    "flight",
+    "father",
+    "town"
+  ],
+  "cast": {
+    "wilbur": {
+      "name": "Wilbur Wright",
+      "skin": "#E8C09A",
+      "outfit": "#3E3A36",
+      "outfitDark": "#2A2622",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#3E3A36",
+      "hair": "none",
+      "hairColor": "#4A3A2A",
+      "beard": "none",
+      "height": 1,
+      "role": "THE ELDER BROTHER"
+    },
+    "orville": {
+      "name": "Orville Wright",
+      "skin": "#E8C09A",
+      "outfit": "#3E3A36",
+      "outfitDark": "#2A2622",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#3E3A36",
+      "hair": "short",
+      "hairColor": "#4A3A2A",
+      "beard": "mustache",
+      "height": 1,
+      "role": "THE PILOT"
+    },
+    "local": {
+      "name": "Lifesaving station man",
+      "skin": "#D8A880",
+      "outfit": "#2E3A5A",
+      "outfitDark": "#1E2A44",
+      "trim": "#C9A86A",
+      "eyeColor": "#2B2B33",
+      "headgear": "wide-hat",
+      "headgearColor": "#3A2E22",
+      "hair": "short",
+      "hairColor": "#4A3A2A",
+      "beard": "short",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "The first airplane in history flew for twelve seconds. By lunchtime, the wind had wrecked it forever.",
+      "background": {
+        "kind": "sky",
+        "color": "#C9D8E2",
+        "ground": "#E2D2A8",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ],
+        "shakeOnWord": "wrecked"
+      },
+      "objects": [
+        {
+          "kind": "flyer",
+          "x": 540,
+          "y": 980,
+          "scale": 0.85,
+          "drift": 40,
+          "fireOnWord": "wrecked"
+        }
+      ],
+      "characters": [
+        {
+          "who": "orville",
+          "x": 200,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "shocked",
+              "pose": "arms-up",
+              "onWord": "wind"
+            },
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "wrecked"
+            }
+          ]
+        },
+        {
+          "who": "wilbur",
+          "x": 880,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "wind"
+            },
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "wrecked"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "12 SECONDS",
+        "onWord": "twelve",
+        "y": 420
+      },
+      "punch": {
+        "text": "WRECKED FOREVER",
+        "onWord": "wrecked",
+        "y": 640
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "twelve"
+        },
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -12,
+          "onWord": "wind"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "wrecked"
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 8.012,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.15,
+          "end": 0.38
+        },
+        {
+          "text": "first",
+          "start": 0.39,
+          "end": 0.86
+        },
+        {
+          "text": "airplane",
+          "start": 0.87,
+          "end": 1.82
+        },
+        {
+          "text": "in",
+          "start": 1.83,
+          "end": 2.06
+        },
+        {
+          "text": "history",
+          "start": 2.07,
+          "end": 2.55
+        },
+        {
+          "text": "flew",
+          "start": 2.673,
+          "end": 3.172
+        },
+        {
+          "text": "for",
+          "start": 3.202,
+          "end": 3.352
+        },
+        {
+          "text": "twelve",
+          "start": 3.442,
+          "end": 4.162
+        },
+        {
+          "text": "seconds.",
+          "start": 4.162,
+          "end": 4.692
+        },
+        {
+          "text": "By",
+          "start": 4.846,
+          "end": 5.075
+        },
+        {
+          "text": "lunchtime,",
+          "start": 5.085,
+          "end": 5.845
+        },
+        {
+          "text": "the",
+          "start": 5.942,
+          "end": 6.182
+        },
+        {
+          "text": "wind",
+          "start": 6.182,
+          "end": 6.572
+        },
+        {
+          "text": "had",
+          "start": 6.582,
+          "end": 6.812
+        },
+        {
+          "text": "wrecked",
+          "start": 6.822,
+          "end": 7.332
+        },
+        {
+          "text": "it",
+          "start": 7.382,
+          "end": 7.532
+        },
+        {
+          "text": "forever.",
+          "start": 7.542,
+          "end": 7.882
+        }
+      ],
+      "t": {
+        "stamp": 3.442,
+        "punch": 6.822,
+        "react:0:0": 6.182,
+        "react:0:1": 6.822,
+        "react:1:0": 6.182,
+        "react:1:1": 6.822,
+        "fire:0": 6.822,
+        "shake": 6.822
+      }
+    },
+    {
+      "id": "date",
+      "narration": "December 17th, 1903. A cold, windy beach at Kitty Hawk.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#B8C2CA",
+        "ground": "#D8C8A0",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "cabin",
+          "x": 780,
+          "y": 1300,
+          "scale": 0.8
+        },
+        {
+          "kind": "flag",
+          "x": 200,
+          "y": 1120,
+          "variant": "us",
+          "scale": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 17TH",
+          "title": "1903",
+          "onWord": "December",
+          "hold": 1.8,
+          "y": 370
+        },
+        {
+          "kicker": "A WINDY BEACH",
+          "title": "KITTY HAWK",
+          "onWord": "Kitty",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -14,
+          "at": 0
+        },
+        {
+          "sfx": "gulls",
+          "gainDb": -20,
+          "onWord": "beach"
+        }
+      ],
+      "delivery": "normal",
+      "start": 8.012,
+      "end": 14.279,
+      "words": [
+        {
+          "text": "December",
+          "start": 8.132,
+          "end": 8.772
+        },
+        {
+          "text": "17th,",
+          "start": 8.772,
+          "end": 9.562
+        },
+        {
+          "text": "1903.",
+          "start": 9.932,
+          "end": 10.852
+        },
+        {
+          "text": "A",
+          "start": 11.407,
+          "end": 11.527
+        },
+        {
+          "text": "cold,",
+          "start": 11.647,
+          "end": 12.277
+        },
+        {
+          "text": "windy",
+          "start": 12.287,
+          "end": 12.757
+        },
+        {
+          "text": "beach",
+          "start": 12.767,
+          "end": 13.237
+        },
+        {
+          "text": "at",
+          "start": 13.247,
+          "end": 13.347
+        },
+        {
+          "text": "Kitty",
+          "start": 13.407,
+          "end": 13.877
+        },
+        {
+          "text": "Hawk.",
+          "start": 13.887,
+          "end": 14.157
+        }
+      ],
+      "t": {
+        "label:0": 8.132,
+        "label:1": 13.407
+      }
+    },
+    {
+      "id": "brothers",
+      "narration": "Two brothers who fixed bicycles, Wilbur and Orville Wright, have built a flying machine.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "bicycle",
+          "x": 540,
+          "y": 1330,
+          "scale": 0.8
+        },
+        {
+          "kind": "flyer",
+          "x": 540,
+          "y": 820,
+          "scale": 0.5,
+          "onWord": "flying",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "wilbur",
+          "x": 220,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "point",
+              "onWord": "flying"
+            }
+          ]
+        },
+        {
+          "who": "orville",
+          "x": 860,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "flying"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "WILBUR AND ORVILLE",
+          "title": "THE WRIGHT BROTHERS",
+          "onWord": "Wilbur",
+          "hold": 2.8,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "bicycles,"
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -14,
+          "onWord": "flying"
+        }
+      ],
+      "delivery": "normal",
+      "start": 14.279,
+      "end": 20.618,
+      "words": [
+        {
+          "text": "Two",
+          "start": 14.399,
+          "end": 14.629
+        },
+        {
+          "text": "brothers",
+          "start": 14.639,
+          "end": 15.109
+        },
+        {
+          "text": "who",
+          "start": 15.119,
+          "end": 15.229
+        },
+        {
+          "text": "fixed",
+          "start": 15.279,
+          "end": 15.679
+        },
+        {
+          "text": "bicycles,",
+          "start": 15.679,
+          "end": 16.329
+        },
+        {
+          "text": "Wilbur",
+          "start": 16.439,
+          "end": 17.069
+        },
+        {
+          "text": "and",
+          "start": 17.079,
+          "end": 17.219
+        },
+        {
+          "text": "Orville",
+          "start": 17.239,
+          "end": 17.799
+        },
+        {
+          "text": "Wright,",
+          "start": 17.799,
+          "end": 18.289
+        },
+        {
+          "text": "have",
+          "start": 18.519,
+          "end": 18.669
+        },
+        {
+          "text": "built",
+          "start": 18.679,
+          "end": 19.069
+        },
+        {
+          "text": "a",
+          "start": 19.079,
+          "end": 19.239
+        },
+        {
+          "text": "flying",
+          "start": 19.319,
+          "end": 20.029
+        },
+        {
+          "text": "machine.",
+          "start": 20.039,
+          "end": 20.309
+        }
+      ],
+      "t": {
+        "label:0": 16.439,
+        "react:0:0": 19.319,
+        "react:1:0": 19.319,
+        "obj:1": 19.319
+      }
+    },
+    {
+      "id": "coin",
+      "narration": "Three days earlier, they tossed a coin. Wilbur won, and crashed it into the sand.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9D8E2",
+        "ground": "#E2D2A8",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "crashed"
+      },
+      "objects": [
+        {
+          "kind": "coin",
+          "x": 540,
+          "y": 900,
+          "scale": 0.6,
+          "onWord": "coin.",
+          "enter": "pop"
+        },
+        {
+          "kind": "flyer",
+          "x": 640,
+          "y": 1280,
+          "scale": 0.6,
+          "onWord": "crashed",
+          "enter": "drop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "wilbur",
+          "x": 230,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "arms-up",
+              "onWord": "coin."
+            },
+            {
+              "expression": "terrified",
+              "pose": "idle",
+              "sweat": true,
+              "onWord": "crashed"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "CRASH",
+        "onWord": "crashed",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "coin."
+        },
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -20,
+          "onWord": "won,"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "crashed"
+        },
+        {
+          "sfx": "sad-trombone",
+          "gainDb": -18,
+          "onWord": "sand."
+        }
+      ],
+      "delivery": "normal",
+      "start": 20.618,
+      "end": 26.246,
+      "words": [
+        {
+          "text": "Three",
+          "start": 20.738,
+          "end": 21.048
+        },
+        {
+          "text": "days",
+          "start": 21.058,
+          "end": 21.378
+        },
+        {
+          "text": "earlier,",
+          "start": 21.378,
+          "end": 21.848
+        },
+        {
+          "text": "they",
+          "start": 21.858,
+          "end": 21.958
+        },
+        {
+          "text": "tossed",
+          "start": 22.018,
+          "end": 22.368
+        },
+        {
+          "text": "a",
+          "start": 22.418,
+          "end": 22.648
+        },
+        {
+          "text": "coin.",
+          "start": 22.658,
+          "end": 23.008
+        },
+        {
+          "text": "Wilbur",
+          "start": 23.177,
+          "end": 23.887
+        },
+        {
+          "text": "won,",
+          "start": 23.897,
+          "end": 24.187
+        },
+        {
+          "text": "and",
+          "start": 24.28,
+          "end": 24.497
+        },
+        {
+          "text": "crashed",
+          "start": 24.517,
+          "end": 25.227
+        },
+        {
+          "text": "it",
+          "start": 25.237,
+          "end": 25.387
+        },
+        {
+          "text": "into",
+          "start": 25.397,
+          "end": 25.627
+        },
+        {
+          "text": "the",
+          "start": 25.637,
+          "end": 25.867
+        },
+        {
+          "text": "sand.",
+          "start": 25.877,
+          "end": 26.127
+        }
+      ],
+      "t": {
+        "punch": 24.517,
+        "react:0:0": 22.658,
+        "react:0:1": 24.517,
+        "obj:0": 22.658,
+        "obj:1": 24.517,
+        "shake": 24.517
+      }
+    },
+    {
+      "id": "turn",
+      "narration": "Now it is Orville's turn. Five locals come to watch.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9D8E2",
+        "ground": "#E2D2A8",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "flyer",
+          "x": 600,
+          "y": 1250,
+          "scale": 0.75
+        }
+      ],
+      "characters": [
+        {
+          "who": "orville",
+          "x": 180,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "turn."
+            }
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "who": "local",
+          "x": 700,
+          "y": 1360,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 120,
+          "scale": 0.55,
+          "facing": "left",
+          "expression": "skeptical",
+          "onWord": "Five"
+        }
+      ],
+      "stamp": {
+        "text": "5 LOCALS",
+        "onWord": "Five",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -20,
+          "onWord": "watch."
+        }
+      ],
+      "delivery": "tense",
+      "start": 26.246,
+      "end": 30.648,
+      "words": [
+        {
+          "text": "Now",
+          "start": 26.366,
+          "end": 26.836
+        },
+        {
+          "text": "it",
+          "start": 26.846,
+          "end": 26.886
+        },
+        {
+          "text": "is",
+          "start": 27.011,
+          "end": 27.241
+        },
+        {
+          "text": "Orville's",
+          "start": 27.251,
+          "end": 28.091
+        },
+        {
+          "text": "turn.",
+          "start": 28.131,
+          "end": 28.171
+        },
+        {
+          "text": "Five",
+          "start": 28.72,
+          "end": 29.2
+        },
+        {
+          "text": "locals",
+          "start": 29.2,
+          "end": 29.84
+        },
+        {
+          "text": "come",
+          "start": 29.84,
+          "end": 30.07
+        },
+        {
+          "text": "to",
+          "start": 30.08,
+          "end": 30.39
+        },
+        {
+          "text": "watch.",
+          "start": 30.4,
+          "end": 30.54
+        }
+      ],
+      "t": {
+        "stamp": 28.72,
+        "react:0:0": 28.131
+      }
+    },
+    {
+      "id": "liftoff",
+      "narration": "The engine roars. The machine lifts off the rail.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#C9D8E2",
+        "ground": "#E2D2A8",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "shakeOnWord": "roars."
+      },
+      "objects": [
+        {
+          "kind": "flyer",
+          "x": 420,
+          "y": 1180,
+          "scale": 0.8,
+          "drift": 160,
+          "onWord": "lifts",
+          "enter": "rise"
+        }
+      ],
+      "characters": [
+        {
+          "who": "wilbur",
+          "x": 200,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "terrified",
+          "react": [
+            {
+              "expression": "shocked",
+              "walk": true,
+              "onWord": "lifts"
+            }
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "who": "local",
+          "x": 780,
+          "y": 1360,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 120,
+          "scale": 0.55,
+          "facing": "left",
+          "expression": "shocked",
+          "onWord": "lifts"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "plane-drone",
+          "gainDb": -10,
+          "onWord": "engine"
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -12,
+          "onWord": "lifts"
+        },
+        {
+          "sfx": "whoosh",
+          "gainDb": -12,
+          "onWord": "lifts"
+        }
+      ],
+      "delivery": "tense",
+      "start": 30.648,
+      "end": 34.947,
+      "words": [
+        {
+          "text": "The",
+          "start": 30.768,
+          "end": 30.918
+        },
+        {
+          "text": "engine",
+          "start": 31.008,
+          "end": 31.728
+        },
+        {
+          "text": "roars.",
+          "start": 31.728,
+          "end": 32.348
+        },
+        {
+          "text": "The",
+          "start": 32.627,
+          "end": 32.757
+        },
+        {
+          "text": "machine",
+          "start": 32.787,
+          "end": 33.417
+        },
+        {
+          "text": "lifts",
+          "start": 33.427,
+          "end": 33.977
+        },
+        {
+          "text": "off",
+          "start": 33.987,
+          "end": 34.197
+        },
+        {
+          "text": "the",
+          "start": 34.227,
+          "end": 34.457
+        },
+        {
+          "text": "rail.",
+          "start": 34.467,
+          "end": 34.667
+        }
+      ],
+      "t": {
+        "react:0:0": 33.427,
+        "obj:0": 33.427,
+        "shake": 31.728
+      }
+    },
+    {
+      "id": "flown",
+      "narration": "Twelve seconds. One hundred and twenty feet. A man had flown.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "color": "#BFD6E6",
+        "ground": "#E2D2A8",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "flyer",
+          "x": 540,
+          "y": 950,
+          "scale": 0.9,
+          "drift": 80,
+          "bob": true
+        }
+      ],
+      "crowds": [
+        {
+          "who": "local",
+          "x": 160,
+          "y": 1360,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 130,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "happy",
+          "onWord": "flown."
+        },
+        {
+          "who": "local",
+          "x": 780,
+          "y": 1360,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 130,
+          "scale": 0.55,
+          "facing": "left",
+          "expression": "happy",
+          "onWord": "flown."
+        }
+      ],
+      "stamp": {
+        "text": "12 SECONDS",
+        "onWord": "Twelve",
+        "y": 420
+      },
+      "punch": {
+        "text": "120 FEET",
+        "onWord": "hundred",
+        "y": 580
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Twelve"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "hundred"
+        },
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -12,
+          "onWord": "flown."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.2,
+      "start": 34.947,
+      "end": 40.702000000000005,
+      "words": [
+        {
+          "text": "Twelve",
+          "start": 35.067,
+          "end": 35.707
+        },
+        {
+          "text": "seconds.",
+          "start": 35.707,
+          "end": 36.247
+        },
+        {
+          "text": "One",
+          "start": 36.247,
+          "end": 36.405
+        },
+        {
+          "text": "hundred",
+          "start": 36.405,
+          "end": 36.99
+        },
+        {
+          "text": "and",
+          "start": 37.054,
+          "end": 37.371
+        },
+        {
+          "text": "twenty",
+          "start": 37.399,
+          "end": 38.032
+        },
+        {
+          "text": "feet.",
+          "start": 38.087,
+          "end": 38.367
+        },
+        {
+          "text": "A",
+          "start": 38.864,
+          "end": 39.264
+        },
+        {
+          "text": "man",
+          "start": 39.264,
+          "end": 39.734
+        },
+        {
+          "text": "had",
+          "start": 39.744,
+          "end": 40.044
+        },
+        {
+          "text": "flown.",
+          "start": 40.064,
+          "end": 40.664
+        }
+      ],
+      "t": {
+        "stamp": 35.067,
+        "punch": 36.405
+      }
+    },
+    {
+      "id": "fourth",
+      "narration": "They take turns. The fourth flight lasts fifty-nine seconds.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#BFD6E6",
+        "ground": "#E2D2A8",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "flyer",
+          "x": 300,
+          "y": 980,
+          "scale": 0.7,
+          "drift": 300
+        }
+      ],
+      "characters": [
+        {
+          "who": "orville",
+          "x": 880,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "arms-up",
+              "onWord": "fifty-nine"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "59 SECONDS",
+        "onWord": "fifty-nine",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "plane-drone",
+          "gainDb": -14,
+          "onWord": "take"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "fifty-nine"
+        }
+      ],
+      "delivery": "normal",
+      "start": 40.702000000000005,
+      "end": 45.046,
+      "words": [
+        {
+          "text": "They",
+          "start": 40.822,
+          "end": 41.039
+        },
+        {
+          "text": "take",
+          "start": 41.049,
+          "end": 41.229
+        },
+        {
+          "text": "turns.",
+          "start": 41.289,
+          "end": 41.809
+        },
+        {
+          "text": "The",
+          "start": 41.996,
+          "end": 42.156
+        },
+        {
+          "text": "fourth",
+          "start": 42.156,
+          "end": 42.546
+        },
+        {
+          "text": "flight",
+          "start": 42.556,
+          "end": 42.946
+        },
+        {
+          "text": "lasts",
+          "start": 42.956,
+          "end": 43.316
+        },
+        {
+          "text": "fifty-nine",
+          "start": 43.436,
+          "end": 44.356
+        },
+        {
+          "text": "seconds.",
+          "start": 44.556,
+          "end": 44.866
+        }
+      ],
+      "t": {
+        "stamp": 43.436,
+        "react:0:0": 43.436
+      }
+    },
+    {
+      "id": "gust",
+      "narration": "Then a gust of wind flips the machine over and over. It never flies again.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#B8C2CA",
+        "ground": "#D8C8A0",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "shakeOnWord": "flips"
+      },
+      "objects": [
+        {
+          "kind": "flyer",
+          "x": 560,
+          "y": 1200,
+          "scale": 0.8,
+          "fireOnWord": "flips"
+        }
+      ],
+      "characters": [
+        {
+          "who": "wilbur",
+          "x": 190,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "shocked",
+          "react": [
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "flips"
+            },
+            {
+              "expression": "sad",
+              "onWord": "never"
+            }
+          ]
+        },
+        {
+          "who": "orville",
+          "x": 900,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "shocked",
+          "react": [
+            {
+              "expression": "terrified",
+              "onWord": "flips"
+            },
+            {
+              "expression": "sad",
+              "onWord": "never"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "NEVER FLIES AGAIN",
+        "onWord": "never",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh-fast",
+          "gainDb": -10,
+          "onWord": "gust"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "over"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "over."
+        },
+        {
+          "sfx": "sad-trombone",
+          "gainDb": -20,
+          "onWord": "again."
+        }
+      ],
+      "impactOnWord": "flips",
+      "delivery": "weighty",
+      "pauseAfter": 0.2,
+      "start": 45.046,
+      "end": 50.807,
+      "words": [
+        {
+          "text": "Then",
+          "start": 45.166,
+          "end": 45.463
+        },
+        {
+          "text": "a",
+          "start": 45.463,
+          "end": 45.553
+        },
+        {
+          "text": "gust",
+          "start": 45.623,
+          "end": 45.903
+        },
+        {
+          "text": "of",
+          "start": 45.943,
+          "end": 46.173
+        },
+        {
+          "text": "wind",
+          "start": 46.183,
+          "end": 46.483
+        },
+        {
+          "text": "flips",
+          "start": 46.503,
+          "end": 47.033
+        },
+        {
+          "text": "the",
+          "start": 47.063,
+          "end": 47.213
+        },
+        {
+          "text": "machine",
+          "start": 47.223,
+          "end": 47.853
+        },
+        {
+          "text": "over",
+          "start": 47.863,
+          "end": 48.173
+        },
+        {
+          "text": "and",
+          "start": 48.183,
+          "end": 48.703
+        },
+        {
+          "text": "over.",
+          "start": 48.743,
+          "end": 49.023
+        },
+        {
+          "text": "It",
+          "start": 49.302,
+          "end": 49.618
+        },
+        {
+          "text": "never",
+          "start": 49.618,
+          "end": 49.928
+        },
+        {
+          "text": "flies",
+          "start": 49.938,
+          "end": 50.768
+        },
+        {
+          "text": "again.",
+          "start": 50.818,
+          "end": 50.858
+        }
+      ],
+      "t": {
+        "punch": 49.618,
+        "react:0:0": 46.503,
+        "react:0:1": 49.618,
+        "react:1:0": 46.503,
+        "react:1:1": 49.618,
+        "fire:0": 46.503,
+        "impact": 46.503,
+        "shake": 46.503
+      }
+    },
+    {
+      "id": "telegram",
+      "narration": "The brothers walk to town and send their father a telegram: home for Christmas.",
+      "transition": "ink",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "newspaper",
+          "x": 540,
+          "y": 1020,
+          "scale": 0.6,
+          "variant": "telegram",
+          "text": "SUCCESS. HOME FOR CHRISTMAS.",
+          "onWord": "telegram:",
+          "enter": "pop"
+        },
+        {
+          "kind": "xmastree",
+          "x": 540,
+          "y": 1330,
+          "scale": 0.6,
+          "onWord": "Christmas.",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "wilbur",
+          "x": 220,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "happy",
+          "walk": true
+        },
+        {
+          "who": "orville",
+          "x": 860,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "Christmas."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "HOME FOR CHRISTMAS",
+        "onWord": "Christmas.",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "footsteps",
+          "gainDb": -16,
+          "onWord": "walk"
+        },
+        {
+          "sfx": "morse",
+          "gainDb": -14,
+          "onWord": "telegram:"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "Christmas."
+        }
+      ],
+      "delivery": "normal",
+      "start": 50.807,
+      "end": 56.46666666666667,
+      "words": [
+        {
+          "text": "The",
+          "start": 50.927,
+          "end": 50.927
+        },
+        {
+          "text": "brothers",
+          "start": 51.09,
+          "end": 51.56
+        },
+        {
+          "text": "walk",
+          "start": 51.57,
+          "end": 51.78
+        },
+        {
+          "text": "to",
+          "start": 51.81,
+          "end": 52.05
+        },
+        {
+          "text": "town",
+          "start": 52.05,
+          "end": 52.33
+        },
+        {
+          "text": "and",
+          "start": 52.417,
+          "end": 52.577
+        },
+        {
+          "text": "send",
+          "start": 52.587,
+          "end": 52.897
+        },
+        {
+          "text": "their",
+          "start": 52.907,
+          "end": 53.027
+        },
+        {
+          "text": "father",
+          "start": 53.067,
+          "end": 53.377
+        },
+        {
+          "text": "a",
+          "start": 53.387,
+          "end": 53.457
+        },
+        {
+          "text": "telegram:",
+          "start": 53.547,
+          "end": 53.957
+        },
+        {
+          "text": "home",
+          "start": 54.217,
+          "end": 54.742
+        },
+        {
+          "text": "for",
+          "start": 54.772,
+          "end": 54.882
+        },
+        {
+          "text": "Christmas.",
+          "start": 54.932,
+          "end": 55.572
+        }
+      ],
+      "t": {
+        "punch": 54.932,
+        "react:1:0": 54.932,
+        "obj:0": 53.547,
+        "obj:1": 54.932
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "wind",
+      "at": 0,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 3.442,
+      "gainDb": -10
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 6.182,
+      "gainDb": -12
+    },
+    {
+      "file": "impact-boom",
+      "at": 6.822,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 8.012,
+      "gainDb": -14
+    },
+    {
+      "file": "gulls",
+      "at": 12.767,
+      "gainDb": -20
+    },
+    {
+      "file": "ding",
+      "at": 15.679,
+      "gainDb": -16
+    },
+    {
+      "file": "pop",
+      "at": 19.319,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 22.658,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 23.897,
+      "gainDb": -20
+    },
+    {
+      "file": "thud",
+      "at": 24.517,
+      "gainDb": -10
+    },
+    {
+      "file": "sad-trombone",
+      "at": 25.877,
+      "gainDb": -18
+    },
+    {
+      "file": "wind",
+      "at": 26.246,
+      "gainDb": -18
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 30.4,
+      "gainDb": -20
+    },
+    {
+      "file": "plane-drone",
+      "at": 31.008,
+      "gainDb": -10
+    },
+    {
+      "file": "riser-short",
+      "at": 33.427,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh",
+      "at": 33.427,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 35.067,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 36.405,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 40.064,
+      "gainDb": -12
+    },
+    {
+      "file": "plane-drone",
+      "at": 41.049,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 43.436,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh-fast",
+      "at": 45.623,
+      "gainDb": -10
+    },
+    {
+      "file": "thud",
+      "at": 47.863,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 47.863,
+      "gainDb": -12
+    },
+    {
+      "file": "sad-trombone",
+      "at": 50.818,
+      "gainDb": -20
+    },
+    {
+      "file": "footsteps",
+      "at": 51.57,
+      "gainDb": -16
+    },
+    {
+      "file": "morse",
+      "at": 53.547,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 54.932,
+      "gainDb": -12
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "wonder",
+      "from": "hook",
+      "to": "brothers",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 20.618
+    },
+    {
+      "track": "mischief",
+      "from": "coin",
+      "to": "coin",
+      "gainDb": -22,
+      "fadeIn": 0.1,
+      "fadeOut": 0.3,
+      "start": 20.618,
+      "end": 26.246
+    },
+    {
+      "track": "tension-drone",
+      "from": "turn",
+      "to": "liftoff",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 26.246,
+      "end": 34.947
+    },
+    {
+      "track": "triumph",
+      "from": "flown",
+      "to": "fourth",
+      "gainDb": -19,
+      "fadeIn": 0.1,
+      "fadeOut": 0.4,
+      "start": 34.947,
+      "end": 45.046
+    },
+    {
+      "track": "somber",
+      "from": "gust",
+      "to": "gust",
+      "gainDb": -20,
+      "fadeIn": 0.1,
+      "fadeOut": 0.3,
+      "start": 45.046,
+      "end": 50.807
+    },
+    {
+      "track": "tender",
+      "from": "telegram",
+      "to": "telegram",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 50.807,
+      "end": 56.46666666666667
+    }
+  ],
+  "audio": "reels/wright/mix.wav",
+  "showSafeArea": false
+}

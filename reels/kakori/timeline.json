@@ -1,0 +1,2528 @@
+{
+  "id": "kakori",
+  "fps": 30,
+  "duration": 53.56666666666667,
+  "words": [
+    {
+      "text": "Ten",
+      "start": 0.155,
+      "end": 0.639
+    },
+    {
+      "text": "young",
+      "start": 0.649,
+      "end": 1.062
+    },
+    {
+      "text": "men",
+      "start": 1.062,
+      "end": 1.464
+    },
+    {
+      "text": "stopped",
+      "start": 1.474,
+      "end": 1.969
+    },
+    {
+      "text": "a",
+      "start": 1.969,
+      "end": 2.124
+    },
+    {
+      "text": "British",
+      "start": 2.134,
+      "end": 2.619
+    },
+    {
+      "text": "train",
+      "start": 2.629,
+      "end": 3.113
+    },
+    {
+      "text": "with",
+      "start": 3.124,
+      "end": 3.361
+    },
+    {
+      "text": "one",
+      "start": 3.371,
+      "end": 3.608
+    },
+    {
+      "text": "pull",
+      "start": 3.619,
+      "end": 4.031
+    },
+    {
+      "text": "of",
+      "start": 4.031,
+      "end": 4.186
+    },
+    {
+      "text": "a",
+      "start": 4.196,
+      "end": 4.443
+    },
+    {
+      "text": "chain.",
+      "start": 4.443,
+      "end": 4.856
+    },
+    {
+      "text": "Four",
+      "start": 5.109,
+      "end": 5.511
+    },
+    {
+      "text": "of",
+      "start": 5.522,
+      "end": 5.676
+    },
+    {
+      "text": "them",
+      "start": 5.687,
+      "end": 5.924
+    },
+    {
+      "text": "were",
+      "start": 5.934,
+      "end": 6.089
+    },
+    {
+      "text": "hanged",
+      "start": 6.099,
+      "end": 6.841
+    },
+    {
+      "text": "for",
+      "start": 6.841,
+      "end": 6.975
+    },
+    {
+      "text": "it.",
+      "start": 7.062,
+      "end": 7.351
+    },
+    {
+      "text": "August",
+      "start": 7.361,
+      "end": 7.845
+    },
+    {
+      "text": "9th,",
+      "start": 7.856,
+      "end": 8.351
+    },
+    {
+      "text": "1925.",
+      "start": 8.351,
+      "end": 9.33
+    },
+    {
+      "text": "A",
+      "start": 9.67,
+      "end": 9.753
+    },
+    {
+      "text": "train",
+      "start": 9.835,
+      "end": 10.155
+    },
+    {
+      "text": "near",
+      "start": 10.165,
+      "end": 10.412
+    },
+    {
+      "text": "Kakori,",
+      "start": 10.412,
+      "end": 11.247
+    },
+    {
+      "text": "outside",
+      "start": 11.32,
+      "end": 11.722
+    },
+    {
+      "text": "Lucknow.",
+      "start": 11.732,
+      "end": 12.32
+    },
+    {
+      "text": "On",
+      "start": 12.887,
+      "end": 13.206
+    },
+    {
+      "text": "board",
+      "start": 13.216,
+      "end": 13.546
+    },
+    {
+      "text": "is",
+      "start": 13.546,
+      "end": 13.711
+    },
+    {
+      "text": "a",
+      "start": 13.711,
+      "end": 13.866
+    },
+    {
+      "text": "safe",
+      "start": 13.876,
+      "end": 14.113
+    },
+    {
+      "text": "full",
+      "start": 14.289,
+      "end": 14.443
+    },
+    {
+      "text": "of",
+      "start": 14.454,
+      "end": 14.557
+    },
+    {
+      "text": "British",
+      "start": 14.619,
+      "end": 14.959
+    },
+    {
+      "text": "government",
+      "start": 15.031,
+      "end": 15.351
+    },
+    {
+      "text": "money.",
+      "start": 15.443,
+      "end": 15.784
+    },
+    {
+      "text": "Rajendra",
+      "start": 16.123,
+      "end": 16.855
+    },
+    {
+      "text": "Lahiri",
+      "start": 16.865,
+      "end": 17.525
+    },
+    {
+      "text": "pulls",
+      "start": 17.525,
+      "end": 17.772
+    },
+    {
+      "text": "the",
+      "start": 17.772,
+      "end": 17.927
+    },
+    {
+      "text": "chain.",
+      "start": 17.937,
+      "end": 18.669
+    },
+    {
+      "text": "The",
+      "start": 18.679,
+      "end": 18.752
+    },
+    {
+      "text": "train",
+      "start": 18.844,
+      "end": 19.246
+    },
+    {
+      "text": "screeches",
+      "start": 19.257,
+      "end": 19.968
+    },
+    {
+      "text": "to",
+      "start": 19.999,
+      "end": 20.154
+    },
+    {
+      "text": "a",
+      "start": 20.164,
+      "end": 20.236
+    },
+    {
+      "text": "halt.",
+      "start": 20.246,
+      "end": 20.797
+    },
+    {
+      "text": "Ram",
+      "start": 20.797,
+      "end": 21.053
+    },
+    {
+      "text": "Prasad",
+      "start": 21.075,
+      "end": 21.588
+    },
+    {
+      "text": "Bismil's",
+      "start": 21.632,
+      "end": 22.199
+    },
+    {
+      "text": "men",
+      "start": 22.209,
+      "end": 22.446
+    },
+    {
+      "text": "take",
+      "start": 22.457,
+      "end": 22.611
+    },
+    {
+      "text": "the",
+      "start": 22.622,
+      "end": 22.694
+    },
+    {
+      "text": "guard's",
+      "start": 22.704,
+      "end": 23.106
+    },
+    {
+      "text": "van.",
+      "start": 23.116,
+      "end": 23.415
+    },
+    {
+      "text": "Ashfaqulla",
+      "start": 23.415,
+      "end": 24.43
+    },
+    {
+      "text": "Khan",
+      "start": 24.519,
+      "end": 24.838
+    },
+    {
+      "text": "swings",
+      "start": 24.848,
+      "end": 25.168
+    },
+    {
+      "text": "a",
+      "start": 25.178,
+      "end": 25.251
+    },
+    {
+      "text": "hammer",
+      "start": 25.261,
+      "end": 25.591
+    },
+    {
+      "text": "at",
+      "start": 25.591,
+      "end": 25.756
+    },
+    {
+      "text": "the",
+      "start": 25.756,
+      "end": 25.838
+    },
+    {
+      "text": "safe",
+      "start": 25.838,
+      "end": 26.24
+    },
+    {
+      "text": "until",
+      "start": 26.251,
+      "end": 26.488
+    },
+    {
+      "text": "it",
+      "start": 26.498,
+      "end": 26.653
+    },
+    {
+      "text": "breaks.",
+      "start": 26.663,
+      "end": 27.26
+    },
+    {
+      "text": "They",
+      "start": 27.26,
+      "end": 27.507
+    },
+    {
+      "text": "escape",
+      "start": 27.507,
+      "end": 27.909
+    },
+    {
+      "text": "into",
+      "start": 28.002,
+      "end": 28.239
+    },
+    {
+      "text": "the",
+      "start": 28.249,
+      "end": 28.301
+    },
+    {
+      "text": "dark",
+      "start": 28.332,
+      "end": 28.6
+    },
+    {
+      "text": "with",
+      "start": 28.662,
+      "end": 28.899
+    },
+    {
+      "text": "about",
+      "start": 28.909,
+      "end": 29.095
+    },
+    {
+      "text": "four",
+      "start": 29.095,
+      "end": 29.354
+    },
+    {
+      "text": "thousand",
+      "start": 29.376,
+      "end": 29.894
+    },
+    {
+      "text": "six",
+      "start": 29.938,
+      "end": 30.132
+    },
+    {
+      "text": "hundred",
+      "start": 30.149,
+      "end": 30.602
+    },
+    {
+      "text": "rupees.",
+      "start": 30.641,
+      "end": 31.177
+    },
+    {
+      "text": "The",
+      "start": 31.404,
+      "end": 31.559
+    },
+    {
+      "text": "British",
+      "start": 31.569,
+      "end": 32.136
+    },
+    {
+      "text": "hunt",
+      "start": 32.146,
+      "end": 32.621
+    },
+    {
+      "text": "them",
+      "start": 32.641,
+      "end": 32.889
+    },
+    {
+      "text": "down.",
+      "start": 32.889,
+      "end": 33.27
+    },
+    {
+      "text": "Forty",
+      "start": 33.548,
+      "end": 34.033
+    },
+    {
+      "text": "men",
+      "start": 34.043,
+      "end": 34.353
+    },
+    {
+      "text": "are",
+      "start": 34.373,
+      "end": 34.621
+    },
+    {
+      "text": "arrested.",
+      "start": 34.621,
+      "end": 35.177
+    },
+    {
+      "text": "Bismil,",
+      "start": 35.529,
+      "end": 36.436
+    },
+    {
+      "text": "a",
+      "start": 36.436,
+      "end": 36.508
+    },
+    {
+      "text": "Hindu,",
+      "start": 36.519,
+      "end": 36.921
+    },
+    {
+      "text": "and",
+      "start": 36.931,
+      "end": 37.096
+    },
+    {
+      "text": "Ashfaqulla,",
+      "start": 37.096,
+      "end": 38.006
+    },
+    {
+      "text": "a",
+      "start": 38.086,
+      "end": 38.158
+    },
+    {
+      "text": "Muslim,",
+      "start": 38.168,
+      "end": 38.735
+    },
+    {
+      "text": "were",
+      "start": 38.745,
+      "end": 38.818
+    },
+    {
+      "text": "best",
+      "start": 38.993,
+      "end": 39.281
+    },
+    {
+      "text": "friends.",
+      "start": 39.323,
+      "end": 39.797
+    },
+    {
+      "text": "They",
+      "start": 40.011,
+      "end": 40.259
+    },
+    {
+      "text": "refused",
+      "start": 40.259,
+      "end": 40.866
+    },
+    {
+      "text": "to",
+      "start": 40.919,
+      "end": 41.073
+    },
+    {
+      "text": "betray",
+      "start": 41.084,
+      "end": 41.568
+    },
+    {
+      "text": "each",
+      "start": 41.578,
+      "end": 42.011
+    },
+    {
+      "text": "other.",
+      "start": 42.099,
+      "end": 42.256
+    },
+    {
+      "text": "On",
+      "start": 42.266,
+      "end": 42.513
+    },
+    {
+      "text": "December",
+      "start": 42.513,
+      "end": 42.998
+    },
+    {
+      "text": "17th,",
+      "start": 43.008,
+      "end": 43.823
+    },
+    {
+      "text": "1927,",
+      "start": 43.833,
+      "end": 44.771
+    },
+    {
+      "text": "Lahiri",
+      "start": 44.823,
+      "end": 45.637
+    },
+    {
+      "text": "was",
+      "start": 45.647,
+      "end": 45.802
+    },
+    {
+      "text": "hanged,",
+      "start": 45.812,
+      "end": 46.318
+    },
+    {
+      "text": "two",
+      "start": 46.39,
+      "end": 46.627
+    },
+    {
+      "text": "days",
+      "start": 46.637,
+      "end": 46.915
+    },
+    {
+      "text": "before",
+      "start": 46.967,
+      "end": 47.256
+    },
+    {
+      "text": "the",
+      "start": 47.297,
+      "end": 47.452
+    },
+    {
+      "text": "others.",
+      "start": 47.462,
+      "end": 47.761
+    },
+    {
+      "text": "Then",
+      "start": 48.09,
+      "end": 48.42
+    },
+    {
+      "text": "Bismil,",
+      "start": 48.42,
+      "end": 48.935
+    },
+    {
+      "text": "Ashfaqulla",
+      "start": 48.935,
+      "end": 49.901
+    },
+    {
+      "text": "and",
+      "start": 49.992,
+      "end": 50.074
+    },
+    {
+      "text": "Roshan",
+      "start": 50.074,
+      "end": 50.724
+    },
+    {
+      "text": "Singh",
+      "start": 50.734,
+      "end": 50.981
+    },
+    {
+      "text": "followed",
+      "start": 51.176,
+      "end": 51.661
+    },
+    {
+      "text": "him",
+      "start": 51.671,
+      "end": 51.826
+    },
+    {
+      "text": "to",
+      "start": 51.836,
+      "end": 51.991
+    },
+    {
+      "text": "the",
+      "start": 52.001,
+      "end": 52.053
+    },
+    {
+      "text": "gallows.",
+      "start": 52.084,
+      "end": 52.671
+    }
+  ],
+  "keywords": [
+    "Ten",
+    "stopped",
+    "British",
+    "train",
+    "one",
+    "pull",
+    "chain.",
+    "Four",
+    "hanged",
+    "August",
+    "9th,",
+    "1925.",
+    "Kakori,",
+    "Lucknow.",
+    "safe",
+    "money.",
+    "Rajendra",
+    "Lahiri",
+    "chain.",
+    "screeches",
+    "halt.",
+    "Bismil",
+    "van.",
+    "Ashfaqulla",
+    "hammer",
+    "breaks.",
+    "escape",
+    "dark",
+    "four",
+    "thousand",
+    "hundred",
+    "rupees.",
+    "hunt",
+    "Forty",
+    "arrested.",
+    "Hindu,",
+    "Muslim,",
+    "best",
+    "friends.",
+    "refused",
+    "betray",
+    "December",
+    "17th,",
+    "1927,",
+    "hanged,",
+    "two",
+    "days",
+    "Roshan",
+    "Singh",
+    "gallows."
+  ],
+  "keywordsAlt": [
+    "young",
+    "men",
+    "board",
+    "government",
+    "pulls",
+    "guard's",
+    "swings",
+    "British",
+    "followed",
+    "others."
+  ],
+  "cast": {
+    "bismil": {
+      "name": "Ram Prasad Bismil",
+      "skin": "#B98058",
+      "outfit": "#E8E4DA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#8A7A66",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.95,
+      "role": "HRA LEADER, POET"
+    },
+    "ashfaq": {
+      "name": "Ashfaqulla Khan",
+      "skin": "#C69068",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#8A7A66",
+      "eyeColor": "#2B2B33",
+      "headgear": "fez",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1.05,
+      "role": "HRA, POET",
+      "headgearColor": "#3E3A36"
+    },
+    "lahiri": {
+      "name": "Rajendra Lahiri",
+      "skin": "#D2A07A",
+      "outfit": "#E8D8B8",
+      "outfitDark": "#C9C3B4",
+      "trim": "#8A7A66",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.95,
+      "role": "HRA"
+    },
+    "roshan": {
+      "name": "Thakur Roshan Singh",
+      "skin": "#B98058",
+      "outfit": "#E8E4DA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#8A7A66",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "short",
+      "height": 0.95,
+      "role": "HRA",
+      "headgearColor": "#E8822A"
+    },
+    "rev": {
+      "name": "HRA revolutionary",
+      "skin": "#B98058",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#8A7A66",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.95
+    },
+    "guard": {
+      "name": "Train guard",
+      "skin": "#E0B48A",
+      "outfit": "#2E3A5A",
+      "outfitDark": "#1E2A44",
+      "trim": "#C9A86A",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#2E3A5A",
+      "hair": "short",
+      "hairColor": "#4A3A2A",
+      "beard": "mustache",
+      "height": 1
+    },
+    "police": {
+      "name": "Police",
+      "skin": "#B98058",
+      "outfit": "#C9B88A",
+      "outfitDark": "#8A7A5A",
+      "trim": "#C8323A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "headgearColor": "#C8323A",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Ten young men stopped a British train with one pull of a chain. Four of them were hanged for it.",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ],
+        "shakeOnWord": "stopped"
+      },
+      "objects": [
+        {
+          "kind": "train",
+          "x": 540,
+          "y": 1290,
+          "scale": 0.95,
+          "drift": -30
+        }
+      ],
+      "crowds": [
+        {
+          "who": "rev",
+          "x": 120,
+          "y": 1350,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 110,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "determined",
+          "onWord": "Ten"
+        }
+      ],
+      "characters": [
+        {
+          "who": "lahiri",
+          "x": 820,
+          "y": 1340,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "arms-up",
+              "onWord": "chain."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "10 MEN",
+        "onWord": "Ten",
+        "y": 420
+      },
+      "punch": {
+        "text": "4 HANGED",
+        "onWord": "Four",
+        "y": 640
+      },
+      "sfx": [
+        {
+          "sfx": "train-arrive",
+          "gainDb": -16,
+          "at": 0
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "Ten"
+        },
+        {
+          "sfx": "chain-clank",
+          "gainDb": -10,
+          "onWord": "chain."
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -10,
+          "onWord": "Four"
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 7.241,
+      "words": [
+        {
+          "text": "Ten",
+          "start": 0.155,
+          "end": 0.639
+        },
+        {
+          "text": "young",
+          "start": 0.649,
+          "end": 1.062
+        },
+        {
+          "text": "men",
+          "start": 1.062,
+          "end": 1.464
+        },
+        {
+          "text": "stopped",
+          "start": 1.474,
+          "end": 1.969
+        },
+        {
+          "text": "a",
+          "start": 1.969,
+          "end": 2.124
+        },
+        {
+          "text": "British",
+          "start": 2.134,
+          "end": 2.619
+        },
+        {
+          "text": "train",
+          "start": 2.629,
+          "end": 3.113
+        },
+        {
+          "text": "with",
+          "start": 3.124,
+          "end": 3.361
+        },
+        {
+          "text": "one",
+          "start": 3.371,
+          "end": 3.608
+        },
+        {
+          "text": "pull",
+          "start": 3.619,
+          "end": 4.031
+        },
+        {
+          "text": "of",
+          "start": 4.031,
+          "end": 4.186
+        },
+        {
+          "text": "a",
+          "start": 4.196,
+          "end": 4.443
+        },
+        {
+          "text": "chain.",
+          "start": 4.443,
+          "end": 4.856
+        },
+        {
+          "text": "Four",
+          "start": 5.109,
+          "end": 5.511
+        },
+        {
+          "text": "of",
+          "start": 5.522,
+          "end": 5.676
+        },
+        {
+          "text": "them",
+          "start": 5.687,
+          "end": 5.924
+        },
+        {
+          "text": "were",
+          "start": 5.934,
+          "end": 6.089
+        },
+        {
+          "text": "hanged",
+          "start": 6.099,
+          "end": 6.841
+        },
+        {
+          "text": "for",
+          "start": 6.841,
+          "end": 6.975
+        },
+        {
+          "text": "it.",
+          "start": 7.062,
+          "end": 7.351
+        }
+      ],
+      "t": {
+        "stamp": 0.155,
+        "punch": 5.109,
+        "react:0:0": 4.443,
+        "shake": 1.474
+      }
+    },
+    {
+      "id": "date",
+      "narration": "August 9th, 1925. A train near Kakori, outside Lucknow.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "stationsign",
+          "x": 760,
+          "y": 1280,
+          "scale": 0.7,
+          "text": "KAKORI"
+        },
+        {
+          "kind": "train",
+          "x": 360,
+          "y": 1290,
+          "scale": 0.7,
+          "drift": 60
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "AUGUST 9TH",
+          "title": "1925",
+          "onWord": "August",
+          "hold": 1.8,
+          "y": 370
+        },
+        {
+          "kicker": "OUTSIDE LUCKNOW",
+          "title": "KAKORI",
+          "onWord": "Kakori,",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "train-arrive",
+          "gainDb": -14,
+          "onWord": "train"
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -20,
+          "onWord": "1925."
+        }
+      ],
+      "delivery": "normal",
+      "start": 7.241,
+      "end": 12.767000000000001,
+      "words": [
+        {
+          "text": "August",
+          "start": 7.361,
+          "end": 7.845
+        },
+        {
+          "text": "9th,",
+          "start": 7.856,
+          "end": 8.351
+        },
+        {
+          "text": "1925.",
+          "start": 8.351,
+          "end": 9.33
+        },
+        {
+          "text": "A",
+          "start": 9.67,
+          "end": 9.753
+        },
+        {
+          "text": "train",
+          "start": 9.835,
+          "end": 10.155
+        },
+        {
+          "text": "near",
+          "start": 10.165,
+          "end": 10.412
+        },
+        {
+          "text": "Kakori,",
+          "start": 10.412,
+          "end": 11.247
+        },
+        {
+          "text": "outside",
+          "start": 11.32,
+          "end": 11.722
+        },
+        {
+          "text": "Lucknow.",
+          "start": 11.732,
+          "end": 12.32
+        }
+      ],
+      "t": {
+        "label:0": 7.361,
+        "label:1": 10.412
+      }
+    },
+    {
+      "id": "safe",
+      "narration": "On board is a safe full of British government money.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ironsafe",
+          "x": 540,
+          "y": 1330,
+          "scale": 1
+        },
+        {
+          "kind": "flag",
+          "x": 880,
+          "y": 1060,
+          "variant": "uk",
+          "scale": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "who": "guard",
+          "x": 220,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "sly",
+              "onWord": "money."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "GOVERNMENT MONEY",
+        "onWord": "money.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "coins",
+          "gainDb": -12,
+          "onWord": "money."
+        }
+      ],
+      "delivery": "normal",
+      "start": 12.767000000000001,
+      "end": 16.003,
+      "words": [
+        {
+          "text": "On",
+          "start": 12.887,
+          "end": 13.206
+        },
+        {
+          "text": "board",
+          "start": 13.216,
+          "end": 13.546
+        },
+        {
+          "text": "is",
+          "start": 13.546,
+          "end": 13.711
+        },
+        {
+          "text": "a",
+          "start": 13.711,
+          "end": 13.866
+        },
+        {
+          "text": "safe",
+          "start": 13.876,
+          "end": 14.113
+        },
+        {
+          "text": "full",
+          "start": 14.289,
+          "end": 14.443
+        },
+        {
+          "text": "of",
+          "start": 14.454,
+          "end": 14.557
+        },
+        {
+          "text": "British",
+          "start": 14.619,
+          "end": 14.959
+        },
+        {
+          "text": "government",
+          "start": 15.031,
+          "end": 15.351
+        },
+        {
+          "text": "money.",
+          "start": 15.443,
+          "end": 15.784
+        }
+      ],
+      "t": {
+        "punch": 15.443,
+        "react:0:0": 15.443
+      }
+    },
+    {
+      "id": "chain",
+      "narration": "Rajendra Lahiri pulls the chain. The train screeches to a halt.",
+      "transition": "whip",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.16,
+        "focus": [
+          460,
+          1000
+        ],
+        "shakeOnWord": "screeches"
+      },
+      "objects": [
+        {
+          "kind": "train",
+          "x": 640,
+          "y": 1200,
+          "scale": 0.7,
+          "drift": -40
+        },
+        {
+          "kind": "chains",
+          "x": 300,
+          "y": 900,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "lahiri",
+          "x": 260,
+          "y": 1330,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "arms-up",
+              "onWord": "pulls"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "REVOLUTIONARY",
+          "title": "RAJENDRA LAHIRI",
+          "onWord": "Rajendra",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "SCREECH!",
+        "onWord": "screeches",
+        "y": 560
+      },
+      "sfx": [
+        {
+          "sfx": "chain-clank",
+          "gainDb": -10,
+          "onWord": "pulls"
+        },
+        {
+          "sfx": "record-scratch",
+          "gainDb": -10,
+          "onWord": "screeches"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "halt."
+        }
+      ],
+      "impactOnWord": "screeches",
+      "delivery": "tense",
+      "start": 16.003,
+      "end": 20.677,
+      "words": [
+        {
+          "text": "Rajendra",
+          "start": 16.123,
+          "end": 16.855
+        },
+        {
+          "text": "Lahiri",
+          "start": 16.865,
+          "end": 17.525
+        },
+        {
+          "text": "pulls",
+          "start": 17.525,
+          "end": 17.772
+        },
+        {
+          "text": "the",
+          "start": 17.772,
+          "end": 17.927
+        },
+        {
+          "text": "chain.",
+          "start": 17.937,
+          "end": 18.669
+        },
+        {
+          "text": "The",
+          "start": 18.679,
+          "end": 18.752
+        },
+        {
+          "text": "train",
+          "start": 18.844,
+          "end": 19.246
+        },
+        {
+          "text": "screeches",
+          "start": 19.257,
+          "end": 19.968
+        },
+        {
+          "text": "to",
+          "start": 19.999,
+          "end": 20.154
+        },
+        {
+          "text": "a",
+          "start": 20.164,
+          "end": 20.236
+        },
+        {
+          "text": "halt.",
+          "start": 20.246,
+          "end": 20.797
+        }
+      ],
+      "t": {
+        "label:0": 16.123,
+        "punch": 19.257,
+        "react:0:0": 17.525,
+        "impact": 19.257,
+        "shake": 19.257
+      }
+    },
+    {
+      "id": "hammer",
+      "narration": "Ram Prasad Bismil's men take the guard's van. Ashfaqulla Khan swings a hammer at the safe until it breaks.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          600,
+          1100
+        ],
+        "shakeOnWord": "breaks."
+      },
+      "objects": [
+        {
+          "kind": "ironsafe",
+          "x": 640,
+          "y": 1330,
+          "scale": 0.9,
+          "fireOnWord": "breaks."
+        }
+      ],
+      "characters": [
+        {
+          "who": "bismil",
+          "x": 180,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "determined",
+              "pose": "point",
+              "onWord": "van."
+            }
+          ]
+        },
+        {
+          "who": "ashfaq",
+          "x": 880,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "angry",
+          "prop": "hammer",
+          "react": [
+            {
+              "expression": "angry",
+              "anger": true,
+              "onWord": "swings"
+            },
+            {
+              "expression": "happy",
+              "onWord": "breaks."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "LEADER",
+          "title": "RAM PRASAD BISMIL",
+          "onWord": "Ram",
+          "hold": 1.8,
+          "y": 370
+        },
+        {
+          "kicker": "THE STRONGEST",
+          "title": "ASHFAQULLA KHAN",
+          "onWord": "Ashfaqulla",
+          "hold": 1.8,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "swings"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "hammer"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -10,
+          "onWord": "safe"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -10,
+          "onWord": "breaks."
+        },
+        {
+          "sfx": "coins",
+          "gainDb": -12,
+          "onWord": "breaks."
+        }
+      ],
+      "delivery": "tense",
+      "start": 20.677,
+      "end": 27.14,
+      "words": [
+        {
+          "text": "Ram",
+          "start": 20.797,
+          "end": 21.053
+        },
+        {
+          "text": "Prasad",
+          "start": 21.075,
+          "end": 21.588
+        },
+        {
+          "text": "Bismil's",
+          "start": 21.632,
+          "end": 22.199
+        },
+        {
+          "text": "men",
+          "start": 22.209,
+          "end": 22.446
+        },
+        {
+          "text": "take",
+          "start": 22.457,
+          "end": 22.611
+        },
+        {
+          "text": "the",
+          "start": 22.622,
+          "end": 22.694
+        },
+        {
+          "text": "guard's",
+          "start": 22.704,
+          "end": 23.106
+        },
+        {
+          "text": "van.",
+          "start": 23.116,
+          "end": 23.415
+        },
+        {
+          "text": "Ashfaqulla",
+          "start": 23.415,
+          "end": 24.43
+        },
+        {
+          "text": "Khan",
+          "start": 24.519,
+          "end": 24.838
+        },
+        {
+          "text": "swings",
+          "start": 24.848,
+          "end": 25.168
+        },
+        {
+          "text": "a",
+          "start": 25.178,
+          "end": 25.251
+        },
+        {
+          "text": "hammer",
+          "start": 25.261,
+          "end": 25.591
+        },
+        {
+          "text": "at",
+          "start": 25.591,
+          "end": 25.756
+        },
+        {
+          "text": "the",
+          "start": 25.756,
+          "end": 25.838
+        },
+        {
+          "text": "safe",
+          "start": 25.838,
+          "end": 26.24
+        },
+        {
+          "text": "until",
+          "start": 26.251,
+          "end": 26.488
+        },
+        {
+          "text": "it",
+          "start": 26.498,
+          "end": 26.653
+        },
+        {
+          "text": "breaks.",
+          "start": 26.663,
+          "end": 27.26
+        }
+      ],
+      "t": {
+        "label:0": 20.797,
+        "label:1": 23.415,
+        "react:0:0": 23.116,
+        "react:1:0": 24.848,
+        "react:1:1": 26.663,
+        "fire:0": 26.663,
+        "shake": 26.663
+      }
+    },
+    {
+      "id": "escape",
+      "narration": "They escape into the dark with about four thousand six hundred rupees.",
+      "transition": "cut",
+      "background": {
+        "kind": "night",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "sack",
+          "x": 540,
+          "y": 1340,
+          "scale": 1
+        },
+        {
+          "kind": "train",
+          "x": 820,
+          "y": 1240,
+          "scale": 0.5
+        }
+      ],
+      "crowds": [
+        {
+          "who": "rev",
+          "x": 160,
+          "y": 1350,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 120,
+          "scale": 0.6,
+          "facing": "left",
+          "expression": "determined",
+          "walk": true
+        }
+      ],
+      "stamp": {
+        "text": "₹4,600",
+        "onWord": "four",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "footsteps",
+          "gainDb": -12,
+          "onWord": "escape"
+        },
+        {
+          "sfx": "coins",
+          "gainDb": -12,
+          "onWord": "rupees."
+        }
+      ],
+      "delivery": "tense",
+      "start": 27.14,
+      "end": 31.284,
+      "words": [
+        {
+          "text": "They",
+          "start": 27.26,
+          "end": 27.507
+        },
+        {
+          "text": "escape",
+          "start": 27.507,
+          "end": 27.909
+        },
+        {
+          "text": "into",
+          "start": 28.002,
+          "end": 28.239
+        },
+        {
+          "text": "the",
+          "start": 28.249,
+          "end": 28.301
+        },
+        {
+          "text": "dark",
+          "start": 28.332,
+          "end": 28.6
+        },
+        {
+          "text": "with",
+          "start": 28.662,
+          "end": 28.899
+        },
+        {
+          "text": "about",
+          "start": 28.909,
+          "end": 29.095
+        },
+        {
+          "text": "four",
+          "start": 29.095,
+          "end": 29.354
+        },
+        {
+          "text": "thousand",
+          "start": 29.376,
+          "end": 29.894
+        },
+        {
+          "text": "six",
+          "start": 29.938,
+          "end": 30.132
+        },
+        {
+          "text": "hundred",
+          "start": 30.149,
+          "end": 30.602
+        },
+        {
+          "text": "rupees.",
+          "start": 30.641,
+          "end": 31.177
+        }
+      ],
+      "t": {
+        "stamp": 29.095
+      }
+    },
+    {
+      "id": "hunt",
+      "narration": "The British hunt them down. Forty men are arrested.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "arrested."
+      },
+      "objects": [
+        {
+          "kind": "newspaper",
+          "x": 820,
+          "y": 1050,
+          "scale": 0.45,
+          "variant": "header:WANTED",
+          "text": "KAKORI CONSPIRACY"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "police",
+          "x": 120,
+          "y": 1340,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 140,
+          "scale": 0.7,
+          "facing": "right",
+          "expression": "angry"
+        },
+        {
+          "who": "rev",
+          "x": 640,
+          "y": 1350,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 130,
+          "scale": 0.6,
+          "facing": "left",
+          "expression": "angry",
+          "onWord": "Forty"
+        }
+      ],
+      "stamp": {
+        "text": "40 ARRESTED",
+        "onWord": "Forty",
+        "y": 430
+      },
+      "sfx": [
+        {
+          "sfx": "klaxon",
+          "gainDb": -18,
+          "onWord": "hunt"
+        },
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -12,
+          "onWord": "British"
+        },
+        {
+          "sfx": "cell-door",
+          "gainDb": -10,
+          "onWord": "arrested."
+        }
+      ],
+      "delivery": "tense",
+      "start": 31.284,
+      "end": 35.409000000000006,
+      "words": [
+        {
+          "text": "The",
+          "start": 31.404,
+          "end": 31.559
+        },
+        {
+          "text": "British",
+          "start": 31.569,
+          "end": 32.136
+        },
+        {
+          "text": "hunt",
+          "start": 32.146,
+          "end": 32.621
+        },
+        {
+          "text": "them",
+          "start": 32.641,
+          "end": 32.889
+        },
+        {
+          "text": "down.",
+          "start": 32.889,
+          "end": 33.27
+        },
+        {
+          "text": "Forty",
+          "start": 33.548,
+          "end": 34.033
+        },
+        {
+          "text": "men",
+          "start": 34.043,
+          "end": 34.353
+        },
+        {
+          "text": "are",
+          "start": 34.373,
+          "end": 34.621
+        },
+        {
+          "text": "arrested.",
+          "start": 34.621,
+          "end": 35.177
+        }
+      ],
+      "t": {
+        "stamp": 33.548,
+        "shake": 34.621
+      }
+    },
+    {
+      "id": "friends",
+      "narration": "Bismil, a Hindu, and Ashfaqulla, a Muslim, were best friends. They refused to betray each other.",
+      "transition": "cut",
+      "background": {
+        "kind": "cell"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "chains",
+          "x": 200,
+          "y": 1100,
+          "scale": 0.6
+        },
+        {
+          "kind": "chains",
+          "x": 880,
+          "y": 1100,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "bismil",
+          "x": 360,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "friends."
+            },
+            {
+              "expression": "determined",
+              "pose": "arms-crossed",
+              "onWord": "refused"
+            }
+          ]
+        },
+        {
+          "who": "ashfaq",
+          "x": 720,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "friends."
+            },
+            {
+              "expression": "determined",
+              "pose": "arms-crossed",
+              "onWord": "refused"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "BEST FRIENDS",
+        "onWord": "friends.",
+        "y": 480
+      },
+      "sfx": [
+        {
+          "sfx": "chain-clank",
+          "gainDb": -14,
+          "onWord": "friends."
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "refused"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 35.409000000000006,
+      "end": 42.146,
+      "words": [
+        {
+          "text": "Bismil,",
+          "start": 35.529,
+          "end": 36.436
+        },
+        {
+          "text": "a",
+          "start": 36.436,
+          "end": 36.508
+        },
+        {
+          "text": "Hindu,",
+          "start": 36.519,
+          "end": 36.921
+        },
+        {
+          "text": "and",
+          "start": 36.931,
+          "end": 37.096
+        },
+        {
+          "text": "Ashfaqulla,",
+          "start": 37.096,
+          "end": 38.006
+        },
+        {
+          "text": "a",
+          "start": 38.086,
+          "end": 38.158
+        },
+        {
+          "text": "Muslim,",
+          "start": 38.168,
+          "end": 38.735
+        },
+        {
+          "text": "were",
+          "start": 38.745,
+          "end": 38.818
+        },
+        {
+          "text": "best",
+          "start": 38.993,
+          "end": 39.281
+        },
+        {
+          "text": "friends.",
+          "start": 39.323,
+          "end": 39.797
+        },
+        {
+          "text": "They",
+          "start": 40.011,
+          "end": 40.259
+        },
+        {
+          "text": "refused",
+          "start": 40.259,
+          "end": 40.866
+        },
+        {
+          "text": "to",
+          "start": 40.919,
+          "end": 41.073
+        },
+        {
+          "text": "betray",
+          "start": 41.084,
+          "end": 41.568
+        },
+        {
+          "text": "each",
+          "start": 41.578,
+          "end": 42.011
+        },
+        {
+          "text": "other.",
+          "start": 42.099,
+          "end": 42.256
+        }
+      ],
+      "t": {
+        "punch": 39.323,
+        "react:0:0": 39.323,
+        "react:0:1": 40.259,
+        "react:1:0": 39.323,
+        "react:1:1": 40.259
+      }
+    },
+    {
+      "id": "lahiri",
+      "narration": "On December 17th, 1927, Lahiri was hanged, two days before the others.",
+      "transition": "ink",
+      "background": {
+        "kind": "night",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "gallows",
+          "x": 660,
+          "y": 1330,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "lahiri",
+          "x": 260,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "arms-crossed",
+              "onWord": "hanged,"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 17TH",
+          "title": "1927",
+          "onWord": "December",
+          "hold": 1.8,
+          "y": 370
+        },
+        {
+          "kicker": "GONDA JAIL",
+          "title": "2 DAYS BEFORE",
+          "onWord": "two",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -16,
+          "at": 0
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "hanged,"
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.3,
+      "start": 42.146,
+      "end": 47.970000000000006,
+      "words": [
+        {
+          "text": "On",
+          "start": 42.266,
+          "end": 42.513
+        },
+        {
+          "text": "December",
+          "start": 42.513,
+          "end": 42.998
+        },
+        {
+          "text": "17th,",
+          "start": 43.008,
+          "end": 43.823
+        },
+        {
+          "text": "1927,",
+          "start": 43.833,
+          "end": 44.771
+        },
+        {
+          "text": "Lahiri",
+          "start": 44.823,
+          "end": 45.637
+        },
+        {
+          "text": "was",
+          "start": 45.647,
+          "end": 45.802
+        },
+        {
+          "text": "hanged,",
+          "start": 45.812,
+          "end": 46.318
+        },
+        {
+          "text": "two",
+          "start": 46.39,
+          "end": 46.627
+        },
+        {
+          "text": "days",
+          "start": 46.637,
+          "end": 46.915
+        },
+        {
+          "text": "before",
+          "start": 46.967,
+          "end": 47.256
+        },
+        {
+          "text": "the",
+          "start": 47.297,
+          "end": 47.452
+        },
+        {
+          "text": "others.",
+          "start": 47.462,
+          "end": 47.761
+        }
+      ],
+      "t": {
+        "label:0": 42.513,
+        "label:1": 46.39,
+        "react:0:0": 45.812
+      }
+    },
+    {
+      "id": "gallows",
+      "narration": "Then Bismil, Ashfaqulla and Roshan Singh followed him to the gallows.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "x": 540,
+          "y": 1000,
+          "variant": "india",
+          "scale": 0.7
+        }
+      ],
+      "characters": [
+        {
+          "who": "bismil",
+          "x": 180,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "determined"
+        },
+        {
+          "who": "ashfaq",
+          "x": 420,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "determined"
+        },
+        {
+          "who": "roshan",
+          "x": 660,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "determined"
+        },
+        {
+          "who": "lahiri",
+          "x": 900,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "determined"
+        }
+      ],
+      "stamp": {
+        "text": "NEVER FORGOTTEN",
+        "onWord": "followed",
+        "y": 420,
+        "qa": "closing tribute to the four"
+      },
+      "punch": {
+        "text": "TO THE GALLOWS",
+        "onWord": "gallows.",
+        "y": 620
+      },
+      "sfx": [
+        {
+          "sfx": "drums-war",
+          "gainDb": -16,
+          "onWord": "Then"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "gallows."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 47.970000000000006,
+      "end": 53.56666666666667,
+      "words": [
+        {
+          "text": "Then",
+          "start": 48.09,
+          "end": 48.42
+        },
+        {
+          "text": "Bismil,",
+          "start": 48.42,
+          "end": 48.935
+        },
+        {
+          "text": "Ashfaqulla",
+          "start": 48.935,
+          "end": 49.901
+        },
+        {
+          "text": "and",
+          "start": 49.992,
+          "end": 50.074
+        },
+        {
+          "text": "Roshan",
+          "start": 50.074,
+          "end": 50.724
+        },
+        {
+          "text": "Singh",
+          "start": 50.734,
+          "end": 50.981
+        },
+        {
+          "text": "followed",
+          "start": 51.176,
+          "end": 51.661
+        },
+        {
+          "text": "him",
+          "start": 51.671,
+          "end": 51.826
+        },
+        {
+          "text": "to",
+          "start": 51.836,
+          "end": 51.991
+        },
+        {
+          "text": "the",
+          "start": 52.001,
+          "end": 52.053
+        },
+        {
+          "text": "gallows.",
+          "start": 52.084,
+          "end": 52.671
+        }
+      ],
+      "t": {
+        "stamp": 51.176,
+        "punch": 52.084
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "train-arrive",
+      "at": 0,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 0.155,
+      "gainDb": -12
+    },
+    {
+      "file": "chain-clank",
+      "at": 4.443,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 5.109,
+      "gainDb": -10
+    },
+    {
+      "file": "riser-short",
+      "at": 8.351,
+      "gainDb": -20
+    },
+    {
+      "file": "train-arrive",
+      "at": 9.835,
+      "gainDb": -14
+    },
+    {
+      "file": "coins",
+      "at": 15.443,
+      "gainDb": -12
+    },
+    {
+      "file": "chain-clank",
+      "at": 17.525,
+      "gainDb": -10
+    },
+    {
+      "file": "record-scratch",
+      "at": 19.257,
+      "gainDb": -10
+    },
+    {
+      "file": "thud",
+      "at": 20.246,
+      "gainDb": -10
+    },
+    {
+      "file": "thud",
+      "at": 24.848,
+      "gainDb": -10
+    },
+    {
+      "file": "thud",
+      "at": 25.261,
+      "gainDb": -10
+    },
+    {
+      "file": "thud",
+      "at": 25.838,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 26.663,
+      "gainDb": -10
+    },
+    {
+      "file": "coins",
+      "at": 26.663,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps",
+      "at": 27.507,
+      "gainDb": -12
+    },
+    {
+      "file": "coins",
+      "at": 30.641,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps-march",
+      "at": 31.569,
+      "gainDb": -12
+    },
+    {
+      "file": "klaxon",
+      "at": 32.146,
+      "gainDb": -18
+    },
+    {
+      "file": "cell-door",
+      "at": 34.621,
+      "gainDb": -10
+    },
+    {
+      "file": "chain-clank",
+      "at": 39.323,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 40.259,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 42.146,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 45.812,
+      "gainDb": -10
+    },
+    {
+      "file": "drums-war",
+      "at": 48.09,
+      "gainDb": -16
+    },
+    {
+      "file": "impact-boom",
+      "at": 52.084,
+      "gainDb": -12
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "spy-pulse",
+      "from": "hook",
+      "to": "safe",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 16.003
+    },
+    {
+      "track": "epic-tension",
+      "from": "chain",
+      "to": "escape",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 16.003,
+      "end": 31.284
+    },
+    {
+      "track": "tension-drone",
+      "from": "hunt",
+      "to": "hunt",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 31.284,
+      "end": 35.409000000000006
+    },
+    {
+      "track": "somber",
+      "from": "friends",
+      "to": "lahiri",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 35.409000000000006,
+      "end": 47.970000000000006
+    },
+    {
+      "track": "requiem",
+      "from": "gallows",
+      "to": "gallows",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 47.970000000000006,
+      "end": 53.56666666666667
+    }
+  ],
+  "audio": "reels/kakori/mix.wav",
+  "showSafeArea": false
+}

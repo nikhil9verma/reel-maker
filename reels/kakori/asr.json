@@ -1,0 +1,627 @@
+[
+ {
+  "text": "Ten",
+  "start": 0.24,
+  "end": 0.64
+ },
+ {
+  "text": "young",
+  "start": 0.64,
+  "end": 1.04
+ },
+ {
+  "text": "men",
+  "start": 1.04,
+  "end": 1.44
+ },
+ {
+  "text": "stopped",
+  "start": 1.44,
+  "end": 1.92
+ },
+ {
+  "text": "a",
+  "start": 1.92,
+  "end": 2.08
+ },
+ {
+  "text": "British",
+  "start": 2.08,
+  "end": 2.56
+ },
+ {
+  "text": "train",
+  "start": 2.56,
+  "end": 3.04
+ },
+ {
+  "text": "with",
+  "start": 3.04,
+  "end": 3.28
+ },
+ {
+  "text": "one",
+  "start": 3.28,
+  "end": 3.6
+ },
+ {
+  "text": "pull",
+  "start": 3.6,
+  "end": 4.0
+ },
+ {
+  "text": "of",
+  "start": 4.0,
+  "end": 4.16
+ },
+ {
+  "text": "a",
+  "start": 4.16,
+  "end": 4.32
+ },
+ {
+  "text": "chain.",
+  "start": 4.32,
+  "end": 5.12
+ },
+ {
+  "text": "Four",
+  "start": 5.12,
+  "end": 5.52
+ },
+ {
+  "text": "of",
+  "start": 5.52,
+  "end": 5.68
+ },
+ {
+  "text": "them",
+  "start": 5.68,
+  "end": 5.92
+ },
+ {
+  "text": "were",
+  "start": 5.92,
+  "end": 6.16
+ },
+ {
+  "text": "hanged",
+  "start": 6.16,
+  "end": 6.64
+ },
+ {
+  "text": "for",
+  "start": 6.64,
+  "end": 6.8
+ },
+ {
+  "text": "it.",
+  "start": 6.8,
+  "end": 7.44
+ },
+ {
+  "text": "August",
+  "start": 7.44,
+  "end": 7.84
+ },
+ {
+  "text": "9th,",
+  "start": 7.84,
+  "end": 8.4
+ },
+ {
+  "text": "1925,",
+  "start": 8.4,
+  "end": 9.3
+ },
+ {
+  "text": "a",
+  "start": 9.6,
+  "end": 9.84
+ },
+ {
+  "text": "train",
+  "start": 9.84,
+  "end": 10.16
+ },
+ {
+  "text": "near",
+  "start": 10.16,
+  "end": 10.4
+ },
+ {
+  "text": "Kokori",
+  "start": 10.4,
+  "end": 11.3
+ },
+ {
+  "text": "outside",
+  "start": 11.36,
+  "end": 11.76
+ },
+ {
+  "text": "Lucknow.",
+  "start": 11.76,
+  "end": 12.66
+ },
+ {
+  "text": "On",
+  "start": 12.88,
+  "end": 13.2
+ },
+ {
+  "text": "board",
+  "start": 13.2,
+  "end": 13.52
+ },
+ {
+  "text": "is",
+  "start": 13.52,
+  "end": 13.68
+ },
+ {
+  "text": "a",
+  "start": 13.68,
+  "end": 13.84
+ },
+ {
+  "text": "safe",
+  "start": 13.84,
+  "end": 14.24
+ },
+ {
+  "text": "full",
+  "start": 14.24,
+  "end": 14.48
+ },
+ {
+  "text": "of",
+  "start": 14.48,
+  "end": 14.56
+ },
+ {
+  "text": "British",
+  "start": 14.56,
+  "end": 15.04
+ },
+ {
+  "text": "government",
+  "start": 15.04,
+  "end": 15.44
+ },
+ {
+  "text": "money.",
+  "start": 15.44,
+  "end": 16.16
+ },
+ {
+  "text": "Rajendra",
+  "start": 16.16,
+  "end": 16.88
+ },
+ {
+  "text": "Lahiri",
+  "start": 16.88,
+  "end": 17.52
+ },
+ {
+  "text": "pulls",
+  "start": 17.52,
+  "end": 17.76
+ },
+ {
+  "text": "the",
+  "start": 17.76,
+  "end": 17.92
+ },
+ {
+  "text": "chain.",
+  "start": 17.92,
+  "end": 18.64
+ },
+ {
+  "text": "The",
+  "start": 18.64,
+  "end": 18.8
+ },
+ {
+  "text": "train",
+  "start": 18.8,
+  "end": 19.28
+ },
+ {
+  "text": "screeches",
+  "start": 19.28,
+  "end": 20.0
+ },
+ {
+  "text": "to",
+  "start": 20.0,
+  "end": 20.08
+ },
+ {
+  "text": "a",
+  "start": 20.08,
+  "end": 20.24
+ },
+ {
+  "text": "halt.",
+  "start": 20.24,
+  "end": 20.8
+ },
+ {
+  "text": "Ramprasad",
+  "start": 20.8,
+  "end": 21.6
+ },
+ {
+  "text": "Bismil's",
+  "start": 21.6,
+  "end": 22.24
+ },
+ {
+  "text": "men",
+  "start": 22.24,
+  "end": 22.48
+ },
+ {
+  "text": "take",
+  "start": 22.48,
+  "end": 22.56
+ },
+ {
+  "text": "the",
+  "start": 22.56,
+  "end": 22.64
+ },
+ {
+  "text": "guard's",
+  "start": 22.64,
+  "end": 23.12
+ },
+ {
+  "text": "van.",
+  "start": 23.12,
+  "end": 23.6
+ },
+ {
+  "text": "Ashfakula",
+  "start": 23.6,
+  "end": 24.48
+ },
+ {
+  "text": "Khan",
+  "start": 24.48,
+  "end": 24.8
+ },
+ {
+  "text": "swings",
+  "start": 24.8,
+  "end": 25.12
+ },
+ {
+  "text": "a",
+  "start": 25.12,
+  "end": 25.28
+ },
+ {
+  "text": "hammer",
+  "start": 25.28,
+  "end": 25.6
+ },
+ {
+  "text": "at",
+  "start": 25.6,
+  "end": 25.76
+ },
+ {
+  "text": "the",
+  "start": 25.76,
+  "end": 25.84
+ },
+ {
+  "text": "safe",
+  "start": 25.84,
+  "end": 26.24
+ },
+ {
+  "text": "until",
+  "start": 26.24,
+  "end": 26.48
+ },
+ {
+  "text": "it",
+  "start": 26.48,
+  "end": 26.64
+ },
+ {
+  "text": "breaks.",
+  "start": 26.64,
+  "end": 27.36
+ },
+ {
+  "text": "They",
+  "start": 27.36,
+  "end": 27.52
+ },
+ {
+  "text": "escape",
+  "start": 27.52,
+  "end": 28.0
+ },
+ {
+  "text": "into",
+  "start": 28.0,
+  "end": 28.24
+ },
+ {
+  "text": "the",
+  "start": 28.24,
+  "end": 28.32
+ },
+ {
+  "text": "dark",
+  "start": 28.32,
+  "end": 28.64
+ },
+ {
+  "text": "with",
+  "start": 28.64,
+  "end": 28.88
+ },
+ {
+  "text": "about",
+  "start": 28.88,
+  "end": 29.12
+ },
+ {
+  "text": "4,600",
+  "start": 29.12,
+  "end": 30.02
+ },
+ {
+  "text": "rupees.",
+  "start": 30.64,
+  "end": 31.44
+ },
+ {
+  "text": "The",
+  "start": 31.44,
+  "end": 31.6
+ },
+ {
+  "text": "British",
+  "start": 31.6,
+  "end": 32.16
+ },
+ {
+  "text": "hunt",
+  "start": 32.16,
+  "end": 32.64
+ },
+ {
+  "text": "them",
+  "start": 32.64,
+  "end": 32.88
+ },
+ {
+  "text": "down.",
+  "start": 32.88,
+  "end": 33.52
+ },
+ {
+  "text": "Forty",
+  "start": 33.52,
+  "end": 34.0
+ },
+ {
+  "text": "men",
+  "start": 34.0,
+  "end": 34.32
+ },
+ {
+  "text": "are",
+  "start": 34.32,
+  "end": 34.56
+ },
+ {
+  "text": "arrested.",
+  "start": 34.56,
+  "end": 35.46
+ },
+ {
+  "text": "Bismil,",
+  "start": 35.6,
+  "end": 36.4
+ },
+ {
+  "text": "a",
+  "start": 36.4,
+  "end": 36.56
+ },
+ {
+  "text": "Hindu,",
+  "start": 36.56,
+  "end": 36.96
+ },
+ {
+  "text": "and",
+  "start": 36.96,
+  "end": 37.04
+ },
+ {
+  "text": "Ashfakula,",
+  "start": 37.04,
+  "end": 37.94
+ },
+ {
+  "text": "a",
+  "start": 38.08,
+  "end": 38.16
+ },
+ {
+  "text": "Muslim,",
+  "start": 38.16,
+  "end": 38.72
+ },
+ {
+  "text": "were",
+  "start": 38.72,
+  "end": 38.96
+ },
+ {
+  "text": "best",
+  "start": 38.96,
+  "end": 39.28
+ },
+ {
+  "text": "friends.",
+  "start": 39.28,
+  "end": 40.08
+ },
+ {
+  "text": "They",
+  "start": 40.08,
+  "end": 40.32
+ },
+ {
+  "text": "refuse",
+  "start": 40.32,
+  "end": 40.88
+ },
+ {
+  "text": "to",
+  "start": 40.88,
+  "end": 41.04
+ },
+ {
+  "text": "betray",
+  "start": 41.04,
+  "end": 41.52
+ },
+ {
+  "text": "each",
+  "start": 41.52,
+  "end": 41.84
+ },
+ {
+  "text": "other.",
+  "start": 41.84,
+  "end": 42.32
+ },
+ {
+  "text": "On",
+  "start": 42.32,
+  "end": 42.56
+ },
+ {
+  "text": "December",
+  "start": 42.56,
+  "end": 43.04
+ },
+ {
+  "text": "17th,",
+  "start": 43.04,
+  "end": 43.76
+ },
+ {
+  "text": "1927,",
+  "start": 43.76,
+  "end": 44.66
+ },
+ {
+  "text": "Lahiri",
+  "start": 44.88,
+  "end": 45.6
+ },
+ {
+  "text": "was",
+  "start": 45.6,
+  "end": 45.76
+ },
+ {
+  "text": "hanged",
+  "start": 45.76,
+  "end": 46.4
+ },
+ {
+  "text": "two",
+  "start": 46.4,
+  "end": 46.64
+ },
+ {
+  "text": "days",
+  "start": 46.64,
+  "end": 46.96
+ },
+ {
+  "text": "before",
+  "start": 46.96,
+  "end": 47.28
+ },
+ {
+  "text": "the",
+  "start": 47.28,
+  "end": 47.36
+ },
+ {
+  "text": "others.",
+  "start": 47.36,
+  "end": 48.16
+ },
+ {
+  "text": "Then",
+  "start": 48.16,
+  "end": 48.4
+ },
+ {
+  "text": "Bismil,",
+  "start": 48.4,
+  "end": 49.04
+ },
+ {
+  "text": "Ashfakullah,",
+  "start": 49.04,
+  "end": 49.94
+ },
+ {
+  "text": "and",
+  "start": 50.0,
+  "end": 50.08
+ },
+ {
+  "text": "Roshan",
+  "start": 50.08,
+  "end": 50.72
+ },
+ {
+  "text": "Sing",
+  "start": 50.72,
+  "end": 51.2
+ },
+ {
+  "text": "followed",
+  "start": 51.2,
+  "end": 51.68
+ },
+ {
+  "text": "him",
+  "start": 51.68,
+  "end": 51.84
+ },
+ {
+  "text": "to",
+  "start": 51.84,
+  "end": 52.0
+ },
+ {
+  "text": "the",
+  "start": 52.0,
+  "end": 52.08
+ },
+ {
+  "text": "gallows.",
+  "start": 52.08,
+  "end": 52.81
+ }
+]

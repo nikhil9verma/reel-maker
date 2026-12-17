@@ -69,6 +69,9 @@ export const BOX5: Record<string, [number, number]> = {
   armortank: [600, 300],
   signtable: [640, 320],
   clock30: [300, 340],
+  flyer: [900, 300],
+  ironsafe: [360, 360],
+  gallows: [460, 760],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -1246,6 +1249,71 @@ const Clock30: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   );
 };
 
+
+/** 1903 Wright Flyer: cloth biplane (sand wings, wooden struts), canard elevator at the front (right), twin pusher props, pilot lying on the lower wing. fireOnWord: a gust tumbles it (spins and drops). Box 900 x 300. */
+const Flyer: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? (t - fire) : -1;
+  const rot = k >= 0 ? Math.min(k, 1.6) * 260 : Math.sin(t * 3) * 2;
+  const dy = k >= 0 ? Math.min(k, 1.6) * 40 : 0;
+  const pr = t * 40;
+  const WING = '#E8DCB8', WOOD = '#8A5E3A';
+  return (
+    <g transform={`translate(0 ${dy}) rotate(${rot} 450 150)`}>
+      <rect x={120} y={60} width={600} height={22} rx={8} fill={WING} {...S} strokeWidth={5} />
+      <rect x={120} y={190} width={600} height={22} rx={8} fill={WING} {...S} strokeWidth={5} />
+      {[160, 260, 360, 480, 580, 680].map((x) => <path key={x} d={`M ${x} 82 L ${x} 190`} stroke={WOOD} strokeWidth={6} />)}
+      <path d="M 720 136 L 850 136 M 720 160 L 850 150" stroke={WOOD} strokeWidth={5} />
+      <rect x={820} y={110} width={70} height={16} rx={5} fill={WING} {...S} strokeWidth={4} />
+      <rect x={820} y={150} width={70} height={16} rx={5} fill={WING} {...S} strokeWidth={4} />
+      <path d="M 120 136 L 20 136" stroke={WOOD} strokeWidth={5} />
+      <rect x={10} y={100} width={18} height={80} rx={4} fill={WING} {...S} strokeWidth={4} />
+      {[210, 520].map((x) => <ellipse key={x} cx={x - 70} cy={136} rx={10} ry={46 * Math.abs(Math.cos(pr + x))} fill="#5A3A22" stroke={INK} strokeWidth={3} />)}
+      <rect x={420} y={150} width={80} height={36} rx={6} fill="#4A4A52" {...S} strokeWidth={4} />
+      <ellipse cx={560} cy={180} rx={46} ry={14} fill="#3E4A5E" stroke={INK} strokeWidth={4} />
+      <circle cx={608} cy={172} r={14} fill="#E0B48A" stroke={INK} strokeWidth={4} />
+      <path d="M 596 162 Q 608 152 620 162" stroke="#2A2A33" strokeWidth={6} fill="none" />
+    </g>
+  );
+};
+
+/** Iron railway safe. fireOnWord: door bursts open, coins and notes spill out. Box 360 x 360. */
+const IronSafe: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 0.4) : 0;
+  return (
+    <g>
+      <rect x={30} y={60} width={300} height={290} rx={14} fill="#4E5A62" {...S} />
+      <rect x={60} y={90} width={240} height={230} rx={8} fill={k > 0 ? '#1E2228' : '#5E6A72'} stroke={INK} strokeWidth={5} />
+      {k > 0 && [0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={110 + i * 28} cy={300 - (i % 2) * 20 + Math.sin(t * 6 + i) * 3} r={14} fill="#E2BE52" stroke={INK} strokeWidth={3} />)}
+      {k > 0 && <rect x={100} y={250} width={90} height={40} rx={4} fill="#8AB87A" stroke={INK} strokeWidth={3} transform={`rotate(-12 145 270)`} />}
+      <g>
+        <rect x={60 - k * 150} y={90} width={240 - k * 180} height={230} rx={8} fill="#6E7A82" stroke={INK} strokeWidth={5} />
+        {k < 0.5 && (
+          <g>
+            <circle cx={180} cy={205} r={44} fill="#8A949C" stroke={INK} strokeWidth={5} />
+            <path d={`M 180 205 L ${180 + 34 * Math.cos(t)} ${205 + 34 * Math.sin(t)}`} stroke={INK} strokeWidth={5} />
+            <rect x={256} y={180} width={20} height={50} rx={4} fill="#C9A86A" stroke={INK} strokeWidth={4} />
+          </g>
+        )}
+      </g>
+    </g>
+  );
+};
+
+/** Bare wooden gallows with an empty rope, seen at dusk (no figure). Box 460 x 760. */
+const Gallows: React.FC<{t: number}> = ({t}) => {
+  const sw = Math.sin(t * 1.4) * 4;
+  return (
+    <g>
+      <rect x={60} y={60} width={34} height={700} fill="#6A4A2E" {...S} />
+      <rect x={60} y={60} width={360} height={34} fill="#6A4A2E" {...S} />
+      <path d="M 94 160 L 190 94" stroke="#6A4A2E" strokeWidth={22} />
+      <path d={`M 360 94 L ${360 + sw} 330`} stroke="#C9A86A" strokeWidth={8} />
+      <ellipse cx={360 + sw} cy={370} rx={30} ry={42} fill="none" stroke="#C9A86A" strokeWidth={9} />
+      <rect x={20} y={730} width={420} height={30} fill="#5A3A22" {...S} />
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -1355,6 +1423,12 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <SignTable t={t} fire={fire} text={o.text} />;
     case 'clock30':
       return <Clock30 t={t} fire={fire} />;
+    case 'flyer':
+      return <Flyer t={t} fire={fire} />;
+    case 'ironsafe':
+      return <IronSafe t={t} fire={fire} />;
+    case 'gallows':
+      return <Gallows t={t} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:
