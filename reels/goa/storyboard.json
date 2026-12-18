@@ -1,0 +1,1022 @@
+{
+ "id": "goa",
+ "title": "Goa 1961: the governor who would not let his men die",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "dictator",
+  "fight",
+  "death.",
+  "surrendered",
+  "everything.",
+  "December",
+  "18th,",
+  "1961.",
+  "Goa.",
+  "four",
+  "hundred",
+  "fifty",
+  "Portugal",
+  "fourteen",
+  "troops",
+  "land,",
+  "sea",
+  "air.",
+  "Lisbon,",
+  "Salazar",
+  "order:",
+  "no",
+  "surrender.",
+  "victorious",
+  "dead",
+  "Vassalo",
+  "Silva",
+  "three",
+  "thousand",
+  "ten",
+  "choice.",
+  "19th,",
+  "signs",
+  "free.",
+  "Liberation",
+  "Day.",
+  "threw",
+  "army.",
+  "alive."
+ ],
+ "keywordsAlt": [
+  "ordered",
+  "instead,",
+  "ruled",
+  "waited",
+  "leave.",
+  "border,",
+  "governor",
+  "soldiers,",
+  "men.",
+  "soldiers,",
+  "calls",
+  "home,",
+  "men"
+ ],
+ "score": [
+  {
+   "track": "tension-drone",
+   "from": "hook",
+   "to": "date",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "years",
+   "to": "years",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "battle",
+   "from": "cross",
+   "to": "cross",
+   "gainDb": -21,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "epic-tension",
+   "from": "order",
+   "to": "choice",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "sign",
+   "to": "free",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tender",
+   "from": "home",
+   "to": "home",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "silva": {
+   "name": "Vassalo e Silva",
+   "role": "GOVERNOR-GENERAL OF GOA",
+   "skin": "#E8C09A",
+   "outfit": "#7A7258",
+   "outfitDark": "#5A5440",
+   "trim": "#C9A86A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#5A5440",
+   "hair": "short",
+   "hairColor": "#B8B2A0",
+   "beard": "none",
+   "height": 1.0,
+   "glasses": true
+  },
+  "salazar": {
+   "name": "Antonio Salazar",
+   "role": "DICTATOR OF PORTUGAL",
+   "skin": "#E8C09A",
+   "outfit": "#2A2A33",
+   "outfitDark": "#1A1A22",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#4A4A4A",
+   "beard": "none",
+   "height": 1.0
+  },
+  "nehru": {
+   "name": "Jawaharlal Nehru",
+   "role": "PRIME MINISTER",
+   "skin": "#E0B48A",
+   "outfit": "#E8E4DA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#F4F1EA",
+   "hair": "short",
+   "hairColor": "#B8B2A0",
+   "beard": "none",
+   "height": 1.0
+  },
+  "candeth": {
+   "name": "K P Candeth",
+   "skin": "#B98058",
+   "outfit": "#6B7044",
+   "outfitDark": "#4A4E2E",
+   "trim": "#C9A86A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#5A6038",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 1.0,
+   "prop": "none",
+   "role": "MAJOR GENERAL"
+  },
+  "jawan": {
+   "name": "Indian soldier",
+   "skin": "#B98058",
+   "outfit": "#6B7044",
+   "outfitDark": "#4A4E2E",
+   "trim": "#C9A86A",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#5A6038",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.92,
+   "prop": "rifle"
+  },
+  "ptsol": {
+   "name": "Portuguese soldier",
+   "skin": "#E8C09A",
+   "outfit": "#7A7258",
+   "outfitDark": "#5A5440",
+   "trim": "#C9A86A",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#5A5440",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.92,
+   "prop": "rifle"
+  },
+  "goan": {
+   "name": "Goan citizen",
+   "skin": "#B98058",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#2F7A3E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "His dictator ordered him to fight to the death. He surrendered instead, and lost everything.",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 820,
+     "y": 1060,
+     "scale": 0.45,
+     "variant": "header:ORDER",
+     "text": "NO SURRENDER",
+     "onWord": "ordered",
+     "enter": "pop"
+    },
+    {
+     "kind": "flag",
+     "x": 160,
+     "y": 1000,
+     "variant": "pt",
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "silva",
+     "x": 360,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "sweat": true,
+       "onWord": "death."
+      },
+      {
+       "expression": "determined",
+       "onWord": "surrendered"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "FIGHT TO THE DEATH",
+    "onWord": "fight",
+    "y": 420
+   },
+   "punch": {
+    "text": "HE SURRENDERED",
+    "onWord": "surrendered",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -16,
+     "at": 0
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "fight"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "death."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "everything."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "December 18th, 1961. Goa.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "church",
+     "x": 700,
+     "y": 1300,
+     "scale": 0.8
+    },
+    {
+     "kind": "palm",
+     "x": 200,
+     "y": 1320,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 960,
+     "y": 1050,
+     "variant": "pt",
+     "scale": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 18TH, 1961",
+     "title": "GOA",
+     "onWord": "December",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "gulls",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "1961."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "years",
+   "narration": "For four hundred and fifty years, Portugal had ruled it. India had waited fourteen years for them to leave.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "church",
+     "x": 780,
+     "y": 1300,
+     "scale": 0.7
+    },
+    {
+     "kind": "flag",
+     "x": 820,
+     "y": 960,
+     "variant": "pt",
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "nehru",
+     "x": 260,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "fourteen"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "450 YEARS",
+    "onWord": "four",
+    "y": 420
+   },
+   "punch": {
+    "text": "INDIA WAITED 14 YEARS",
+    "onWord": "fourteen",
+    "y": 700
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "four"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "waited"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "cross",
+   "narration": "Now Indian troops cross the border, by land, sea and air.",
+   "transition": "whip",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "cross"
+   },
+   "objects": [
+    {
+     "kind": "destroyer",
+     "x": 780,
+     "y": 1220,
+     "scale": 0.7,
+     "drift": -40,
+     "onWord": "sea",
+     "enter": "slide-left"
+    },
+    {
+     "kind": "jet",
+     "x": 300,
+     "y": 600,
+     "scale": 0.5,
+     "drift": 120,
+     "onWord": "air.",
+     "enter": "slide-right"
+    },
+    {
+     "kind": "truck",
+     "x": 220,
+     "y": 1320,
+     "scale": 0.6,
+     "drift": 60,
+     "onWord": "land,",
+     "enter": "slide-right"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "jawan",
+     "x": 420,
+     "y": 1350,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 120,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "determined",
+     "onWord": "land,"
+    }
+   ],
+   "punch": {
+    "text": "LAND, SEA AND AIR",
+    "onWord": "land,",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -12,
+     "onWord": "troops"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -12,
+     "onWord": "sea"
+    },
+    {
+     "sfx": "plane-drone",
+     "gainDb": -12,
+     "onWord": "air."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "order",
+   "narration": "In Lisbon, the dictator Salazar sends his governor one order: no surrender. Only victorious soldiers, or dead ones.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     440,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 620,
+     "y": 1330,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 900,
+     "y": 1000,
+     "variant": "pt",
+     "scale": 0.5
+    },
+    {
+     "kind": "newspaper",
+     "x": 640,
+     "y": 1040,
+     "scale": 0.4,
+     "variant": "telegram",
+     "text": "NO SURRENDER",
+     "onWord": "order:",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "salazar",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "anger": true,
+       "onWord": "no"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DICTATOR OF PORTUGAL",
+     "title": "SALAZAR",
+     "onWord": "Salazar",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "VICTORIOUS OR DEAD",
+    "onWord": "victorious",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "morse",
+     "gainDb": -14,
+     "onWord": "order:"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "no"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "dead"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "numbers",
+   "narration": "Governor Vassalo e Silva has about three thousand men. India has ten times more.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "crowds": [
+    {
+     "who": "ptsol",
+     "x": 120,
+     "y": 1350,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 110,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "terrified",
+     "onWord": "three"
+    },
+    {
+     "who": "jawan",
+     "x": 600,
+     "y": 1340,
+     "rows": 2,
+     "cols": 4,
+     "spacingX": 110,
+     "spacingY": 70,
+     "scale": 0.55,
+     "facing": "left",
+     "expression": "determined",
+     "onWord": "ten"
+    }
+   ],
+   "characters": [
+    {
+     "who": "silva",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "sweat": true,
+       "onWord": "ten"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "GOVERNOR-GENERAL",
+     "title": "VASSALO E SILVA",
+     "onWord": "Governor",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "3,000",
+    "onWord": "three",
+    "y": 640
+   },
+   "punch": {
+    "text": "10 TIMES MORE",
+    "onWord": "ten",
+    "y": 760
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "three"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "ten"
+    },
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "onWord": "India"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "choice",
+   "narration": "He looks at his soldiers, and makes a choice.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     420,
+     1050
+    ]
+   },
+   "crowds": [
+    {
+     "who": "ptsol",
+     "x": 620,
+     "y": 1350,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 130,
+     "scale": 0.6,
+     "facing": "left",
+     "expression": "terrified"
+    }
+   ],
+   "characters": [
+    {
+     "who": "silva",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "choice."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "A CHOICE",
+    "onWord": "choice.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "looks"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "choice."
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "sign",
+   "narration": "On December 19th, he signs the surrender.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "signtable",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.8,
+     "fireOnWord": "surrender.",
+     "text": "INSTRUMENT OF SURRENDER"
+    }
+   ],
+   "characters": [
+    {
+     "who": "silva",
+     "x": 220,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "signs"
+      }
+     ]
+    },
+    {
+     "who": "candeth",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE NEXT DAY",
+     "title": "DECEMBER 19TH",
+     "onWord": "December",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "signs"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "surrender."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "free",
+   "narration": "Goa is free. India calls it Goa Liberation Day.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#C9A86A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "church",
+     "x": 780,
+     "y": 1300,
+     "scale": 0.7
+    },
+    {
+     "kind": "flag",
+     "x": 320,
+     "y": 1000,
+     "variant": "india",
+     "scale": 0.8,
+     "onWord": "free.",
+     "enter": "rise"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "goan",
+     "x": 120,
+     "y": 1350,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 120,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "free."
+    },
+    {
+     "who": "goan",
+     "x": 720,
+     "y": 1350,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 120,
+     "scale": 0.55,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "free."
+    }
+   ],
+   "punch": {
+    "text": "GOA LIBERATION DAY",
+    "onWord": "Liberation",
+    "y": 460
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -10,
+     "onWord": "free."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "Liberation"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "home",
+   "narration": "Back home, Salazar threw him out of the army. But his men came home alive.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#B8C2CA",
+    "ground": "#9AA08A",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "ship",
+     "x": 820,
+     "y": 1200,
+     "scale": 0.6,
+     "onWord": "men",
+     "enter": "slide-left"
+    }
+   ],
+   "characters": [
+    {
+     "who": "silva",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "threw"
+      },
+      {
+       "expression": "relieved",
+       "onWord": "alive."
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "ptsol",
+     "x": 600,
+     "y": 1360,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 120,
+     "scale": 0.5,
+     "facing": "left",
+     "expression": "sad",
+     "onWord": "men"
+    }
+   ],
+   "stamp": {
+    "text": "THREW HIM OUT",
+    "onWord": "threw",
+    "y": 420
+   },
+   "punch": {
+    "text": "THEY CAME HOME ALIVE",
+    "onWord": "alive.",
+    "y": 760
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "threw"
+    },
+    {
+     "sfx": "gulls",
+     "gainDb": -20,
+     "onWord": "men"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "alive."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

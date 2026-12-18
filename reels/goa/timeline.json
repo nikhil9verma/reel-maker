@@ -1,0 +1,2474 @@
+{
+  "id": "goa",
+  "fps": 30,
+  "duration": 57.46666666666667,
+  "words": [
+    {
+      "text": "His",
+      "start": 0.146,
+      "end": 0.437
+    },
+    {
+      "text": "dictator",
+      "start": 0.456,
+      "end": 1.233
+    },
+    {
+      "text": "ordered",
+      "start": 1.233,
+      "end": 1.854
+    },
+    {
+      "text": "him",
+      "start": 1.854,
+      "end": 2.087
+    },
+    {
+      "text": "to",
+      "start": 2.087,
+      "end": 2.32
+    },
+    {
+      "text": "fight",
+      "start": 2.32,
+      "end": 2.583
+    },
+    {
+      "text": "to",
+      "start": 2.736,
+      "end": 3.027
+    },
+    {
+      "text": "the",
+      "start": 3.047,
+      "end": 3.27
+    },
+    {
+      "text": "death.",
+      "start": 3.28,
+      "end": 3.658
+    },
+    {
+      "text": "He",
+      "start": 3.829,
+      "end": 4.062
+    },
+    {
+      "text": "surrendered",
+      "start": 4.062,
+      "end": 4.829
+    },
+    {
+      "text": "instead,",
+      "start": 5.072,
+      "end": 5.606
+    },
+    {
+      "text": "and",
+      "start": 5.704,
+      "end": 6.005
+    },
+    {
+      "text": "lost",
+      "start": 6.015,
+      "end": 6.782
+    },
+    {
+      "text": "everything.",
+      "start": 6.791,
+      "end": 7.296
+    },
+    {
+      "text": "December",
+      "start": 7.535,
+      "end": 8.224
+    },
+    {
+      "text": "18th,",
+      "start": 8.234,
+      "end": 8.962
+    },
+    {
+      "text": "1961.",
+      "start": 9.166,
+      "end": 10.292
+    },
+    {
+      "text": "Goa.",
+      "start": 10.607,
+      "end": 11.17
+    },
+    {
+      "text": "For",
+      "start": 11.688,
+      "end": 11.999
+    },
+    {
+      "text": "four",
+      "start": 11.999,
+      "end": 12.315
+    },
+    {
+      "text": "hundred",
+      "start": 12.343,
+      "end": 12.895
+    },
+    {
+      "text": "and",
+      "start": 12.944,
+      "end": 13.181
+    },
+    {
+      "text": "fifty",
+      "start": 13.201,
+      "end": 13.596
+    },
+    {
+      "text": "years,",
+      "start": 13.63,
+      "end": 14.009
+    },
+    {
+      "text": "Portugal",
+      "start": 14.018,
+      "end": 14.708
+    },
+    {
+      "text": "had",
+      "start": 14.717,
+      "end": 14.863
+    },
+    {
+      "text": "ruled",
+      "start": 14.873,
+      "end": 15.339
+    },
+    {
+      "text": "it.",
+      "start": 15.339,
+      "end": 15.618
+    },
+    {
+      "text": "India",
+      "start": 15.628,
+      "end": 16.152
+    },
+    {
+      "text": "had",
+      "start": 16.172,
+      "end": 16.395
+    },
+    {
+      "text": "waited",
+      "start": 16.405,
+      "end": 16.735
+    },
+    {
+      "text": "fourteen",
+      "start": 16.871,
+      "end": 17.716
+    },
+    {
+      "text": "years",
+      "start": 17.725,
+      "end": 17.929
+    },
+    {
+      "text": "for",
+      "start": 17.958,
+      "end": 18.182
+    },
+    {
+      "text": "them",
+      "start": 18.191,
+      "end": 18.492
+    },
+    {
+      "text": "to",
+      "start": 18.502,
+      "end": 18.793
+    },
+    {
+      "text": "leave.",
+      "start": 18.813,
+      "end": 19.055
+    },
+    {
+      "text": "Now",
+      "start": 19.622,
+      "end": 20.108
+    },
+    {
+      "text": "Indian",
+      "start": 20.166,
+      "end": 20.671
+    },
+    {
+      "text": "troops",
+      "start": 20.671,
+      "end": 21.069
+    },
+    {
+      "text": "cross",
+      "start": 21.137,
+      "end": 21.545
+    },
+    {
+      "text": "the",
+      "start": 21.603,
+      "end": 21.749
+    },
+    {
+      "text": "border,",
+      "start": 21.758,
+      "end": 22.088
+    },
+    {
+      "text": "by",
+      "start": 22.224,
+      "end": 22.535
+    },
+    {
+      "text": "land,",
+      "start": 22.535,
+      "end": 23.147
+    },
+    {
+      "text": "sea",
+      "start": 23.156,
+      "end": 23.69
+    },
+    {
+      "text": "and",
+      "start": 23.7,
+      "end": 24.001
+    },
+    {
+      "text": "air.",
+      "start": 24.011,
+      "end": 24.283
+    },
+    {
+      "text": "In",
+      "start": 24.719,
+      "end": 25.02
+    },
+    {
+      "text": "Lisbon,",
+      "start": 25.03,
+      "end": 25.545
+    },
+    {
+      "text": "the",
+      "start": 25.64,
+      "end": 25.738
+    },
+    {
+      "text": "dictator",
+      "start": 25.738,
+      "end": 26.272
+    },
+    {
+      "text": "Salazar",
+      "start": 26.282,
+      "end": 27.136
+    },
+    {
+      "text": "sends",
+      "start": 27.136,
+      "end": 27.359
+    },
+    {
+      "text": "his",
+      "start": 27.369,
+      "end": 27.515
+    },
+    {
+      "text": "governor",
+      "start": 27.524,
+      "end": 28.058
+    },
+    {
+      "text": "one",
+      "start": 28.068,
+      "end": 28.291
+    },
+    {
+      "text": "order:",
+      "start": 28.301,
+      "end": 28.718
+    },
+    {
+      "text": "no",
+      "start": 28.899,
+      "end": 29.287
+    },
+    {
+      "text": "surrender.",
+      "start": 29.287,
+      "end": 30.016
+    },
+    {
+      "text": "Only",
+      "start": 30.274,
+      "end": 30.575
+    },
+    {
+      "text": "victorious",
+      "start": 30.584,
+      "end": 31.429
+    },
+    {
+      "text": "soldiers,",
+      "start": 31.439,
+      "end": 31.963
+    },
+    {
+      "text": "or",
+      "start": 32.059,
+      "end": 32.252
+    },
+    {
+      "text": "dead",
+      "start": 32.262,
+      "end": 32.786
+    },
+    {
+      "text": "ones.",
+      "start": 32.806,
+      "end": 33.039
+    },
+    {
+      "text": "Governor",
+      "start": 33.555,
+      "end": 34.012
+    },
+    {
+      "text": "Vassalo",
+      "start": 34.012,
+      "end": 34.707
+    },
+    {
+      "text": "e",
+      "start": 34.768,
+      "end": 34.867
+    },
+    {
+      "text": "Silva",
+      "start": 34.876,
+      "end": 35.41
+    },
+    {
+      "text": "has",
+      "start": 35.419,
+      "end": 35.565
+    },
+    {
+      "text": "about",
+      "start": 35.575,
+      "end": 35.711
+    },
+    {
+      "text": "three",
+      "start": 35.711,
+      "end": 36.13
+    },
+    {
+      "text": "thousand",
+      "start": 36.166,
+      "end": 36.837
+    },
+    {
+      "text": "men.",
+      "start": 36.895,
+      "end": 37.167
+    },
+    {
+      "text": "India",
+      "start": 37.366,
+      "end": 37.881
+    },
+    {
+      "text": "has",
+      "start": 37.999,
+      "end": 38.222
+    },
+    {
+      "text": "ten",
+      "start": 38.232,
+      "end": 38.921
+    },
+    {
+      "text": "times",
+      "start": 38.931,
+      "end": 39.533
+    },
+    {
+      "text": "more.",
+      "start": 39.552,
+      "end": 39.737
+    },
+    {
+      "text": "He",
+      "start": 39.9,
+      "end": 40.103
+    },
+    {
+      "text": "looks",
+      "start": 40.113,
+      "end": 40.491
+    },
+    {
+      "text": "at",
+      "start": 40.501,
+      "end": 40.647
+    },
+    {
+      "text": "his",
+      "start": 40.656,
+      "end": 40.889
+    },
+    {
+      "text": "soldiers,",
+      "start": 40.889,
+      "end": 41.394
+    },
+    {
+      "text": "and",
+      "start": 41.485,
+      "end": 41.74
+    },
+    {
+      "text": "makes",
+      "start": 41.75,
+      "end": 42.128
+    },
+    {
+      "text": "a",
+      "start": 42.138,
+      "end": 42.439
+    },
+    {
+      "text": "choice.",
+      "start": 42.449,
+      "end": 42.779
+    },
+    {
+      "text": "On",
+      "start": 43.252,
+      "end": 43.563
+    },
+    {
+      "text": "December",
+      "start": 43.563,
+      "end": 44.097
+    },
+    {
+      "text": "19th,",
+      "start": 44.107,
+      "end": 44.757
+    },
+    {
+      "text": "he",
+      "start": 44.847,
+      "end": 45.042
+    },
+    {
+      "text": "signs",
+      "start": 45.051,
+      "end": 45.595
+    },
+    {
+      "text": "the",
+      "start": 45.595,
+      "end": 45.741
+    },
+    {
+      "text": "surrender.",
+      "start": 45.75,
+      "end": 46.352
+    },
+    {
+      "text": "Goa",
+      "start": 46.858,
+      "end": 47.441
+    },
+    {
+      "text": "is",
+      "start": 47.566,
+      "end": 47.76
+    },
+    {
+      "text": "free.",
+      "start": 47.877,
+      "end": 48.352
+    },
+    {
+      "text": "India",
+      "start": 48.55,
+      "end": 49.046
+    },
+    {
+      "text": "calls",
+      "start": 49.094,
+      "end": 49.317
+    },
+    {
+      "text": "it",
+      "start": 49.327,
+      "end": 49.453
+    },
+    {
+      "text": "Goa",
+      "start": 49.483,
+      "end": 50.017
+    },
+    {
+      "text": "Liberation",
+      "start": 50.026,
+      "end": 50.716
+    },
+    {
+      "text": "Day.",
+      "start": 50.725,
+      "end": 50.91
+    },
+    {
+      "text": "Back",
+      "start": 51.369,
+      "end": 51.835
+    },
+    {
+      "text": "home,",
+      "start": 51.835,
+      "end": 52.087
+    },
+    {
+      "text": "Salazar",
+      "start": 52.18,
+      "end": 53.015
+    },
+    {
+      "text": "threw",
+      "start": 53.015,
+      "end": 53.238
+    },
+    {
+      "text": "him",
+      "start": 53.248,
+      "end": 53.393
+    },
+    {
+      "text": "out",
+      "start": 53.403,
+      "end": 53.549
+    },
+    {
+      "text": "of",
+      "start": 53.558,
+      "end": 53.636
+    },
+    {
+      "text": "the",
+      "start": 53.636,
+      "end": 53.782
+    },
+    {
+      "text": "army.",
+      "start": 53.791,
+      "end": 54.034
+    },
+    {
+      "text": "But",
+      "start": 54.21,
+      "end": 54.414
+    },
+    {
+      "text": "his",
+      "start": 54.423,
+      "end": 54.889
+    },
+    {
+      "text": "men",
+      "start": 54.889,
+      "end": 55.083
+    },
+    {
+      "text": "came",
+      "start": 55.162,
+      "end": 55.487
+    },
+    {
+      "text": "home",
+      "start": 55.497,
+      "end": 55.963
+    },
+    {
+      "text": "alive.",
+      "start": 55.963,
+      "end": 56.555
+    }
+  ],
+  "keywords": [
+    "dictator",
+    "fight",
+    "death.",
+    "surrendered",
+    "everything.",
+    "December",
+    "18th,",
+    "1961.",
+    "Goa.",
+    "four",
+    "hundred",
+    "fifty",
+    "Portugal",
+    "fourteen",
+    "troops",
+    "land,",
+    "sea",
+    "air.",
+    "Lisbon,",
+    "Salazar",
+    "order:",
+    "no",
+    "surrender.",
+    "victorious",
+    "dead",
+    "Vassalo",
+    "Silva",
+    "three",
+    "thousand",
+    "ten",
+    "choice.",
+    "19th,",
+    "signs",
+    "free.",
+    "Liberation",
+    "Day.",
+    "threw",
+    "army.",
+    "alive."
+  ],
+  "keywordsAlt": [
+    "ordered",
+    "instead,",
+    "ruled",
+    "waited",
+    "leave.",
+    "border,",
+    "governor",
+    "soldiers,",
+    "men.",
+    "soldiers,",
+    "calls",
+    "home,",
+    "men"
+  ],
+  "cast": {
+    "silva": {
+      "name": "Vassalo e Silva",
+      "role": "GOVERNOR-GENERAL OF GOA",
+      "skin": "#E8C09A",
+      "outfit": "#7A7258",
+      "outfitDark": "#5A5440",
+      "trim": "#C9A86A",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#5A5440",
+      "hair": "short",
+      "hairColor": "#B8B2A0",
+      "beard": "none",
+      "height": 1,
+      "glasses": true
+    },
+    "salazar": {
+      "name": "Antonio Salazar",
+      "role": "DICTATOR OF PORTUGAL",
+      "skin": "#E8C09A",
+      "outfit": "#2A2A33",
+      "outfitDark": "#1A1A22",
+      "trim": "#F4F1EA",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#4A4A4A",
+      "beard": "none",
+      "height": 1
+    },
+    "nehru": {
+      "name": "Jawaharlal Nehru",
+      "role": "PRIME MINISTER",
+      "skin": "#E0B48A",
+      "outfit": "#E8E4DA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C8323A",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#F4F1EA",
+      "hair": "short",
+      "hairColor": "#B8B2A0",
+      "beard": "none",
+      "height": 1
+    },
+    "candeth": {
+      "name": "K P Candeth",
+      "skin": "#B98058",
+      "outfit": "#6B7044",
+      "outfitDark": "#4A4E2E",
+      "trim": "#C9A86A",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#5A6038",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 1,
+      "prop": "none",
+      "role": "MAJOR GENERAL"
+    },
+    "jawan": {
+      "name": "Indian soldier",
+      "skin": "#B98058",
+      "outfit": "#6B7044",
+      "outfitDark": "#4A4E2E",
+      "trim": "#C9A86A",
+      "eyeColor": "#2B2B33",
+      "headgear": "round-helmet",
+      "headgearColor": "#5A6038",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.92,
+      "prop": "rifle"
+    },
+    "ptsol": {
+      "name": "Portuguese soldier",
+      "skin": "#E8C09A",
+      "outfit": "#7A7258",
+      "outfitDark": "#5A5440",
+      "trim": "#C9A86A",
+      "eyeColor": "#2B2B33",
+      "headgear": "round-helmet",
+      "headgearColor": "#5A5440",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.92,
+      "prop": "rifle"
+    },
+    "goan": {
+      "name": "Goan citizen",
+      "skin": "#B98058",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#2F7A3E",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.92
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "His dictator ordered him to fight to the death. He surrendered instead, and lost everything.",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "newspaper",
+          "x": 820,
+          "y": 1060,
+          "scale": 0.45,
+          "variant": "header:ORDER",
+          "text": "NO SURRENDER",
+          "onWord": "ordered",
+          "enter": "pop"
+        },
+        {
+          "kind": "flag",
+          "x": 160,
+          "y": 1000,
+          "variant": "pt",
+          "scale": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "who": "silva",
+          "x": 360,
+          "y": 1330,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "sweat": true,
+              "onWord": "death."
+            },
+            {
+              "expression": "determined",
+              "onWord": "surrendered"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "FIGHT TO THE DEATH",
+        "onWord": "fight",
+        "y": 420
+      },
+      "punch": {
+        "text": "HE SURRENDERED",
+        "onWord": "surrendered",
+        "y": 600
+      },
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -16,
+          "at": 0
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "fight"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "death."
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "everything."
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 7.415,
+      "words": [
+        {
+          "text": "His",
+          "start": 0.146,
+          "end": 0.437
+        },
+        {
+          "text": "dictator",
+          "start": 0.456,
+          "end": 1.233
+        },
+        {
+          "text": "ordered",
+          "start": 1.233,
+          "end": 1.854
+        },
+        {
+          "text": "him",
+          "start": 1.854,
+          "end": 2.087
+        },
+        {
+          "text": "to",
+          "start": 2.087,
+          "end": 2.32
+        },
+        {
+          "text": "fight",
+          "start": 2.32,
+          "end": 2.583
+        },
+        {
+          "text": "to",
+          "start": 2.736,
+          "end": 3.027
+        },
+        {
+          "text": "the",
+          "start": 3.047,
+          "end": 3.27
+        },
+        {
+          "text": "death.",
+          "start": 3.28,
+          "end": 3.658
+        },
+        {
+          "text": "He",
+          "start": 3.829,
+          "end": 4.062
+        },
+        {
+          "text": "surrendered",
+          "start": 4.062,
+          "end": 4.829
+        },
+        {
+          "text": "instead,",
+          "start": 5.072,
+          "end": 5.606
+        },
+        {
+          "text": "and",
+          "start": 5.704,
+          "end": 6.005
+        },
+        {
+          "text": "lost",
+          "start": 6.015,
+          "end": 6.782
+        },
+        {
+          "text": "everything.",
+          "start": 6.791,
+          "end": 7.296
+        }
+      ],
+      "t": {
+        "stamp": 2.32,
+        "punch": 4.062,
+        "react:0:0": 3.28,
+        "react:0:1": 4.062,
+        "obj:0": 1.233
+      }
+    },
+    {
+      "id": "date",
+      "narration": "December 18th, 1961. Goa.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#C9A86A",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "church",
+          "x": 700,
+          "y": 1300,
+          "scale": 0.8
+        },
+        {
+          "kind": "palm",
+          "x": 200,
+          "y": 1320,
+          "scale": 0.8
+        },
+        {
+          "kind": "flag",
+          "x": 960,
+          "y": 1050,
+          "variant": "pt",
+          "scale": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 18TH, 1961",
+          "title": "GOA",
+          "onWord": "December",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "gulls",
+          "gainDb": -18,
+          "at": 0
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -18,
+          "onWord": "1961."
+        }
+      ],
+      "delivery": "normal",
+      "start": 7.415,
+      "end": 11.568000000000001,
+      "words": [
+        {
+          "text": "December",
+          "start": 7.535,
+          "end": 8.224
+        },
+        {
+          "text": "18th,",
+          "start": 8.234,
+          "end": 8.962
+        },
+        {
+          "text": "1961.",
+          "start": 9.166,
+          "end": 10.292
+        },
+        {
+          "text": "Goa.",
+          "start": 10.607,
+          "end": 11.17
+        }
+      ],
+      "t": {
+        "label:0": 7.535
+      }
+    },
+    {
+      "id": "years",
+      "narration": "For four hundred and fifty years, Portugal had ruled it. India had waited fourteen years for them to leave.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#C9A86A",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "church",
+          "x": 780,
+          "y": 1300,
+          "scale": 0.7
+        },
+        {
+          "kind": "flag",
+          "x": 820,
+          "y": 960,
+          "variant": "pt",
+          "scale": 0.45
+        }
+      ],
+      "characters": [
+        {
+          "who": "nehru",
+          "x": 260,
+          "y": 1330,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "fourteen"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "450 YEARS",
+        "onWord": "four",
+        "y": 420
+      },
+      "punch": {
+        "text": "INDIA WAITED 14 YEARS",
+        "onWord": "fourteen",
+        "y": 700
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "four"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "waited"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 11.568000000000001,
+      "end": 19.502,
+      "words": [
+        {
+          "text": "For",
+          "start": 11.688,
+          "end": 11.999
+        },
+        {
+          "text": "four",
+          "start": 11.999,
+          "end": 12.315
+        },
+        {
+          "text": "hundred",
+          "start": 12.343,
+          "end": 12.895
+        },
+        {
+          "text": "and",
+          "start": 12.944,
+          "end": 13.181
+        },
+        {
+          "text": "fifty",
+          "start": 13.201,
+          "end": 13.596
+        },
+        {
+          "text": "years,",
+          "start": 13.63,
+          "end": 14.009
+        },
+        {
+          "text": "Portugal",
+          "start": 14.018,
+          "end": 14.708
+        },
+        {
+          "text": "had",
+          "start": 14.717,
+          "end": 14.863
+        },
+        {
+          "text": "ruled",
+          "start": 14.873,
+          "end": 15.339
+        },
+        {
+          "text": "it.",
+          "start": 15.339,
+          "end": 15.618
+        },
+        {
+          "text": "India",
+          "start": 15.628,
+          "end": 16.152
+        },
+        {
+          "text": "had",
+          "start": 16.172,
+          "end": 16.395
+        },
+        {
+          "text": "waited",
+          "start": 16.405,
+          "end": 16.735
+        },
+        {
+          "text": "fourteen",
+          "start": 16.871,
+          "end": 17.716
+        },
+        {
+          "text": "years",
+          "start": 17.725,
+          "end": 17.929
+        },
+        {
+          "text": "for",
+          "start": 17.958,
+          "end": 18.182
+        },
+        {
+          "text": "them",
+          "start": 18.191,
+          "end": 18.492
+        },
+        {
+          "text": "to",
+          "start": 18.502,
+          "end": 18.793
+        },
+        {
+          "text": "leave.",
+          "start": 18.813,
+          "end": 19.055
+        }
+      ],
+      "t": {
+        "stamp": 11.999,
+        "punch": 16.871,
+        "react:0:0": 16.871
+      }
+    },
+    {
+      "id": "cross",
+      "narration": "Now Indian troops cross the border, by land, sea and air.",
+      "transition": "whip",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "shakeOnWord": "cross"
+      },
+      "objects": [
+        {
+          "kind": "destroyer",
+          "x": 780,
+          "y": 1220,
+          "scale": 0.7,
+          "drift": -40,
+          "onWord": "sea",
+          "enter": "slide-left"
+        },
+        {
+          "kind": "jet",
+          "x": 300,
+          "y": 600,
+          "scale": 0.5,
+          "drift": 120,
+          "onWord": "air.",
+          "enter": "slide-right"
+        },
+        {
+          "kind": "truck",
+          "x": 220,
+          "y": 1320,
+          "scale": 0.6,
+          "drift": 60,
+          "onWord": "land,",
+          "enter": "slide-right"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "jawan",
+          "x": 420,
+          "y": 1350,
+          "rows": 1,
+          "cols": 2,
+          "spacingX": 120,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "determined",
+          "onWord": "land,"
+        }
+      ],
+      "punch": {
+        "text": "LAND, SEA AND AIR",
+        "onWord": "land,",
+        "y": 480
+      },
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -12,
+          "onWord": "troops"
+        },
+        {
+          "sfx": "whoosh",
+          "gainDb": -12,
+          "onWord": "sea"
+        },
+        {
+          "sfx": "plane-drone",
+          "gainDb": -12,
+          "onWord": "air."
+        }
+      ],
+      "delivery": "tense",
+      "start": 19.502,
+      "end": 24.599,
+      "words": [
+        {
+          "text": "Now",
+          "start": 19.622,
+          "end": 20.108
+        },
+        {
+          "text": "Indian",
+          "start": 20.166,
+          "end": 20.671
+        },
+        {
+          "text": "troops",
+          "start": 20.671,
+          "end": 21.069
+        },
+        {
+          "text": "cross",
+          "start": 21.137,
+          "end": 21.545
+        },
+        {
+          "text": "the",
+          "start": 21.603,
+          "end": 21.749
+        },
+        {
+          "text": "border,",
+          "start": 21.758,
+          "end": 22.088
+        },
+        {
+          "text": "by",
+          "start": 22.224,
+          "end": 22.535
+        },
+        {
+          "text": "land,",
+          "start": 22.535,
+          "end": 23.147
+        },
+        {
+          "text": "sea",
+          "start": 23.156,
+          "end": 23.69
+        },
+        {
+          "text": "and",
+          "start": 23.7,
+          "end": 24.001
+        },
+        {
+          "text": "air.",
+          "start": 24.011,
+          "end": 24.283
+        }
+      ],
+      "t": {
+        "punch": 22.535,
+        "obj:0": 23.156,
+        "obj:1": 24.011,
+        "obj:2": 22.535,
+        "shake": 21.137
+      }
+    },
+    {
+      "id": "order",
+      "narration": "In Lisbon, the dictator Salazar sends his governor one order: no surrender. Only victorious soldiers, or dead ones.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          440,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "desk",
+          "x": 620,
+          "y": 1330,
+          "scale": 0.8
+        },
+        {
+          "kind": "flag",
+          "x": 900,
+          "y": 1000,
+          "variant": "pt",
+          "scale": 0.5
+        },
+        {
+          "kind": "newspaper",
+          "x": 640,
+          "y": 1040,
+          "scale": 0.4,
+          "variant": "telegram",
+          "text": "NO SURRENDER",
+          "onWord": "order:",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "salazar",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "angry",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "point",
+              "anger": true,
+              "onWord": "no"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DICTATOR OF PORTUGAL",
+          "title": "SALAZAR",
+          "onWord": "Salazar",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "VICTORIOUS OR DEAD",
+        "onWord": "victorious",
+        "y": 620
+      },
+      "sfx": [
+        {
+          "sfx": "morse",
+          "gainDb": -14,
+          "onWord": "order:"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "no"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "dead"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 24.599,
+      "end": 33.435,
+      "words": [
+        {
+          "text": "In",
+          "start": 24.719,
+          "end": 25.02
+        },
+        {
+          "text": "Lisbon,",
+          "start": 25.03,
+          "end": 25.545
+        },
+        {
+          "text": "the",
+          "start": 25.64,
+          "end": 25.738
+        },
+        {
+          "text": "dictator",
+          "start": 25.738,
+          "end": 26.272
+        },
+        {
+          "text": "Salazar",
+          "start": 26.282,
+          "end": 27.136
+        },
+        {
+          "text": "sends",
+          "start": 27.136,
+          "end": 27.359
+        },
+        {
+          "text": "his",
+          "start": 27.369,
+          "end": 27.515
+        },
+        {
+          "text": "governor",
+          "start": 27.524,
+          "end": 28.058
+        },
+        {
+          "text": "one",
+          "start": 28.068,
+          "end": 28.291
+        },
+        {
+          "text": "order:",
+          "start": 28.301,
+          "end": 28.718
+        },
+        {
+          "text": "no",
+          "start": 28.899,
+          "end": 29.287
+        },
+        {
+          "text": "surrender.",
+          "start": 29.287,
+          "end": 30.016
+        },
+        {
+          "text": "Only",
+          "start": 30.274,
+          "end": 30.575
+        },
+        {
+          "text": "victorious",
+          "start": 30.584,
+          "end": 31.429
+        },
+        {
+          "text": "soldiers,",
+          "start": 31.439,
+          "end": 31.963
+        },
+        {
+          "text": "or",
+          "start": 32.059,
+          "end": 32.252
+        },
+        {
+          "text": "dead",
+          "start": 32.262,
+          "end": 32.786
+        },
+        {
+          "text": "ones.",
+          "start": 32.806,
+          "end": 33.039
+        }
+      ],
+      "t": {
+        "label:0": 26.282,
+        "punch": 30.584,
+        "react:0:0": 28.899,
+        "obj:2": 28.301
+      }
+    },
+    {
+      "id": "numbers",
+      "narration": "Governor Vassalo e Silva has about three thousand men. India has ten times more.",
+      "transition": "cut",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#C9A86A",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12
+      },
+      "crowds": [
+        {
+          "who": "ptsol",
+          "x": 120,
+          "y": 1350,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 110,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "terrified",
+          "onWord": "three"
+        },
+        {
+          "who": "jawan",
+          "x": 600,
+          "y": 1340,
+          "rows": 2,
+          "cols": 4,
+          "spacingX": 110,
+          "spacingY": 70,
+          "scale": 0.55,
+          "facing": "left",
+          "expression": "determined",
+          "onWord": "ten"
+        }
+      ],
+      "characters": [
+        {
+          "who": "silva",
+          "x": 330,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "sweat": true,
+              "onWord": "ten"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "GOVERNOR-GENERAL",
+          "title": "VASSALO E SILVA",
+          "onWord": "Governor",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "stamp": {
+        "text": "3,000",
+        "onWord": "three",
+        "y": 640
+      },
+      "punch": {
+        "text": "10 TIMES MORE",
+        "onWord": "ten",
+        "y": 760
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "three"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "ten"
+        },
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -14,
+          "onWord": "India"
+        }
+      ],
+      "delivery": "tense",
+      "start": 33.435,
+      "end": 39.78,
+      "words": [
+        {
+          "text": "Governor",
+          "start": 33.555,
+          "end": 34.012
+        },
+        {
+          "text": "Vassalo",
+          "start": 34.012,
+          "end": 34.707
+        },
+        {
+          "text": "e",
+          "start": 34.768,
+          "end": 34.867
+        },
+        {
+          "text": "Silva",
+          "start": 34.876,
+          "end": 35.41
+        },
+        {
+          "text": "has",
+          "start": 35.419,
+          "end": 35.565
+        },
+        {
+          "text": "about",
+          "start": 35.575,
+          "end": 35.711
+        },
+        {
+          "text": "three",
+          "start": 35.711,
+          "end": 36.13
+        },
+        {
+          "text": "thousand",
+          "start": 36.166,
+          "end": 36.837
+        },
+        {
+          "text": "men.",
+          "start": 36.895,
+          "end": 37.167
+        },
+        {
+          "text": "India",
+          "start": 37.366,
+          "end": 37.881
+        },
+        {
+          "text": "has",
+          "start": 37.999,
+          "end": 38.222
+        },
+        {
+          "text": "ten",
+          "start": 38.232,
+          "end": 38.921
+        },
+        {
+          "text": "times",
+          "start": 38.931,
+          "end": 39.533
+        },
+        {
+          "text": "more.",
+          "start": 39.552,
+          "end": 39.737
+        }
+      ],
+      "t": {
+        "label:0": 33.555,
+        "stamp": 35.711,
+        "punch": 38.232,
+        "react:0:0": 38.232
+      }
+    },
+    {
+      "id": "choice",
+      "narration": "He looks at his soldiers, and makes a choice.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.16,
+        "focus": [
+          420,
+          1050
+        ]
+      },
+      "crowds": [
+        {
+          "who": "ptsol",
+          "x": 620,
+          "y": 1350,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 130,
+          "scale": 0.6,
+          "facing": "left",
+          "expression": "terrified"
+        }
+      ],
+      "characters": [
+        {
+          "who": "silva",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "choice."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "A CHOICE",
+        "onWord": "choice.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "looks"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "choice."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.3,
+      "start": 39.78,
+      "end": 43.132000000000005,
+      "words": [
+        {
+          "text": "He",
+          "start": 39.9,
+          "end": 40.103
+        },
+        {
+          "text": "looks",
+          "start": 40.113,
+          "end": 40.491
+        },
+        {
+          "text": "at",
+          "start": 40.501,
+          "end": 40.647
+        },
+        {
+          "text": "his",
+          "start": 40.656,
+          "end": 40.889
+        },
+        {
+          "text": "soldiers,",
+          "start": 40.889,
+          "end": 41.394
+        },
+        {
+          "text": "and",
+          "start": 41.485,
+          "end": 41.74
+        },
+        {
+          "text": "makes",
+          "start": 41.75,
+          "end": 42.128
+        },
+        {
+          "text": "a",
+          "start": 42.138,
+          "end": 42.439
+        },
+        {
+          "text": "choice.",
+          "start": 42.449,
+          "end": 42.779
+        }
+      ],
+      "t": {
+        "punch": 42.449,
+        "react:0:0": 42.449
+      }
+    },
+    {
+      "id": "sign",
+      "narration": "On December 19th, he signs the surrender.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "signtable",
+          "x": 540,
+          "y": 1340,
+          "scale": 0.8,
+          "fireOnWord": "surrender.",
+          "text": "INSTRUMENT OF SURRENDER"
+        }
+      ],
+      "characters": [
+        {
+          "who": "silva",
+          "x": 220,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "signs"
+            }
+          ]
+        },
+        {
+          "who": "candeth",
+          "x": 880,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "determined"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE NEXT DAY",
+          "title": "DECEMBER 19TH",
+          "onWord": "December",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "gainDb": -12,
+          "onWord": "signs"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "surrender."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 43.132000000000005,
+      "end": 46.738,
+      "words": [
+        {
+          "text": "On",
+          "start": 43.252,
+          "end": 43.563
+        },
+        {
+          "text": "December",
+          "start": 43.563,
+          "end": 44.097
+        },
+        {
+          "text": "19th,",
+          "start": 44.107,
+          "end": 44.757
+        },
+        {
+          "text": "he",
+          "start": 44.847,
+          "end": 45.042
+        },
+        {
+          "text": "signs",
+          "start": 45.051,
+          "end": 45.595
+        },
+        {
+          "text": "the",
+          "start": 45.595,
+          "end": 45.741
+        },
+        {
+          "text": "surrender.",
+          "start": 45.75,
+          "end": 46.352
+        }
+      ],
+      "t": {
+        "label:0": 43.563,
+        "react:0:0": 45.051,
+        "fire:0": 45.75
+      }
+    },
+    {
+      "id": "free",
+      "narration": "Goa is free. India calls it Goa Liberation Day.",
+      "transition": "whiteout",
+      "background": {
+        "kind": "sky",
+        "color": "#CFE2EA",
+        "ground": "#C9A86A",
+        "dressing": [
+          "birds"
+        ]
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "church",
+          "x": 780,
+          "y": 1300,
+          "scale": 0.7
+        },
+        {
+          "kind": "flag",
+          "x": 320,
+          "y": 1000,
+          "variant": "india",
+          "scale": 0.8,
+          "onWord": "free.",
+          "enter": "rise"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "goan",
+          "x": 120,
+          "y": 1350,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 120,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "happy",
+          "onWord": "free."
+        },
+        {
+          "who": "goan",
+          "x": 720,
+          "y": 1350,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 120,
+          "scale": 0.55,
+          "facing": "left",
+          "expression": "happy",
+          "onWord": "free."
+        }
+      ],
+      "punch": {
+        "text": "GOA LIBERATION DAY",
+        "onWord": "Liberation",
+        "y": 460
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -10,
+          "onWord": "free."
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "Liberation"
+        }
+      ],
+      "delivery": "normal",
+      "start": 46.738,
+      "end": 51.249,
+      "words": [
+        {
+          "text": "Goa",
+          "start": 46.858,
+          "end": 47.441
+        },
+        {
+          "text": "is",
+          "start": 47.566,
+          "end": 47.76
+        },
+        {
+          "text": "free.",
+          "start": 47.877,
+          "end": 48.352
+        },
+        {
+          "text": "India",
+          "start": 48.55,
+          "end": 49.046
+        },
+        {
+          "text": "calls",
+          "start": 49.094,
+          "end": 49.317
+        },
+        {
+          "text": "it",
+          "start": 49.327,
+          "end": 49.453
+        },
+        {
+          "text": "Goa",
+          "start": 49.483,
+          "end": 50.017
+        },
+        {
+          "text": "Liberation",
+          "start": 50.026,
+          "end": 50.716
+        },
+        {
+          "text": "Day.",
+          "start": 50.725,
+          "end": 50.91
+        }
+      ],
+      "t": {
+        "punch": 50.026,
+        "obj:1": 47.877
+      }
+    },
+    {
+      "id": "home",
+      "narration": "Back home, Salazar threw him out of the army. But his men came home alive.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#B8C2CA",
+        "ground": "#9AA08A",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ship",
+          "x": 820,
+          "y": 1200,
+          "scale": 0.6,
+          "onWord": "men",
+          "enter": "slide-left"
+        }
+      ],
+      "characters": [
+        {
+          "who": "silva",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "threw"
+            },
+            {
+              "expression": "relieved",
+              "onWord": "alive."
+            }
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "who": "ptsol",
+          "x": 600,
+          "y": 1360,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 120,
+          "scale": 0.5,
+          "facing": "left",
+          "expression": "sad",
+          "onWord": "men"
+        }
+      ],
+      "stamp": {
+        "text": "THREW HIM OUT",
+        "onWord": "threw",
+        "y": 420
+      },
+      "punch": {
+        "text": "THEY CAME HOME ALIVE",
+        "onWord": "alive.",
+        "y": 760
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "threw"
+        },
+        {
+          "sfx": "gulls",
+          "gainDb": -20,
+          "onWord": "men"
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -16,
+          "onWord": "alive."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.249,
+      "end": 57.46666666666667,
+      "words": [
+        {
+          "text": "Back",
+          "start": 51.369,
+          "end": 51.835
+        },
+        {
+          "text": "home,",
+          "start": 51.835,
+          "end": 52.087
+        },
+        {
+          "text": "Salazar",
+          "start": 52.18,
+          "end": 53.015
+        },
+        {
+          "text": "threw",
+          "start": 53.015,
+          "end": 53.238
+        },
+        {
+          "text": "him",
+          "start": 53.248,
+          "end": 53.393
+        },
+        {
+          "text": "out",
+          "start": 53.403,
+          "end": 53.549
+        },
+        {
+          "text": "of",
+          "start": 53.558,
+          "end": 53.636
+        },
+        {
+          "text": "the",
+          "start": 53.636,
+          "end": 53.782
+        },
+        {
+          "text": "army.",
+          "start": 53.791,
+          "end": 54.034
+        },
+        {
+          "text": "But",
+          "start": 54.21,
+          "end": 54.414
+        },
+        {
+          "text": "his",
+          "start": 54.423,
+          "end": 54.889
+        },
+        {
+          "text": "men",
+          "start": 54.889,
+          "end": 55.083
+        },
+        {
+          "text": "came",
+          "start": 55.162,
+          "end": 55.487
+        },
+        {
+          "text": "home",
+          "start": 55.497,
+          "end": 55.963
+        },
+        {
+          "text": "alive.",
+          "start": 55.963,
+          "end": 56.555
+        }
+      ],
+      "t": {
+        "stamp": 53.015,
+        "punch": 55.963,
+        "react:0:0": 53.015,
+        "react:0:1": 55.963,
+        "obj:0": 54.889
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "tension-drone",
+      "at": 0,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 2.32,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 3.28,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 6.791,
+      "gainDb": -12
+    },
+    {
+      "file": "gulls",
+      "at": 7.415,
+      "gainDb": -18
+    },
+    {
+      "file": "riser-short",
+      "at": 9.166,
+      "gainDb": -18
+    },
+    {
+      "file": "stamp",
+      "at": 11.999,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 16.405,
+      "gainDb": -14
+    },
+    {
+      "file": "footsteps-march",
+      "at": 20.671,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh",
+      "at": 23.156,
+      "gainDb": -12
+    },
+    {
+      "file": "plane-drone",
+      "at": 24.011,
+      "gainDb": -12
+    },
+    {
+      "file": "morse",
+      "at": 28.301,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 28.899,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 32.262,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 35.711,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps-march",
+      "at": 37.366,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 38.232,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 40.113,
+      "gainDb": -10
+    },
+    {
+      "file": "heartbeat",
+      "at": 42.449,
+      "gainDb": -10
+    },
+    {
+      "file": "scribble",
+      "at": 45.051,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 45.75,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 47.877,
+      "gainDb": -10
+    },
+    {
+      "file": "ding",
+      "at": 50.026,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 53.015,
+      "gainDb": -12
+    },
+    {
+      "file": "gulls",
+      "at": 54.889,
+      "gainDb": -20
+    },
+    {
+      "file": "riser-short",
+      "at": 55.963,
+      "gainDb": -16
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "tension-drone",
+      "from": "hook",
+      "to": "date",
+      "gainDb": -19,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 11.568000000000001
+    },
+    {
+      "track": "somber",
+      "from": "years",
+      "to": "years",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 11.568000000000001,
+      "end": 19.502
+    },
+    {
+      "track": "battle",
+      "from": "cross",
+      "to": "cross",
+      "gainDb": -21,
+      "fadeIn": 0.1,
+      "fadeOut": 0.3,
+      "start": 19.502,
+      "end": 24.599
+    },
+    {
+      "track": "epic-tension",
+      "from": "order",
+      "to": "choice",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 24.599,
+      "end": 43.132000000000005
+    },
+    {
+      "track": "triumph",
+      "from": "sign",
+      "to": "free",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 43.132000000000005,
+      "end": 51.249
+    },
+    {
+      "track": "tender",
+      "from": "home",
+      "to": "home",
+      "gainDb": -20,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 51.249,
+      "end": 57.46666666666667
+    }
+  ],
+  "audio": "reels/goa/mix.wav",
+  "showSafeArea": false
+}

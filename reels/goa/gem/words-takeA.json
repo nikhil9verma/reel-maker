@@ -1,0 +1,611 @@
+{
+ "words": [
+  {
+   "text": "His",
+   "start": 0.24,
+   "end": 0.54
+  },
+  {
+   "text": "dictator",
+   "start": 0.56,
+   "end": 1.36
+  },
+  {
+   "text": "ordered",
+   "start": 1.36,
+   "end": 2.0
+  },
+  {
+   "text": "him",
+   "start": 2.0,
+   "end": 2.24
+  },
+  {
+   "text": "to",
+   "start": 2.24,
+   "end": 2.48
+  },
+  {
+   "text": "fight",
+   "start": 2.48,
+   "end": 2.75
+  },
+  {
+   "text": "to",
+   "start": 2.96,
+   "end": 3.26
+  },
+  {
+   "text": "the",
+   "start": 3.28,
+   "end": 3.51
+  },
+  {
+   "text": "death.",
+   "start": 3.52,
+   "end": 3.91
+  },
+  {
+   "text": "He",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "text": "surrendered",
+   "start": 4.88,
+   "end": 5.67
+  },
+  {
+   "text": "instead,",
+   "start": 5.92,
+   "end": 6.47
+  },
+  {
+   "text": "and",
+   "start": 7.04,
+   "end": 7.35
+  },
+  {
+   "text": "lost",
+   "start": 7.36,
+   "end": 8.15
+  },
+  {
+   "text": "everything.",
+   "start": 8.16,
+   "end": 8.68
+  },
+  {
+   "text": "December",
+   "start": 10.32,
+   "end": 11.03
+  },
+  {
+   "text": "18th,",
+   "start": 11.04,
+   "end": 11.79
+  },
+  {
+   "text": "1961.",
+   "start": 12.0,
+   "end": 13.16
+  },
+  {
+   "text": "Goa.",
+   "start": 13.92,
+   "end": 14.5
+  },
+  {
+   "text": "For",
+   "start": 15.76,
+   "end": 16.08
+  },
+  {
+   "text": "four",
+   "start": 16.08,
+   "end": 16.405
+  },
+  {
+   "text": "hundred",
+   "start": 16.434,
+   "end": 17.003
+  },
+  {
+   "text": "and",
+   "start": 17.053,
+   "end": 17.297
+  },
+  {
+   "text": "fifty",
+   "start": 17.318,
+   "end": 17.725
+  },
+  {
+   "text": "years,",
+   "start": 17.76,
+   "end": 18.15
+  },
+  {
+   "text": "Portugal",
+   "start": 18.16,
+   "end": 18.87
+  },
+  {
+   "text": "had",
+   "start": 18.88,
+   "end": 19.03
+  },
+  {
+   "text": "ruled",
+   "start": 19.04,
+   "end": 19.52
+  },
+  {
+   "text": "it.",
+   "start": 19.52,
+   "end": 20.07
+  },
+  {
+   "text": "India",
+   "start": 20.08,
+   "end": 20.62
+  },
+  {
+   "text": "had",
+   "start": 20.64,
+   "end": 20.87
+  },
+  {
+   "text": "waited",
+   "start": 20.88,
+   "end": 21.22
+  },
+  {
+   "text": "fourteen",
+   "start": 21.36,
+   "end": 22.23
+  },
+  {
+   "text": "years",
+   "start": 22.24,
+   "end": 22.45
+  },
+  {
+   "text": "for",
+   "start": 22.48,
+   "end": 22.71
+  },
+  {
+   "text": "them",
+   "start": 22.72,
+   "end": 23.03
+  },
+  {
+   "text": "to",
+   "start": 23.04,
+   "end": 23.34
+  },
+  {
+   "text": "leave.",
+   "start": 23.36,
+   "end": 23.61
+  },
+  {
+   "text": "Now",
+   "start": 24.88,
+   "end": 25.38
+  },
+  {
+   "text": "Indian",
+   "start": 25.44,
+   "end": 26.0
+  },
+  {
+   "text": "troops",
+   "start": 26.0,
+   "end": 26.41
+  },
+  {
+   "text": "cross",
+   "start": 26.48,
+   "end": 26.9
+  },
+  {
+   "text": "the",
+   "start": 26.96,
+   "end": 27.11
+  },
+  {
+   "text": "border,",
+   "start": 27.12,
+   "end": 27.46
+  },
+  {
+   "text": "by",
+   "start": 27.6,
+   "end": 27.92
+  },
+  {
+   "text": "land,",
+   "start": 27.92,
+   "end": 28.55
+  },
+  {
+   "text": "sea",
+   "start": 28.56,
+   "end": 29.11
+  },
+  {
+   "text": "and",
+   "start": 29.12,
+   "end": 29.43
+  },
+  {
+   "text": "air.",
+   "start": 29.44,
+   "end": 29.72
+  },
+  {
+   "text": "In",
+   "start": 30.64,
+   "end": 30.95
+  },
+  {
+   "text": "Lisbon,",
+   "start": 30.96,
+   "end": 31.49
+  },
+  {
+   "text": "the",
+   "start": 31.6,
+   "end": 31.76
+  },
+  {
+   "text": "dictator",
+   "start": 31.76,
+   "end": 32.31
+  },
+  {
+   "text": "Salazar",
+   "start": 32.32,
+   "end": 33.2
+  },
+  {
+   "text": "sends",
+   "start": 33.2,
+   "end": 33.43
+  },
+  {
+   "text": "his",
+   "start": 33.44,
+   "end": 33.59
+  },
+  {
+   "text": "governor",
+   "start": 33.6,
+   "end": 34.15
+  },
+  {
+   "text": "one",
+   "start": 34.16,
+   "end": 34.39
+  },
+  {
+   "text": "order:",
+   "start": 34.4,
+   "end": 34.83
+  },
+  {
+   "text": "no",
+   "start": 35.6,
+   "end": 36.0
+  },
+  {
+   "text": "surrender.",
+   "start": 36.0,
+   "end": 36.75
+  },
+  {
+   "text": "Only",
+   "start": 37.6,
+   "end": 37.91
+  },
+  {
+   "text": "victorious",
+   "start": 37.92,
+   "end": 38.79
+  },
+  {
+   "text": "soldiers,",
+   "start": 38.8,
+   "end": 39.34
+  },
+  {
+   "text": "or",
+   "start": 39.76,
+   "end": 40.07
+  },
+  {
+   "text": "dead",
+   "start": 40.08,
+   "end": 40.62
+  },
+  {
+   "text": "ones.",
+   "start": 40.64,
+   "end": 40.88
+  },
+  {
+   "text": "Governor",
+   "start": 42.16,
+   "end": 42.63
+  },
+  {
+   "text": "Vassalo",
+   "start": 42.63,
+   "end": 43.346
+  },
+  {
+   "text": "e",
+   "start": 43.409,
+   "end": 43.511
+  },
+  {
+   "text": "Silva",
+   "start": 43.52,
+   "end": 44.07
+  },
+  {
+   "text": "has",
+   "start": 44.08,
+   "end": 44.23
+  },
+  {
+   "text": "about",
+   "start": 44.24,
+   "end": 44.38
+  },
+  {
+   "text": "three",
+   "start": 44.38,
+   "end": 44.812
+  },
+  {
+   "text": "thousand",
+   "start": 44.849,
+   "end": 45.54
+  },
+  {
+   "text": "men.",
+   "start": 45.6,
+   "end": 45.88
+  },
+  {
+   "text": "India",
+   "start": 46.56,
+   "end": 47.09
+  },
+  {
+   "text": "has",
+   "start": 47.52,
+   "end": 47.75
+  },
+  {
+   "text": "ten",
+   "start": 47.76,
+   "end": 48.47
+  },
+  {
+   "text": "times",
+   "start": 48.48,
+   "end": 49.1
+  },
+  {
+   "text": "more.",
+   "start": 49.12,
+   "end": 49.31
+  },
+  {
+   "text": "He",
+   "start": 50.32,
+   "end": 50.55
+  },
+  {
+   "text": "looks",
+   "start": 50.56,
+   "end": 50.95
+  },
+  {
+   "text": "at",
+   "start": 50.96,
+   "end": 51.11
+  },
+  {
+   "text": "his",
+   "start": 51.12,
+   "end": 51.36
+  },
+  {
+   "text": "soldiers,",
+   "start": 51.36,
+   "end": 51.88
+  },
+  {
+   "text": "and",
+   "start": 52.4,
+   "end": 52.87
+  },
+  {
+   "text": "makes",
+   "start": 52.88,
+   "end": 53.27
+  },
+  {
+   "text": "a",
+   "start": 53.28,
+   "end": 53.59
+  },
+  {
+   "text": "choice.",
+   "start": 53.6,
+   "end": 53.94
+  },
+  {
+   "text": "On",
+   "start": 55.2,
+   "end": 55.52
+  },
+  {
+   "text": "December",
+   "start": 55.52,
+   "end": 56.07
+  },
+  {
+   "text": "19th,",
+   "start": 56.08,
+   "end": 56.75
+  },
+  {
+   "text": "he",
+   "start": 57.2,
+   "end": 57.43
+  },
+  {
+   "text": "signs",
+   "start": 57.44,
+   "end": 58.0
+  },
+  {
+   "text": "the",
+   "start": 58.0,
+   "end": 58.15
+  },
+  {
+   "text": "surrender.",
+   "start": 58.16,
+   "end": 58.78
+  },
+  {
+   "text": "Goa",
+   "start": 59.92,
+   "end": 60.52
+  },
+  {
+   "text": "is",
+   "start": 60.88,
+   "end": 61.08
+  },
+  {
+   "text": "free.",
+   "start": 61.2,
+   "end": 61.69
+  },
+  {
+   "text": "India",
+   "start": 62.4,
+   "end": 62.91
+  },
+  {
+   "text": "calls",
+   "start": 62.96,
+   "end": 63.19
+  },
+  {
+   "text": "it",
+   "start": 63.2,
+   "end": 63.33
+  },
+  {
+   "text": "Goa",
+   "start": 63.36,
+   "end": 63.91
+  },
+  {
+   "text": "Liberation",
+   "start": 63.92,
+   "end": 64.63
+  },
+  {
+   "text": "Day.",
+   "start": 64.64,
+   "end": 64.83
+  },
+  {
+   "text": "Back",
+   "start": 65.92,
+   "end": 66.4
+  },
+  {
+   "text": "home,",
+   "start": 66.4,
+   "end": 66.66
+  },
+  {
+   "text": "Salazar",
+   "start": 67.2,
+   "end": 68.08
+  },
+  {
+   "text": "threw",
+   "start": 68.08,
+   "end": 68.31
+  },
+  {
+   "text": "him",
+   "start": 68.32,
+   "end": 68.47
+  },
+  {
+   "text": "out",
+   "start": 68.48,
+   "end": 68.63
+  },
+  {
+   "text": "of",
+   "start": 68.64,
+   "end": 68.72
+  },
+  {
+   "text": "the",
+   "start": 68.72,
+   "end": 68.87
+  },
+  {
+   "text": "army.",
+   "start": 68.88,
+   "end": 69.13
+  },
+  {
+   "text": "But",
+   "start": 70.32,
+   "end": 70.55
+  },
+  {
+   "text": "his",
+   "start": 70.56,
+   "end": 71.04
+  },
+  {
+   "text": "men",
+   "start": 71.04,
+   "end": 71.24
+  },
+  {
+   "text": "came",
+   "start": 72.08,
+   "end": 72.55
+  },
+  {
+   "text": "home",
+   "start": 72.56,
+   "end": 73.04
+  },
+  {
+   "text": "alive.",
+   "start": 73.04,
+   "end": 73.65
+  }
+ ],
+ "heard": "His dictator ordered him to fight to the death. He surrendered instead and lost everything. December 18th, 1961. Goa. For 450 years, Portugal had ruled it. India had waited 14 years for them to leave. Now, Indian troops cross the border by land, sea, and air. In Lisbon, the dictator Salazar sends his governor one order. No surrender. Only victorious soldiers or dead ones. Governor Vassalowi Silva has about 3,000 men. India has 10 times more. He looks at his soldiers and makes a choice. On December 19th, he signs the surrender. Goa is free. India calls it Goa Liberation Day. Back home, Salazar threw him out of the army. But his men came home alive.",
+ "missed": 8
+}

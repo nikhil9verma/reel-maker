@@ -1,0 +1,967 @@
+{
+ "id": "amendment",
+ "title": "13th Amendment, 1865: the hidden exception",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "America",
+  "ended",
+  "slavery",
+  "one",
+  "sentence.",
+  "hidden",
+  "exception.",
+  "December",
+  "18th,",
+  "1865.",
+  "Thirteenth",
+  "Amendment",
+  "Constitution.",
+  "Four",
+  "million",
+  "free.",
+  "read",
+  "words",
+  "carefully.",
+  "except",
+  "punishment",
+  "crime.",
+  "Southern",
+  "gap",
+  "once.",
+  "new",
+  "laws.",
+  "no",
+  "job",
+  "crime.",
+  "loitering.",
+  "arrested",
+  "thousands.",
+  "rent",
+  "prisoners",
+  "farms",
+  "mines.",
+  "convict",
+  "leasing.",
+  "slavery",
+  "another",
+  "name.",
+  "Alabama",
+  "1928.",
+  "still",
+  "Constitution",
+  "today."
+ ],
+ "keywordsAlt": [
+  "enslaved",
+  "banned,",
+  "states",
+  "pass",
+  "Freed",
+  "men",
+  "same",
+  "called",
+  "words,"
+ ],
+ "score": [
+  {
+   "track": "spy-pulse",
+   "from": "hook",
+   "to": "date",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tender",
+   "from": "free",
+   "to": "free",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tension-drone",
+   "from": "words",
+   "to": "arrested",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "requiem",
+   "from": "leased",
+   "to": "alabama",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "somber",
+   "from": "today",
+   "to": "today",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "freedman": {
+   "name": "Freedman",
+   "skin": "#6E4A32",
+   "outfit": "#C9B88A",
+   "outfitDark": "#8A7A5A",
+   "trim": "#5A4A3A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#1A1620",
+   "beard": "stubble",
+   "height": 0.96
+  },
+  "freed": {
+   "name": "Freedman",
+   "skin": "#6E4A32",
+   "outfit": "#C9B88A",
+   "outfitDark": "#8A7A5A",
+   "trim": "#5A4A3A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#1A1620",
+   "beard": "stubble",
+   "height": 0.96
+  },
+  "freedwoman": {
+   "name": "Freedwoman",
+   "skin": "#6E4A32",
+   "outfit": "#8A5A7A",
+   "outfitDark": "#6A3A5A",
+   "trim": "#5A4A3A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.96
+  },
+  "planter": {
+   "name": "Planter",
+   "skin": "#E8C09A",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#2A2A33",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#E8E4DA",
+   "hair": "short",
+   "hairColor": "#9A9488",
+   "beard": "short",
+   "height": 1.0,
+   "girth": 1.1
+  },
+  "planter2": {
+   "name": "Lawmaker",
+   "skin": "#E8C09A",
+   "outfit": "#2A2A33",
+   "outfitDark": "#1A1A22",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#1A1A22",
+   "hair": "short",
+   "hairColor": "#4A4A4A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "sheriff": {
+   "name": "Sheriff",
+   "skin": "#E8C09A",
+   "outfit": "#8A6A4A",
+   "outfitDark": "#5A4A3A",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#5A4A3A",
+   "hair": "short",
+   "hairColor": "#4A3A2A",
+   "beard": "mustache",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "America ended slavery with one sentence. But that sentence had a hidden exception.",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "proclamation",
+     "x": 600,
+     "y": 1400,
+     "scale": 0.85,
+     "text": "NEITHER SLAVERY NOR..."
+    }
+   ],
+   "characters": [
+    {
+     "who": "freedman",
+     "x": 220,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "exception."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "ONE SENTENCE",
+    "onWord": "one",
+    "y": 380
+   },
+   "punch": {
+    "text": "A HIDDEN EXCEPTION",
+    "onWord": "hidden",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "sentence."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "But"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "exception."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "December 18th, 1865. The Thirteenth Amendment becomes part of the Constitution.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#B9B2A0",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "capitol",
+     "x": 540,
+     "y": 1260,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 900,
+     "y": 1000,
+     "variant": "us",
+     "scale": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 18TH, 1865",
+     "title": "THE THIRTEENTH AMENDMENT",
+     "onWord": "December",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "1865."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Constitution."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "free",
+   "narration": "Four million enslaved people are now free.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#D8CFB8",
+    "ground": "#9A8A5A",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "chains",
+     "x": 540,
+     "y": 900,
+     "scale": 0.6,
+     "onWord": "free.",
+     "enter": "drop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "freed",
+     "x": 110,
+     "y": 1350,
+     "rows": 2,
+     "cols": 4,
+     "spacingX": 130,
+     "spacingY": 80,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "free."
+    }
+   ],
+   "characters": [
+    {
+     "who": "freedwoman",
+     "x": 820,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "tears": true,
+       "onWord": "free."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "FOUR MILLION FREE",
+    "onWord": "Four",
+    "y": 430
+   },
+   "sfx": [
+    {
+     "sfx": "chain-clank",
+     "gainDb": -10,
+     "onWord": "free."
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -12,
+     "onWord": "free."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "words",
+   "narration": "But read the words carefully. Slavery is banned, except as a punishment for crime.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "proclamation",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.2,
+     "text": "EXCEPT FOR CRIME",
+     "onWord": "except",
+     "enter": "pop"
+    },
+    {
+     "kind": "chains",
+     "x": 180,
+     "y": 1380,
+     "scale": 0.45,
+     "onWord": "crime.",
+     "enter": "drop"
+    }
+   ],
+   "punch": {
+    "text": "EXCEPT AS A PUNISHMENT FOR CRIME",
+    "onWord": "except",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "read"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "except"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "gap",
+   "narration": "Southern states see the gap at once.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.9
+    },
+    {
+     "kind": "proclamation",
+     "x": 540,
+     "y": 1050,
+     "scale": 0.5,
+     "text": "EXCEPT AS A PUNISHMENT"
+    }
+   ],
+   "characters": [
+    {
+     "who": "planter",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "sly",
+       "pose": "point",
+       "onWord": "gap"
+      }
+     ]
+    },
+    {
+     "who": "planter2",
+     "x": 860,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "sly",
+       "onWord": "once."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "THE GAP",
+    "onWord": "gap",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -14,
+     "onWord": "gap"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "laws",
+   "narration": "They pass new laws. Having no job is a crime. So is loitering.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 780,
+     "y": 1060,
+     "scale": 0.45,
+     "variant": "header:NEW LAW",
+     "text": "NO JOB = CRIME"
+    }
+   ],
+   "characters": [
+    {
+     "who": "freedman",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "crime."
+      },
+      {
+       "expression": "terrified",
+       "onWord": "loitering."
+      }
+     ]
+    },
+    {
+     "who": "sheriff",
+     "x": 900,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "loitering."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "NO JOB = CRIME",
+    "onWord": "job",
+    "y": 420
+   },
+   "punch": {
+    "text": "LOITERING = CRIME",
+    "onWord": "loitering.",
+    "y": 580
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "job"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "loitering."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "arrested",
+   "narration": "Freed men are arrested by the thousands.",
+   "transition": "cut",
+   "background": {
+    "kind": "cell"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "arrested"
+   },
+   "objects": [
+    {
+     "kind": "chains",
+     "x": 200,
+     "y": 1100,
+     "scale": 0.6
+    },
+    {
+     "kind": "chains",
+     "x": 880,
+     "y": 1100,
+     "scale": 0.6
+    }
+   ],
+   "crowds": [
+    {
+     "who": "freed",
+     "x": 260,
+     "y": 1350,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 150,
+     "scale": 0.65,
+     "facing": "right",
+     "expression": "terrified",
+     "onWord": "arrested"
+    }
+   ],
+   "stamp": {
+    "text": "BY THE THOUSANDS",
+    "onWord": "thousands.",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "cell-door",
+     "gainDb": -8,
+     "onWord": "arrested"
+    },
+    {
+     "sfx": "chain-clank",
+     "gainDb": -10,
+     "onWord": "thousands."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "leased",
+   "narration": "Then the states rent the prisoners out, to the same farms and mines.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#D8CFB8",
+    "ground": "#9A8A5A",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "wheat",
+     "x": 540,
+     "y": 1260,
+     "scale": 1.0
+    },
+    {
+     "kind": "cart",
+     "x": 820,
+     "y": 1330,
+     "scale": 0.6
+    },
+    {
+     "kind": "cash",
+     "x": 300,
+     "y": 900,
+     "scale": 0.5,
+     "onWord": "rent",
+     "enter": "pop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "freed",
+     "x": 140,
+     "y": 1360,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 130,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "exhausted",
+     "walk": true
+    }
+   ],
+   "characters": [
+    {
+     "who": "planter",
+     "x": 900,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "sly",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-crossed",
+       "onWord": "farms"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "RENTED OUT",
+    "onWord": "rent",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -12,
+     "onWord": "rent"
+    },
+    {
+     "sfx": "chain-clank",
+     "gainDb": -12,
+     "onWord": "farms"
+    },
+    {
+     "sfx": "footsteps",
+     "gainDb": -14,
+     "onWord": "mines."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "name",
+   "narration": "It was called convict leasing. Some called it slavery by another name.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "chains",
+     "x": 540,
+     "y": 960,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "freedman",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "grief",
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "slavery"
+      }
+     ]
+    },
+    {
+     "who": "freedwoman",
+     "x": 780,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "grief"
+    }
+   ],
+   "stamp": {
+    "text": "CONVICT LEASING",
+    "onWord": "convict",
+    "y": 420
+   },
+   "punch": {
+    "text": "SLAVERY BY ANOTHER NAME",
+    "onWord": "slavery",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "convict"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "name."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "alabama",
+   "narration": "Alabama ended it only in 1928.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#C9C3AE",
+    "ground": "#9A8A5A",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 540,
+     "y": 1080,
+     "scale": 0.55,
+     "variant": "header:ALABAMA",
+     "text": "CONVICT LEASE ENDS",
+     "onWord": "ended",
+     "enter": "pop"
+    },
+    {
+     "kind": "chains",
+     "x": 200,
+     "y": 1250,
+     "scale": 0.5
+    },
+    {
+     "kind": "flag",
+     "x": 300,
+     "y": 1000,
+     "variant": "us",
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "freedman",
+     "x": 820,
+     "y": 1330,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "1928."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE LAST STATE",
+     "title": "ALABAMA, 1928",
+     "onWord": "Alabama",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "1928."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "today",
+   "narration": "And those words, except as a punishment for crime, are still in the Constitution today.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "proclamation",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.2,
+     "text": "EXCEPT FOR CRIME"
+    },
+    {
+     "kind": "chains",
+     "x": 180,
+     "y": 1350,
+     "scale": 0.45
+    },
+    {
+     "kind": "flag",
+     "x": 960,
+     "y": 1380,
+     "variant": "us",
+     "scale": 0.4
+    }
+   ],
+   "punch": {
+    "text": "STILL IN THE CONSTITUTION",
+    "onWord": "still",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "except"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "today."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

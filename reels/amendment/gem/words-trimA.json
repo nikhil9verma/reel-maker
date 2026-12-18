@@ -1,0 +1,592 @@
+[
+{
+"text": "America",
+"start": 0.15,
+"end": 0.89
+},
+{
+"text": "ended",
+"start": 1.11,
+"end": 1.58
+},
+{
+"text": "slavery",
+"start": 1.59,
+"end": 2.31
+},
+{
+"text": "with",
+"start": 2.71,
+"end": 3.02
+},
+{
+"text": "one",
+"start": 3.03,
+"end": 3.34
+},
+{
+"text": "sentence.",
+"start": 3.35,
+"end": 4.16
+},
+{
+"text": "But",
+"start": 4.414,
+"end": 4.664
+},
+{
+"text": "that",
+"start": 4.734,
+"end": 4.964
+},
+{
+"text": "sentence",
+"start": 4.974,
+"end": 5.694
+},
+{
+"text": "had",
+"start": 5.778,
+"end": 5.994
+},
+{
+"text": "a",
+"start": 5.994,
+"end": 6.154
+},
+{
+"text": "hidden",
+"start": 6.234,
+"end": 7.024
+},
+{
+"text": "exception.",
+"start": 7.034,
+"end": 7.724
+},
+{
+"text": "December",
+"start": 8.03,
+"end": 8.71
+},
+{
+"text": "18th,",
+"start": 8.71,
+"end": 9.556
+},
+{
+"text": "1865.",
+"start": 9.63,
+"end": 10.57
+},
+{
+"text": "The",
+"start": 11.47,
+"end": 11.63
+},
+{
+"text": "Thirteenth",
+"start": 11.63,
+"end": 12.42
+},
+{
+"text": "Amendment",
+"start": 12.43,
+"end": 12.85
+},
+{
+"text": "becomes",
+"start": 12.99,
+"end": 13.35
+},
+{
+"text": "part",
+"start": 13.47,
+"end": 13.69
+},
+{
+"text": "of",
+"start": 13.71,
+"end": 13.86
+},
+{
+"text": "the",
+"start": 13.87,
+"end": 14.1
+},
+{
+"text": "Constitution.",
+"start": 14.11,
+"end": 14.96
+},
+{
+"text": "Four",
+"start": 15.371,
+"end": 16.011
+},
+{
+"text": "million",
+"start": 16.011,
+"end": 16.801
+},
+{
+"text": "enslaved",
+"start": 16.811,
+"end": 17.841
+},
+{
+"text": "people",
+"start": 17.931,
+"end": 18.241
+},
+{
+"text": "are",
+"start": 18.251,
+"end": 18.561
+},
+{
+"text": "now",
+"start": 18.571,
+"end": 18.751
+},
+{
+"text": "free.",
+"start": 18.891,
+"end": 19.351
+},
+{
+"text": "But",
+"start": 19.668,
+"end": 19.898
+},
+{
+"text": "read",
+"start": 19.908,
+"end": 20.358
+},
+{
+"text": "the",
+"start": 20.388,
+"end": 20.538
+},
+{
+"text": "words",
+"start": 20.548,
+"end": 21.018
+},
+{
+"text": "carefully.",
+"start": 21.028,
+"end": 21.708
+},
+{
+"text": "Slavery",
+"start": 22.149,
+"end": 22.87
+},
+{
+"text": "is",
+"start": 22.95,
+"end": 23.12
+},
+{
+"text": "banned,",
+"start": 23.19,
+"end": 23.759
+},
+{
+"text": "except",
+"start": 23.959,
+"end": 24.659
+},
+{
+"text": "as",
+"start": 24.746,
+"end": 24.868
+},
+{
+"text": "a",
+"start": 24.878,
+"end": 25.028
+},
+{
+"text": "punishment",
+"start": 25.118,
+"end": 25.988
+},
+{
+"text": "for",
+"start": 25.998,
+"end": 26.308
+},
+{
+"text": "crime.",
+"start": 26.318,
+"end": 26.808
+},
+{
+"text": "Southern",
+"start": 27.04,
+"end": 27.68
+},
+{
+"text": "states",
+"start": 27.68,
+"end": 28.15
+},
+{
+"text": "see",
+"start": 28.16,
+"end": 28.39
+},
+{
+"text": "the",
+"start": 28.4,
+"end": 28.55
+},
+{
+"text": "gap",
+"start": 28.56,
+"end": 29.04
+},
+{
+"text": "at",
+"start": 29.04,
+"end": 29.27
+},
+{
+"text": "once.",
+"start": 29.28,
+"end": 29.865
+},
+{
+"text": "They",
+"start": 29.875,
+"end": 30.095
+},
+{
+"text": "pass",
+"start": 30.115,
+"end": 30.585
+},
+{
+"text": "new",
+"start": 30.595,
+"end": 30.835
+},
+{
+"text": "laws.",
+"start": 30.835,
+"end": 31.415
+},
+{
+"text": "Having",
+"start": 31.704,
+"end": 32.094
+},
+{
+"text": "no",
+"start": 32.104,
+"end": 32.334
+},
+{
+"text": "job",
+"start": 32.344,
+"end": 32.794
+},
+{
+"text": "is",
+"start": 32.824,
+"end": 33.064
+},
+{
+"text": "a",
+"start": 33.064,
+"end": 33.224
+},
+{
+"text": "crime.",
+"start": 33.224,
+"end": 34.013
+},
+{
+"text": "So",
+"start": 34.053,
+"end": 34.203
+},
+{
+"text": "is",
+"start": 34.213,
+"end": 34.453
+},
+{
+"text": "loitering.",
+"start": 34.453,
+"end": 35.043
+},
+{
+"text": "Freed",
+"start": 35.043,
+"end": 35.792
+},
+{
+"text": "men",
+"start": 35.866,
+"end": 36.38
+},
+{
+"text": "are",
+"start": 36.425,
+"end": 36.575
+},
+{
+"text": "arrested",
+"start": 36.585,
+"end": 37.185
+},
+{
+"text": "by",
+"start": 37.225,
+"end": 37.455
+},
+{
+"text": "the",
+"start": 37.465,
+"end": 37.515
+},
+{
+"text": "thousands.",
+"start": 37.625,
+"end": 38.345
+},
+{
+"text": "Then",
+"start": 38.669,
+"end": 38.989
+},
+{
+"text": "the",
+"start": 38.989,
+"end": 39.149
+},
+{
+"text": "states",
+"start": 39.149,
+"end": 39.539
+},
+{
+"text": "rent",
+"start": 39.549,
+"end": 39.889
+},
+{
+"text": "the",
+"start": 39.949,
+"end": 40.069
+},
+{
+"text": "prisoners",
+"start": 40.109,
+"end": 40.779
+},
+{
+"text": "out,",
+"start": 40.829,
+"end": 40.939
+},
+{
+"text": "to",
+"start": 41.069,
+"end": 41.379
+},
+{
+"text": "the",
+"start": 41.389,
+"end": 41.699
+},
+{
+"text": "same",
+"start": 41.709,
+"end": 41.939
+},
+{
+"text": "farms",
+"start": 41.949,
+"end": 42.669
+},
+{
+"text": "and",
+"start": 42.669,
+"end": 42.899
+},
+{
+"text": "mines.",
+"start": 42.909,
+"end": 43.479
+},
+{
+"text": "It",
+"start": 43.667,
+"end": 43.877
+},
+{
+"text": "was",
+"start": 43.907,
+"end": 44.217
+},
+{
+"text": "called",
+"start": 44.227,
+"end": 44.477
+},
+{
+"text": "convict",
+"start": 44.547,
+"end": 45.257
+},
+{
+"text": "leasing.",
+"start": 45.267,
+"end": 45.827
+},
+{
+"text": "Some",
+"start": 46.235,
+"end": 46.625
+},
+{
+"text": "called",
+"start": 46.635,
+"end": 46.865
+},
+{
+"text": "it",
+"start": 46.875,
+"end": 47.105
+},
+{
+"text": "slavery",
+"start": 47.115,
+"end": 47.915
+},
+{
+"text": "by",
+"start": 47.915,
+"end": 48.235
+},
+{
+"text": "another",
+"start": 48.235,
+"end": 48.625
+},
+{
+"text": "name.",
+"start": 48.635,
+"end": 48.855
+},
+{
+"text": "Alabama",
+"start": 49.004,
+"end": 49.802
+},
+{
+"text": "ended",
+"start": 49.872,
+"end": 50.232
+},
+{
+"text": "it",
+"start": 50.272,
+"end": 50.502
+},
+{
+"text": "only",
+"start": 50.512,
+"end": 50.692
+},
+{
+"text": "in",
+"start": 50.752,
+"end": 50.982
+},
+{
+"text": "1928.",
+"start": 50.992,
+"end": 52.112
+},
+{
+"text": "And",
+"start": 52.507,
+"end": 52.737
+},
+{
+"text": "those",
+"start": 52.747,
+"end": 53.057
+},
+{
+"text": "words,",
+"start": 53.067,
+"end": 53.657
+},
+{
+"text": "except",
+"start": 53.797,
+"end": 54.397
+},
+{
+"text": "as",
+"start": 54.437,
+"end": 54.677
+},
+{
+"text": "a",
+"start": 54.677,
+"end": 54.727
+},
+{
+"text": "punishment",
+"start": 54.837,
+"end": 55.457
+},
+{
+"text": "for",
+"start": 55.477,
+"end": 55.707
+},
+{
+"text": "crime,",
+"start": 55.717,
+"end": 56.267
+},
+{
+"text": "are",
+"start": 56.356,
+"end": 56.808
+},
+{
+"text": "still",
+"start": 56.818,
+"end": 57.128
+},
+{
+"text": "in",
+"start": 57.138,
+"end": 57.378
+},
+{
+"text": "the",
+"start": 57.378,
+"end": 57.498
+},
+{
+"text": "Constitution",
+"start": 57.538,
+"end": 58.508
+},
+{
+"text": "today.",
+"start": 58.658,
+"end": 59.048
+}
+]

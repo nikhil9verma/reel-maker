@@ -76,6 +76,14 @@ const FrFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   </g>
 );
 
+const PtFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h} fill="#DA291C" />
+    <rect width={w * 0.4} height={h} fill="#046A38" />
+    <circle cx={w * 0.4} cy={h / 2} r={h * 0.22} fill="#FFE900" stroke="#C9A000" strokeWidth={2} />
+  </g>
+);
+
 const BdFlag: React.FC<{w: number; h: number}> = ({w, h}) => (
   <g>
     <rect width={w} height={h} fill="#006A4E" />
@@ -119,7 +127,7 @@ const Flag: React.FC<{variant?: string; t: number}> = ({variant, t}) => {
             <path d={clip} />
           </clipPath>
         </defs>
-        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : variant === 'navy' ? <NavyEnsign w={w} h={h + 10} /> : variant === 'pak' ? <PakFlag w={w} h={h + 10} /> : variant === 'ussr' ? <UssrFlag w={w} h={h + 10} /> : variant === 'de' ? <DeFlag w={w} h={h + 10} /> : variant === 'fr' ? <FrFlag w={w} h={h + 10} /> : variant === 'no' ? <NoFlag w={w} h={h + 10} /> : variant === 'bd' ? <BdFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
+        <g clipPath={`url(#${id})`}>{variant === 'us' ? <UsFlag w={w} h={h + 10} /> : variant === 'india' ? <IndiaFlag w={w} h={h + 10} /> : variant === 'navy' ? <NavyEnsign w={w} h={h + 10} /> : variant === 'pak' ? <PakFlag w={w} h={h + 10} /> : variant === 'ussr' ? <UssrFlag w={w} h={h + 10} /> : variant === 'de' ? <DeFlag w={w} h={h + 10} /> : variant === 'fr' ? <FrFlag w={w} h={h + 10} /> : variant === 'no' ? <NoFlag w={w} h={h + 10} /> : variant === 'bd' ? <BdFlag w={w} h={h + 10} /> : variant === 'pt' ? <PtFlag w={w} h={h + 10} /> : <UnionFlag w={w} h={h + 10} />}</g>
         <path d={clip} fill="none" {...S} strokeWidth={5} />
       </g>
     </g>
