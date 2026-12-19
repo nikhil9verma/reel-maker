@@ -1,0 +1,856 @@
+{
+ "id": "cernan",
+ "title": "Apollo 17, 1972: the last man on the Moon and his daughter's initials",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "last",
+  "man",
+  "Moon",
+  "three",
+  "letters",
+  "dust",
+  "still",
+  "there.",
+  "December",
+  "1972.",
+  "Apollo",
+  "17,",
+  "last",
+  "mission",
+  "Gene",
+  "Cernan",
+  "Schmitt",
+  "valley",
+  "three",
+  "days",
+  "drive,",
+  "dig,",
+  "rocks.",
+  "home.",
+  "kneels",
+  "traces",
+  "T.",
+  "D.",
+  "C.",
+  "Teresa",
+  "Dawn",
+  "nine-year-old",
+  "daughter.",
+  "no",
+  "wind",
+  "rain.",
+  "Nothing",
+  "19th,",
+  "splashes",
+  "Pacific.",
+  "no",
+  "human",
+  "walked",
+  "little",
+  "girl's",
+  "initials",
+  "waiting."
+ ],
+ "keywordsAlt": [
+  "probably",
+  "program.",
+  "Commander",
+  "land",
+  "quiet",
+  "collect",
+  "ladder,",
+  "grey",
+  "wipe",
+  "Since",
+  "somewhere"
+ ],
+ "score": [
+  {
+   "track": "space",
+   "from": "hook",
+   "to": "land",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "wonder",
+   "from": "work",
+   "to": "home",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "tender",
+   "from": "kneel",
+   "to": "nowind",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "space",
+   "from": "splash",
+   "to": "splash",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "somber",
+   "from": "since",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "cernan": {
+   "skin": "#F0CFAE",
+   "outfit": "#EDEBE4",
+   "outfitDark": "#BDB8AC",
+   "trim": "#C8323A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "height": 1.0,
+   "name": "Gene Cernan",
+   "role": "APOLLO 17 COMMANDER",
+   "hairColor": "#3A2A20"
+  },
+  "schmitt": {
+   "skin": "#F0CFAE",
+   "outfit": "#EDEBE4",
+   "outfitDark": "#BDB8AC",
+   "trim": "#2F4F8A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "height": 1.0,
+   "name": "Jack Schmitt",
+   "role": "GEOLOGIST",
+   "hairColor": "#2A2420"
+  },
+  "tracy": {
+   "name": "Tracy Cernan",
+   "skin": "#F0CFAE",
+   "outfit": "#E58A9A",
+   "outfitDark": "#B8606E",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#3A2A20",
+   "height": 0.7
+  },
+  "mother": {
+   "name": "Mother",
+   "skin": "#F0CFAE",
+   "outfit": "#5A7AA6",
+   "outfitDark": "#3A5A86",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#6A4A2E",
+   "height": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "The last man to walk on the Moon wrote three letters in the dust before he left. They are probably still there.",
+   "background": {
+    "kind": "lunar"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1200
+    ]
+   },
+   "objects": [
+    {
+     "kind": "dustletters",
+     "x": 540,
+     "y": 1850,
+     "scale": 1.0,
+     "fireOnWord": "letters"
+    },
+    {
+     "kind": "lander",
+     "x": 820,
+     "y": 1180,
+     "scale": 0.6,
+     "variant": "us"
+    }
+   ],
+   "characters": [
+    {
+     "who": "cernan",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "left."
+      },
+      {
+       "expression": "sad",
+       "onWord": "still"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "THE LAST MAN ON THE MOON",
+    "onWord": "last",
+    "y": 380
+   },
+   "punch": {
+    "text": "STILL THERE",
+    "onWord": "still",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "quindar",
+     "gainDb": -18,
+     "at": 0.2
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "letters"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -16,
+     "onWord": "there."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "December 1972. Apollo 17, the last mission of the Apollo program.",
+   "transition": "ink",
+   "background": {
+    "kind": "night"
+   },
+   "camera": {
+    "move": "pan-up",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "rocket",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.1,
+     "fireOnWord": "mission"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 1972",
+     "title": "APOLLO 17",
+     "onWord": "December",
+     "hold": 3.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "1972."
+    },
+    {
+     "sfx": "missile-launch",
+     "gainDb": -12,
+     "onWord": "mission"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "land",
+   "narration": "Commander Gene Cernan and Jack Schmitt land in a quiet valley on the Moon.",
+   "transition": "cut",
+   "background": {
+    "kind": "lunar"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "lander",
+     "x": 560,
+     "y": 1200,
+     "scale": 0.9,
+     "variant": "us",
+     "onWord": "land",
+     "enter": "drop"
+    },
+    {
+     "kind": "flag",
+     "x": 860,
+     "y": 1180,
+     "variant": "us",
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "cernan",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "valley"
+      }
+     ]
+    },
+    {
+     "who": "schmitt",
+     "x": 880,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "COMMANDER",
+     "title": "GENE CERNAN",
+     "onWord": "Gene",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "land"
+    },
+    {
+     "sfx": "quindar",
+     "gainDb": -18,
+     "onWord": "valley"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "work",
+   "narration": "For three days they drive, dig, and collect rocks.",
+   "transition": "cut",
+   "background": {
+    "kind": "lunar"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "rover",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.0,
+     "drift": 80,
+     "onWord": "drive,",
+     "enter": "slide-right"
+    },
+    {
+     "kind": "boulder",
+     "x": 880,
+     "y": 1320,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "schmitt",
+     "x": 820,
+     "y": 1340,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "hold",
+       "prop": "hammer",
+       "onWord": "dig,"
+      }
+     ]
+    },
+    {
+     "who": "cernan",
+     "x": 600,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "stamp": {
+    "text": "THREE DAYS",
+    "onWord": "three",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "drive,"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "dig,"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "rocks."
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "home",
+   "narration": "Then it is time to go home.",
+   "transition": "cut",
+   "background": {
+    "kind": "lunar"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "lander",
+     "x": 860,
+     "y": 1200,
+     "scale": 0.6,
+     "variant": "us"
+    }
+   ],
+   "characters": [
+    {
+     "who": "cernan",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "tender"
+    },
+    {
+     "who": "schmitt",
+     "x": 620,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "tender"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -22,
+     "onWord": "home."
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "kneel",
+   "narration": "Before he climbs the ladder, Cernan kneels and traces three letters in the grey dust. T. D. C.",
+   "transition": "cut",
+   "background": {
+    "kind": "lunar"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1400
+    ]
+   },
+   "objects": [
+    {
+     "kind": "lander",
+     "x": 820,
+     "y": 1180,
+     "scale": 0.7,
+     "variant": "us"
+    },
+    {
+     "kind": "dustletters",
+     "x": 540,
+     "y": 1860,
+     "scale": 1.1,
+     "text": "TDC",
+     "fireOnWord": "traces"
+    }
+   ],
+   "characters": [
+    {
+     "who": "cernan",
+     "x": 200,
+     "y": 1360,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "tender",
+       "pose": "point",
+       "onWord": "kneels"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "T. D. C.",
+    "onWord": "T.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "kneels"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "traces"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "T."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "D."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "C."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "tracy",
+   "narration": "Teresa Dawn Cernan. His nine-year-old daughter.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "portrait",
+     "x": 860,
+     "y": 900,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "tracy",
+     "x": 380,
+     "y": 1340,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "wave",
+       "onWord": "daughter."
+      }
+     ]
+    },
+    {
+     "who": "mother",
+     "x": 720,
+     "y": 1330,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "tender"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "TERESA DAWN CERNAN",
+     "title": "HIS DAUGHTER, 9",
+     "onWord": "Teresa",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "daughter."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "nowind",
+   "narration": "There is no wind on the Moon. No rain. Nothing to wipe them away.",
+   "transition": "cut",
+   "background": {
+    "kind": "lunar"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1450
+    ]
+   },
+   "objects": [
+    {
+     "kind": "dustletters",
+     "x": 540,
+     "y": 1860,
+     "scale": 1.1,
+     "text": "TDC"
+    },
+    {
+     "kind": "lander",
+     "x": 200,
+     "y": 1180,
+     "scale": 0.5,
+     "variant": "us"
+    },
+    {
+     "kind": "flag",
+     "x": 940,
+     "y": 1170,
+     "variant": "us",
+     "scale": 0.4
+    },
+    {
+     "kind": "boulder",
+     "x": 860,
+     "y": 1330,
+     "scale": 0.4
+    }
+   ],
+   "punch": {
+    "text": "NOTHING TO WIPE THEM AWAY",
+    "onWord": "Nothing",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -18,
+     "onWord": "Nothing"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "splash",
+   "narration": "On December 19th, Apollo 17 splashes down in the Pacific.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "capsule",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.1,
+     "variant": "chutes",
+     "onWord": "splashes",
+     "enter": "drop"
+    },
+    {
+     "kind": "carrier",
+     "x": 860,
+     "y": 1180,
+     "scale": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 19TH",
+     "title": "SPLASHDOWN",
+     "onWord": "December",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "water-splash",
+     "gainDb": -10,
+     "onWord": "splashes"
+    },
+    {
+     "sfx": "gulls",
+     "gainDb": -20,
+     "onWord": "Pacific."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "since",
+   "narration": "Since that day, no human has walked on the Moon.",
+   "transition": "cut",
+   "background": {
+    "kind": "lunar"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.14
+   },
+   "objects": [
+    {
+     "kind": "lander",
+     "x": 540,
+     "y": 1180,
+     "scale": 0.7,
+     "variant": "us"
+    },
+    {
+     "kind": "flag",
+     "x": 780,
+     "y": 1170,
+     "variant": "us",
+     "scale": 0.45
+    },
+    {
+     "kind": "rover",
+     "x": 230,
+     "y": 1330,
+     "scale": 0.6
+    },
+    {
+     "kind": "dustletters",
+     "x": 700,
+     "y": 1840,
+     "scale": 0.6,
+     "text": "TDC"
+    }
+   ],
+   "stamp": {
+    "text": "NO HUMAN SINCE",
+    "onWord": "human",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -22,
+     "onWord": "walked"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -16,
+     "onWord": "Moon."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "And somewhere up there, a little girl's initials are still waiting.",
+   "transition": "ink",
+   "background": {
+    "kind": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     540,
+     900
+    ]
+   },
+   "objects": [
+    {
+     "kind": "moon",
+     "x": 540,
+     "y": 820,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "mother",
+     "x": 260,
+     "y": 1370,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "tender"
+    },
+    {
+     "who": "tracy",
+     "x": 540,
+     "y": 1380,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "tender"
+    }
+   ],
+   "punch": {
+    "text": "STILL WAITING",
+    "onWord": "still",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -20,
+     "onWord": "initials"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

@@ -72,6 +72,10 @@ export const BOX5: Record<string, [number, number]> = {
   flyer: [900, 300],
   ironsafe: [360, 360],
   gallows: [460, 760],
+  dustletters: [700, 300],
+  rover: [520, 300],
+  carolbook: [360, 460],
+  gavel: [300, 200],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -1314,6 +1318,100 @@ const Gallows: React.FC<{t: number}> = ({t}) => {
   );
 };
 
+
+/** Grey lunar dust patch with letters traced in it and boot prints around. fireOnWord traces the letters one by one
+ *  (text, default "TDC"). Without fire the letters are already there. Box 700 x 300. */
+const DustLetters: React.FC<{t: number; fire?: number; text?: string}> = ({t, fire, text}) => {
+  const word = (text ?? 'TDC').toUpperCase();
+  const prog = fire === undefined ? 1 : clamp((t - fire) / 2.4);
+  const n = word.length;
+  return (
+    <g>
+      <ellipse cx={350} cy={190} rx={340} ry={105} fill="#B5B1A5" {...S} />
+      <ellipse cx={350} cy={196} rx={300} ry={80} fill="#C9C5B9" />
+      {[[70, 120], [120, 250], [600, 110], [640, 240], [560, 270]].map(([x, y], i) => (
+        <g key={i} transform={`translate(${x} ${y}) rotate(${i * 25 - 30})`}>
+          <rect x={-16} y={-9} width={32} height={18} rx={6} fill="#9C988C" />
+          {[-10, -3, 4, 11].map((dx) => <line key={dx} x1={dx} y1={-7} x2={dx} y2={7} stroke="#7F7B70" strokeWidth={3} />)}
+        </g>
+      ))}
+      {word.split('').map((ch, i) => {
+        const a = clamp(prog * n - i);
+        return (
+          <text key={i} x={350 + (i - (n - 1) / 2) * 150} y={240} textAnchor="middle" fontFamily={HEAD} fontSize={150}
+            fill="#8C887C" stroke="#6E6A60" strokeWidth={4} opacity={a} style={{filter: 'drop-shadow(0 -3px 0 #E4E0D4)'}}>{ch}</text>
+        );
+      })}
+    </g>
+  );
+};
+
+/** Apollo lunar rover: open frame, wire-mesh wheels, antenna dish. Box 520 x 300. */
+const Rover: React.FC<{t: number}> = ({t}) => {
+  const bob = Math.sin(t * 6) * 2;
+  return (
+    <g transform={`translate(0 ${bob})`}>
+      <line x1={410} y1={140} x2={410} y2={40} stroke={INK} strokeWidth={6} />
+      <path d="M 370 40 Q 410 0 450 40 Z" fill="#E8E4DA" {...S} />
+      <rect x={60} y={150} width={400} height={50} rx={8} fill="#C9C3B4" {...S} />
+      <rect x={140} y={110} width={90} height={44} rx={6} fill="#4A5A7A" {...S} />
+      <rect x={260} y={110} width={90} height={44} rx={6} fill="#4A5A7A" {...S} />
+      <rect x={90} y={160} width={60} height={20} fill="#C8A24A" stroke={INK} strokeWidth={4} />
+      {[120, 400].map((x) => (
+        <g key={x}>
+          <path d={`M ${x - 70} 210 Q ${x} 150 ${x + 70} 210`} fill="#D8D2C2" {...S} />
+          <circle cx={x} cy={240} r={56} fill="#8A8678" {...S} />
+          <circle cx={x} cy={240} r={30} fill="#5A5850" stroke={INK} strokeWidth={4} />
+          {[0, 45, 90, 135].map((a) => <line key={a} x1={x} y1={240} x2={x + 52 * Math.cos((a + t * 90) * Math.PI / 180)} y2={240 + 52 * Math.sin((a + t * 90) * Math.PI / 180)} stroke="#6A675C" strokeWidth={3} />)}
+        </g>
+      ))}
+    </g>
+  );
+};
+
+/** First edition of A Christmas Carol: red cloth, gold edges and gilt wreath. variant 'pirate' = a cheap grey penny
+ *  paper copy. fireOnWord flies off a few gold sparkles. text = title. Box 360 x 460. */
+const CarolBook: React.FC<{t: number; fire?: number; text?: string; pirate?: boolean}> = ({t, fire, text, pirate}) => {
+  const lines = (text ?? (pirate ? "PARLEY'S|1 PENNY" : 'A CHRISTMAS|CAROL')).split('|');
+  const sp = fire === undefined ? -1 : clamp((t - fire) / 1.2);
+  const cover = pirate ? '#CFCBBE' : '#A3262C';
+  const ink = pirate ? '#4A4A44' : '#E9C46A';
+  return (
+    <g>
+      <rect x={52} y={42} width={276} height={400} rx={10} fill={pirate ? '#BDB8AA' : '#E9C46A'} {...S} />
+      <rect x={30} y={30} width={280} height={400} rx={12} fill={cover} {...S} />
+      <rect x={30} y={30} width={34} height={400} fill={pirate ? '#B5B0A2' : '#7E1C22'} stroke={INK} strokeWidth={5} />
+      {!pirate && <rect x={82} y={62} width={208} height={336} rx={8} fill="none" stroke={ink} strokeWidth={5} />}
+      {!pirate && <circle cx={186} cy={300} r={44} fill="none" stroke="#3F8A4A" strokeWidth={14} />}
+      {!pirate && <circle cx={186} cy={258} r={9} fill="#C8323A" />}
+      {lines.map((l, i) => (
+        <text key={i} x={186} y={140 + i * 56} textAnchor="middle" fontFamily={pirate ? CHALK : HEAD} fontSize={pirate ? 30 : 34} fill={ink}>{l}</text>
+      ))}
+      {pirate && [300, 330, 360].map((y) => <line key={y} x1={90} y1={y} x2={280} y2={y} stroke="#8A867A" strokeWidth={4} />)}
+      {sp >= 0 && sp < 1 && [0, 1, 2, 3, 4, 5].map((i) => (
+        <path key={i} transform={`translate(${186 + Math.cos(i) * 200 * sp} ${230 - Math.sin(i * 1.7) * 200 * sp}) scale(${1 - sp})`}
+          d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z" fill="#FFE08A" stroke={INK} strokeWidth={3} />
+      ))}
+    </g>
+  );
+};
+
+/** Judge's gavel on its sound block. fireOnWord strikes it once. Box 300 x 200. */
+const Gavel: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const d = fire === undefined ? 9 : t - fire;
+  const ang = d >= 0 && d < 0.5 ? -40 + 40 * clamp(d / 0.15) + (d > 0.15 ? -20 * Math.sin((d - 0.15) * 9) * clamp(1 - d * 2) : 0) : -10;
+  return (
+    <g>
+      <ellipse cx={150} cy={175} rx={110} ry={22} fill="#5A3A22" {...S} />
+      <g transform={`rotate(${ang} 270 120)`}>
+        <line x1={270} y1={120} x2={130} y2={120} stroke="#7A4E2C" strokeWidth={16} strokeLinecap="round" />
+        <rect x={80} y={80} width={60} height={80} rx={10} fill="#6A3F22" {...S} />
+      </g>
+      {d >= 0.15 && d < 0.6 && <circle cx={150} cy={165} r={40 + 120 * (d - 0.15)} fill="none" stroke="#FFF1B8" strokeWidth={6} opacity={1 - (d - 0.15) * 2} />}
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -1429,6 +1527,14 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <IronSafe t={t} fire={fire} />;
     case 'gallows':
       return <Gallows t={t} />;
+    case 'dustletters':
+      return <DustLetters t={t} fire={fire} text={o.text} />;
+    case 'rover':
+      return <Rover t={t} />;
+    case 'carolbook':
+      return <CarolBook t={t} fire={fire} text={o.text} pirate={o.variant === 'pirate'} />;
+    case 'gavel':
+      return <Gavel t={t} fire={fire} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

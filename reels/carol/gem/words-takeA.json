@@ -1,0 +1,691 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "start": 0.24,
+   "end": 0.47
+  },
+  {
+   "text": "most",
+   "start": 0.48,
+   "end": 0.79
+  },
+  {
+   "text": "famous",
+   "start": 0.8,
+   "end": 1.36
+  },
+  {
+   "text": "Christmas",
+   "start": 1.36,
+   "end": 2.07
+  },
+  {
+   "text": "story",
+   "start": 2.08,
+   "end": 2.54
+  },
+  {
+   "text": "ever",
+   "start": 2.64,
+   "end": 3.03
+  },
+  {
+   "text": "written",
+   "start": 3.04,
+   "end": 3.44
+  },
+  {
+   "text": "almost",
+   "start": 4.0,
+   "end": 4.79
+  },
+  {
+   "text": "ruined",
+   "start": 4.8,
+   "end": 5.46
+  },
+  {
+   "text": "the",
+   "start": 5.52,
+   "end": 5.75
+  },
+  {
+   "text": "man",
+   "start": 5.76,
+   "end": 6.0
+  },
+  {
+   "text": "who",
+   "start": 6.0,
+   "end": 6.23
+  },
+  {
+   "text": "wrote",
+   "start": 6.24,
+   "end": 6.65
+  },
+  {
+   "text": "it.",
+   "start": 6.72,
+   "end": 6.76
+  },
+  {
+   "text": "London,",
+   "start": 7.36,
+   "end": 8.23
+  },
+  {
+   "text": "1843.",
+   "start": 8.24,
+   "end": 9.2
+  },
+  {
+   "text": "Charles",
+   "start": 10.32,
+   "end": 10.88
+  },
+  {
+   "text": "Dickens",
+   "start": 10.88,
+   "end": 11.5
+  },
+  {
+   "text": "is",
+   "start": 11.52,
+   "end": 11.71
+  },
+  {
+   "text": "thirty-one,",
+   "start": 11.76,
+   "end": 12.43
+  },
+  {
+   "text": "famous,",
+   "start": 12.88,
+   "end": 13.55
+  },
+  {
+   "text": "and",
+   "start": 13.84,
+   "end": 14.07
+  },
+  {
+   "text": "broke.",
+   "start": 14.08,
+   "end": 14.6
+  },
+  {
+   "text": "His",
+   "start": 15.28,
+   "end": 15.59
+  },
+  {
+   "text": "new",
+   "start": 15.6,
+   "end": 15.83
+  },
+  {
+   "text": "novel",
+   "start": 15.84,
+   "end": 16.31
+  },
+  {
+   "text": "is",
+   "start": 16.32,
+   "end": 16.47
+  },
+  {
+   "text": "flopping,",
+   "start": 16.48,
+   "end": 17.34
+  },
+  {
+   "text": "and",
+   "start": 17.36,
+   "end": 17.52
+  },
+  {
+   "text": "a",
+   "start": 17.52,
+   "end": 17.58
+  },
+  {
+   "text": "fifth",
+   "start": 17.68,
+   "end": 18.15
+  },
+  {
+   "text": "child",
+   "start": 18.16,
+   "end": 18.63
+  },
+  {
+   "text": "is",
+   "start": 18.64,
+   "end": 18.87
+  },
+  {
+   "text": "on",
+   "start": 18.88,
+   "end": 19.19
+  },
+  {
+   "text": "the",
+   "start": 19.2,
+   "end": 19.48
+  },
+  {
+   "text": "way.",
+   "start": 19.52,
+   "end": 19.57
+  },
+  {
+   "text": "So",
+   "start": 20.16,
+   "end": 20.47
+  },
+  {
+   "text": "in",
+   "start": 20.48,
+   "end": 20.63
+  },
+  {
+   "text": "just",
+   "start": 20.64,
+   "end": 20.95
+  },
+  {
+   "text": "six",
+   "start": 20.96,
+   "end": 21.35
+  },
+  {
+   "text": "weeks,",
+   "start": 21.36,
+   "end": 21.93
+  },
+  {
+   "text": "he",
+   "start": 22.0,
+   "end": 22.23
+  },
+  {
+   "text": "writes",
+   "start": 22.24,
+   "end": 22.71
+  },
+  {
+   "text": "a",
+   "start": 22.72,
+   "end": 22.95
+  },
+  {
+   "text": "little",
+   "start": 22.96,
+   "end": 23.19
+  },
+  {
+   "text": "ghost",
+   "start": 23.2,
+   "end": 23.76
+  },
+  {
+   "text": "story",
+   "start": 23.76,
+   "end": 24.13
+  },
+  {
+   "text": "about",
+   "start": 24.16,
+   "end": 24.39
+  },
+  {
+   "text": "a",
+   "start": 24.4,
+   "end": 24.63
+  },
+  {
+   "text": "miser",
+   "start": 24.64,
+   "end": 25.25
+  },
+  {
+   "text": "named",
+   "start": 25.28,
+   "end": 25.59
+  },
+  {
+   "text": "Scrooge.",
+   "start": 25.6,
+   "end": 26.29
+  },
+  {
+   "text": "He",
+   "start": 26.8,
+   "end": 27.02
+  },
+  {
+   "text": "wants",
+   "start": 27.04,
+   "end": 27.35
+  },
+  {
+   "text": "it",
+   "start": 27.36,
+   "end": 27.43
+  },
+  {
+   "text": "beautiful:",
+   "start": 27.6,
+   "end": 28.42
+  },
+  {
+   "text": "red",
+   "start": 28.48,
+   "end": 28.95
+  },
+  {
+   "text": "cloth,",
+   "start": 28.96,
+   "end": 29.57
+  },
+  {
+   "text": "gold",
+   "start": 29.68,
+   "end": 30.0
+  },
+  {
+   "text": "edges,",
+   "start": 30.0,
+   "end": 30.63
+  },
+  {
+   "text": "colour",
+   "start": 30.63,
+   "end": 31.154
+  },
+  {
+   "text": "pictures.",
+   "start": 31.2,
+   "end": 31.66
+  },
+  {
+   "text": "And",
+   "start": 32.24,
+   "end": 32.47
+  },
+  {
+   "text": "cheap,",
+   "start": 32.48,
+   "end": 32.83
+  },
+  {
+   "text": "at",
+   "start": 33.12,
+   "end": 33.4
+  },
+  {
+   "text": "five",
+   "start": 33.44,
+   "end": 33.84
+  },
+  {
+   "text": "shillings.",
+   "start": 33.84,
+   "end": 34.33
+  },
+  {
+   "text": "On",
+   "start": 35.04,
+   "end": 35.27
+  },
+  {
+   "text": "December",
+   "start": 35.28,
+   "end": 35.84
+  },
+  {
+   "text": "19th,",
+   "start": 35.84,
+   "end": 36.65
+  },
+  {
+   "text": "1843,",
+   "start": 36.72,
+   "end": 37.6
+  },
+  {
+   "text": "A",
+   "start": 38.0,
+   "end": 38.17
+  },
+  {
+   "text": "Christmas",
+   "start": 38.24,
+   "end": 38.79
+  },
+  {
+   "text": "Carol",
+   "start": 38.8,
+   "end": 39.36
+  },
+  {
+   "text": "goes",
+   "start": 39.36,
+   "end": 39.59
+  },
+  {
+   "text": "on",
+   "start": 39.6,
+   "end": 39.84
+  },
+  {
+   "text": "sale.",
+   "start": 39.84,
+   "end": 40.19
+  },
+  {
+   "text": "By",
+   "start": 40.72,
+   "end": 41.04
+  },
+  {
+   "text": "Christmas",
+   "start": 41.04,
+   "end": 41.59
+  },
+  {
+   "text": "Eve,",
+   "start": 41.6,
+   "end": 42.31
+  },
+  {
+   "text": "all",
+   "start": 42.32,
+   "end": 42.63
+  },
+  {
+   "text": "six",
+   "start": 42.64,
+   "end": 43.07
+  },
+  {
+   "text": "thousand",
+   "start": 43.12,
+   "end": 43.59
+  },
+  {
+   "text": "copies",
+   "start": 43.6,
+   "end": 44.15
+  },
+  {
+   "text": "are",
+   "start": 44.16,
+   "end": 44.47
+  },
+  {
+   "text": "gone.",
+   "start": 44.48,
+   "end": 44.81
+  },
+  {
+   "text": "Dickens",
+   "start": 45.44,
+   "end": 46.01
+  },
+  {
+   "text": "expects",
+   "start": 46.08,
+   "end": 46.47
+  },
+  {
+   "text": "a",
+   "start": 46.48,
+   "end": 46.56
+  },
+  {
+   "text": "thousand",
+   "start": 46.72,
+   "end": 47.27
+  },
+  {
+   "text": "pounds.",
+   "start": 47.28,
+   "end": 47.75
+  },
+  {
+   "text": "He",
+   "start": 48.4,
+   "end": 48.55
+  },
+  {
+   "text": "gets",
+   "start": 48.56,
+   "end": 48.92
+  },
+  {
+   "text": "two",
+   "start": 49.04,
+   "end": 49.43
+  },
+  {
+   "text": "hundred",
+   "start": 49.44,
+   "end": 49.91
+  },
+  {
+   "text": "and",
+   "start": 49.92,
+   "end": 50.03
+  },
+  {
+   "text": "thirty.",
+   "start": 50.08,
+   "end": 50.6
+  },
+  {
+   "text": "Then",
+   "start": 51.36,
+   "end": 51.69
+  },
+  {
+   "text": "pirates",
+   "start": 51.76,
+   "end": 52.43
+  },
+  {
+   "text": "copy",
+   "start": 52.48,
+   "end": 52.84
+  },
+  {
+   "text": "his",
+   "start": 52.88,
+   "end": 53.04
+  },
+  {
+   "text": "book",
+   "start": 53.12,
+   "end": 53.43
+  },
+  {
+   "text": "and",
+   "start": 53.44,
+   "end": 53.68
+  },
+  {
+   "text": "sell",
+   "start": 53.68,
+   "end": 53.91
+  },
+  {
+   "text": "it",
+   "start": 53.92,
+   "end": 54.07
+  },
+  {
+   "text": "for",
+   "start": 54.08,
+   "end": 54.18
+  },
+  {
+   "text": "pennies.",
+   "start": 54.32,
+   "end": 54.86
+  },
+  {
+   "text": "He",
+   "start": 55.2,
+   "end": 55.43
+  },
+  {
+   "text": "sues",
+   "start": 55.44,
+   "end": 55.89
+  },
+  {
+   "text": "them,",
+   "start": 55.92,
+   "end": 56.06
+  },
+  {
+   "text": "and",
+   "start": 56.24,
+   "end": 56.39
+  },
+  {
+   "text": "wins.",
+   "start": 56.4,
+   "end": 56.91
+  },
+  {
+   "text": "But",
+   "start": 57.36,
+   "end": 57.58
+  },
+  {
+   "text": "they",
+   "start": 57.6,
+   "end": 57.79
+  },
+  {
+   "text": "go",
+   "start": 57.84,
+   "end": 58.03
+  },
+  {
+   "text": "bankrupt,",
+   "start": 58.08,
+   "end": 58.67
+  },
+  {
+   "text": "and",
+   "start": 59.12,
+   "end": 59.27
+  },
+  {
+   "text": "Dickens",
+   "start": 59.28,
+   "end": 59.88
+  },
+  {
+   "text": "is",
+   "start": 59.92,
+   "end": 60.05
+  },
+  {
+   "text": "left",
+   "start": 60.08,
+   "end": 60.41
+  },
+  {
+   "text": "paying",
+   "start": 60.48,
+   "end": 60.87
+  },
+  {
+   "text": "the",
+   "start": 60.88,
+   "end": 61.11
+  },
+  {
+   "text": "lawyers.",
+   "start": 61.12,
+   "end": 61.62
+  },
+  {
+   "text": "The",
+   "start": 62.48,
+   "end": 62.71
+  },
+  {
+   "text": "story",
+   "start": 62.72,
+   "end": 63.19
+  },
+  {
+   "text": "that",
+   "start": 63.2,
+   "end": 63.35
+  },
+  {
+   "text": "taught",
+   "start": 63.44,
+   "end": 63.71
+  },
+  {
+   "text": "the",
+   "start": 63.84,
+   "end": 64.0
+  },
+  {
+   "text": "world",
+   "start": 64.0,
+   "end": 64.31
+  },
+  {
+   "text": "to",
+   "start": 64.32,
+   "end": 64.45
+  },
+  {
+   "text": "be",
+   "start": 64.48,
+   "end": 64.72
+  },
+  {
+   "text": "generous",
+   "start": 64.72,
+   "end": 65.25
+  },
+  {
+   "text": "made",
+   "start": 65.76,
+   "end": 66.08
+  },
+  {
+   "text": "its",
+   "start": 66.08,
+   "end": 66.31
+  },
+  {
+   "text": "author",
+   "start": 66.32,
+   "end": 66.82
+  },
+  {
+   "text": "almost",
+   "start": 67.36,
+   "end": 68.23
+  },
+  {
+   "text": "nothing.",
+   "start": 68.24,
+   "end": 68.87
+  }
+ ],
+ "heard": "The most famous Christmas story ever written almost ruined the man who wrote it. London, 1843. Charles Dickens is thirty-one, famous and broke. His new novel is flopping, and a fifth child is on the way. So in just six weeks, he writes a little ghost story about a miser named Scrooge. He wants it beautiful, red cloth, gold edges, color pictures, and cheap at five shillings. On December 19, 1843, a Christmas carol goes on sale. By Christmas Eve, all six thousand copies are gone. Dickens expects a thousand pounds. He gets two hundred and thirty. Then pirates copy his book and sell it for pennies. He sues them and wins, but they go bankrupt, and Dickens is left paying the lawyers. The story that taught the world to be generous made its author almost nothing.",
+ "missed": 2
+}

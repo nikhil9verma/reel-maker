@@ -483,7 +483,7 @@ const Moon: React.FC = () => (
 );
 
 /** Moon lander with gold foil body and a small rover ramp. Box 340 x 300. fire = descent burn until touchdown. */
-const Lander: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+const Lander: React.FC<{t: number; fire?: number; us?: boolean}> = ({t, fire, us}) => {
   const k = fire !== undefined ? t - fire : 9;
   const descend = k < 0 ? -300 : k < 1.6 ? -300 * (1 - k / 1.6) ** 2 : 0;
   const burning = k < 1.6;
@@ -505,10 +505,20 @@ const Lander: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
         <circle cx={170} cy={16} r={12} fill="#E8EBF2" {...S} strokeWidth={4} />
         <rect x={0} y={130} width={60} height={40} fill="#2F4A8A" {...S} strokeWidth={4} />
         <rect x={280} y={130} width={60} height={40} fill="#2F4A8A" {...S} strokeWidth={4} />
-        {/* small tricolour patch */}
-        <rect x={140} y={186} width={60} height={12} fill="#FF9933" />
-        <rect x={140} y={198} width={60} height={12} fill="#FFFFFF" />
-        <rect x={140} y={210} width={60} height={10} fill="#138808" />
+        {us ? (
+          <g>
+            {/* small US flag patch (Apollo) */}
+            {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={140} y={186 + i * 7} width={60} height={7} fill={i % 2 ? '#FFFFFF' : '#C8323A'} />)}
+            <rect x={140} y={186} width={24} height={18} fill="#2F4A8A" />
+          </g>
+        ) : (
+          <g>
+            {/* small tricolour patch */}
+            <rect x={140} y={186} width={60} height={12} fill="#FF9933" />
+            <rect x={140} y={198} width={60} height={12} fill="#FFFFFF" />
+            <rect x={140} y={210} width={60} height={10} fill="#138808" />
+          </g>
+        )}
       </g>
     </g>
   );
@@ -1470,7 +1480,7 @@ export const ObjectView: React.FC<{o: SceneObject; t: number; sceneStart: number
       body = <Moon />;
       break;
     case 'lander':
-      body = <Lander t={t} fire={fire} />;
+      body = <Lander t={t} fire={fire} us={o.variant === 'us'} />;
       break;
     case 'newspaper':
       body = o.variant === 'telegram' ? <Telegram text={o.text} /> : o.variant === 'order' ? <Telegram text={o.text} header="ORDERS" /> : o.variant === 'news' ? <Telegram text={o.text} header="NEWS" /> : o.variant?.startsWith('header:') ? <Telegram text={o.text} header={o.variant.slice(7)} /> : <Newspaper text={o.text} />;

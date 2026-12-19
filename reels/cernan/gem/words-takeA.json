@@ -1,0 +1,666 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "start": 0.24,
+   "end": 0.47
+  },
+  {
+   "text": "last",
+   "start": 0.48,
+   "end": 1.03
+  },
+  {
+   "text": "man",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "text": "to",
+   "start": 1.36,
+   "end": 1.67
+  },
+  {
+   "text": "walk",
+   "start": 1.68,
+   "end": 2.01
+  },
+  {
+   "text": "on",
+   "start": 2.08,
+   "end": 2.31
+  },
+  {
+   "text": "the",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "text": "Moon",
+   "start": 2.48,
+   "end": 3.11
+  },
+  {
+   "text": "wrote",
+   "start": 3.12,
+   "end": 3.67
+  },
+  {
+   "text": "three",
+   "start": 3.68,
+   "end": 3.91
+  },
+  {
+   "text": "letters",
+   "start": 3.92,
+   "end": 4.55
+  },
+  {
+   "text": "in",
+   "start": 4.56,
+   "end": 4.79
+  },
+  {
+   "text": "the",
+   "start": 4.8,
+   "end": 5.03
+  },
+  {
+   "text": "dust",
+   "start": 5.04,
+   "end": 5.51
+  },
+  {
+   "text": "before",
+   "start": 5.52,
+   "end": 5.83
+  },
+  {
+   "text": "he",
+   "start": 5.84,
+   "end": 6.23
+  },
+  {
+   "text": "left.",
+   "start": 6.32,
+   "end": 6.44
+  },
+  {
+   "text": "They",
+   "start": 7.28,
+   "end": 7.59
+  },
+  {
+   "text": "are",
+   "start": 7.6,
+   "end": 8.15
+  },
+  {
+   "text": "probably",
+   "start": 8.16,
+   "end": 8.72
+  },
+  {
+   "text": "still",
+   "start": 8.72,
+   "end": 9.27
+  },
+  {
+   "text": "there.",
+   "start": 9.28,
+   "end": 9.35
+  },
+  {
+   "text": "December",
+   "start": 10.24,
+   "end": 11.03
+  },
+  {
+   "text": "1972.",
+   "start": 11.04,
+   "end": 12.1
+  },
+  {
+   "text": "Apollo",
+   "start": 13.12,
+   "end": 13.84
+  },
+  {
+   "text": "17,",
+   "start": 13.84,
+   "end": 14.6
+  },
+  {
+   "text": "the",
+   "start": 14.96,
+   "end": 15.19
+  },
+  {
+   "text": "last",
+   "start": 15.2,
+   "end": 15.51
+  },
+  {
+   "text": "mission",
+   "start": 15.52,
+   "end": 16.0
+  },
+  {
+   "text": "of",
+   "start": 16.0,
+   "end": 16.15
+  },
+  {
+   "text": "the",
+   "start": 16.16,
+   "end": 16.23
+  },
+  {
+   "text": "Apollo",
+   "start": 16.24,
+   "end": 16.95
+  },
+  {
+   "text": "program.",
+   "start": 16.96,
+   "end": 17.29
+  },
+  {
+   "text": "Commander",
+   "start": 18.24,
+   "end": 18.95
+  },
+  {
+   "text": "Gene",
+   "start": 18.96,
+   "end": 19.43
+  },
+  {
+   "text": "Cernan",
+   "start": 19.44,
+   "end": 19.93
+  },
+  {
+   "text": "and",
+   "start": 20.16,
+   "end": 20.31
+  },
+  {
+   "text": "Jack",
+   "start": 20.32,
+   "end": 20.58
+  },
+  {
+   "text": "Schmitt",
+   "start": 20.58,
+   "end": 21.371
+  },
+  {
+   "text": "land",
+   "start": 21.44,
+   "end": 21.76
+  },
+  {
+   "text": "in",
+   "start": 21.76,
+   "end": 22.0
+  },
+  {
+   "text": "a",
+   "start": 22.0,
+   "end": 22.15
+  },
+  {
+   "text": "quiet",
+   "start": 22.16,
+   "end": 22.71
+  },
+  {
+   "text": "valley",
+   "start": 22.72,
+   "end": 23.17
+  },
+  {
+   "text": "on",
+   "start": 23.36,
+   "end": 23.51
+  },
+  {
+   "text": "the",
+   "start": 23.52,
+   "end": 23.76
+  },
+  {
+   "text": "Moon.",
+   "start": 23.76,
+   "end": 24.08
+  },
+  {
+   "text": "For",
+   "start": 24.88,
+   "end": 25.35
+  },
+  {
+   "text": "three",
+   "start": 25.36,
+   "end": 25.68
+  },
+  {
+   "text": "days",
+   "start": 25.68,
+   "end": 26.31
+  },
+  {
+   "text": "they",
+   "start": 26.32,
+   "end": 26.63
+  },
+  {
+   "text": "drive,",
+   "start": 26.64,
+   "end": 27.28
+  },
+  {
+   "text": "dig,",
+   "start": 27.44,
+   "end": 27.95
+  },
+  {
+   "text": "and",
+   "start": 28.0,
+   "end": 28.23
+  },
+  {
+   "text": "collect",
+   "start": 28.24,
+   "end": 28.79
+  },
+  {
+   "text": "rocks.",
+   "start": 28.8,
+   "end": 29.23
+  },
+  {
+   "text": "Then",
+   "start": 30.16,
+   "end": 30.47
+  },
+  {
+   "text": "it",
+   "start": 30.48,
+   "end": 30.63
+  },
+  {
+   "text": "is",
+   "start": 30.64,
+   "end": 30.79
+  },
+  {
+   "text": "time",
+   "start": 30.8,
+   "end": 31.11
+  },
+  {
+   "text": "to",
+   "start": 31.12,
+   "end": 31.27
+  },
+  {
+   "text": "go",
+   "start": 31.28,
+   "end": 31.51
+  },
+  {
+   "text": "home.",
+   "start": 31.52,
+   "end": 31.72
+  },
+  {
+   "text": "Before",
+   "start": 32.72,
+   "end": 33.2
+  },
+  {
+   "text": "he",
+   "start": 33.2,
+   "end": 33.43
+  },
+  {
+   "text": "climbs",
+   "start": 33.44,
+   "end": 34.0
+  },
+  {
+   "text": "the",
+   "start": 34.0,
+   "end": 34.15
+  },
+  {
+   "text": "ladder,",
+   "start": 34.16,
+   "end": 35.04
+  },
+  {
+   "text": "Cernan",
+   "start": 35.04,
+   "end": 35.84
+  },
+  {
+   "text": "kneels",
+   "start": 35.84,
+   "end": 36.36
+  },
+  {
+   "text": "and",
+   "start": 36.4,
+   "end": 36.63
+  },
+  {
+   "text": "traces",
+   "start": 36.64,
+   "end": 37.36
+  },
+  {
+   "text": "three",
+   "start": 37.36,
+   "end": 37.59
+  },
+  {
+   "text": "letters",
+   "start": 37.6,
+   "end": 38.13
+  },
+  {
+   "text": "in",
+   "start": 38.16,
+   "end": 38.31
+  },
+  {
+   "text": "the",
+   "start": 38.32,
+   "end": 38.44
+  },
+  {
+   "text": "grey",
+   "start": 38.44,
+   "end": 38.918
+  },
+  {
+   "text": "dust.",
+   "start": 38.96,
+   "end": 39.26
+  },
+  {
+   "text": "T.",
+   "start": 39.26,
+   "end": 40.247
+  },
+  {
+   "text": "D.",
+   "start": 40.333,
+   "end": 41.321
+  },
+  {
+   "text": "C.",
+   "start": 41.407,
+   "end": 42.394
+  },
+  {
+   "text": "Teresa",
+   "start": 42.48,
+   "end": 43.29
+  },
+  {
+   "text": "Dawn",
+   "start": 43.29,
+   "end": 43.87
+  },
+  {
+   "text": "Cernan.",
+   "start": 43.92,
+   "end": 44.38
+  },
+  {
+   "text": "His",
+   "start": 45.12,
+   "end": 45.36
+  },
+  {
+   "text": "nine-year-old",
+   "start": 45.36,
+   "end": 46.21
+  },
+  {
+   "text": "daughter.",
+   "start": 46.32,
+   "end": 46.73
+  },
+  {
+   "text": "There",
+   "start": 47.92,
+   "end": 48.15
+  },
+  {
+   "text": "is",
+   "start": 48.16,
+   "end": 48.39
+  },
+  {
+   "text": "no",
+   "start": 48.4,
+   "end": 48.63
+  },
+  {
+   "text": "wind",
+   "start": 48.64,
+   "end": 48.95
+  },
+  {
+   "text": "on",
+   "start": 48.96,
+   "end": 49.11
+  },
+  {
+   "text": "the",
+   "start": 49.12,
+   "end": 49.27
+  },
+  {
+   "text": "Moon.",
+   "start": 49.28,
+   "end": 49.67
+  },
+  {
+   "text": "No",
+   "start": 49.84,
+   "end": 50.03
+  },
+  {
+   "text": "rain.",
+   "start": 50.08,
+   "end": 50.59
+  },
+  {
+   "text": "Nothing",
+   "start": 50.96,
+   "end": 51.27
+  },
+  {
+   "text": "to",
+   "start": 51.28,
+   "end": 51.43
+  },
+  {
+   "text": "wipe",
+   "start": 51.44,
+   "end": 51.84
+  },
+  {
+   "text": "them",
+   "start": 51.84,
+   "end": 52.07
+  },
+  {
+   "text": "away.",
+   "start": 52.08,
+   "end": 52.2
+  },
+  {
+   "text": "On",
+   "start": 53.36,
+   "end": 53.59
+  },
+  {
+   "text": "December",
+   "start": 53.6,
+   "end": 54.15
+  },
+  {
+   "text": "19th,",
+   "start": 54.16,
+   "end": 54.84
+  },
+  {
+   "text": "Apollo",
+   "start": 55.28,
+   "end": 55.91
+  },
+  {
+   "text": "17",
+   "start": 55.92,
+   "end": 56.63
+  },
+  {
+   "text": "splashes",
+   "start": 56.64,
+   "end": 57.37
+  },
+  {
+   "text": "down",
+   "start": 57.44,
+   "end": 57.68
+  },
+  {
+   "text": "in",
+   "start": 57.68,
+   "end": 57.84
+  },
+  {
+   "text": "the",
+   "start": 57.84,
+   "end": 58.0
+  },
+  {
+   "text": "Pacific.",
+   "start": 58.0,
+   "end": 58.4
+  },
+  {
+   "text": "Since",
+   "start": 59.76,
+   "end": 60.31
+  },
+  {
+   "text": "that",
+   "start": 60.4,
+   "end": 60.67
+  },
+  {
+   "text": "day,",
+   "start": 60.72,
+   "end": 60.76
+  },
+  {
+   "text": "no",
+   "start": 61.36,
+   "end": 61.68
+  },
+  {
+   "text": "human",
+   "start": 61.68,
+   "end": 62.31
+  },
+  {
+   "text": "has",
+   "start": 62.32,
+   "end": 62.55
+  },
+  {
+   "text": "walked",
+   "start": 62.56,
+   "end": 62.84
+  },
+  {
+   "text": "on",
+   "start": 62.88,
+   "end": 63.03
+  },
+  {
+   "text": "the",
+   "start": 63.04,
+   "end": 63.27
+  },
+  {
+   "text": "Moon.",
+   "start": 63.28,
+   "end": 63.52
+  },
+  {
+   "text": "And",
+   "start": 64.8,
+   "end": 65.04
+  },
+  {
+   "text": "somewhere",
+   "start": 65.04,
+   "end": 65.64
+  },
+  {
+   "text": "up",
+   "start": 65.76,
+   "end": 66.05
+  },
+  {
+   "text": "there,",
+   "start": 66.08,
+   "end": 66.13
+  },
+  {
+   "text": "a",
+   "start": 66.72,
+   "end": 66.95
+  },
+  {
+   "text": "little",
+   "start": 66.96,
+   "end": 67.27
+  },
+  {
+   "text": "girl's",
+   "start": 67.28,
+   "end": 67.83
+  },
+  {
+   "text": "initials",
+   "start": 67.84,
+   "end": 68.36
+  },
+  {
+   "text": "are",
+   "start": 69.12,
+   "end": 69.43
+  },
+  {
+   "text": "still",
+   "start": 69.44,
+   "end": 69.83
+  },
+  {
+   "text": "waiting.",
+   "start": 69.84,
+   "end": 70.22
+  }
+ ],
+ "heard": "The last man to walk on the moon wrote three letters in the dust before he left. They are probably still there. December 1972. Apollo 17, the last mission of the Apollo program. Commander Gene Cernan and Jack Schmidt land in a quiet valley on the moon. For three days they drive, dig, and collect rocks. Then it is time to go home. Before he climbs the ladder, Cernan kneels and traces three letters in the gray dust. TDC Teresa Don Cernan, his nine-year-old daughter. There is no wind on the moon, no rain, nothing to wipe them away. On December 19th, Apollo 17 splashes down in the Pacific. Since that day, no human has walked on the moon. And somewhere up there, a little girl's initials are still waiting.",
+ "missed": 6
+}

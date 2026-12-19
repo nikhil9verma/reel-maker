@@ -1,0 +1,1147 @@
+{
+ "id": "carol",
+ "title": "A Christmas Carol, 1843: the bestseller that paid Dickens almost nothing",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "famous",
+  "Christmas",
+  "story",
+  "almost",
+  "ruined",
+  "London,",
+  "1843.",
+  "Charles",
+  "Dickens",
+  "thirty-one,",
+  "broke.",
+  "flopping,",
+  "fifth",
+  "child",
+  "six",
+  "weeks,",
+  "ghost",
+  "miser",
+  "Scrooge.",
+  "beautiful:",
+  "red",
+  "gold",
+  "colour",
+  "cheap,",
+  "five",
+  "shillings.",
+  "December",
+  "19th,",
+  "Christmas",
+  "Carol",
+  "sale.",
+  "Christmas",
+  "Eve,",
+  "six",
+  "thousand",
+  "gone.",
+  "thousand",
+  "pounds.",
+  "two",
+  "hundred",
+  "thirty.",
+  "pirates",
+  "copy",
+  "pennies.",
+  "sues",
+  "wins.",
+  "bankrupt,",
+  "lawyers.",
+  "generous",
+  "almost",
+  "nothing."
+ ],
+ "keywordsAlt": [
+  "ever",
+  "written",
+  "famous,",
+  "novel",
+  "way.",
+  "writes",
+  "little",
+  "cloth,",
+  "edges,",
+  "pictures.",
+  "copies",
+  "expects",
+  "gets",
+  "sell",
+  "paying",
+  "taught",
+  "world",
+  "author"
+ ],
+ "score": [
+  {
+   "track": "mischief",
+   "from": "hook",
+   "to": "write",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "wonder",
+   "from": "beautiful",
+   "to": "sold",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "mischief",
+   "from": "money",
+   "to": "pirates",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tension-drone",
+   "from": "court",
+   "to": "court",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "silent-night",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "dickens": {
+   "skin": "#F0CFAE",
+   "eyeColor": "#4A6A8A",
+   "height": 1.0,
+   "name": "Charles Dickens",
+   "role": "AUTHOR",
+   "outfit": "#2A2A33",
+   "outfitDark": "#1A1A22",
+   "trim": "#A3262C",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#5A3A22",
+   "beard": "none"
+  },
+  "scrooge": {
+   "skin": "#E8D2BC",
+   "eyeColor": "#4A6A8A",
+   "height": 0.95,
+   "name": "Ebenezer Scrooge",
+   "role": "THE MISER",
+   "outfit": "#4A4A44",
+   "outfitDark": "#2A2A26",
+   "trim": "#8A867A",
+   "headgear": "top-hat",
+   "headgearColor": "#2A2A26",
+   "hair": "short",
+   "hairColor": "#D8D4CC",
+   "beard": "none",
+   "girth": 0.85
+  },
+  "catherine": {
+   "skin": "#F0CFAE",
+   "eyeColor": "#4A6A8A",
+   "height": 0.95,
+   "name": "Catherine Dickens",
+   "role": "HIS WIFE",
+   "outfit": "#5A7AA6",
+   "outfitDark": "#3A5A86",
+   "trim": "#F4F1EA",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#4A3424",
+   "beard": "none",
+   "girth": 1.15
+  },
+  "kid": {
+   "skin": "#F0CFAE",
+   "eyeColor": "#4A6A8A",
+   "height": 0.6,
+   "name": "Child",
+   "outfit": "#8A5A7A",
+   "outfitDark": "#6A3A5A",
+   "trim": "#F4F1EA",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#5A3A22",
+   "beard": "none"
+  },
+  "buyer": {
+   "skin": "#F0CFAE",
+   "eyeColor": "#4A6A8A",
+   "height": 1.0,
+   "name": "Buyer",
+   "outfit": "#3F6A4A",
+   "outfitDark": "#2A4A32",
+   "trim": "#E9C46A",
+   "headgear": "top-hat",
+   "headgearColor": "#2A2A33",
+   "hair": "short",
+   "hairColor": "#4A3424",
+   "beard": "mustache"
+  },
+  "printer": {
+   "skin": "#F0CFAE",
+   "eyeColor": "#4A6A8A",
+   "height": 1.0,
+   "name": "Pirate printer",
+   "role": "PARLEY'S",
+   "outfit": "#7A6A5A",
+   "outfitDark": "#5A4A3A",
+   "trim": "#2A2A33",
+   "headgear": "wide-hat",
+   "headgearColor": "#4A3A2A",
+   "hair": "short",
+   "hairColor": "#2A2420",
+   "beard": "stubble"
+  },
+  "lawyer": {
+   "skin": "#F0CFAE",
+   "eyeColor": "#4A6A8A",
+   "height": 1.0,
+   "name": "Lawyer",
+   "outfit": "#1A1A22",
+   "outfitDark": "#0E0E14",
+   "trim": "#F4F1EA",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#D8D4CC",
+   "beard": "none"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "The most famous Christmas story ever written almost ruined the man who wrote it.",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "carolbook",
+     "x": 760,
+     "y": 1300,
+     "scale": 0.9
+    },
+    {
+     "kind": "xmastree",
+     "x": 200,
+     "y": 1330,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 420,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "ruined"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "ALMOST RUINED HIM",
+    "onWord": "ruined",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "Christmas"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "almost"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "ruined"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "london",
+   "narration": "London, 1843. Charles Dickens is thirty-one, famous, and broke.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "medievalhouses",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.9
+    },
+    {
+     "kind": "coin",
+     "x": 840,
+     "y": 1000,
+     "scale": 0.5,
+     "onWord": "broke.",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 360,
+     "y": 1340,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "sad",
+       "sweat": true,
+       "onWord": "thirty-one,"
+      },
+      {
+       "expression": "shocked",
+       "pose": "shrug",
+       "sweat": true,
+       "onWord": "broke."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "LONDON, 1843",
+     "title": "CHARLES DICKENS",
+     "onWord": "London,",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "FAMOUS AND BROKE",
+    "onWord": "broke.",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "onWord": "London,"
+    },
+    {
+     "sfx": "sad-trombone",
+     "gainDb": -16,
+     "onWord": "broke."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "flop",
+   "narration": "His new novel is flopping, and a fifth child is on the way.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 820,
+     "y": 1020,
+     "scale": 0.42,
+     "variant": "header:NEW NOVEL",
+     "text": "FLOPPING",
+     "onWord": "flopping,",
+     "enter": "pop"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "kid",
+     "x": 470,
+     "y": 1350,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 95,
+     "scale": 0.62,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "child"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "shocked",
+       "pose": "facepalm",
+       "sweat": true,
+       "onWord": "flopping,"
+      }
+     ]
+    },
+    {
+     "who": "catherine",
+     "x": 900,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "fifth"
+    }
+   ],
+   "stamp": {
+    "text": "FIFTH CHILD",
+    "onWord": "fifth",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "sad-trombone",
+     "gainDb": -16,
+     "onWord": "flopping,"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -14,
+     "onWord": "fifth"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "write",
+   "narration": "So in just six weeks, he writes a little ghost story about a miser named Scrooge.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 420,
+     "y": 1340,
+     "scale": 0.9
+    },
+    {
+     "kind": "notes",
+     "x": 420,
+     "y": 1080,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 230,
+     "y": 1330,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "determined",
+     "prop": "book",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "ghost"
+      }
+     ]
+    },
+    {
+     "who": "scrooge",
+     "x": 820,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "angry",
+     "onWord": "miser",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "JUST",
+     "title": "SIX WEEKS",
+     "onWord": "six",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "SCROOGE",
+    "onWord": "Scrooge.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "writes"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "ghost"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -14,
+     "onWord": "miser"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "beautiful",
+   "narration": "He wants it beautiful: red cloth, gold edges, colour pictures. And cheap, at five shillings.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "carolbook",
+     "x": 600,
+     "y": 1300,
+     "scale": 1.2,
+     "fireOnWord": "gold"
+    },
+    {
+     "kind": "coin",
+     "x": 880,
+     "y": 1320,
+     "scale": 0.4,
+     "onWord": "five",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 200,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "cheap,"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "BEAUTIFUL",
+     "title": "RED CLOTH",
+     "onWord": "red",
+     "hold": 1.0,
+     "y": 360
+    },
+    {
+     "kicker": "BEAUTIFUL",
+     "title": "GOLD EDGES",
+     "onWord": "gold",
+     "hold": 1.0,
+     "y": 360
+    },
+    {
+     "kicker": "BEAUTIFUL",
+     "title": "COLOUR PICTURES",
+     "onWord": "colour",
+     "hold": 1.2,
+     "y": 360
+    }
+   ],
+   "stamp": {
+    "text": "FIVE SHILLINGS",
+    "onWord": "five",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "red"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "gold"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "colour"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -12,
+     "onWord": "five"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "sale",
+   "narration": "On December 19th, 1843, A Christmas Carol goes on sale.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "carolbook",
+     "x": 540,
+     "y": 1310,
+     "scale": 0.7,
+     "onWord": "sale.",
+     "enter": "pop"
+    },
+    {
+     "kind": "xmastree",
+     "x": 880,
+     "y": 1330,
+     "scale": 0.6
+    },
+    {
+     "kind": "medievalhouses",
+     "x": 200,
+     "y": 1250,
+     "scale": 0.5
+    }
+   ],
+   "crowds": [
+    {
+     "who": "buyer",
+     "x": 120,
+     "y": 1360,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 110,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "happy",
+     "walk": true,
+     "onWord": "sale."
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 19TH, 1843",
+     "title": "ON SALE",
+     "onWord": "December",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "sale."
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "onWord": "Carol"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "sold",
+   "narration": "By Christmas Eve, all six thousand copies are gone.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "xmastree",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.8
+    },
+    {
+     "kind": "carolbook",
+     "x": 880,
+     "y": 1340,
+     "scale": 0.5,
+     "fireOnWord": "gone."
+    }
+   ],
+   "crowds": [
+    {
+     "who": "buyer",
+     "x": 120,
+     "y": 1360,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 110,
+     "scale": 0.55,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "gone."
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "gone."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "ALL GONE",
+    "onWord": "gone.",
+    "y": 420
+   },
+   "punch": {
+    "text": "SIX THOUSAND COPIES",
+    "onWord": "six",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -12,
+     "onWord": "gone."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "gone."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "money",
+   "narration": "Dickens expects a thousand pounds. He gets two hundred and thirty.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "goldpile",
+     "x": 800,
+     "y": 1300,
+     "scale": 0.5,
+     "onWord": "expects",
+     "enter": "pop"
+    },
+    {
+     "kind": "coin",
+     "x": 800,
+     "y": 1050,
+     "scale": 0.4,
+     "onWord": "gets",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 300,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "two"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "EXPECTED",
+     "title": "£1,000",
+     "onWord": "thousand",
+     "hold": 1.6,
+     "y": 360
+    },
+    {
+     "kicker": "GOT",
+     "title": "£230",
+     "onWord": "two",
+     "hold": 2.2,
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -14,
+     "onWord": "thousand"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "gets"
+    },
+    {
+     "sfx": "sad-trombone",
+     "gainDb": -14,
+     "onWord": "thirty."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "pirates",
+   "narration": "Then pirates copy his book and sell it for pennies.",
+   "transition": "whip",
+   "background": {
+    "kind": "snow"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "carolbook",
+     "x": 380,
+     "y": 1300,
+     "scale": 0.6
+    },
+    {
+     "kind": "carolbook",
+     "x": 700,
+     "y": 1300,
+     "scale": 0.6,
+     "variant": "pirate",
+     "onWord": "copy",
+     "enter": "pop"
+    },
+    {
+     "kind": "coin",
+     "x": 700,
+     "y": 980,
+     "scale": 0.3,
+     "onWord": "pennies.",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 120,
+     "y": 1340,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "pennies."
+      }
+     ]
+    },
+    {
+     "who": "printer",
+     "x": 900,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "sly",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "pennies."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "PIRATED",
+    "onWord": "pirates",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -12,
+     "onWord": "copy"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -14,
+     "onWord": "pennies."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "court",
+   "narration": "He sues them, and wins. But they go bankrupt, and Dickens is left paying the lawyers.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.8
+    },
+    {
+     "kind": "gavel",
+     "x": 540,
+     "y": 1170,
+     "scale": 0.8,
+     "fireOnWord": "wins."
+    },
+    {
+     "kind": "cash",
+     "x": 820,
+     "y": 1150,
+     "scale": 0.45,
+     "onWord": "paying",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 260,
+     "y": 1330,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "wins."
+      },
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "bankrupt,"
+      },
+      {
+       "expression": "grief",
+       "pose": "facepalm",
+       "onWord": "lawyers."
+      }
+     ]
+    },
+    {
+     "who": "lawyer",
+     "x": 860,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "lawyers."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "HE WINS",
+    "onWord": "wins.",
+    "y": 420
+   },
+   "punch": {
+    "text": "LEFT PAYING",
+    "onWord": "paying",
+    "y": 620
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -8,
+     "onWord": "wins."
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "But"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -12,
+     "onWord": "paying"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "end",
+   "narration": "The story that taught the world to be generous made its author almost nothing.",
+   "transition": "ink",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "carolbook",
+     "x": 760,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "xmastree",
+     "x": 200,
+     "y": 1330,
+     "scale": 0.55
+    },
+    {
+     "kind": "coin",
+     "x": 760,
+     "y": 1000,
+     "scale": 0.25
+    }
+   ],
+   "characters": [
+    {
+     "who": "dickens",
+     "x": 440,
+     "y": 1330,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "nothing."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "ALMOST NOTHING",
+    "onWord": "almost",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -18,
+     "onWord": "generous"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "nothing."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

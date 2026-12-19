@@ -1,0 +1,662 @@
+[
+{
+"text": "The",
+"start": 0.15,
+"end": 0.38
+},
+{
+"text": "last",
+"start": 0.39,
+"end": 0.94
+},
+{
+"text": "man",
+"start": 0.95,
+"end": 1.27
+},
+{
+"text": "to",
+"start": 1.27,
+"end": 1.58
+},
+{
+"text": "walk",
+"start": 1.59,
+"end": 1.92
+},
+{
+"text": "on",
+"start": 1.99,
+"end": 2.22
+},
+{
+"text": "the",
+"start": 2.23,
+"end": 2.39
+},
+{
+"text": "Moon",
+"start": 2.39,
+"end": 3.02
+},
+{
+"text": "wrote",
+"start": 3.03,
+"end": 3.58
+},
+{
+"text": "three",
+"start": 3.59,
+"end": 3.82
+},
+{
+"text": "letters",
+"start": 3.83,
+"end": 4.46
+},
+{
+"text": "in",
+"start": 4.47,
+"end": 4.7
+},
+{
+"text": "the",
+"start": 4.71,
+"end": 4.887
+},
+{
+"text": "dust",
+"start": 4.897,
+"end": 5.367
+},
+{
+"text": "before",
+"start": 5.377,
+"end": 5.687
+},
+{
+"text": "he",
+"start": 5.697,
+"end": 6.087
+},
+{
+"text": "left.",
+"start": 6.177,
+"end": 6.297
+},
+{
+"text": "They",
+"start": 6.533,
+"end": 6.843
+},
+{
+"text": "are",
+"start": 6.853,
+"end": 7.403
+},
+{
+"text": "probably",
+"start": 7.413,
+"end": 7.973
+},
+{
+"text": "still",
+"start": 7.973,
+"end": 8.523
+},
+{
+"text": "there.",
+"start": 8.533,
+"end": 8.603
+},
+{
+"text": "December",
+"start": 8.892,
+"end": 9.682
+},
+{
+"text": "1972.",
+"start": 9.692,
+"end": 10.752
+},
+{
+"text": "Apollo",
+"start": 11.737,
+"end": 12.457
+},
+{
+"text": "17,",
+"start": 12.457,
+"end": 13.217
+},
+{
+"text": "the",
+"start": 13.577,
+"end": 13.807
+},
+{
+"text": "last",
+"start": 13.817,
+"end": 14.127
+},
+{
+"text": "mission",
+"start": 14.137,
+"end": 14.617
+},
+{
+"text": "of",
+"start": 14.617,
+"end": 14.767
+},
+{
+"text": "the",
+"start": 14.777,
+"end": 14.847
+},
+{
+"text": "Apollo",
+"start": 14.857,
+"end": 15.567
+},
+{
+"text": "program.",
+"start": 15.577,
+"end": 15.907
+},
+{
+"text": "Commander",
+"start": 16.205,
+"end": 16.915
+},
+{
+"text": "Gene",
+"start": 16.925,
+"end": 17.395
+},
+{
+"text": "Cernan",
+"start": 17.405,
+"end": 17.895
+},
+{
+"text": "and",
+"start": 18.125,
+"end": 18.275
+},
+{
+"text": "Jack",
+"start": 18.285,
+"end": 18.545
+},
+{
+"text": "Schmitt",
+"start": 18.545,
+"end": 19.336
+},
+{
+"text": "land",
+"start": 19.405,
+"end": 19.725
+},
+{
+"text": "in",
+"start": 19.725,
+"end": 19.965
+},
+{
+"text": "a",
+"start": 19.965,
+"end": 20.115
+},
+{
+"text": "quiet",
+"start": 20.125,
+"end": 20.675
+},
+{
+"text": "valley",
+"start": 20.685,
+"end": 21.135
+},
+{
+"text": "on",
+"start": 21.325,
+"end": 21.475
+},
+{
+"text": "the",
+"start": 21.485,
+"end": 21.725
+},
+{
+"text": "Moon.",
+"start": 21.725,
+"end": 22.045
+},
+{
+"text": "For",
+"start": 22.253,
+"end": 22.723
+},
+{
+"text": "three",
+"start": 22.733,
+"end": 23.053
+},
+{
+"text": "days",
+"start": 23.053,
+"end": 23.683
+},
+{
+"text": "they",
+"start": 23.693,
+"end": 24.003
+},
+{
+"text": "drive,",
+"start": 24.013,
+"end": 24.653
+},
+{
+"text": "dig,",
+"start": 24.813,
+"end": 25.265
+},
+{
+"text": "and",
+"start": 25.315,
+"end": 25.545
+},
+{
+"text": "collect",
+"start": 25.555,
+"end": 26.105
+},
+{
+"text": "rocks.",
+"start": 26.115,
+"end": 26.545
+},
+{
+"text": "Then",
+"start": 26.788,
+"end": 27.098
+},
+{
+"text": "it",
+"start": 27.108,
+"end": 27.258
+},
+{
+"text": "is",
+"start": 27.268,
+"end": 27.418
+},
+{
+"text": "time",
+"start": 27.428,
+"end": 27.738
+},
+{
+"text": "to",
+"start": 27.748,
+"end": 27.898
+},
+{
+"text": "go",
+"start": 27.908,
+"end": 28.138
+},
+{
+"text": "home.",
+"start": 28.148,
+"end": 28.348
+},
+{
+"text": "Before",
+"start": 28.518,
+"end": 28.991
+},
+{
+"text": "he",
+"start": 28.991,
+"end": 29.221
+},
+{
+"text": "climbs",
+"start": 29.231,
+"end": 29.791
+},
+{
+"text": "the",
+"start": 29.791,
+"end": 29.941
+},
+{
+"text": "ladder,",
+"start": 29.951,
+"end": 30.698
+},
+{
+"text": "Cernan",
+"start": 30.698,
+"end": 31.498
+},
+{
+"text": "kneels",
+"start": 31.498,
+"end": 32.018
+},
+{
+"text": "and",
+"start": 32.058,
+"end": 32.288
+},
+{
+"text": "traces",
+"start": 32.298,
+"end": 33.018
+},
+{
+"text": "three",
+"start": 33.018,
+"end": 33.248
+},
+{
+"text": "letters",
+"start": 33.258,
+"end": 33.788
+},
+{
+"text": "in",
+"start": 33.818,
+"end": 33.968
+},
+{
+"text": "the",
+"start": 33.978,
+"end": 34.098
+},
+{
+"text": "grey",
+"start": 34.098,
+"end": 34.576
+},
+{
+"text": "dust.",
+"start": 34.618,
+"end": 34.918
+},
+{
+"text": "T.",
+"start": 34.918,
+"end": 35.409
+},
+{
+"text": "D.",
+"start": 35.495,
+"end": 36.483
+},
+{
+"text": "C.",
+"start": 36.569,
+"end": 37.003
+},
+{
+"text": "Teresa",
+"start": 37.089,
+"end": 37.899
+},
+{
+"text": "Dawn",
+"start": 37.899,
+"end": 38.448
+},
+{
+"text": "Cernan.",
+"start": 38.498,
+"end": 38.958
+},
+{
+"text": "His",
+"start": 39.342,
+"end": 39.582
+},
+{
+"text": "nine-year-old",
+"start": 39.582,
+"end": 40.432
+},
+{
+"text": "daughter.",
+"start": 40.542,
+"end": 40.952
+},
+{
+"text": "There",
+"start": 41.117,
+"end": 41.303
+},
+{
+"text": "is",
+"start": 41.313,
+"end": 41.543
+},
+{
+"text": "no",
+"start": 41.553,
+"end": 41.783
+},
+{
+"text": "wind",
+"start": 41.793,
+"end": 42.103
+},
+{
+"text": "on",
+"start": 42.113,
+"end": 42.263
+},
+{
+"text": "the",
+"start": 42.273,
+"end": 42.423
+},
+{
+"text": "Moon.",
+"start": 42.433,
+"end": 42.823
+},
+{
+"text": "No",
+"start": 42.993,
+"end": 43.183
+},
+{
+"text": "rain.",
+"start": 43.233,
+"end": 43.743
+},
+{
+"text": "Nothing",
+"start": 44.006,
+"end": 44.316
+},
+{
+"text": "to",
+"start": 44.326,
+"end": 44.476
+},
+{
+"text": "wipe",
+"start": 44.486,
+"end": 44.886
+},
+{
+"text": "them",
+"start": 44.886,
+"end": 45.116
+},
+{
+"text": "away.",
+"start": 45.126,
+"end": 45.246
+},
+{
+"text": "On",
+"start": 45.557,
+"end": 45.763
+},
+{
+"text": "December",
+"start": 45.773,
+"end": 46.323
+},
+{
+"text": "19th,",
+"start": 46.333,
+"end": 47.013
+},
+{
+"text": "Apollo",
+"start": 47.289,
+"end": 47.919
+},
+{
+"text": "17",
+"start": 47.929,
+"end": 48.639
+},
+{
+"text": "splashes",
+"start": 48.649,
+"end": 49.379
+},
+{
+"text": "down",
+"start": 49.449,
+"end": 49.689
+},
+{
+"text": "in",
+"start": 49.689,
+"end": 49.849
+},
+{
+"text": "the",
+"start": 49.849,
+"end": 50.009
+},
+{
+"text": "Pacific.",
+"start": 50.009,
+"end": 50.409
+},
+{
+"text": "Since",
+"start": 50.644,
+"end": 51.194
+},
+{
+"text": "that",
+"start": 51.284,
+"end": 51.554
+},
+{
+"text": "day,",
+"start": 51.604,
+"end": 51.644
+},
+{
+"text": "no",
+"start": 51.768,
+"end": 52.088
+},
+{
+"text": "human",
+"start": 52.088,
+"end": 52.718
+},
+{
+"text": "has",
+"start": 52.728,
+"end": 52.958
+},
+{
+"text": "walked",
+"start": 52.968,
+"end": 53.248
+},
+{
+"text": "on",
+"start": 53.288,
+"end": 53.438
+},
+{
+"text": "the",
+"start": 53.448,
+"end": 53.678
+},
+{
+"text": "Moon.",
+"start": 53.688,
+"end": 53.928
+},
+{
+"text": "And",
+"start": 54.182,
+"end": 54.422
+},
+{
+"text": "somewhere",
+"start": 54.422,
+"end": 55.022
+},
+{
+"text": "up",
+"start": 55.142,
+"end": 55.432
+},
+{
+"text": "there,",
+"start": 55.462,
+"end": 55.512
+},
+{
+"text": "a",
+"start": 55.555,
+"end": 55.733
+},
+{
+"text": "little",
+"start": 55.743,
+"end": 56.053
+},
+{
+"text": "girl's",
+"start": 56.063,
+"end": 56.613
+},
+{
+"text": "initials",
+"start": 56.623,
+"end": 57.143
+},
+{
+"text": "are",
+"start": 57.235,
+"end": 57.47
+},
+{
+"text": "still",
+"start": 57.48,
+"end": 57.87
+},
+{
+"text": "waiting.",
+"start": 57.88,
+"end": 58.26
+}
+]

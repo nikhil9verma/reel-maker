@@ -1,0 +1,687 @@
+[
+{
+"text": "The",
+"start": 0.15,
+"end": 0.38
+},
+{
+"text": "most",
+"start": 0.39,
+"end": 0.7
+},
+{
+"text": "famous",
+"start": 0.71,
+"end": 1.27
+},
+{
+"text": "Christmas",
+"start": 1.27,
+"end": 1.98
+},
+{
+"text": "story",
+"start": 1.99,
+"end": 2.45
+},
+{
+"text": "ever",
+"start": 2.55,
+"end": 2.94
+},
+{
+"text": "written",
+"start": 2.95,
+"end": 3.35
+},
+{
+"text": "almost",
+"start": 3.539,
+"end": 4.329
+},
+{
+"text": "ruined",
+"start": 4.339,
+"end": 4.999
+},
+{
+"text": "the",
+"start": 5.059,
+"end": 5.289
+},
+{
+"text": "man",
+"start": 5.299,
+"end": 5.539
+},
+{
+"text": "who",
+"start": 5.539,
+"end": 5.769
+},
+{
+"text": "wrote",
+"start": 5.779,
+"end": 6.189
+},
+{
+"text": "it.",
+"start": 6.259,
+"end": 6.299
+},
+{
+"text": "London,",
+"start": 6.507,
+"end": 7.343
+},
+{
+"text": "1843.",
+"start": 7.353,
+"end": 8.313
+},
+{
+"text": "Charles",
+"start": 9.343,
+"end": 9.903
+},
+{
+"text": "Dickens",
+"start": 9.903,
+"end": 10.523
+},
+{
+"text": "is",
+"start": 10.543,
+"end": 10.733
+},
+{
+"text": "thirty-one,",
+"start": 10.783,
+"end": 11.453
+},
+{
+"text": "famous,",
+"start": 11.779,
+"end": 12.449
+},
+{
+"text": "and",
+"start": 12.564,
+"end": 12.744
+},
+{
+"text": "broke.",
+"start": 12.754,
+"end": 13.274
+},
+{
+"text": "His",
+"start": 13.616,
+"end": 13.926
+},
+{
+"text": "new",
+"start": 13.936,
+"end": 14.166
+},
+{
+"text": "novel",
+"start": 14.176,
+"end": 14.646
+},
+{
+"text": "is",
+"start": 14.656,
+"end": 14.806
+},
+{
+"text": "flopping,",
+"start": 14.816,
+"end": 15.676
+},
+{
+"text": "and",
+"start": 15.696,
+"end": 15.856
+},
+{
+"text": "a",
+"start": 15.856,
+"end": 15.916
+},
+{
+"text": "fifth",
+"start": 16.016,
+"end": 16.486
+},
+{
+"text": "child",
+"start": 16.496,
+"end": 16.966
+},
+{
+"text": "is",
+"start": 16.976,
+"end": 17.206
+},
+{
+"text": "on",
+"start": 17.216,
+"end": 17.526
+},
+{
+"text": "the",
+"start": 17.536,
+"end": 17.816
+},
+{
+"text": "way.",
+"start": 17.856,
+"end": 17.906
+},
+{
+"text": "So",
+"start": 18.21,
+"end": 18.52
+},
+{
+"text": "in",
+"start": 18.53,
+"end": 18.68
+},
+{
+"text": "just",
+"start": 18.69,
+"end": 19.0
+},
+{
+"text": "six",
+"start": 19.01,
+"end": 19.4
+},
+{
+"text": "weeks,",
+"start": 19.41,
+"end": 19.98
+},
+{
+"text": "he",
+"start": 20.05,
+"end": 20.28
+},
+{
+"text": "writes",
+"start": 20.29,
+"end": 20.76
+},
+{
+"text": "a",
+"start": 20.77,
+"end": 21.0
+},
+{
+"text": "little",
+"start": 21.01,
+"end": 21.24
+},
+{
+"text": "ghost",
+"start": 21.25,
+"end": 21.81
+},
+{
+"text": "story",
+"start": 21.81,
+"end": 22.18
+},
+{
+"text": "about",
+"start": 22.21,
+"end": 22.44
+},
+{
+"text": "a",
+"start": 22.45,
+"end": 22.68
+},
+{
+"text": "miser",
+"start": 22.69,
+"end": 23.3
+},
+{
+"text": "named",
+"start": 23.33,
+"end": 23.64
+},
+{
+"text": "Scrooge.",
+"start": 23.65,
+"end": 24.34
+},
+{
+"text": "He",
+"start": 24.691,
+"end": 24.911
+},
+{
+"text": "wants",
+"start": 24.931,
+"end": 25.241
+},
+{
+"text": "it",
+"start": 25.251,
+"end": 25.321
+},
+{
+"text": "beautiful:",
+"start": 25.452,
+"end": 26.272
+},
+{
+"text": "red",
+"start": 26.332,
+"end": 26.802
+},
+{
+"text": "cloth,",
+"start": 26.812,
+"end": 27.422
+},
+{
+"text": "gold",
+"start": 27.532,
+"end": 27.852
+},
+{
+"text": "edges,",
+"start": 27.852,
+"end": 28.482
+},
+{
+"text": "colour",
+"start": 28.482,
+"end": 29.006
+},
+{
+"text": "pictures.",
+"start": 29.052,
+"end": 29.512
+},
+{
+"text": "And",
+"start": 29.828,
+"end": 30.058
+},
+{
+"text": "cheap,",
+"start": 30.068,
+"end": 30.418
+},
+{
+"text": "at",
+"start": 30.497,
+"end": 30.729
+},
+{
+"text": "five",
+"start": 30.769,
+"end": 31.169
+},
+{
+"text": "shillings.",
+"start": 31.169,
+"end": 31.659
+},
+{
+"text": "On",
+"start": 32.025,
+"end": 32.255
+},
+{
+"text": "December",
+"start": 32.265,
+"end": 32.825
+},
+{
+"text": "19th,",
+"start": 32.825,
+"end": 33.635
+},
+{
+"text": "1843,",
+"start": 33.705,
+"end": 34.585
+},
+{
+"text": "A",
+"start": 34.985,
+"end": 35.155
+},
+{
+"text": "Christmas",
+"start": 35.225,
+"end": 35.775
+},
+{
+"text": "Carol",
+"start": 35.785,
+"end": 36.345
+},
+{
+"text": "goes",
+"start": 36.345,
+"end": 36.575
+},
+{
+"text": "on",
+"start": 36.585,
+"end": 36.825
+},
+{
+"text": "sale.",
+"start": 36.825,
+"end": 37.175
+},
+{
+"text": "By",
+"start": 37.416,
+"end": 37.736
+},
+{
+"text": "Christmas",
+"start": 37.736,
+"end": 38.286
+},
+{
+"text": "Eve,",
+"start": 38.296,
+"end": 39.006
+},
+{
+"text": "all",
+"start": 39.016,
+"end": 39.326
+},
+{
+"text": "six",
+"start": 39.336,
+"end": 39.766
+},
+{
+"text": "thousand",
+"start": 39.816,
+"end": 40.286
+},
+{
+"text": "copies",
+"start": 40.296,
+"end": 40.846
+},
+{
+"text": "are",
+"start": 40.856,
+"end": 41.166
+},
+{
+"text": "gone.",
+"start": 41.176,
+"end": 41.506
+},
+{
+"text": "Dickens",
+"start": 41.848,
+"end": 42.418
+},
+{
+"text": "expects",
+"start": 42.488,
+"end": 42.878
+},
+{
+"text": "a",
+"start": 42.888,
+"end": 42.968
+},
+{
+"text": "thousand",
+"start": 43.128,
+"end": 43.678
+},
+{
+"text": "pounds.",
+"start": 43.688,
+"end": 44.158
+},
+{
+"text": "He",
+"start": 44.508,
+"end": 44.658
+},
+{
+"text": "gets",
+"start": 44.668,
+"end": 45.028
+},
+{
+"text": "two",
+"start": 45.148,
+"end": 45.538
+},
+{
+"text": "hundred",
+"start": 45.548,
+"end": 46.018
+},
+{
+"text": "and",
+"start": 46.028,
+"end": 46.138
+},
+{
+"text": "thirty.",
+"start": 46.188,
+"end": 46.708
+},
+{
+"text": "Then",
+"start": 46.921,
+"end": 47.251
+},
+{
+"text": "pirates",
+"start": 47.321,
+"end": 47.991
+},
+{
+"text": "copy",
+"start": 48.041,
+"end": 48.401
+},
+{
+"text": "his",
+"start": 48.441,
+"end": 48.601
+},
+{
+"text": "book",
+"start": 48.681,
+"end": 48.991
+},
+{
+"text": "and",
+"start": 49.001,
+"end": 49.241
+},
+{
+"text": "sell",
+"start": 49.241,
+"end": 49.471
+},
+{
+"text": "it",
+"start": 49.481,
+"end": 49.631
+},
+{
+"text": "for",
+"start": 49.641,
+"end": 49.741
+},
+{
+"text": "pennies.",
+"start": 49.881,
+"end": 50.421
+},
+{
+"text": "He",
+"start": 50.761,
+"end": 50.991
+},
+{
+"text": "sues",
+"start": 51.001,
+"end": 51.451
+},
+{
+"text": "them,",
+"start": 51.481,
+"end": 51.621
+},
+{
+"text": "and",
+"start": 51.801,
+"end": 51.951
+},
+{
+"text": "wins.",
+"start": 51.961,
+"end": 52.471
+},
+{
+"text": "But",
+"start": 52.818,
+"end": 53.038
+},
+{
+"text": "they",
+"start": 53.058,
+"end": 53.248
+},
+{
+"text": "go",
+"start": 53.298,
+"end": 53.488
+},
+{
+"text": "bankrupt,",
+"start": 53.538,
+"end": 54.128
+},
+{
+"text": "and",
+"start": 54.212,
+"end": 54.357
+},
+{
+"text": "Dickens",
+"start": 54.367,
+"end": 54.967
+},
+{
+"text": "is",
+"start": 55.007,
+"end": 55.137
+},
+{
+"text": "left",
+"start": 55.167,
+"end": 55.497
+},
+{
+"text": "paying",
+"start": 55.567,
+"end": 55.957
+},
+{
+"text": "the",
+"start": 55.967,
+"end": 56.197
+},
+{
+"text": "lawyers.",
+"start": 56.207,
+"end": 56.707
+},
+{
+"text": "The",
+"start": 57.039,
+"end": 57.269
+},
+{
+"text": "story",
+"start": 57.279,
+"end": 57.749
+},
+{
+"text": "that",
+"start": 57.759,
+"end": 57.909
+},
+{
+"text": "taught",
+"start": 57.999,
+"end": 58.269
+},
+{
+"text": "the",
+"start": 58.399,
+"end": 58.559
+},
+{
+"text": "world",
+"start": 58.559,
+"end": 58.869
+},
+{
+"text": "to",
+"start": 58.879,
+"end": 59.009
+},
+{
+"text": "be",
+"start": 59.039,
+"end": 59.279
+},
+{
+"text": "generous",
+"start": 59.279,
+"end": 59.809
+},
+{
+"text": "made",
+"start": 60.05,
+"end": 60.37
+},
+{
+"text": "its",
+"start": 60.37,
+"end": 60.6
+},
+{
+"text": "author",
+"start": 60.61,
+"end": 61.11
+},
+{
+"text": "almost",
+"start": 61.421,
+"end": 62.291
+},
+{
+"text": "nothing.",
+"start": 62.301,
+"end": 62.931
+}
+]

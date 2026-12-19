@@ -1,0 +1,2395 @@
+{
+  "id": "cernan",
+  "fps": 30,
+  "duration": 55.86666666666667,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.142,
+      "end": 0.358
+    },
+    {
+      "text": "last",
+      "start": 0.368,
+      "end": 0.887
+    },
+    {
+      "text": "man",
+      "start": 0.896,
+      "end": 1.198
+    },
+    {
+      "text": "to",
+      "start": 1.198,
+      "end": 1.491
+    },
+    {
+      "text": "walk",
+      "start": 1.5,
+      "end": 1.811
+    },
+    {
+      "text": "on",
+      "start": 1.877,
+      "end": 2.094
+    },
+    {
+      "text": "the",
+      "start": 2.104,
+      "end": 2.255
+    },
+    {
+      "text": "Moon",
+      "start": 2.255,
+      "end": 2.849
+    },
+    {
+      "text": "wrote",
+      "start": 2.858,
+      "end": 3.377
+    },
+    {
+      "text": "three",
+      "start": 3.387,
+      "end": 3.604
+    },
+    {
+      "text": "letters",
+      "start": 3.613,
+      "end": 4.208
+    },
+    {
+      "text": "in",
+      "start": 4.217,
+      "end": 4.434
+    },
+    {
+      "text": "the",
+      "start": 4.443,
+      "end": 4.61
+    },
+    {
+      "text": "dust",
+      "start": 4.62,
+      "end": 5.063
+    },
+    {
+      "text": "before",
+      "start": 5.073,
+      "end": 5.365
+    },
+    {
+      "text": "he",
+      "start": 5.375,
+      "end": 5.742
+    },
+    {
+      "text": "left.",
+      "start": 5.827,
+      "end": 5.941
+    },
+    {
+      "text": "They",
+      "start": 6.163,
+      "end": 6.456
+    },
+    {
+      "text": "are",
+      "start": 6.465,
+      "end": 6.984
+    },
+    {
+      "text": "probably",
+      "start": 6.993,
+      "end": 7.522
+    },
+    {
+      "text": "still",
+      "start": 7.522,
+      "end": 8.041
+    },
+    {
+      "text": "there.",
+      "start": 8.05,
+      "end": 8.116
+    },
+    {
+      "text": "December",
+      "start": 8.389,
+      "end": 9.134
+    },
+    {
+      "text": "1972.",
+      "start": 9.143,
+      "end": 10.143
+    },
+    {
+      "text": "Apollo",
+      "start": 11.073,
+      "end": 11.752
+    },
+    {
+      "text": "17,",
+      "start": 11.752,
+      "end": 12.469
+    },
+    {
+      "text": "the",
+      "start": 12.808,
+      "end": 13.025
+    },
+    {
+      "text": "last",
+      "start": 13.035,
+      "end": 13.327
+    },
+    {
+      "text": "mission",
+      "start": 13.337,
+      "end": 13.79
+    },
+    {
+      "text": "of",
+      "start": 13.79,
+      "end": 13.931
+    },
+    {
+      "text": "the",
+      "start": 13.941,
+      "end": 14.007
+    },
+    {
+      "text": "Apollo",
+      "start": 14.016,
+      "end": 14.686
+    },
+    {
+      "text": "program.",
+      "start": 14.695,
+      "end": 15.007
+    },
+    {
+      "text": "Commander",
+      "start": 15.288,
+      "end": 15.958
+    },
+    {
+      "text": "Gene",
+      "start": 15.967,
+      "end": 16.41
+    },
+    {
+      "text": "Cernan",
+      "start": 16.42,
+      "end": 16.882
+    },
+    {
+      "text": "and",
+      "start": 17.099,
+      "end": 17.241
+    },
+    {
+      "text": "Jack",
+      "start": 17.25,
+      "end": 17.495
+    },
+    {
+      "text": "Schmitt",
+      "start": 17.495,
+      "end": 18.242
+    },
+    {
+      "text": "land",
+      "start": 18.307,
+      "end": 18.608
+    },
+    {
+      "text": "in",
+      "start": 18.608,
+      "end": 18.835
+    },
+    {
+      "text": "a",
+      "start": 18.835,
+      "end": 18.976
+    },
+    {
+      "text": "quiet",
+      "start": 18.986,
+      "end": 19.505
+    },
+    {
+      "text": "valley",
+      "start": 19.514,
+      "end": 19.939
+    },
+    {
+      "text": "on",
+      "start": 20.118,
+      "end": 20.259
+    },
+    {
+      "text": "the",
+      "start": 20.269,
+      "end": 20.495
+    },
+    {
+      "text": "Moon.",
+      "start": 20.495,
+      "end": 20.797
+    },
+    {
+      "text": "For",
+      "start": 20.993,
+      "end": 21.437
+    },
+    {
+      "text": "three",
+      "start": 21.446,
+      "end": 21.748
+    },
+    {
+      "text": "days",
+      "start": 21.748,
+      "end": 22.342
+    },
+    {
+      "text": "they",
+      "start": 22.352,
+      "end": 22.644
+    },
+    {
+      "text": "drive,",
+      "start": 22.654,
+      "end": 23.258
+    },
+    {
+      "text": "dig,",
+      "start": 23.408,
+      "end": 23.835
+    },
+    {
+      "text": "and",
+      "start": 23.882,
+      "end": 24.099
+    },
+    {
+      "text": "collect",
+      "start": 24.108,
+      "end": 24.627
+    },
+    {
+      "text": "rocks.",
+      "start": 24.637,
+      "end": 25.042
+    },
+    {
+      "text": "Then",
+      "start": 25.272,
+      "end": 25.564
+    },
+    {
+      "text": "it",
+      "start": 25.574,
+      "end": 25.715
+    },
+    {
+      "text": "is",
+      "start": 25.725,
+      "end": 25.866
+    },
+    {
+      "text": "time",
+      "start": 25.875,
+      "end": 26.168
+    },
+    {
+      "text": "to",
+      "start": 26.177,
+      "end": 26.319
+    },
+    {
+      "text": "go",
+      "start": 26.328,
+      "end": 26.545
+    },
+    {
+      "text": "home.",
+      "start": 26.555,
+      "end": 26.743
+    },
+    {
+      "text": "Before",
+      "start": 26.904,
+      "end": 27.35
+    },
+    {
+      "text": "he",
+      "start": 27.35,
+      "end": 27.567
+    },
+    {
+      "text": "climbs",
+      "start": 27.576,
+      "end": 28.105
+    },
+    {
+      "text": "the",
+      "start": 28.105,
+      "end": 28.246
+    },
+    {
+      "text": "ladder,",
+      "start": 28.256,
+      "end": 28.96
+    },
+    {
+      "text": "Cernan",
+      "start": 28.96,
+      "end": 29.715
+    },
+    {
+      "text": "kneels",
+      "start": 29.715,
+      "end": 30.206
+    },
+    {
+      "text": "and",
+      "start": 30.243,
+      "end": 30.46
+    },
+    {
+      "text": "traces",
+      "start": 30.47,
+      "end": 31.149
+    },
+    {
+      "text": "three",
+      "start": 31.149,
+      "end": 31.366
+    },
+    {
+      "text": "letters",
+      "start": 31.375,
+      "end": 31.875
+    },
+    {
+      "text": "in",
+      "start": 31.904,
+      "end": 32.045
+    },
+    {
+      "text": "the",
+      "start": 32.055,
+      "end": 32.168
+    },
+    {
+      "text": "grey",
+      "start": 32.168,
+      "end": 32.619
+    },
+    {
+      "text": "dust.",
+      "start": 32.658,
+      "end": 32.942
+    },
+    {
+      "text": "T.",
+      "start": 32.942,
+      "end": 33.405
+    },
+    {
+      "text": "D.",
+      "start": 33.486,
+      "end": 34.418
+    },
+    {
+      "text": "C.",
+      "start": 34.499,
+      "end": 34.908
+    },
+    {
+      "text": "Teresa",
+      "start": 34.99,
+      "end": 35.754
+    },
+    {
+      "text": "Dawn",
+      "start": 35.754,
+      "end": 36.272
+    },
+    {
+      "text": "Cernan.",
+      "start": 36.319,
+      "end": 36.753
+    },
+    {
+      "text": "His",
+      "start": 37.115,
+      "end": 37.342
+    },
+    {
+      "text": "nine-year-old",
+      "start": 37.342,
+      "end": 38.143
+    },
+    {
+      "text": "daughter.",
+      "start": 38.247,
+      "end": 38.634
+    },
+    {
+      "text": "There",
+      "start": 38.79,
+      "end": 38.965
+    },
+    {
+      "text": "is",
+      "start": 38.975,
+      "end": 39.192
+    },
+    {
+      "text": "no",
+      "start": 39.201,
+      "end": 39.418
+    },
+    {
+      "text": "wind",
+      "start": 39.427,
+      "end": 39.72
+    },
+    {
+      "text": "on",
+      "start": 39.729,
+      "end": 39.871
+    },
+    {
+      "text": "the",
+      "start": 39.88,
+      "end": 40.022
+    },
+    {
+      "text": "Moon.",
+      "start": 40.031,
+      "end": 40.399
+    },
+    {
+      "text": "No",
+      "start": 40.559,
+      "end": 40.739
+    },
+    {
+      "text": "rain.",
+      "start": 40.786,
+      "end": 41.267
+    },
+    {
+      "text": "Nothing",
+      "start": 41.515,
+      "end": 41.808
+    },
+    {
+      "text": "to",
+      "start": 41.817,
+      "end": 41.958
+    },
+    {
+      "text": "wipe",
+      "start": 41.968,
+      "end": 42.345
+    },
+    {
+      "text": "them",
+      "start": 42.345,
+      "end": 42.562
+    },
+    {
+      "text": "away.",
+      "start": 42.572,
+      "end": 42.685
+    },
+    {
+      "text": "On",
+      "start": 42.978,
+      "end": 43.173
+    },
+    {
+      "text": "December",
+      "start": 43.182,
+      "end": 43.701
+    },
+    {
+      "text": "19th,",
+      "start": 43.71,
+      "end": 44.352
+    },
+    {
+      "text": "Apollo",
+      "start": 44.612,
+      "end": 45.207
+    },
+    {
+      "text": "17",
+      "start": 45.216,
+      "end": 45.886
+    },
+    {
+      "text": "splashes",
+      "start": 45.895,
+      "end": 46.584
+    },
+    {
+      "text": "down",
+      "start": 46.65,
+      "end": 46.876
+    },
+    {
+      "text": "in",
+      "start": 46.876,
+      "end": 47.027
+    },
+    {
+      "text": "the",
+      "start": 47.027,
+      "end": 47.178
+    },
+    {
+      "text": "Pacific.",
+      "start": 47.178,
+      "end": 47.556
+    },
+    {
+      "text": "Since",
+      "start": 47.777,
+      "end": 48.296
+    },
+    {
+      "text": "that",
+      "start": 48.381,
+      "end": 48.636
+    },
+    {
+      "text": "day,",
+      "start": 48.683,
+      "end": 48.721
+    },
+    {
+      "text": "no",
+      "start": 48.838,
+      "end": 49.14
+    },
+    {
+      "text": "human",
+      "start": 49.14,
+      "end": 49.734
+    },
+    {
+      "text": "has",
+      "start": 49.743,
+      "end": 49.96
+    },
+    {
+      "text": "walked",
+      "start": 49.97,
+      "end": 50.234
+    },
+    {
+      "text": "on",
+      "start": 50.272,
+      "end": 50.413
+    },
+    {
+      "text": "the",
+      "start": 50.423,
+      "end": 50.64
+    },
+    {
+      "text": "Moon.",
+      "start": 50.649,
+      "end": 50.875
+    },
+    {
+      "text": "And",
+      "start": 51.115,
+      "end": 51.342
+    },
+    {
+      "text": "somewhere",
+      "start": 51.342,
+      "end": 51.908
+    },
+    {
+      "text": "up",
+      "start": 52.021,
+      "end": 52.294
+    },
+    {
+      "text": "there,",
+      "start": 52.323,
+      "end": 52.37
+    },
+    {
+      "text": "a",
+      "start": 52.41,
+      "end": 52.578
+    },
+    {
+      "text": "little",
+      "start": 52.588,
+      "end": 52.88
+    },
+    {
+      "text": "girl's",
+      "start": 52.89,
+      "end": 53.408
+    },
+    {
+      "text": "initials",
+      "start": 53.418,
+      "end": 53.908
+    },
+    {
+      "text": "are",
+      "start": 53.995,
+      "end": 54.217
+    },
+    {
+      "text": "still",
+      "start": 54.226,
+      "end": 54.594
+    },
+    {
+      "text": "waiting.",
+      "start": 54.604,
+      "end": 54.962
+    }
+  ],
+  "keywords": [
+    "last",
+    "man",
+    "Moon",
+    "three",
+    "letters",
+    "dust",
+    "still",
+    "there.",
+    "December",
+    "1972.",
+    "Apollo",
+    "17,",
+    "last",
+    "mission",
+    "Gene",
+    "Cernan",
+    "Schmitt",
+    "valley",
+    "three",
+    "days",
+    "drive,",
+    "dig,",
+    "rocks.",
+    "home.",
+    "kneels",
+    "traces",
+    "T.",
+    "D.",
+    "C.",
+    "Teresa",
+    "Dawn",
+    "nine-year-old",
+    "daughter.",
+    "no",
+    "wind",
+    "rain.",
+    "Nothing",
+    "19th,",
+    "splashes",
+    "Pacific.",
+    "no",
+    "human",
+    "walked",
+    "little",
+    "girl's",
+    "initials",
+    "waiting."
+  ],
+  "keywordsAlt": [
+    "probably",
+    "program.",
+    "Commander",
+    "land",
+    "quiet",
+    "collect",
+    "ladder,",
+    "grey",
+    "wipe",
+    "Since",
+    "somewhere"
+  ],
+  "cast": {
+    "cernan": {
+      "skin": "#F0CFAE",
+      "outfit": "#EDEBE4",
+      "outfitDark": "#BDB8AC",
+      "trim": "#C8323A",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "height": 1,
+      "name": "Gene Cernan",
+      "role": "APOLLO 17 COMMANDER",
+      "hairColor": "#3A2A20"
+    },
+    "schmitt": {
+      "skin": "#F0CFAE",
+      "outfit": "#EDEBE4",
+      "outfitDark": "#BDB8AC",
+      "trim": "#2F4F8A",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "height": 1,
+      "name": "Jack Schmitt",
+      "role": "GEOLOGIST",
+      "hairColor": "#2A2420"
+    },
+    "tracy": {
+      "name": "Tracy Cernan",
+      "skin": "#F0CFAE",
+      "outfit": "#E58A9A",
+      "outfitDark": "#B8606E",
+      "trim": "#F4F1EA",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "long",
+      "hairColor": "#3A2A20",
+      "height": 0.7
+    },
+    "mother": {
+      "name": "Mother",
+      "skin": "#F0CFAE",
+      "outfit": "#5A7AA6",
+      "outfitDark": "#3A5A86",
+      "trim": "#F4F1EA",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "bun",
+      "hairColor": "#6A4A2E",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "The last man to walk on the Moon wrote three letters in the dust before he left. They are probably still there.",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1200
+        ]
+      },
+      "objects": [
+        {
+          "kind": "dustletters",
+          "x": 540,
+          "y": 1850,
+          "scale": 1,
+          "fireOnWord": "letters"
+        },
+        {
+          "kind": "lander",
+          "x": 820,
+          "y": 1180,
+          "scale": 0.6,
+          "variant": "us"
+        }
+      ],
+      "characters": [
+        {
+          "who": "cernan",
+          "x": 230,
+          "y": 1330,
+          "scale": 1,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "tender",
+              "onWord": "left."
+            },
+            {
+              "expression": "sad",
+              "onWord": "still"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "THE LAST MAN ON THE MOON",
+        "onWord": "last",
+        "y": 380
+      },
+      "punch": {
+        "text": "STILL THERE",
+        "onWord": "still",
+        "y": 620
+      },
+      "sfx": [
+        {
+          "sfx": "quindar",
+          "gainDb": -18,
+          "at": 0.2
+        },
+        {
+          "sfx": "scribble",
+          "gainDb": -14,
+          "onWord": "letters"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -16,
+          "onWord": "there."
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 8.269,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.142,
+          "end": 0.358
+        },
+        {
+          "text": "last",
+          "start": 0.368,
+          "end": 0.887
+        },
+        {
+          "text": "man",
+          "start": 0.896,
+          "end": 1.198
+        },
+        {
+          "text": "to",
+          "start": 1.198,
+          "end": 1.491
+        },
+        {
+          "text": "walk",
+          "start": 1.5,
+          "end": 1.811
+        },
+        {
+          "text": "on",
+          "start": 1.877,
+          "end": 2.094
+        },
+        {
+          "text": "the",
+          "start": 2.104,
+          "end": 2.255
+        },
+        {
+          "text": "Moon",
+          "start": 2.255,
+          "end": 2.849
+        },
+        {
+          "text": "wrote",
+          "start": 2.858,
+          "end": 3.377
+        },
+        {
+          "text": "three",
+          "start": 3.387,
+          "end": 3.604
+        },
+        {
+          "text": "letters",
+          "start": 3.613,
+          "end": 4.208
+        },
+        {
+          "text": "in",
+          "start": 4.217,
+          "end": 4.434
+        },
+        {
+          "text": "the",
+          "start": 4.443,
+          "end": 4.61
+        },
+        {
+          "text": "dust",
+          "start": 4.62,
+          "end": 5.063
+        },
+        {
+          "text": "before",
+          "start": 5.073,
+          "end": 5.365
+        },
+        {
+          "text": "he",
+          "start": 5.375,
+          "end": 5.742
+        },
+        {
+          "text": "left.",
+          "start": 5.827,
+          "end": 5.941
+        },
+        {
+          "text": "They",
+          "start": 6.163,
+          "end": 6.456
+        },
+        {
+          "text": "are",
+          "start": 6.465,
+          "end": 6.984
+        },
+        {
+          "text": "probably",
+          "start": 6.993,
+          "end": 7.522
+        },
+        {
+          "text": "still",
+          "start": 7.522,
+          "end": 8.041
+        },
+        {
+          "text": "there.",
+          "start": 8.05,
+          "end": 8.116
+        }
+      ],
+      "t": {
+        "stamp": 0.368,
+        "punch": 7.522,
+        "react:0:0": 5.827,
+        "react:0:1": 7.522,
+        "fire:0": 3.613
+      }
+    },
+    {
+      "id": "date",
+      "narration": "December 1972. Apollo 17, the last mission of the Apollo program.",
+      "transition": "ink",
+      "background": {
+        "kind": "night"
+      },
+      "camera": {
+        "move": "pan-up",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1330,
+          "scale": 1.1,
+          "fireOnWord": "mission"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 1972",
+          "title": "APOLLO 17",
+          "onWord": "December",
+          "hold": 3.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "gainDb": -16,
+          "onWord": "1972."
+        },
+        {
+          "sfx": "missile-launch",
+          "gainDb": -12,
+          "onWord": "mission"
+        }
+      ],
+      "delivery": "normal",
+      "start": 8.269,
+      "end": 15.168000000000001,
+      "words": [
+        {
+          "text": "December",
+          "start": 8.389,
+          "end": 9.134
+        },
+        {
+          "text": "1972.",
+          "start": 9.143,
+          "end": 10.143
+        },
+        {
+          "text": "Apollo",
+          "start": 11.073,
+          "end": 11.752
+        },
+        {
+          "text": "17,",
+          "start": 11.752,
+          "end": 12.469
+        },
+        {
+          "text": "the",
+          "start": 12.808,
+          "end": 13.025
+        },
+        {
+          "text": "last",
+          "start": 13.035,
+          "end": 13.327
+        },
+        {
+          "text": "mission",
+          "start": 13.337,
+          "end": 13.79
+        },
+        {
+          "text": "of",
+          "start": 13.79,
+          "end": 13.931
+        },
+        {
+          "text": "the",
+          "start": 13.941,
+          "end": 14.007
+        },
+        {
+          "text": "Apollo",
+          "start": 14.016,
+          "end": 14.686
+        },
+        {
+          "text": "program.",
+          "start": 14.695,
+          "end": 15.007
+        }
+      ],
+      "t": {
+        "label:0": 8.389,
+        "fire:0": 13.337
+      }
+    },
+    {
+      "id": "land",
+      "narration": "Commander Gene Cernan and Jack Schmitt land in a quiet valley on the Moon.",
+      "transition": "cut",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "lander",
+          "x": 560,
+          "y": 1200,
+          "scale": 0.9,
+          "variant": "us",
+          "onWord": "land",
+          "enter": "drop"
+        },
+        {
+          "kind": "flag",
+          "x": 860,
+          "y": 1180,
+          "variant": "us",
+          "scale": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "who": "cernan",
+          "x": 230,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "valley"
+            }
+          ]
+        },
+        {
+          "who": "schmitt",
+          "x": 880,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "happy"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "COMMANDER",
+          "title": "GENE CERNAN",
+          "onWord": "Gene",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "land"
+        },
+        {
+          "sfx": "quindar",
+          "gainDb": -18,
+          "onWord": "valley"
+        }
+      ],
+      "delivery": "normal",
+      "start": 15.168000000000001,
+      "end": 20.872999999999998,
+      "words": [
+        {
+          "text": "Commander",
+          "start": 15.288,
+          "end": 15.958
+        },
+        {
+          "text": "Gene",
+          "start": 15.967,
+          "end": 16.41
+        },
+        {
+          "text": "Cernan",
+          "start": 16.42,
+          "end": 16.882
+        },
+        {
+          "text": "and",
+          "start": 17.099,
+          "end": 17.241
+        },
+        {
+          "text": "Jack",
+          "start": 17.25,
+          "end": 17.495
+        },
+        {
+          "text": "Schmitt",
+          "start": 17.495,
+          "end": 18.242
+        },
+        {
+          "text": "land",
+          "start": 18.307,
+          "end": 18.608
+        },
+        {
+          "text": "in",
+          "start": 18.608,
+          "end": 18.835
+        },
+        {
+          "text": "a",
+          "start": 18.835,
+          "end": 18.976
+        },
+        {
+          "text": "quiet",
+          "start": 18.986,
+          "end": 19.505
+        },
+        {
+          "text": "valley",
+          "start": 19.514,
+          "end": 19.939
+        },
+        {
+          "text": "on",
+          "start": 20.118,
+          "end": 20.259
+        },
+        {
+          "text": "the",
+          "start": 20.269,
+          "end": 20.495
+        },
+        {
+          "text": "Moon.",
+          "start": 20.495,
+          "end": 20.797
+        }
+      ],
+      "t": {
+        "label:0": 15.967,
+        "react:0:0": 19.514,
+        "obj:0": 18.307
+      }
+    },
+    {
+      "id": "work",
+      "narration": "For three days they drive, dig, and collect rocks.",
+      "transition": "cut",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "rover",
+          "x": 420,
+          "y": 1330,
+          "scale": 1,
+          "drift": 80,
+          "onWord": "drive,",
+          "enter": "slide-right"
+        },
+        {
+          "kind": "boulder",
+          "x": 880,
+          "y": 1320,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "schmitt",
+          "x": 820,
+          "y": 1340,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "hold",
+              "prop": "hammer",
+              "onWord": "dig,"
+            }
+          ]
+        },
+        {
+          "who": "cernan",
+          "x": 600,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "happy"
+        }
+      ],
+      "stamp": {
+        "text": "THREE DAYS",
+        "onWord": "three",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "gainDb": -16,
+          "onWord": "drive,"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -14,
+          "onWord": "dig,"
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -16,
+          "onWord": "rocks."
+        }
+      ],
+      "delivery": "action",
+      "start": 20.872999999999998,
+      "end": 25.151999999999997,
+      "words": [
+        {
+          "text": "For",
+          "start": 20.993,
+          "end": 21.437
+        },
+        {
+          "text": "three",
+          "start": 21.446,
+          "end": 21.748
+        },
+        {
+          "text": "days",
+          "start": 21.748,
+          "end": 22.342
+        },
+        {
+          "text": "they",
+          "start": 22.352,
+          "end": 22.644
+        },
+        {
+          "text": "drive,",
+          "start": 22.654,
+          "end": 23.258
+        },
+        {
+          "text": "dig,",
+          "start": 23.408,
+          "end": 23.835
+        },
+        {
+          "text": "and",
+          "start": 23.882,
+          "end": 24.099
+        },
+        {
+          "text": "collect",
+          "start": 24.108,
+          "end": 24.627
+        },
+        {
+          "text": "rocks.",
+          "start": 24.637,
+          "end": 25.042
+        }
+      ],
+      "t": {
+        "stamp": 21.446,
+        "react:0:0": 23.408,
+        "obj:0": 22.654
+      }
+    },
+    {
+      "id": "home",
+      "narration": "Then it is time to go home.",
+      "transition": "cut",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "lander",
+          "x": 860,
+          "y": 1200,
+          "scale": 0.6,
+          "variant": "us"
+        }
+      ],
+      "characters": [
+        {
+          "who": "cernan",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "tender"
+        },
+        {
+          "who": "schmitt",
+          "x": 620,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "tender"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -22,
+          "onWord": "home."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.2,
+      "start": 25.151999999999997,
+      "end": 26.784,
+      "words": [
+        {
+          "text": "Then",
+          "start": 25.272,
+          "end": 25.564
+        },
+        {
+          "text": "it",
+          "start": 25.574,
+          "end": 25.715
+        },
+        {
+          "text": "is",
+          "start": 25.725,
+          "end": 25.866
+        },
+        {
+          "text": "time",
+          "start": 25.875,
+          "end": 26.168
+        },
+        {
+          "text": "to",
+          "start": 26.177,
+          "end": 26.319
+        },
+        {
+          "text": "go",
+          "start": 26.328,
+          "end": 26.545
+        },
+        {
+          "text": "home.",
+          "start": 26.555,
+          "end": 26.743
+        }
+      ],
+      "t": {}
+    },
+    {
+      "id": "kneel",
+      "narration": "Before he climbs the ladder, Cernan kneels and traces three letters in the grey dust. T. D. C.",
+      "transition": "cut",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1400
+        ]
+      },
+      "objects": [
+        {
+          "kind": "lander",
+          "x": 820,
+          "y": 1180,
+          "scale": 0.7,
+          "variant": "us"
+        },
+        {
+          "kind": "dustletters",
+          "x": 540,
+          "y": 1860,
+          "scale": 1.1,
+          "text": "TDC",
+          "fireOnWord": "traces"
+        }
+      ],
+      "characters": [
+        {
+          "who": "cernan",
+          "x": 200,
+          "y": 1360,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "tender",
+          "react": [
+            {
+              "expression": "tender",
+              "pose": "point",
+              "onWord": "kneels"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "T. D. C.",
+        "onWord": "T.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -16,
+          "onWord": "kneels"
+        },
+        {
+          "sfx": "scribble",
+          "gainDb": -12,
+          "onWord": "traces"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -18,
+          "onWord": "T."
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -18,
+          "onWord": "D."
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "C."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 26.784,
+      "end": 34.870000000000005,
+      "words": [
+        {
+          "text": "Before",
+          "start": 26.904,
+          "end": 27.35
+        },
+        {
+          "text": "he",
+          "start": 27.35,
+          "end": 27.567
+        },
+        {
+          "text": "climbs",
+          "start": 27.576,
+          "end": 28.105
+        },
+        {
+          "text": "the",
+          "start": 28.105,
+          "end": 28.246
+        },
+        {
+          "text": "ladder,",
+          "start": 28.256,
+          "end": 28.96
+        },
+        {
+          "text": "Cernan",
+          "start": 28.96,
+          "end": 29.715
+        },
+        {
+          "text": "kneels",
+          "start": 29.715,
+          "end": 30.206
+        },
+        {
+          "text": "and",
+          "start": 30.243,
+          "end": 30.46
+        },
+        {
+          "text": "traces",
+          "start": 30.47,
+          "end": 31.149
+        },
+        {
+          "text": "three",
+          "start": 31.149,
+          "end": 31.366
+        },
+        {
+          "text": "letters",
+          "start": 31.375,
+          "end": 31.875
+        },
+        {
+          "text": "in",
+          "start": 31.904,
+          "end": 32.045
+        },
+        {
+          "text": "the",
+          "start": 32.055,
+          "end": 32.168
+        },
+        {
+          "text": "grey",
+          "start": 32.168,
+          "end": 32.619
+        },
+        {
+          "text": "dust.",
+          "start": 32.658,
+          "end": 32.942
+        },
+        {
+          "text": "T.",
+          "start": 32.942,
+          "end": 33.405
+        },
+        {
+          "text": "D.",
+          "start": 33.486,
+          "end": 34.418
+        },
+        {
+          "text": "C.",
+          "start": 34.499,
+          "end": 34.908
+        }
+      ],
+      "t": {
+        "punch": 32.942,
+        "react:0:0": 29.715,
+        "fire:1": 30.47
+      }
+    },
+    {
+      "id": "tracy",
+      "narration": "Teresa Dawn Cernan. His nine-year-old daughter.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "portrait",
+          "x": 860,
+          "y": 900,
+          "scale": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "who": "tracy",
+          "x": 380,
+          "y": 1340,
+          "scale": 0.8,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "wave",
+              "onWord": "daughter."
+            }
+          ]
+        },
+        {
+          "who": "mother",
+          "x": 720,
+          "y": 1330,
+          "scale": 1,
+          "facing": "left",
+          "expression": "tender"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "TERESA DAWN CERNAN",
+          "title": "HIS DAUGHTER, 9",
+          "onWord": "Teresa",
+          "hold": 3,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -18,
+          "onWord": "daughter."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 34.870000000000005,
+      "end": 38.67,
+      "words": [
+        {
+          "text": "Teresa",
+          "start": 34.99,
+          "end": 35.754
+        },
+        {
+          "text": "Dawn",
+          "start": 35.754,
+          "end": 36.272
+        },
+        {
+          "text": "Cernan.",
+          "start": 36.319,
+          "end": 36.753
+        },
+        {
+          "text": "His",
+          "start": 37.115,
+          "end": 37.342
+        },
+        {
+          "text": "nine-year-old",
+          "start": 37.342,
+          "end": 38.143
+        },
+        {
+          "text": "daughter.",
+          "start": 38.247,
+          "end": 38.634
+        }
+      ],
+      "t": {
+        "label:0": 34.99,
+        "react:0:0": 38.247
+      }
+    },
+    {
+      "id": "nowind",
+      "narration": "There is no wind on the Moon. No rain. Nothing to wipe them away.",
+      "transition": "cut",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1450
+        ]
+      },
+      "objects": [
+        {
+          "kind": "dustletters",
+          "x": 540,
+          "y": 1860,
+          "scale": 1.1,
+          "text": "TDC"
+        },
+        {
+          "kind": "lander",
+          "x": 200,
+          "y": 1180,
+          "scale": 0.5,
+          "variant": "us"
+        },
+        {
+          "kind": "flag",
+          "x": 940,
+          "y": 1170,
+          "variant": "us",
+          "scale": 0.4
+        },
+        {
+          "kind": "boulder",
+          "x": 860,
+          "y": 1330,
+          "scale": 0.4
+        }
+      ],
+      "punch": {
+        "text": "NOTHING TO WIPE THEM AWAY",
+        "onWord": "Nothing",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -18,
+          "onWord": "Nothing"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 38.67,
+      "end": 42.858000000000004,
+      "words": [
+        {
+          "text": "There",
+          "start": 38.79,
+          "end": 38.965
+        },
+        {
+          "text": "is",
+          "start": 38.975,
+          "end": 39.192
+        },
+        {
+          "text": "no",
+          "start": 39.201,
+          "end": 39.418
+        },
+        {
+          "text": "wind",
+          "start": 39.427,
+          "end": 39.72
+        },
+        {
+          "text": "on",
+          "start": 39.729,
+          "end": 39.871
+        },
+        {
+          "text": "the",
+          "start": 39.88,
+          "end": 40.022
+        },
+        {
+          "text": "Moon.",
+          "start": 40.031,
+          "end": 40.399
+        },
+        {
+          "text": "No",
+          "start": 40.559,
+          "end": 40.739
+        },
+        {
+          "text": "rain.",
+          "start": 40.786,
+          "end": 41.267
+        },
+        {
+          "text": "Nothing",
+          "start": 41.515,
+          "end": 41.808
+        },
+        {
+          "text": "to",
+          "start": 41.817,
+          "end": 41.958
+        },
+        {
+          "text": "wipe",
+          "start": 41.968,
+          "end": 42.345
+        },
+        {
+          "text": "them",
+          "start": 42.345,
+          "end": 42.562
+        },
+        {
+          "text": "away.",
+          "start": 42.572,
+          "end": 42.685
+        }
+      ],
+      "t": {
+        "punch": 41.515
+      }
+    },
+    {
+      "id": "splash",
+      "narration": "On December 19th, Apollo 17 splashes down in the Pacific.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "capsule",
+          "x": 540,
+          "y": 1180,
+          "scale": 1.1,
+          "variant": "chutes",
+          "onWord": "splashes",
+          "enter": "drop"
+        },
+        {
+          "kind": "carrier",
+          "x": 860,
+          "y": 1180,
+          "scale": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 19TH",
+          "title": "SPLASHDOWN",
+          "onWord": "December",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "water-splash",
+          "gainDb": -10,
+          "onWord": "splashes"
+        },
+        {
+          "sfx": "gulls",
+          "gainDb": -20,
+          "onWord": "Pacific."
+        }
+      ],
+      "delivery": "normal",
+      "start": 42.858000000000004,
+      "end": 47.657000000000004,
+      "words": [
+        {
+          "text": "On",
+          "start": 42.978,
+          "end": 43.173
+        },
+        {
+          "text": "December",
+          "start": 43.182,
+          "end": 43.701
+        },
+        {
+          "text": "19th,",
+          "start": 43.71,
+          "end": 44.352
+        },
+        {
+          "text": "Apollo",
+          "start": 44.612,
+          "end": 45.207
+        },
+        {
+          "text": "17",
+          "start": 45.216,
+          "end": 45.886
+        },
+        {
+          "text": "splashes",
+          "start": 45.895,
+          "end": 46.584
+        },
+        {
+          "text": "down",
+          "start": 46.65,
+          "end": 46.876
+        },
+        {
+          "text": "in",
+          "start": 46.876,
+          "end": 47.027
+        },
+        {
+          "text": "the",
+          "start": 47.027,
+          "end": 47.178
+        },
+        {
+          "text": "Pacific.",
+          "start": 47.178,
+          "end": 47.556
+        }
+      ],
+      "t": {
+        "label:0": 43.182,
+        "obj:0": 45.895
+      }
+    },
+    {
+      "id": "since",
+      "narration": "Since that day, no human has walked on the Moon.",
+      "transition": "cut",
+      "background": {
+        "kind": "lunar"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.14
+      },
+      "objects": [
+        {
+          "kind": "lander",
+          "x": 540,
+          "y": 1180,
+          "scale": 0.7,
+          "variant": "us"
+        },
+        {
+          "kind": "flag",
+          "x": 780,
+          "y": 1170,
+          "variant": "us",
+          "scale": 0.45
+        },
+        {
+          "kind": "rover",
+          "x": 230,
+          "y": 1330,
+          "scale": 0.6
+        },
+        {
+          "kind": "dustletters",
+          "x": 700,
+          "y": 1840,
+          "scale": 0.6,
+          "text": "TDC"
+        }
+      ],
+      "stamp": {
+        "text": "NO HUMAN SINCE",
+        "onWord": "human",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -22,
+          "onWord": "walked"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -16,
+          "onWord": "Moon."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 47.657000000000004,
+      "end": 50.995000000000005,
+      "words": [
+        {
+          "text": "Since",
+          "start": 47.777,
+          "end": 48.296
+        },
+        {
+          "text": "that",
+          "start": 48.381,
+          "end": 48.636
+        },
+        {
+          "text": "day,",
+          "start": 48.683,
+          "end": 48.721
+        },
+        {
+          "text": "no",
+          "start": 48.838,
+          "end": 49.14
+        },
+        {
+          "text": "human",
+          "start": 49.14,
+          "end": 49.734
+        },
+        {
+          "text": "has",
+          "start": 49.743,
+          "end": 49.96
+        },
+        {
+          "text": "walked",
+          "start": 49.97,
+          "end": 50.234
+        },
+        {
+          "text": "on",
+          "start": 50.272,
+          "end": 50.413
+        },
+        {
+          "text": "the",
+          "start": 50.423,
+          "end": 50.64
+        },
+        {
+          "text": "Moon.",
+          "start": 50.649,
+          "end": 50.875
+        }
+      ],
+      "t": {
+        "stamp": 49.14
+      }
+    },
+    {
+      "id": "end",
+      "narration": "And somewhere up there, a little girl's initials are still waiting.",
+      "transition": "ink",
+      "background": {
+        "kind": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.16,
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "objects": [
+        {
+          "kind": "moon",
+          "x": 540,
+          "y": 820,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "mother",
+          "x": 260,
+          "y": 1370,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "tender"
+        },
+        {
+          "who": "tracy",
+          "x": 540,
+          "y": 1380,
+          "scale": 0.85,
+          "facing": "right",
+          "expression": "tender"
+        }
+      ],
+      "punch": {
+        "text": "STILL WAITING",
+        "onWord": "still",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -20,
+          "onWord": "initials"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 50.995000000000005,
+      "end": 55.86666666666667,
+      "words": [
+        {
+          "text": "And",
+          "start": 51.115,
+          "end": 51.342
+        },
+        {
+          "text": "somewhere",
+          "start": 51.342,
+          "end": 51.908
+        },
+        {
+          "text": "up",
+          "start": 52.021,
+          "end": 52.294
+        },
+        {
+          "text": "there,",
+          "start": 52.323,
+          "end": 52.37
+        },
+        {
+          "text": "a",
+          "start": 52.41,
+          "end": 52.578
+        },
+        {
+          "text": "little",
+          "start": 52.588,
+          "end": 52.88
+        },
+        {
+          "text": "girl's",
+          "start": 52.89,
+          "end": 53.408
+        },
+        {
+          "text": "initials",
+          "start": 53.418,
+          "end": 53.908
+        },
+        {
+          "text": "are",
+          "start": 53.995,
+          "end": 54.217
+        },
+        {
+          "text": "still",
+          "start": 54.226,
+          "end": 54.594
+        },
+        {
+          "text": "waiting.",
+          "start": 54.604,
+          "end": 54.962
+        }
+      ],
+      "t": {
+        "punch": 54.226
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "quindar",
+      "at": 0.2,
+      "gainDb": -18
+    },
+    {
+      "file": "scribble",
+      "at": 3.613,
+      "gainDb": -14
+    },
+    {
+      "file": "impact-boom",
+      "at": 8.05,
+      "gainDb": -16
+    },
+    {
+      "file": "riser-short",
+      "at": 9.143,
+      "gainDb": -16
+    },
+    {
+      "file": "missile-launch",
+      "at": 13.337,
+      "gainDb": -12
+    },
+    {
+      "file": "thud",
+      "at": 18.307,
+      "gainDb": -12
+    },
+    {
+      "file": "quindar",
+      "at": 19.514,
+      "gainDb": -18
+    },
+    {
+      "file": "whoosh",
+      "at": 22.654,
+      "gainDb": -16
+    },
+    {
+      "file": "thud",
+      "at": 23.408,
+      "gainDb": -14
+    },
+    {
+      "file": "pop",
+      "at": 24.637,
+      "gainDb": -16
+    },
+    {
+      "file": "wind",
+      "at": 26.555,
+      "gainDb": -22
+    },
+    {
+      "file": "heartbeat",
+      "at": 29.715,
+      "gainDb": -16
+    },
+    {
+      "file": "scribble",
+      "at": 30.47,
+      "gainDb": -12
+    },
+    {
+      "file": "ding",
+      "at": 32.942,
+      "gainDb": -18
+    },
+    {
+      "file": "ding",
+      "at": 33.486,
+      "gainDb": -18
+    },
+    {
+      "file": "ding",
+      "at": 34.499,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 38.247,
+      "gainDb": -18
+    },
+    {
+      "file": "heartbeat",
+      "at": 41.515,
+      "gainDb": -18
+    },
+    {
+      "file": "water-splash",
+      "at": 45.895,
+      "gainDb": -10
+    },
+    {
+      "file": "gulls",
+      "at": 47.178,
+      "gainDb": -20
+    },
+    {
+      "file": "wind",
+      "at": 49.97,
+      "gainDb": -22
+    },
+    {
+      "file": "impact-boom",
+      "at": 50.649,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 53.418,
+      "gainDb": -20
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "space",
+      "from": "hook",
+      "to": "land",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 20.872999999999998
+    },
+    {
+      "track": "wonder",
+      "from": "work",
+      "to": "home",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 20.872999999999998,
+      "end": 26.784
+    },
+    {
+      "track": "tender",
+      "from": "kneel",
+      "to": "nowind",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4,
+      "start": 26.784,
+      "end": 42.858000000000004
+    },
+    {
+      "track": "space",
+      "from": "splash",
+      "to": "splash",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 42.858000000000004,
+      "end": 47.657000000000004
+    },
+    {
+      "track": "somber",
+      "from": "since",
+      "to": "end",
+      "gainDb": -19,
+      "fadeIn": 0.2,
+      "fadeOut": 1.5,
+      "start": 47.657000000000004,
+      "end": 55.86666666666667
+    }
+  ],
+  "audio": "reels/cernan/mix.wav",
+  "showSafeArea": false
+}

@@ -247,7 +247,7 @@ const LEX = [
   {re: /\b(rockets?)\b/, any: ['obj:rocket'], what: 'a rocket'},
   {re: /\b(missiles?)\b/, any: ['obj:missile', 'obj:missileboat', 'obj:warnscreen', 'obj:rocket'], what: 'a missile'},
   {re: /\b(radio|transmitter|morse)\b/, any: ['obj:radio'], what: 'a radio'},
-  {re: /\b(letters?|telegram|newspapers?|headline)\b/, any: ['obj:letter', 'obj:newspaper'], what: 'a letter / newspaper'},
+  {re: /\b(letters?|telegram|newspapers?|headline)\b/, any: ['obj:letter', 'obj:newspaper', 'obj:dustletters', 'obj:proclamation'], what: 'a letter / newspaper'},
   {re: /\b(phone|telephone)\b/, any: ['obj:phone'], what: 'a phone'},
   {re: /\b(gold)\b/, any: ['obj:goldpile', 'obj:coin', 'obj:camel', 'obj:chart'], what: 'gold'},
   {re: /\b(camels?|caravan)\b/, any: ['obj:camel'], what: 'camels'},
