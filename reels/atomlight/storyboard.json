@@ -1,0 +1,857 @@
+{
+ "id": "atomlight",
+ "title": "20 Dec 1951: the first nuclear electricity lit four light bulbs",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "atom",
+  "destroyed",
+  "two",
+  "cities.",
+  "four",
+  "light",
+  "bulbs.",
+  "December",
+  "20th,",
+  "1951.",
+  "brick",
+  "Idaho",
+  "desert.",
+  "strange",
+  "reactor.",
+  "Zinn's",
+  "Infernal",
+  "Pile.",
+  "bomb,",
+  "gentle.",
+  "hours,",
+  "power,",
+  "slowly.",
+  "heat",
+  "steam,",
+  "generator.",
+  "switch.",
+  "Four",
+  "glow.",
+  "first",
+  "electricity",
+  "nuclear",
+  "power.",
+  "Sixteen",
+  "chalk",
+  "names",
+  "wall.",
+  "next",
+  "day,",
+  "whole",
+  "building.",
+  "chalk",
+  "signatures",
+  "still",
+  "today."
+ ],
+ "keywordsAlt": [
+  "already",
+  "lit",
+  "small",
+  "building",
+  "Inside",
+  "scientists",
+  "prove",
+  "raise",
+  "water",
+  "spins",
+  "flips",
+  "hanging",
+  "wire,",
+  "begin",
+  "made",
+  "pick",
+  "sign",
+  "powers"
+ ],
+ "score": [
+  {
+   "track": "somber",
+   "from": "hook",
+   "to": "hook",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "wonder",
+   "from": "date",
+   "to": "gentle",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tension-drone",
+   "from": "power",
+   "to": "switch",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "triumph",
+   "from": "first",
+   "to": "first",
+   "gainDb": -20,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "wonder",
+   "from": "chalk",
+   "to": "today",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "zinn": {
+   "skin": "#F0CFAE",
+   "outfit": "#5A6470",
+   "outfitDark": "#3A4450",
+   "trim": "#5A7AA6",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "beard": "none",
+   "height": 1.0,
+   "name": "Walter Zinn",
+   "role": "ARGONNE DIRECTOR",
+   "hairColor": "#4A3424"
+  },
+  "sci1": {
+   "skin": "#F0CFAE",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#5A7AA6",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "beard": "none",
+   "height": 1.0,
+   "name": "Scientist",
+   "hairColor": "#2A2420"
+  },
+  "sci2": {
+   "skin": "#F0CFAE",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C8323A",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "beard": "mustache",
+   "height": 1.0,
+   "name": "Engineer",
+   "hairColor": "#8A6A4A"
+  },
+  "sci": {
+   "skin": "#F0CFAE",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#5A7AA6",
+   "eyeColor": "#4A6A8A",
+   "headgear": "none",
+   "hair": "short",
+   "beard": "none",
+   "height": 1.0,
+   "name": "Scientist",
+   "hairColor": "#5A3A22"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "The atom had already destroyed two cities. On this day, it lit four light bulbs.",
+   "background": {
+    "kind": "sunset",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mushroom",
+     "x": 540,
+     "y": 1310,
+     "scale": 0.55
+    },
+    {
+     "kind": "bulbs",
+     "x": 540,
+     "y": 780,
+     "scale": 0.8,
+     "onWord": "lit",
+     "enter": "drop",
+     "fireOnWord": "four"
+    }
+   ],
+   "stamp": {
+    "text": "TWO CITIES",
+    "onWord": "two",
+    "y": 380
+   },
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "destroyed"
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "On"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "four"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "December 20th, 1951. A small brick building in the Idaho desert.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#D8E4EA",
+    "ground": "#C9B88A",
+    "dressing": [
+     "dunes"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "brickhall",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.0
+    },
+    {
+     "kind": "boulder",
+     "x": 880,
+     "y": 1330,
+     "scale": 0.5
+    },
+    {
+     "kind": "bush",
+     "x": 180,
+     "y": 1330,
+     "scale": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 20TH, 1951",
+     "title": "IDAHO",
+     "onWord": "December",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "onWord": "desert."
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "1951."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "pile",
+   "narration": "Inside is a strange reactor. The scientists call it Zinn's Infernal Pile.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "reactor",
+     "x": 720,
+     "y": 1340,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "zinn",
+     "x": 260,
+     "y": 1340,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "Infernal"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "WALTER ZINN",
+     "title": "\"INFERNAL PILE\"",
+     "onWord": "Zinn's",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -20,
+     "onWord": "reactor."
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -18,
+     "onWord": "Infernal"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "gentle",
+   "narration": "After the bomb, they want to prove the atom can do something gentle.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "reactor",
+     "x": 820,
+     "y": 1340,
+     "scale": 0.7
+    },
+    {
+     "kind": "mushroom",
+     "x": 200,
+     "y": 760,
+     "scale": 0.3
+    },
+    {
+     "kind": "doves",
+     "x": 560,
+     "y": 700,
+     "scale": 0.6,
+     "onWord": "gentle.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "zinn",
+     "x": 260,
+     "y": 1340,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "prove"
+      }
+     ]
+    },
+    {
+     "who": "sci1",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "punch": {
+    "text": "SOMETHING GENTLE",
+    "onWord": "gentle.",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -18,
+     "onWord": "gentle."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "power",
+   "narration": "For hours, they raise the power, slowly.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "console",
+     "x": 540,
+     "y": 1300,
+     "scale": 0.9
+    },
+    {
+     "kind": "reactor",
+     "x": 880,
+     "y": 1340,
+     "scale": 0.6,
+     "fireOnWord": "raise"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sci1",
+     "x": 220,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "sweat": true
+    },
+    {
+     "who": "sci2",
+     "x": 540,
+     "y": 1360,
+     "scale": 0.85,
+     "facing": "right",
+     "expression": "determined",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "slowly."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FOR HOURS",
+     "title": "RAISE THE POWER",
+     "onWord": "hours,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "raise"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "slowly."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "steam",
+   "narration": "Then the heat turns water into steam, and the steam spins a generator.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "reactor",
+     "x": 220,
+     "y": 1340,
+     "scale": 0.6
+    },
+    {
+     "kind": "turbine",
+     "x": 700,
+     "y": 1330,
+     "scale": 1.0,
+     "onWord": "steam,",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HEAT",
+     "title": "STEAM",
+     "onWord": "steam,",
+     "hold": 1.6,
+     "y": 380
+    },
+    {
+     "kicker": "STEAM",
+     "title": "GENERATOR",
+     "onWord": "generator.",
+     "hold": 1.8,
+     "y": 380
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "steam,"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "spins"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "switch",
+   "narration": "Someone flips a switch. Four light bulbs, hanging on a wire, begin to glow.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "bulbs",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0,
+     "fireOnWord": "glow."
+    }
+   ],
+   "crowds": [
+    {
+     "who": "sci",
+     "x": 180,
+     "y": 1360,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 230,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "shocked",
+     "onWord": "Four"
+    }
+   ],
+   "stamp": {
+    "text": "SWITCH",
+    "onWord": "switch.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "switch."
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "hanging"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "glow."
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "first",
+   "narration": "It is the first electricity ever made from nuclear power.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "bulbs",
+     "x": 540,
+     "y": 900,
+     "scale": 0.9,
+     "fireAt": 0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "sci",
+     "x": 180,
+     "y": 1360,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 230,
+     "scale": 0.6,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "zinn",
+     "x": 540,
+     "y": 1360,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "first"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "THE FIRST",
+    "onWord": "first",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "onWord": "first"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "first"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "chalk",
+   "narration": "Sixteen men pick up chalk and sign their names on the wall.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "chalkwall",
+     "x": 540,
+     "y": 1250,
+     "scale": 0.9,
+     "fireOnWord": "chalk"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sci1",
+     "x": 160,
+     "y": 1360,
+     "scale": 0.9,
+     "facing": "right",
+     "expression": "relieved",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "sign"
+      }
+     ]
+    },
+    {
+     "who": "sci2",
+     "x": 920,
+     "y": 1360,
+     "scale": 0.85,
+     "facing": "left",
+     "expression": "relieved"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SIXTEEN MEN",
+     "title": "THEIR NAMES",
+     "onWord": "Sixteen",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "chalk"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "names"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "nextday",
+   "narration": "The next day, the reactor powers the whole building.",
+   "transition": "cut",
+   "background": {
+    "kind": "night"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "brickhall",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.1
+    },
+    {
+     "kind": "bulbs",
+     "x": 540,
+     "y": 700,
+     "scale": 0.5,
+     "fireAt": 0
+    }
+   ],
+   "punch": {
+    "text": "THE WHOLE BUILDING",
+    "onWord": "whole",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "powers"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "today",
+   "narration": "And those chalk signatures are still on that wall today.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "chalkwall",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.0
+    },
+    {
+     "kind": "bulbs",
+     "x": 540,
+     "y": 560,
+     "scale": 0.6,
+     "fireAt": 0
+    }
+   ],
+   "punch": {
+    "text": "STILL ON THE WALL",
+    "onWord": "still",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -18,
+     "onWord": "chalk"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "today."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+[
+{
+"text": "The",
+"start": 0.16,
+"end": 0.47
+},
+{
+"text": "atom",
+"start": 0.48,
+"end": 1.12
+},
+{
+"text": "had",
+"start": 1.12,
+"end": 1.43
+},
+{
+"text": "already",
+"start": 1.44,
+"end": 2.0
+},
+{
+"text": "destroyed",
+"start": 2.0,
+"end": 2.9
+},
+{
+"text": "two",
+"start": 3.28,
+"end": 3.59
+},
+{
+"text": "cities.",
+"start": 3.6,
+"end": 4.46
+},
+{
+"text": "On",
+"start": 4.7,
+"end": 5.17
+},
+{
+"text": "this",
+"start": 5.18,
+"end": 5.5
+},
+{
+"text": "day,",
+"start": 5.5,
+"end": 5.75
+},
+{
+"text": "it",
+"start": 5.856,
+"end": 5.984
+},
+{
+"text": "lit",
+"start": 5.994,
+"end": 6.504
+},
+{
+"text": "four",
+"start": 6.554,
+"end": 6.874
+},
+{
+"text": "light",
+"start": 6.874,
+"end": 7.244
+},
+{
+"text": "bulbs.",
+"start": 7.354,
+"end": 7.994
+},
+{
+"text": "December",
+"start": 8.526,
+"end": 9.126
+},
+{
+"text": "20th,",
+"start": 9.166,
+"end": 10.116
+},
+{
+"text": "1951.",
+"start": 10.126,
+"end": 11.006
+},
+{
+"text": "A",
+"start": 11.908,
+"end": 12.138
+},
+{
+"text": "small",
+"start": 12.148,
+"end": 12.538
+},
+{
+"text": "brick",
+"start": 12.548,
+"end": 12.938
+},
+{
+"text": "building",
+"start": 12.948,
+"end": 13.418
+},
+{
+"text": "in",
+"start": 13.428,
+"end": 13.498
+},
+{
+"text": "the",
+"start": 13.508,
+"end": 13.578
+},
+{
+"text": "Idaho",
+"start": 13.668,
+"end": 14.458
+},
+{
+"text": "desert.",
+"start": 14.468,
+"end": 14.788
+},
+{
+"text": "Inside",
+"start": 15.22,
+"end": 15.93
+},
+{
+"text": "is",
+"start": 15.94,
+"end": 16.18
+},
+{
+"text": "a",
+"start": 16.18,
+"end": 16.42
+},
+{
+"text": "strange",
+"start": 16.42,
+"end": 16.97
+},
+{
+"text": "reactor.",
+"start": 16.98,
+"end": 17.58
+},
+{
+"text": "The",
+"start": 17.727,
+"end": 17.753
+},
+{
+"text": "scientists",
+"start": 17.873,
+"end": 18.743
+},
+{
+"text": "call",
+"start": 18.753,
+"end": 18.983
+},
+{
+"text": "it",
+"start": 18.993,
+"end": 19.063
+},
+{
+"text": "Zinn's",
+"start": 19.144,
+"end": 19.926
+},
+{
+"text": "Infernal",
+"start": 19.936,
+"end": 20.726
+},
+{
+"text": "Pile.",
+"start": 20.736,
+"end": 21.296
+},
+{
+"text": "After",
+"start": 21.812,
+"end": 22.112
+},
+{
+"text": "the",
+"start": 22.132,
+"end": 22.352
+},
+{
+"text": "bomb,",
+"start": 22.372,
+"end": 22.802
+},
+{
+"text": "they",
+"start": 22.886,
+"end": 23.053
+},
+{
+"text": "want",
+"start": 23.063,
+"end": 23.283
+},
+{
+"text": "to",
+"start": 23.303,
+"end": 23.383
+},
+{
+"text": "prove",
+"start": 23.463,
+"end": 23.863
+},
+{
+"text": "the",
+"start": 23.863,
+"end": 24.103
+},
+{
+"text": "atom",
+"start": 24.103,
+"end": 24.493
+},
+{
+"text": "can",
+"start": 24.503,
+"end": 24.813
+},
+{
+"text": "do",
+"start": 24.823,
+"end": 25.133
+},
+{
+"text": "something",
+"start": 25.143,
+"end": 25.613
+},
+{
+"text": "gentle.",
+"start": 25.623,
+"end": 26.013
+},
+{
+"text": "For",
+"start": 26.437,
+"end": 26.677
+},
+{
+"text": "hours,",
+"start": 26.677,
+"end": 27.227
+},
+{
+"text": "they",
+"start": 27.237,
+"end": 27.467
+},
+{
+"text": "raise",
+"start": 27.477,
+"end": 28.037
+},
+{
+"text": "the",
+"start": 28.037,
+"end": 28.357
+},
+{
+"text": "power,",
+"start": 28.357,
+"end": 28.847
+},
+{
+"text": "slowly.",
+"start": 28.847,
+"end": 29.497
+},
+{
+"text": "Then",
+"start": 29.905,
+"end": 30.215
+},
+{
+"text": "the",
+"start": 30.225,
+"end": 30.375
+},
+{
+"text": "heat",
+"start": 30.385,
+"end": 30.585
+},
+{
+"text": "turns",
+"start": 30.701,
+"end": 31.171
+},
+{
+"text": "water",
+"start": 31.181,
+"end": 31.651
+},
+{
+"text": "into",
+"start": 31.661,
+"end": 31.901
+},
+{
+"text": "steam,",
+"start": 31.901,
+"end": 32.691
+},
+{
+"text": "and",
+"start": 32.701,
+"end": 32.851
+},
+{
+"text": "the",
+"start": 32.861,
+"end": 33.011
+},
+{
+"text": "steam",
+"start": 33.021,
+"end": 33.581
+},
+{
+"text": "spins",
+"start": 33.581,
+"end": 34.131
+},
+{
+"text": "a",
+"start": 34.141,
+"end": 34.451
+},
+{
+"text": "generator.",
+"start": 34.461,
+"end": 34.931
+},
+{
+"text": "Someone",
+"start": 35.191,
+"end": 35.741
+},
+{
+"text": "flips",
+"start": 35.751,
+"end": 36.221
+},
+{
+"text": "a",
+"start": 36.231,
+"end": 36.471
+},
+{
+"text": "switch.",
+"start": 36.471,
+"end": 36.921
+},
+{
+"text": "Four",
+"start": 37.386,
+"end": 37.856
+},
+{
+"text": "light",
+"start": 37.866,
+"end": 38.156
+},
+{
+"text": "bulbs,",
+"start": 38.266,
+"end": 38.726
+},
+{
+"text": "hanging",
+"start": 38.839,
+"end": 39.319
+},
+{
+"text": "on",
+"start": 39.319,
+"end": 39.549
+},
+{
+"text": "a",
+"start": 39.559,
+"end": 39.869
+},
+{
+"text": "wire,",
+"start": 39.879,
+"end": 39.999
+},
+{
+"text": "begin",
+"start": 40.091,
+"end": 40.615
+},
+{
+"text": "to",
+"start": 40.655,
+"end": 40.885
+},
+{
+"text": "glow.",
+"start": 40.895,
+"end": 41.135
+},
+{
+"text": "It",
+"start": 41.278,
+"end": 41.484
+},
+{
+"text": "is",
+"start": 41.494,
+"end": 41.694
+},
+{
+"text": "the",
+"start": 41.734,
+"end": 41.794
+},
+{
+"text": "first",
+"start": 41.974,
+"end": 42.294
+},
+{
+"text": "electricity",
+"start": 42.294,
+"end": 43.164
+},
+{
+"text": "ever",
+"start": 43.254,
+"end": 43.654
+},
+{
+"text": "made",
+"start": 43.654,
+"end": 43.884
+},
+{
+"text": "from",
+"start": 43.894,
+"end": 44.134
+},
+{
+"text": "nuclear",
+"start": 44.134,
+"end": 45.084
+},
+{
+"text": "power.",
+"start": 45.094,
+"end": 45.254
+},
+{
+"text": "Sixteen",
+"start": 45.713,
+"end": 46.423
+},
+{
+"text": "men",
+"start": 46.433,
+"end": 46.793
+},
+{
+"text": "pick",
+"start": 46.833,
+"end": 47.063
+},
+{
+"text": "up",
+"start": 47.073,
+"end": 47.193
+},
+{
+"text": "chalk",
+"start": 47.233,
+"end": 47.713
+},
+{
+"text": "and",
+"start": 47.793,
+"end": 48.023
+},
+{
+"text": "sign",
+"start": 48.033,
+"end": 48.503
+},
+{
+"text": "their",
+"start": 48.513,
+"end": 48.663
+},
+{
+"text": "names",
+"start": 48.673,
+"end": 49.123
+},
+{
+"text": "on",
+"start": 49.153,
+"end": 49.223
+},
+{
+"text": "the",
+"start": 49.313,
+"end": 49.543
+},
+{
+"text": "wall.",
+"start": 49.553,
+"end": 49.743
+},
+{
+"text": "The",
+"start": 50.103,
+"end": 50.343
+},
+{
+"text": "next",
+"start": 50.343,
+"end": 50.573
+},
+{
+"text": "day,",
+"start": 50.583,
+"end": 51.053
+},
+{
+"text": "the",
+"start": 51.063,
+"end": 51.213
+},
+{
+"text": "reactor",
+"start": 51.223,
+"end": 51.693
+},
+{
+"text": "powers",
+"start": 51.703,
+"end": 52.263
+},
+{
+"text": "the",
+"start": 52.263,
+"end": 52.493
+},
+{
+"text": "whole",
+"start": 52.503,
+"end": 52.893
+},
+{
+"text": "building.",
+"start": 52.903,
+"end": 53.303
+},
+{
+"text": "And",
+"start": 53.498,
+"end": 53.658
+},
+{
+"text": "those",
+"start": 53.658,
+"end": 53.888
+},
+{
+"text": "chalk",
+"start": 53.898,
+"end": 54.368
+},
+{
+"text": "signatures",
+"start": 54.378,
+"end": 55.018
+},
+{
+"text": "are",
+"start": 55.095,
+"end": 55.228
+},
+{
+"text": "still",
+"start": 55.238,
+"end": 55.628
+},
+{
+"text": "on",
+"start": 55.638,
+"end": 55.878
+},
+{
+"text": "that",
+"start": 55.878,
+"end": 55.988
+},
+{
+"text": "wall",
+"start": 56.038,
+"end": 56.268
+},
+{
+"text": "today.",
+"start": 56.438,
+"end": 56.868
+}
+]

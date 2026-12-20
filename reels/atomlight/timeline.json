@@ -1,0 +1,2336 @@
+{
+  "id": "atomlight",
+  "fps": 30,
+  "duration": 57.766666666666666,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.16,
+      "end": 0.47
+    },
+    {
+      "text": "atom",
+      "start": 0.48,
+      "end": 1.12
+    },
+    {
+      "text": "had",
+      "start": 1.12,
+      "end": 1.43
+    },
+    {
+      "text": "already",
+      "start": 1.44,
+      "end": 2
+    },
+    {
+      "text": "destroyed",
+      "start": 2,
+      "end": 2.9
+    },
+    {
+      "text": "two",
+      "start": 3.28,
+      "end": 3.59
+    },
+    {
+      "text": "cities.",
+      "start": 3.6,
+      "end": 4.46
+    },
+    {
+      "text": "On",
+      "start": 4.7,
+      "end": 5.17
+    },
+    {
+      "text": "this",
+      "start": 5.18,
+      "end": 5.5
+    },
+    {
+      "text": "day,",
+      "start": 5.5,
+      "end": 5.75
+    },
+    {
+      "text": "it",
+      "start": 5.856,
+      "end": 5.984
+    },
+    {
+      "text": "lit",
+      "start": 5.994,
+      "end": 6.504
+    },
+    {
+      "text": "four",
+      "start": 6.554,
+      "end": 6.874
+    },
+    {
+      "text": "light",
+      "start": 6.874,
+      "end": 7.244
+    },
+    {
+      "text": "bulbs.",
+      "start": 7.354,
+      "end": 7.994
+    },
+    {
+      "text": "December",
+      "start": 8.526,
+      "end": 9.126
+    },
+    {
+      "text": "20th,",
+      "start": 9.166,
+      "end": 10.116
+    },
+    {
+      "text": "1951.",
+      "start": 10.126,
+      "end": 11.006
+    },
+    {
+      "text": "A",
+      "start": 11.908,
+      "end": 12.138
+    },
+    {
+      "text": "small",
+      "start": 12.148,
+      "end": 12.538
+    },
+    {
+      "text": "brick",
+      "start": 12.548,
+      "end": 12.938
+    },
+    {
+      "text": "building",
+      "start": 12.948,
+      "end": 13.418
+    },
+    {
+      "text": "in",
+      "start": 13.428,
+      "end": 13.498
+    },
+    {
+      "text": "the",
+      "start": 13.508,
+      "end": 13.578
+    },
+    {
+      "text": "Idaho",
+      "start": 13.668,
+      "end": 14.458
+    },
+    {
+      "text": "desert.",
+      "start": 14.468,
+      "end": 14.788
+    },
+    {
+      "text": "Inside",
+      "start": 15.22,
+      "end": 15.93
+    },
+    {
+      "text": "is",
+      "start": 15.94,
+      "end": 16.18
+    },
+    {
+      "text": "a",
+      "start": 16.18,
+      "end": 16.42
+    },
+    {
+      "text": "strange",
+      "start": 16.42,
+      "end": 16.97
+    },
+    {
+      "text": "reactor.",
+      "start": 16.98,
+      "end": 17.58
+    },
+    {
+      "text": "The",
+      "start": 17.727,
+      "end": 17.753
+    },
+    {
+      "text": "scientists",
+      "start": 17.873,
+      "end": 18.743
+    },
+    {
+      "text": "call",
+      "start": 18.753,
+      "end": 18.983
+    },
+    {
+      "text": "it",
+      "start": 18.993,
+      "end": 19.063
+    },
+    {
+      "text": "Zinn's",
+      "start": 19.144,
+      "end": 19.926
+    },
+    {
+      "text": "Infernal",
+      "start": 19.936,
+      "end": 20.726
+    },
+    {
+      "text": "Pile.",
+      "start": 20.736,
+      "end": 21.296
+    },
+    {
+      "text": "After",
+      "start": 21.812,
+      "end": 22.112
+    },
+    {
+      "text": "the",
+      "start": 22.132,
+      "end": 22.352
+    },
+    {
+      "text": "bomb,",
+      "start": 22.372,
+      "end": 22.802
+    },
+    {
+      "text": "they",
+      "start": 22.886,
+      "end": 23.053
+    },
+    {
+      "text": "want",
+      "start": 23.063,
+      "end": 23.283
+    },
+    {
+      "text": "to",
+      "start": 23.303,
+      "end": 23.383
+    },
+    {
+      "text": "prove",
+      "start": 23.463,
+      "end": 23.863
+    },
+    {
+      "text": "the",
+      "start": 23.863,
+      "end": 24.103
+    },
+    {
+      "text": "atom",
+      "start": 24.103,
+      "end": 24.493
+    },
+    {
+      "text": "can",
+      "start": 24.503,
+      "end": 24.813
+    },
+    {
+      "text": "do",
+      "start": 24.823,
+      "end": 25.133
+    },
+    {
+      "text": "something",
+      "start": 25.143,
+      "end": 25.613
+    },
+    {
+      "text": "gentle.",
+      "start": 25.623,
+      "end": 26.013
+    },
+    {
+      "text": "For",
+      "start": 26.437,
+      "end": 26.677
+    },
+    {
+      "text": "hours,",
+      "start": 26.677,
+      "end": 27.227
+    },
+    {
+      "text": "they",
+      "start": 27.237,
+      "end": 27.467
+    },
+    {
+      "text": "raise",
+      "start": 27.477,
+      "end": 28.037
+    },
+    {
+      "text": "the",
+      "start": 28.037,
+      "end": 28.357
+    },
+    {
+      "text": "power,",
+      "start": 28.357,
+      "end": 28.847
+    },
+    {
+      "text": "slowly.",
+      "start": 28.847,
+      "end": 29.497
+    },
+    {
+      "text": "Then",
+      "start": 29.905,
+      "end": 30.215
+    },
+    {
+      "text": "the",
+      "start": 30.225,
+      "end": 30.375
+    },
+    {
+      "text": "heat",
+      "start": 30.385,
+      "end": 30.585
+    },
+    {
+      "text": "turns",
+      "start": 30.701,
+      "end": 31.171
+    },
+    {
+      "text": "water",
+      "start": 31.181,
+      "end": 31.651
+    },
+    {
+      "text": "into",
+      "start": 31.661,
+      "end": 31.901
+    },
+    {
+      "text": "steam,",
+      "start": 31.901,
+      "end": 32.691
+    },
+    {
+      "text": "and",
+      "start": 32.701,
+      "end": 32.851
+    },
+    {
+      "text": "the",
+      "start": 32.861,
+      "end": 33.011
+    },
+    {
+      "text": "steam",
+      "start": 33.021,
+      "end": 33.581
+    },
+    {
+      "text": "spins",
+      "start": 33.581,
+      "end": 34.131
+    },
+    {
+      "text": "a",
+      "start": 34.141,
+      "end": 34.451
+    },
+    {
+      "text": "generator.",
+      "start": 34.461,
+      "end": 34.931
+    },
+    {
+      "text": "Someone",
+      "start": 35.191,
+      "end": 35.741
+    },
+    {
+      "text": "flips",
+      "start": 35.751,
+      "end": 36.221
+    },
+    {
+      "text": "a",
+      "start": 36.231,
+      "end": 36.471
+    },
+    {
+      "text": "switch.",
+      "start": 36.471,
+      "end": 36.921
+    },
+    {
+      "text": "Four",
+      "start": 37.386,
+      "end": 37.856
+    },
+    {
+      "text": "light",
+      "start": 37.866,
+      "end": 38.156
+    },
+    {
+      "text": "bulbs,",
+      "start": 38.266,
+      "end": 38.726
+    },
+    {
+      "text": "hanging",
+      "start": 38.839,
+      "end": 39.319
+    },
+    {
+      "text": "on",
+      "start": 39.319,
+      "end": 39.549
+    },
+    {
+      "text": "a",
+      "start": 39.559,
+      "end": 39.869
+    },
+    {
+      "text": "wire,",
+      "start": 39.879,
+      "end": 39.999
+    },
+    {
+      "text": "begin",
+      "start": 40.091,
+      "end": 40.615
+    },
+    {
+      "text": "to",
+      "start": 40.655,
+      "end": 40.885
+    },
+    {
+      "text": "glow.",
+      "start": 40.895,
+      "end": 41.135
+    },
+    {
+      "text": "It",
+      "start": 41.278,
+      "end": 41.484
+    },
+    {
+      "text": "is",
+      "start": 41.494,
+      "end": 41.694
+    },
+    {
+      "text": "the",
+      "start": 41.734,
+      "end": 41.794
+    },
+    {
+      "text": "first",
+      "start": 41.974,
+      "end": 42.294
+    },
+    {
+      "text": "electricity",
+      "start": 42.294,
+      "end": 43.164
+    },
+    {
+      "text": "ever",
+      "start": 43.254,
+      "end": 43.654
+    },
+    {
+      "text": "made",
+      "start": 43.654,
+      "end": 43.884
+    },
+    {
+      "text": "from",
+      "start": 43.894,
+      "end": 44.134
+    },
+    {
+      "text": "nuclear",
+      "start": 44.134,
+      "end": 45.084
+    },
+    {
+      "text": "power.",
+      "start": 45.094,
+      "end": 45.254
+    },
+    {
+      "text": "Sixteen",
+      "start": 45.713,
+      "end": 46.423
+    },
+    {
+      "text": "men",
+      "start": 46.433,
+      "end": 46.793
+    },
+    {
+      "text": "pick",
+      "start": 46.833,
+      "end": 47.063
+    },
+    {
+      "text": "up",
+      "start": 47.073,
+      "end": 47.193
+    },
+    {
+      "text": "chalk",
+      "start": 47.233,
+      "end": 47.713
+    },
+    {
+      "text": "and",
+      "start": 47.793,
+      "end": 48.023
+    },
+    {
+      "text": "sign",
+      "start": 48.033,
+      "end": 48.503
+    },
+    {
+      "text": "their",
+      "start": 48.513,
+      "end": 48.663
+    },
+    {
+      "text": "names",
+      "start": 48.673,
+      "end": 49.123
+    },
+    {
+      "text": "on",
+      "start": 49.153,
+      "end": 49.223
+    },
+    {
+      "text": "the",
+      "start": 49.313,
+      "end": 49.543
+    },
+    {
+      "text": "wall.",
+      "start": 49.553,
+      "end": 49.743
+    },
+    {
+      "text": "The",
+      "start": 50.103,
+      "end": 50.343
+    },
+    {
+      "text": "next",
+      "start": 50.343,
+      "end": 50.573
+    },
+    {
+      "text": "day,",
+      "start": 50.583,
+      "end": 51.053
+    },
+    {
+      "text": "the",
+      "start": 51.063,
+      "end": 51.213
+    },
+    {
+      "text": "reactor",
+      "start": 51.223,
+      "end": 51.693
+    },
+    {
+      "text": "powers",
+      "start": 51.703,
+      "end": 52.263
+    },
+    {
+      "text": "the",
+      "start": 52.263,
+      "end": 52.493
+    },
+    {
+      "text": "whole",
+      "start": 52.503,
+      "end": 52.893
+    },
+    {
+      "text": "building.",
+      "start": 52.903,
+      "end": 53.303
+    },
+    {
+      "text": "And",
+      "start": 53.498,
+      "end": 53.658
+    },
+    {
+      "text": "those",
+      "start": 53.658,
+      "end": 53.888
+    },
+    {
+      "text": "chalk",
+      "start": 53.898,
+      "end": 54.368
+    },
+    {
+      "text": "signatures",
+      "start": 54.378,
+      "end": 55.018
+    },
+    {
+      "text": "are",
+      "start": 55.095,
+      "end": 55.228
+    },
+    {
+      "text": "still",
+      "start": 55.238,
+      "end": 55.628
+    },
+    {
+      "text": "on",
+      "start": 55.638,
+      "end": 55.878
+    },
+    {
+      "text": "that",
+      "start": 55.878,
+      "end": 55.988
+    },
+    {
+      "text": "wall",
+      "start": 56.038,
+      "end": 56.268
+    },
+    {
+      "text": "today.",
+      "start": 56.438,
+      "end": 56.868
+    }
+  ],
+  "keywords": [
+    "atom",
+    "destroyed",
+    "two",
+    "cities.",
+    "four",
+    "light",
+    "bulbs.",
+    "December",
+    "20th,",
+    "1951.",
+    "brick",
+    "Idaho",
+    "desert.",
+    "strange",
+    "reactor.",
+    "Zinn's",
+    "Infernal",
+    "Pile.",
+    "bomb,",
+    "gentle.",
+    "hours,",
+    "power,",
+    "slowly.",
+    "heat",
+    "steam,",
+    "generator.",
+    "switch.",
+    "Four",
+    "glow.",
+    "first",
+    "electricity",
+    "nuclear",
+    "power.",
+    "Sixteen",
+    "chalk",
+    "names",
+    "wall.",
+    "next",
+    "day,",
+    "whole",
+    "building.",
+    "chalk",
+    "signatures",
+    "still",
+    "today."
+  ],
+  "keywordsAlt": [
+    "already",
+    "lit",
+    "small",
+    "building",
+    "Inside",
+    "scientists",
+    "prove",
+    "raise",
+    "water",
+    "spins",
+    "flips",
+    "hanging",
+    "wire,",
+    "begin",
+    "made",
+    "pick",
+    "sign",
+    "powers"
+  ],
+  "cast": {
+    "zinn": {
+      "skin": "#F0CFAE",
+      "outfit": "#5A6470",
+      "outfitDark": "#3A4450",
+      "trim": "#5A7AA6",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "beard": "none",
+      "height": 1,
+      "name": "Walter Zinn",
+      "role": "ARGONNE DIRECTOR",
+      "hairColor": "#4A3424"
+    },
+    "sci1": {
+      "skin": "#F0CFAE",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#5A7AA6",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "beard": "none",
+      "height": 1,
+      "name": "Scientist",
+      "hairColor": "#2A2420"
+    },
+    "sci2": {
+      "skin": "#F0CFAE",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#C8323A",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "beard": "mustache",
+      "height": 1,
+      "name": "Engineer",
+      "hairColor": "#8A6A4A"
+    },
+    "sci": {
+      "skin": "#F0CFAE",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#5A7AA6",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "beard": "none",
+      "height": 1,
+      "name": "Scientist",
+      "hairColor": "#5A3A22"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "The atom had already destroyed two cities. On this day, it lit four light bulbs.",
+      "background": {
+        "kind": "sunset",
+        "dressing": [
+          "none"
+        ]
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "mushroom",
+          "x": 540,
+          "y": 1310,
+          "scale": 0.55
+        },
+        {
+          "kind": "bulbs",
+          "x": 540,
+          "y": 780,
+          "scale": 0.8,
+          "onWord": "lit",
+          "enter": "drop",
+          "fireOnWord": "four"
+        }
+      ],
+      "stamp": {
+        "text": "TWO CITIES",
+        "onWord": "two",
+        "y": 380
+      },
+      "sfx": [
+        {
+          "sfx": "impact-boom",
+          "gainDb": -14,
+          "onWord": "destroyed"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -16,
+          "onWord": "On"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "four"
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 8.406,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.16,
+          "end": 0.47
+        },
+        {
+          "text": "atom",
+          "start": 0.48,
+          "end": 1.12
+        },
+        {
+          "text": "had",
+          "start": 1.12,
+          "end": 1.43
+        },
+        {
+          "text": "already",
+          "start": 1.44,
+          "end": 2
+        },
+        {
+          "text": "destroyed",
+          "start": 2,
+          "end": 2.9
+        },
+        {
+          "text": "two",
+          "start": 3.28,
+          "end": 3.59
+        },
+        {
+          "text": "cities.",
+          "start": 3.6,
+          "end": 4.46
+        },
+        {
+          "text": "On",
+          "start": 4.7,
+          "end": 5.17
+        },
+        {
+          "text": "this",
+          "start": 5.18,
+          "end": 5.5
+        },
+        {
+          "text": "day,",
+          "start": 5.5,
+          "end": 5.75
+        },
+        {
+          "text": "it",
+          "start": 5.856,
+          "end": 5.984
+        },
+        {
+          "text": "lit",
+          "start": 5.994,
+          "end": 6.504
+        },
+        {
+          "text": "four",
+          "start": 6.554,
+          "end": 6.874
+        },
+        {
+          "text": "light",
+          "start": 6.874,
+          "end": 7.244
+        },
+        {
+          "text": "bulbs.",
+          "start": 7.354,
+          "end": 7.994
+        }
+      ],
+      "t": {
+        "stamp": 3.28,
+        "obj:1": 5.994,
+        "fire:1": 6.554
+      }
+    },
+    {
+      "id": "date",
+      "narration": "December 20th, 1951. A small brick building in the Idaho desert.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "color": "#D8E4EA",
+        "ground": "#C9B88A",
+        "dressing": [
+          "dunes"
+        ]
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "brickhall",
+          "x": 540,
+          "y": 1300,
+          "scale": 1
+        },
+        {
+          "kind": "boulder",
+          "x": 880,
+          "y": 1330,
+          "scale": 0.5
+        },
+        {
+          "kind": "bush",
+          "x": 180,
+          "y": 1330,
+          "scale": 0.6
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 20TH, 1951",
+          "title": "IDAHO",
+          "onWord": "December",
+          "hold": 3,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "onWord": "desert."
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -18,
+          "onWord": "1951."
+        }
+      ],
+      "delivery": "normal",
+      "start": 8.406,
+      "end": 15.100000000000001,
+      "words": [
+        {
+          "text": "December",
+          "start": 8.526,
+          "end": 9.126
+        },
+        {
+          "text": "20th,",
+          "start": 9.166,
+          "end": 10.116
+        },
+        {
+          "text": "1951.",
+          "start": 10.126,
+          "end": 11.006
+        },
+        {
+          "text": "A",
+          "start": 11.908,
+          "end": 12.138
+        },
+        {
+          "text": "small",
+          "start": 12.148,
+          "end": 12.538
+        },
+        {
+          "text": "brick",
+          "start": 12.548,
+          "end": 12.938
+        },
+        {
+          "text": "building",
+          "start": 12.948,
+          "end": 13.418
+        },
+        {
+          "text": "in",
+          "start": 13.428,
+          "end": 13.498
+        },
+        {
+          "text": "the",
+          "start": 13.508,
+          "end": 13.578
+        },
+        {
+          "text": "Idaho",
+          "start": 13.668,
+          "end": 14.458
+        },
+        {
+          "text": "desert.",
+          "start": 14.468,
+          "end": 14.788
+        }
+      ],
+      "t": {
+        "label:0": 8.526
+      }
+    },
+    {
+      "id": "pile",
+      "narration": "Inside is a strange reactor. The scientists call it Zinn's Infernal Pile.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "reactor",
+          "x": 720,
+          "y": 1340,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "zinn",
+          "x": 260,
+          "y": 1340,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "determined",
+              "pose": "point",
+              "onWord": "Infernal"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "WALTER ZINN",
+          "title": "\"INFERNAL PILE\"",
+          "onWord": "Zinn's",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -20,
+          "onWord": "reactor."
+        },
+        {
+          "sfx": "boing-soft",
+          "gainDb": -18,
+          "onWord": "Infernal"
+        }
+      ],
+      "delivery": "normal",
+      "start": 15.100000000000001,
+      "end": 21.692,
+      "words": [
+        {
+          "text": "Inside",
+          "start": 15.22,
+          "end": 15.93
+        },
+        {
+          "text": "is",
+          "start": 15.94,
+          "end": 16.18
+        },
+        {
+          "text": "a",
+          "start": 16.18,
+          "end": 16.42
+        },
+        {
+          "text": "strange",
+          "start": 16.42,
+          "end": 16.97
+        },
+        {
+          "text": "reactor.",
+          "start": 16.98,
+          "end": 17.58
+        },
+        {
+          "text": "The",
+          "start": 17.727,
+          "end": 17.753
+        },
+        {
+          "text": "scientists",
+          "start": 17.873,
+          "end": 18.743
+        },
+        {
+          "text": "call",
+          "start": 18.753,
+          "end": 18.983
+        },
+        {
+          "text": "it",
+          "start": 18.993,
+          "end": 19.063
+        },
+        {
+          "text": "Zinn's",
+          "start": 19.144,
+          "end": 19.926
+        },
+        {
+          "text": "Infernal",
+          "start": 19.936,
+          "end": 20.726
+        },
+        {
+          "text": "Pile.",
+          "start": 20.736,
+          "end": 21.296
+        }
+      ],
+      "t": {
+        "label:0": 19.144,
+        "react:0:0": 19.936
+      }
+    },
+    {
+      "id": "gentle",
+      "narration": "After the bomb, they want to prove the atom can do something gentle.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "reactor",
+          "x": 820,
+          "y": 1340,
+          "scale": 0.7
+        },
+        {
+          "kind": "mushroom",
+          "x": 200,
+          "y": 760,
+          "scale": 0.3
+        },
+        {
+          "kind": "doves",
+          "x": 560,
+          "y": 700,
+          "scale": 0.6,
+          "onWord": "gentle.",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "zinn",
+          "x": 260,
+          "y": 1340,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "prove"
+            }
+          ]
+        },
+        {
+          "who": "sci1",
+          "x": 540,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "determined"
+        }
+      ],
+      "punch": {
+        "text": "SOMETHING GENTLE",
+        "onWord": "gentle.",
+        "y": 480
+      },
+      "sfx": [
+        {
+          "sfx": "birds",
+          "gainDb": -18,
+          "onWord": "gentle."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 21.692,
+      "end": 26.317,
+      "words": [
+        {
+          "text": "After",
+          "start": 21.812,
+          "end": 22.112
+        },
+        {
+          "text": "the",
+          "start": 22.132,
+          "end": 22.352
+        },
+        {
+          "text": "bomb,",
+          "start": 22.372,
+          "end": 22.802
+        },
+        {
+          "text": "they",
+          "start": 22.886,
+          "end": 23.053
+        },
+        {
+          "text": "want",
+          "start": 23.063,
+          "end": 23.283
+        },
+        {
+          "text": "to",
+          "start": 23.303,
+          "end": 23.383
+        },
+        {
+          "text": "prove",
+          "start": 23.463,
+          "end": 23.863
+        },
+        {
+          "text": "the",
+          "start": 23.863,
+          "end": 24.103
+        },
+        {
+          "text": "atom",
+          "start": 24.103,
+          "end": 24.493
+        },
+        {
+          "text": "can",
+          "start": 24.503,
+          "end": 24.813
+        },
+        {
+          "text": "do",
+          "start": 24.823,
+          "end": 25.133
+        },
+        {
+          "text": "something",
+          "start": 25.143,
+          "end": 25.613
+        },
+        {
+          "text": "gentle.",
+          "start": 25.623,
+          "end": 26.013
+        }
+      ],
+      "t": {
+        "punch": 25.623,
+        "react:0:0": 23.463,
+        "obj:2": 25.623
+      }
+    },
+    {
+      "id": "power",
+      "narration": "For hours, they raise the power, slowly.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "console",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.9
+        },
+        {
+          "kind": "reactor",
+          "x": 880,
+          "y": 1340,
+          "scale": 0.6,
+          "fireOnWord": "raise"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sci1",
+          "x": 220,
+          "y": 1340,
+          "scale": 1,
+          "facing": "right",
+          "expression": "determined",
+          "sweat": true
+        },
+        {
+          "who": "sci2",
+          "x": 540,
+          "y": 1360,
+          "scale": 0.85,
+          "facing": "right",
+          "expression": "determined",
+          "sweat": true,
+          "react": [
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "slowly."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "FOR HOURS",
+          "title": "RAISE THE POWER",
+          "onWord": "hours,",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -16,
+          "onWord": "raise"
+        },
+        {
+          "sfx": "blip",
+          "gainDb": -16,
+          "onWord": "slowly."
+        }
+      ],
+      "delivery": "tense",
+      "start": 26.317,
+      "end": 29.785,
+      "words": [
+        {
+          "text": "For",
+          "start": 26.437,
+          "end": 26.677
+        },
+        {
+          "text": "hours,",
+          "start": 26.677,
+          "end": 27.227
+        },
+        {
+          "text": "they",
+          "start": 27.237,
+          "end": 27.467
+        },
+        {
+          "text": "raise",
+          "start": 27.477,
+          "end": 28.037
+        },
+        {
+          "text": "the",
+          "start": 28.037,
+          "end": 28.357
+        },
+        {
+          "text": "power,",
+          "start": 28.357,
+          "end": 28.847
+        },
+        {
+          "text": "slowly.",
+          "start": 28.847,
+          "end": 29.497
+        }
+      ],
+      "t": {
+        "label:0": 26.677,
+        "react:1:0": 28.847,
+        "fire:1": 27.477
+      }
+    },
+    {
+      "id": "steam",
+      "narration": "Then the heat turns water into steam, and the steam spins a generator.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "reactor",
+          "x": 220,
+          "y": 1340,
+          "scale": 0.6
+        },
+        {
+          "kind": "turbine",
+          "x": 700,
+          "y": 1330,
+          "scale": 1,
+          "onWord": "steam,",
+          "enter": "pop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "HEAT",
+          "title": "STEAM",
+          "onWord": "steam,",
+          "hold": 1.6,
+          "y": 380
+        },
+        {
+          "kicker": "STEAM",
+          "title": "GENERATOR",
+          "onWord": "generator.",
+          "hold": 1.8,
+          "y": 380
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "gainDb": -14,
+          "onWord": "steam,"
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -14,
+          "onWord": "spins"
+        }
+      ],
+      "delivery": "action",
+      "start": 29.785,
+      "end": 35.071000000000005,
+      "words": [
+        {
+          "text": "Then",
+          "start": 29.905,
+          "end": 30.215
+        },
+        {
+          "text": "the",
+          "start": 30.225,
+          "end": 30.375
+        },
+        {
+          "text": "heat",
+          "start": 30.385,
+          "end": 30.585
+        },
+        {
+          "text": "turns",
+          "start": 30.701,
+          "end": 31.171
+        },
+        {
+          "text": "water",
+          "start": 31.181,
+          "end": 31.651
+        },
+        {
+          "text": "into",
+          "start": 31.661,
+          "end": 31.901
+        },
+        {
+          "text": "steam,",
+          "start": 31.901,
+          "end": 32.691
+        },
+        {
+          "text": "and",
+          "start": 32.701,
+          "end": 32.851
+        },
+        {
+          "text": "the",
+          "start": 32.861,
+          "end": 33.011
+        },
+        {
+          "text": "steam",
+          "start": 33.021,
+          "end": 33.581
+        },
+        {
+          "text": "spins",
+          "start": 33.581,
+          "end": 34.131
+        },
+        {
+          "text": "a",
+          "start": 34.141,
+          "end": 34.451
+        },
+        {
+          "text": "generator.",
+          "start": 34.461,
+          "end": 34.931
+        }
+      ],
+      "t": {
+        "label:0": 31.901,
+        "label:1": 34.461,
+        "obj:1": 31.901
+      }
+    },
+    {
+      "id": "switch",
+      "narration": "Someone flips a switch. Four light bulbs, hanging on a wire, begin to glow.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "bulbs",
+          "x": 540,
+          "y": 1000,
+          "scale": 1,
+          "fireOnWord": "glow."
+        }
+      ],
+      "crowds": [
+        {
+          "who": "sci",
+          "x": 180,
+          "y": 1360,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 230,
+          "scale": 0.6,
+          "facing": "right",
+          "expression": "shocked",
+          "onWord": "Four"
+        }
+      ],
+      "stamp": {
+        "text": "SWITCH",
+        "onWord": "switch.",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -12,
+          "onWord": "switch."
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -16,
+          "onWord": "hanging"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "glow."
+        }
+      ],
+      "delivery": "weighty",
+      "pauseAfter": 0.2,
+      "start": 35.071000000000005,
+      "end": 41.158,
+      "words": [
+        {
+          "text": "Someone",
+          "start": 35.191,
+          "end": 35.741
+        },
+        {
+          "text": "flips",
+          "start": 35.751,
+          "end": 36.221
+        },
+        {
+          "text": "a",
+          "start": 36.231,
+          "end": 36.471
+        },
+        {
+          "text": "switch.",
+          "start": 36.471,
+          "end": 36.921
+        },
+        {
+          "text": "Four",
+          "start": 37.386,
+          "end": 37.856
+        },
+        {
+          "text": "light",
+          "start": 37.866,
+          "end": 38.156
+        },
+        {
+          "text": "bulbs,",
+          "start": 38.266,
+          "end": 38.726
+        },
+        {
+          "text": "hanging",
+          "start": 38.839,
+          "end": 39.319
+        },
+        {
+          "text": "on",
+          "start": 39.319,
+          "end": 39.549
+        },
+        {
+          "text": "a",
+          "start": 39.559,
+          "end": 39.869
+        },
+        {
+          "text": "wire,",
+          "start": 39.879,
+          "end": 39.999
+        },
+        {
+          "text": "begin",
+          "start": 40.091,
+          "end": 40.615
+        },
+        {
+          "text": "to",
+          "start": 40.655,
+          "end": 40.885
+        },
+        {
+          "text": "glow.",
+          "start": 40.895,
+          "end": 41.135
+        }
+      ],
+      "t": {
+        "stamp": 36.471,
+        "fire:0": 40.895
+      }
+    },
+    {
+      "id": "first",
+      "narration": "It is the first electricity ever made from nuclear power.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "bulbs",
+          "x": 540,
+          "y": 900,
+          "scale": 0.9,
+          "fireAt": 0
+        }
+      ],
+      "crowds": [
+        {
+          "who": "sci",
+          "x": 180,
+          "y": 1360,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 230,
+          "scale": 0.6,
+          "facing": "right",
+          "expression": "happy"
+        }
+      ],
+      "characters": [
+        {
+          "who": "zinn",
+          "x": 540,
+          "y": 1360,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "arms-up",
+              "onWord": "first"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "THE FIRST",
+        "onWord": "first",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -14,
+          "onWord": "first"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "first"
+        }
+      ],
+      "delivery": "punchline",
+      "start": 41.158,
+      "end": 45.593,
+      "words": [
+        {
+          "text": "It",
+          "start": 41.278,
+          "end": 41.484
+        },
+        {
+          "text": "is",
+          "start": 41.494,
+          "end": 41.694
+        },
+        {
+          "text": "the",
+          "start": 41.734,
+          "end": 41.794
+        },
+        {
+          "text": "first",
+          "start": 41.974,
+          "end": 42.294
+        },
+        {
+          "text": "electricity",
+          "start": 42.294,
+          "end": 43.164
+        },
+        {
+          "text": "ever",
+          "start": 43.254,
+          "end": 43.654
+        },
+        {
+          "text": "made",
+          "start": 43.654,
+          "end": 43.884
+        },
+        {
+          "text": "from",
+          "start": 43.894,
+          "end": 44.134
+        },
+        {
+          "text": "nuclear",
+          "start": 44.134,
+          "end": 45.084
+        },
+        {
+          "text": "power.",
+          "start": 45.094,
+          "end": 45.254
+        }
+      ],
+      "t": {
+        "stamp": 41.974,
+        "react:0:0": 41.974,
+        "fire:0": 41.158
+      }
+    },
+    {
+      "id": "chalk",
+      "narration": "Sixteen men pick up chalk and sign their names on the wall.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "chalkwall",
+          "x": 540,
+          "y": 1250,
+          "scale": 0.9,
+          "fireOnWord": "chalk"
+        }
+      ],
+      "characters": [
+        {
+          "who": "sci1",
+          "x": 160,
+          "y": 1360,
+          "scale": 0.9,
+          "facing": "right",
+          "expression": "relieved",
+          "react": [
+            {
+              "expression": "determined",
+              "pose": "point",
+              "onWord": "sign"
+            }
+          ]
+        },
+        {
+          "who": "sci2",
+          "x": 920,
+          "y": 1360,
+          "scale": 0.85,
+          "facing": "left",
+          "expression": "relieved"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "SIXTEEN MEN",
+          "title": "THEIR NAMES",
+          "onWord": "Sixteen",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "gainDb": -12,
+          "onWord": "chalk"
+        },
+        {
+          "sfx": "scribble",
+          "gainDb": -14,
+          "onWord": "names"
+        }
+      ],
+      "delivery": "normal",
+      "start": 45.593,
+      "end": 49.983000000000004,
+      "words": [
+        {
+          "text": "Sixteen",
+          "start": 45.713,
+          "end": 46.423
+        },
+        {
+          "text": "men",
+          "start": 46.433,
+          "end": 46.793
+        },
+        {
+          "text": "pick",
+          "start": 46.833,
+          "end": 47.063
+        },
+        {
+          "text": "up",
+          "start": 47.073,
+          "end": 47.193
+        },
+        {
+          "text": "chalk",
+          "start": 47.233,
+          "end": 47.713
+        },
+        {
+          "text": "and",
+          "start": 47.793,
+          "end": 48.023
+        },
+        {
+          "text": "sign",
+          "start": 48.033,
+          "end": 48.503
+        },
+        {
+          "text": "their",
+          "start": 48.513,
+          "end": 48.663
+        },
+        {
+          "text": "names",
+          "start": 48.673,
+          "end": 49.123
+        },
+        {
+          "text": "on",
+          "start": 49.153,
+          "end": 49.223
+        },
+        {
+          "text": "the",
+          "start": 49.313,
+          "end": 49.543
+        },
+        {
+          "text": "wall.",
+          "start": 49.553,
+          "end": 49.743
+        }
+      ],
+      "t": {
+        "label:0": 45.713,
+        "react:0:0": 48.033,
+        "fire:0": 47.233
+      }
+    },
+    {
+      "id": "nextday",
+      "narration": "The next day, the reactor powers the whole building.",
+      "transition": "cut",
+      "background": {
+        "kind": "night"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "brickhall",
+          "x": 540,
+          "y": 1310,
+          "scale": 1.1
+        },
+        {
+          "kind": "bulbs",
+          "x": 540,
+          "y": 700,
+          "scale": 0.5,
+          "fireAt": 0
+        }
+      ],
+      "punch": {
+        "text": "THE WHOLE BUILDING",
+        "onWord": "whole",
+        "y": 480
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "powers"
+        }
+      ],
+      "delivery": "normal",
+      "start": 49.983000000000004,
+      "end": 53.378,
+      "words": [
+        {
+          "text": "The",
+          "start": 50.103,
+          "end": 50.343
+        },
+        {
+          "text": "next",
+          "start": 50.343,
+          "end": 50.573
+        },
+        {
+          "text": "day,",
+          "start": 50.583,
+          "end": 51.053
+        },
+        {
+          "text": "the",
+          "start": 51.063,
+          "end": 51.213
+        },
+        {
+          "text": "reactor",
+          "start": 51.223,
+          "end": 51.693
+        },
+        {
+          "text": "powers",
+          "start": 51.703,
+          "end": 52.263
+        },
+        {
+          "text": "the",
+          "start": 52.263,
+          "end": 52.493
+        },
+        {
+          "text": "whole",
+          "start": 52.503,
+          "end": 52.893
+        },
+        {
+          "text": "building.",
+          "start": 52.903,
+          "end": 53.303
+        }
+      ],
+      "t": {
+        "punch": 52.503,
+        "fire:1": 49.983000000000004
+      }
+    },
+    {
+      "id": "today",
+      "narration": "And those chalk signatures are still on that wall today.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "dim"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "chalkwall",
+          "x": 540,
+          "y": 1300,
+          "scale": 1
+        },
+        {
+          "kind": "bulbs",
+          "x": 540,
+          "y": 560,
+          "scale": 0.6,
+          "fireAt": 0
+        }
+      ],
+      "punch": {
+        "text": "STILL ON THE WALL",
+        "onWord": "still",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -18,
+          "onWord": "chalk"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "today."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 53.378,
+      "end": 57.766666666666666,
+      "words": [
+        {
+          "text": "And",
+          "start": 53.498,
+          "end": 53.658
+        },
+        {
+          "text": "those",
+          "start": 53.658,
+          "end": 53.888
+        },
+        {
+          "text": "chalk",
+          "start": 53.898,
+          "end": 54.368
+        },
+        {
+          "text": "signatures",
+          "start": 54.378,
+          "end": 55.018
+        },
+        {
+          "text": "are",
+          "start": 55.095,
+          "end": 55.228
+        },
+        {
+          "text": "still",
+          "start": 55.238,
+          "end": 55.628
+        },
+        {
+          "text": "on",
+          "start": 55.638,
+          "end": 55.878
+        },
+        {
+          "text": "that",
+          "start": 55.878,
+          "end": 55.988
+        },
+        {
+          "text": "wall",
+          "start": 56.038,
+          "end": 56.268
+        },
+        {
+          "text": "today.",
+          "start": 56.438,
+          "end": 56.868
+        }
+      ],
+      "t": {
+        "punch": 55.238,
+        "fire:1": 53.378
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "impact-boom",
+      "at": 2,
+      "gainDb": -14
+    },
+    {
+      "file": "heartbeat",
+      "at": 4.7,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 6.554,
+      "gainDb": -12
+    },
+    {
+      "file": "riser-short",
+      "at": 10.126,
+      "gainDb": -18
+    },
+    {
+      "file": "wind",
+      "at": 14.468,
+      "gainDb": -18
+    },
+    {
+      "file": "tension-drone",
+      "at": 16.98,
+      "gainDb": -20
+    },
+    {
+      "file": "boing-soft",
+      "at": 19.936,
+      "gainDb": -18
+    },
+    {
+      "file": "birds",
+      "at": 25.623,
+      "gainDb": -18
+    },
+    {
+      "file": "heartbeat",
+      "at": 27.477,
+      "gainDb": -16
+    },
+    {
+      "file": "blip",
+      "at": 28.847,
+      "gainDb": -16
+    },
+    {
+      "file": "whoosh",
+      "at": 31.901,
+      "gainDb": -14
+    },
+    {
+      "file": "riser-short",
+      "at": 33.581,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 36.471,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 38.839,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 40.895,
+      "gainDb": -12
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 41.974,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 41.974,
+      "gainDb": -12
+    },
+    {
+      "file": "scribble",
+      "at": 47.233,
+      "gainDb": -12
+    },
+    {
+      "file": "scribble",
+      "at": 48.673,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 51.703,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 53.898,
+      "gainDb": -18
+    },
+    {
+      "file": "ding",
+      "at": 56.438,
+      "gainDb": -16
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "somber",
+      "from": "hook",
+      "to": "hook",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 0,
+      "end": 8.406
+    },
+    {
+      "track": "wonder",
+      "from": "date",
+      "to": "gentle",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 8.406,
+      "end": 26.317
+    },
+    {
+      "track": "tension-drone",
+      "from": "power",
+      "to": "switch",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 26.317,
+      "end": 41.158
+    },
+    {
+      "track": "triumph",
+      "from": "first",
+      "to": "first",
+      "gainDb": -20,
+      "fadeIn": 0.1,
+      "fadeOut": 0.3,
+      "start": 41.158,
+      "end": 45.593
+    },
+    {
+      "track": "wonder",
+      "from": "chalk",
+      "to": "today",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 1.5,
+      "start": 45.593,
+      "end": 57.766666666666666
+    }
+  ],
+  "audio": "reels/atomlight/mix.wav",
+  "showSafeArea": false
+}

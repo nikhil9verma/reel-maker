@@ -76,6 +76,14 @@ export const BOX5: Record<string, [number, number]> = {
   rover: [520, 300],
   carolbook: [360, 460],
   gavel: [300, 200],
+  noticeboard: [560, 640],
+  postcard: [460, 300],
+  factory: [900, 520],
+  bulbs: [800, 420],
+  reactor: [460, 620],
+  turbine: [520, 360],
+  chalkwall: [760, 560],
+  brickhall: [640, 420],
 };
 
 /** School water tap on a pipe over a stone basin, dripping. fireOnWord pops a red "no entry" ring over it. Box 320 x 460. */
@@ -1412,6 +1420,175 @@ const Gavel: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
   );
 };
 
+/** Cork notice board with a pinned job advert. text = 'HEADER|line|line|LAST LINE'. fireOnWord rings the last line in red.
+ *  Box 560 x 640. */
+const NoticeBoard: React.FC<{t: number; fire?: number; text?: string}> = ({t, fire, text}) => {
+  const lines = (text ?? 'WANTED: ENGINEERS|young, bright|hardworking|LADY CANDIDATES NEED NOT APPLY').split('|');
+  const k = fire === undefined ? -1 : clamp((t - fire) / 0.6);
+  const last = lines.length - 1;
+  return (
+    <g>
+      <rect x={10} y={10} width={540} height={620} rx={14} fill="#8A5A32" {...S} />
+      <rect x={34} y={34} width={492} height={572} rx={6} fill="#C9935A" />
+      {[[70, 90], [470, 120], [90, 560], [460, 540]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={4} fill="#9A6A3A" />)}
+      <rect x={70} y={70} width={420} height={500} fill="#F4F1EA" {...S} transform="rotate(-2 280 320)" />
+      <circle cx={280} cy={80} r={14} fill="#C8323A" {...S} strokeWidth={4} />
+      <g transform="rotate(-2 280 320)">
+        <text x={280} y={160} textAnchor="middle" fontFamily={HEAD} fontSize={40} fill="#1F2A44">{lines[0]}</text>
+        {lines.slice(1, last).map((l, i) => (
+          <text key={i} x={280} y={240 + i * 50} textAnchor="middle" fontFamily={CHALK} fontSize={30} fill="#3A3A40">{l}</text>
+        ))}
+        {[0, 1].map((i) => <line key={i} x1={110} y1={360 + i * 34} x2={450} y2={360 + i * 34} stroke="#B8B2A4" strokeWidth={5} />)}
+        <text x={280} y={500} textAnchor="middle" fontFamily={CHALK} fontSize={22} fill="#3A3A40">{lines[last]}</text>
+        {k >= 0 && <ellipse cx={280} cy={492} rx={200} ry={30} fill="none" stroke="#C8323A" strokeWidth={7} strokeDasharray={`${1300 * k} 1300`} />}
+      </g>
+    </g>
+  );
+};
+
+/** Indian inland postcard (pale yellow) with handwriting. text = address line. fireOnWord stamps a red postmark.
+ *  Box 460 x 300. */
+const Postcard: React.FC<{t: number; fire?: number; text?: string}> = ({t, fire, text}) => {
+  const k = fire === undefined ? -1 : t - fire;
+  return (
+    <g>
+      <rect x={10} y={10} width={440} height={280} rx={8} fill="#F2E2A0" {...S} />
+      <line x1={260} y1={40} x2={260} y2={260} stroke="#B89A4A" strokeWidth={4} />
+      {[70, 110, 150, 190, 230].map((y, i) => (
+        <path key={y} d={`M 36 ${y} q 30 -10 60 0 t 60 0 t 60 0 t ${40 + (i % 2) * 10} 0`} fill="none" stroke="#2F3E8A" strokeWidth={4} opacity={0.85} />
+      ))}
+      <rect x={370} y={30} width={60} height={70} fill="#E07A3A" stroke={INK} strokeWidth={4} />
+      <text x={355} y={170} textAnchor="middle" fontFamily={CHALK} fontSize={24} fill="#2F3E8A">{text ?? 'J.R.D. TATA'}</text>
+      <text x={355} y={205} textAnchor="middle" fontFamily={CHALK} fontSize={20} fill="#2F3E8A">BOMBAY</text>
+      {k >= 0 && (
+        <g transform={`translate(330 70) scale(${k < 0.15 ? 1.6 - 4 * k : 1})`} opacity={clamp(k * 6)}>
+          <circle r={44} fill="none" stroke="#C8323A" strokeWidth={6} />
+          <text y={8} textAnchor="middle" fontFamily={HEAD} fontSize={20} fill="#C8323A">1974</text>
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Truck factory shop floor: a lorry chassis on a line, a gantry crane and gears. Box 900 x 520. */
+const Factory: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <rect x={20} y={60} width={24} height={460} fill="#5A6470" {...S} />
+    <rect x={856} y={60} width={24} height={460} fill="#5A6470" {...S} />
+    <rect x={20} y={50} width={860} height={30} fill="#E2A43A" {...S} />
+    <line x1={420 + Math.sin(t) * 120} y1={80} x2={420 + Math.sin(t) * 120} y2={220} stroke={INK} strokeWidth={5} />
+    <path d={`M ${400 + Math.sin(t) * 120} 220 h 40 v 20 h -40 Z`} fill="#8A8678" {...S} />
+    {[[150, 200, 60], [260, 160, 40]].map(([x, y, r], i) => (
+      <g key={i} transform={`rotate(${(i ? -1 : 1) * t * 40} ${x} ${y})`}>
+        <circle cx={x} cy={y} r={r} fill="#8A97A6" {...S} />
+        {[0, 60, 120, 180, 240, 300].map((a) => <rect key={a} x={x - 8} y={y - r - 14} width={16} height={18} fill="#8A97A6" stroke={INK} strokeWidth={4} transform={`rotate(${a} ${x} ${y})`} />)}
+        <circle cx={x} cy={y} r={r * 0.3} fill="#5A6470" stroke={INK} strokeWidth={4} />
+      </g>
+    ))}
+    <rect x={380} y={330} width={420} height={70} rx={8} fill="#3F6AA6" {...S} />
+    <rect x={380} y={260} width={130} height={80} rx={8} fill="#3F6AA6" {...S} />
+    <rect x={400} y={276} width={80} height={40} rx={4} fill="#BFE0F0" stroke={INK} strokeWidth={4} />
+    {[440, 720].map((x) => <circle key={x} cx={x} cy={410} r={34} fill="#2A2A33" {...S} />)}
+    <rect x={20} y={450} width={860} height={70} fill="#6A6A70" {...S} />
+    {Array.from({length: 9}, (_, i) => <circle key={i} cx={60 + i * 100 - ((t * 60) % 100)} cy={485} r={16} fill="#4A4A50" />)}
+  </g>
+);
+
+/** Four light bulbs on a slack wire. fireOnWord makes them glow one after another (gold halo). Box 800 x 420. */
+const Bulbs: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire === undefined ? -1 : t - fire;
+  const xs = [130, 310, 490, 670];
+  return (
+    <g>
+      <path d="M 0 40 Q 400 140 800 40" fill="none" stroke={INK} strokeWidth={6} />
+      {xs.map((x, i) => {
+        const y = 40 + 100 * (1 - ((x - 400) / 400) ** 2) * 0.95;
+        const on = clamp((k - i * 0.25) / 0.3);
+        const fl = on > 0 ? 0.9 + 0.1 * Math.sin(t * 13 + i) : 0;
+        return (
+          <g key={i}>
+            <line x1={x} y1={y} x2={x} y2={y + 110} stroke={INK} strokeWidth={5} />
+            {on > 0 && <circle cx={x} cy={y + 190} r={120} fill="#FFE08A" opacity={0.35 * on * fl} />}
+            <rect x={x - 22} y={y + 110} width={44} height={36} fill="#9A9488" {...S} strokeWidth={4} />
+            <circle cx={x} cy={y + 190} r={50} fill={on > 0 ? '#FFF1B8' : '#DCE6EA'} {...S} />
+            <path d={`M ${x - 14} ${y + 190} q 7 -18 14 0 q 7 18 14 0`} fill="none" stroke={on > 0 ? '#E2A43A' : '#8A8678'} strokeWidth={4} />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+/** EBR-I reactor: a tall steel vessel with pipes and a red-lit control panel. fireOnWord makes the core glow. Box 460 x 620. */
+const Reactor: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire === undefined ? 0 : clamp((t - fire) / 2);
+  return (
+    <g>
+      <rect x={120} y={60} width={220} height={520} rx={30} fill="#9AA6B2" {...S} />
+      <rect x={150} y={100} width={160} height={90} rx={10} fill="#5A6470" {...S} />
+      <circle cx={230} cy={360} r={70} fill="#2A3340" {...S} />
+      <circle cx={230} cy={360} r={50} fill="#7ADCEB" opacity={0.25 + 0.6 * k * (0.85 + 0.15 * Math.sin(t * 8))} />
+      <text x={230} y={160} textAnchor="middle" fontFamily={HEAD} fontSize={44} fill="#F4F1EA">EBR-I</text>
+      <path d="M 340 220 h 90 v 300 M 120 260 h -90 v 260" fill="none" stroke="#6A7682" strokeWidth={22} />
+      <rect x={20} y={540} width={420} height={60} fill="#5A6470" {...S} />
+      {[60, 110, 360, 410].map((x, i) => <circle key={x} cx={x} cy={570} r={10} fill={i % 2 ? '#C8323A' : '#5BB06A'} opacity={0.6 + 0.4 * Math.sin(t * 4 + i)} />)}
+    </g>
+  );
+};
+
+/** Steam turbine generator with a spinning wheel and steam puffs. Box 520 x 360. */
+const Turbine: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <rect x={20} y={200} width={480} height={140} rx={20} fill="#3F6A8A" {...S} />
+    <g transform={`rotate(${t * 220} 170 190)`}>
+      <circle cx={170} cy={190} r={110} fill="#C9C3B4" {...S} />
+      {[0, 45, 90, 135].map((a) => <rect key={a} x={160} y={86} width={20} height={208} fill="#8A8678" transform={`rotate(${a} 170 190)`} />)}
+      <circle cx={170} cy={190} r={26} fill="#5A6470" stroke={INK} strokeWidth={5} />
+    </g>
+    <rect x={320} y={130} width={160} height={110} rx={12} fill="#E2A43A" {...S} />
+    <path d="M 360 185 l 30 -30 l -10 25 l 30 -5 l -35 35 l 10 -25 Z" fill="#FFF1B8" stroke={INK} strokeWidth={3} />
+    {[0, 1, 2].map((i) => {
+      const k = (t * 0.7 + i / 3) % 1;
+      return <circle key={i} cx={60 + k * 40} cy={150 - k * 140} r={20 + k * 30} fill="#F4F1EA" opacity={0.7 * (1 - k)} />;
+    })}
+  </g>
+);
+
+/** Plain wall with names chalked on it. fireOnWord writes the names one by one. text = 'NAME|NAME|...'.
+ *  Box 760 x 560. */
+const ChalkWall: React.FC<{t: number; fire?: number; text?: string}> = ({t, fire, text}) => {
+  const names = (text ?? '~|~|~|~|~|~|~|~').split('|');
+  const k = fire === undefined ? 99 : (t - fire) / 0.35;
+  return (
+    <g>
+      <rect x={10} y={10} width={740} height={540} fill="#4E5A52" {...S} />
+      <rect x={40} y={40} width={680} height={480} fill="#3E4A42" />
+      <text x={380} y={100} textAnchor="middle" fontFamily={HEAD} fontSize={44} fill="#F4F1EA" opacity={clamp(k)}>DEC 20, 1951</text>
+      {names.map((n, i) => n === '~' ? (
+        <path key={i} d={`M ${(i % 2 ? 540 : 220) - 90} ${210 + Math.floor(i / 2) * 70} q 25 -22 45 0 t 45 0 t 45 0 t 45 0`} fill="none"
+          stroke="#F4F1EA" strokeWidth={5} opacity={clamp(k - 1 - i)} />
+      ) : (
+        <text key={i} x={i % 2 ? 540 : 220} y={220 + Math.floor(i / 2) * 70} textAnchor="middle" fontFamily={CHALK} fontSize={30}
+          fill="#F4F1EA" opacity={clamp(k - 1 - i)} transform={`rotate(${(i % 3) - 1} 380 300)`}>{n}</text>
+      ))}
+    </g>
+  );
+};
+
+/** Small flat-roofed brick industrial building with a tall stack (EBR-I). Box 640 x 420. */
+const BrickHall: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <rect x={470} y={20} width={50} height={200} fill="#9A9488" {...S} />
+    <rect x={40} y={140} width={560} height={270} fill="#B5553A" {...S} />
+    <rect x={30} y={124} width={580} height={26} fill="#6A6A70" {...S} />
+    {Array.from({length: 8}, (_, r) => (
+      <line key={r} x1={44} y1={170 + r * 30} x2={596} y2={170 + r * 30} stroke="#8E3E28" strokeWidth={3} />
+    ))}
+    {[110, 250, 390, 530].map((x) => <rect key={x} x={x - 32} y={190} width={64} height={70} fill="#F4E7B8" stroke={INK} strokeWidth={5} opacity={0.85 + 0.15 * Math.sin(t * 2 + x)} />)}
+    <rect x={280} y={300} width={80} height={110} fill="#4A3A2A" {...S} />
+  </g>
+);
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -1535,6 +1712,22 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <CarolBook t={t} fire={fire} text={o.text} pirate={o.variant === 'pirate'} />;
     case 'gavel':
       return <Gavel t={t} fire={fire} />;
+    case 'noticeboard':
+      return <NoticeBoard t={t} fire={fire} text={o.text} />;
+    case 'postcard':
+      return <Postcard t={t} fire={fire} text={o.text} />;
+    case 'factory':
+      return <Factory t={t} />;
+    case 'bulbs':
+      return <Bulbs t={t} fire={fire} />;
+    case 'reactor':
+      return <Reactor t={t} fire={fire} />;
+    case 'turbine':
+      return <Turbine t={t} />;
+    case 'brickhall':
+      return <BrickHall t={t} />;
+    case 'chalkwall':
+      return <ChalkWall t={t} fire={fire} text={o.text} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:

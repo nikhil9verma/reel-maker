@@ -1,0 +1,636 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "start": 0.16,
+   "end": 0.47
+  },
+  {
+   "text": "atom",
+   "start": 0.48,
+   "end": 1.12
+  },
+  {
+   "text": "had",
+   "start": 1.12,
+   "end": 1.43
+  },
+  {
+   "text": "already",
+   "start": 1.44,
+   "end": 2.0
+  },
+  {
+   "text": "destroyed",
+   "start": 2.0,
+   "end": 2.9
+  },
+  {
+   "text": "two",
+   "start": 3.28,
+   "end": 3.59
+  },
+  {
+   "text": "cities.",
+   "start": 3.6,
+   "end": 4.46
+  },
+  {
+   "text": "On",
+   "start": 5.12,
+   "end": 5.59
+  },
+  {
+   "text": "this",
+   "start": 5.6,
+   "end": 5.92
+  },
+  {
+   "text": "day,",
+   "start": 5.92,
+   "end": 6.17
+  },
+  {
+   "text": "it",
+   "start": 6.88,
+   "end": 7.11
+  },
+  {
+   "text": "lit",
+   "start": 7.12,
+   "end": 7.63
+  },
+  {
+   "text": "four",
+   "start": 7.68,
+   "end": 8.0
+  },
+  {
+   "text": "light",
+   "start": 8.0,
+   "end": 8.37
+  },
+  {
+   "text": "bulbs.",
+   "start": 8.48,
+   "end": 9.12
+  },
+  {
+   "text": "December",
+   "start": 10.48,
+   "end": 11.08
+  },
+  {
+   "text": "20th,",
+   "start": 11.12,
+   "end": 12.07
+  },
+  {
+   "text": "1951.",
+   "start": 12.08,
+   "end": 12.96
+  },
+  {
+   "text": "A",
+   "start": 14.56,
+   "end": 14.79
+  },
+  {
+   "text": "small",
+   "start": 14.8,
+   "end": 15.19
+  },
+  {
+   "text": "brick",
+   "start": 15.2,
+   "end": 15.59
+  },
+  {
+   "text": "building",
+   "start": 15.6,
+   "end": 16.07
+  },
+  {
+   "text": "in",
+   "start": 16.08,
+   "end": 16.15
+  },
+  {
+   "text": "the",
+   "start": 16.16,
+   "end": 16.23
+  },
+  {
+   "text": "Idaho",
+   "start": 16.32,
+   "end": 17.11
+  },
+  {
+   "text": "desert.",
+   "start": 17.12,
+   "end": 17.44
+  },
+  {
+   "text": "Inside",
+   "start": 18.64,
+   "end": 19.35
+  },
+  {
+   "text": "is",
+   "start": 19.36,
+   "end": 19.6
+  },
+  {
+   "text": "a",
+   "start": 19.6,
+   "end": 19.84
+  },
+  {
+   "text": "strange",
+   "start": 19.84,
+   "end": 20.39
+  },
+  {
+   "text": "reactor.",
+   "start": 20.4,
+   "end": 21.0
+  },
+  {
+   "text": "The",
+   "start": 22.08,
+   "end": 22.12
+  },
+  {
+   "text": "scientists",
+   "start": 22.24,
+   "end": 23.11
+  },
+  {
+   "text": "call",
+   "start": 23.12,
+   "end": 23.35
+  },
+  {
+   "text": "it",
+   "start": 23.36,
+   "end": 23.43
+  },
+  {
+   "text": "Zinn's",
+   "start": 23.6,
+   "end": 24.39
+  },
+  {
+   "text": "Infernal",
+   "start": 24.4,
+   "end": 25.19
+  },
+  {
+   "text": "Pile.",
+   "start": 25.2,
+   "end": 25.76
+  },
+  {
+   "text": "After",
+   "start": 26.96,
+   "end": 27.26
+  },
+  {
+   "text": "the",
+   "start": 27.28,
+   "end": 27.5
+  },
+  {
+   "text": "bomb,",
+   "start": 27.52,
+   "end": 27.95
+  },
+  {
+   "text": "they",
+   "start": 28.72,
+   "end": 28.95
+  },
+  {
+   "text": "want",
+   "start": 28.96,
+   "end": 29.18
+  },
+  {
+   "text": "to",
+   "start": 29.2,
+   "end": 29.28
+  },
+  {
+   "text": "prove",
+   "start": 29.36,
+   "end": 29.76
+  },
+  {
+   "text": "the",
+   "start": 29.76,
+   "end": 30.0
+  },
+  {
+   "text": "atom",
+   "start": 30.0,
+   "end": 30.39
+  },
+  {
+   "text": "can",
+   "start": 30.4,
+   "end": 30.71
+  },
+  {
+   "text": "do",
+   "start": 30.72,
+   "end": 31.03
+  },
+  {
+   "text": "something",
+   "start": 31.04,
+   "end": 31.51
+  },
+  {
+   "text": "gentle.",
+   "start": 31.52,
+   "end": 31.91
+  },
+  {
+   "text": "For",
+   "start": 33.44,
+   "end": 33.68
+  },
+  {
+   "text": "hours,",
+   "start": 33.68,
+   "end": 34.23
+  },
+  {
+   "text": "they",
+   "start": 34.24,
+   "end": 34.47
+  },
+  {
+   "text": "raise",
+   "start": 34.48,
+   "end": 35.04
+  },
+  {
+   "text": "the",
+   "start": 35.04,
+   "end": 35.36
+  },
+  {
+   "text": "power,",
+   "start": 35.36,
+   "end": 36.0
+  },
+  {
+   "text": "slowly.",
+   "start": 36.0,
+   "end": 36.65
+  },
+  {
+   "text": "Then",
+   "start": 37.92,
+   "end": 38.23
+  },
+  {
+   "text": "the",
+   "start": 38.24,
+   "end": 38.39
+  },
+  {
+   "text": "heat",
+   "start": 38.4,
+   "end": 38.6
+  },
+  {
+   "text": "turns",
+   "start": 38.8,
+   "end": 39.27
+  },
+  {
+   "text": "water",
+   "start": 39.28,
+   "end": 39.75
+  },
+  {
+   "text": "into",
+   "start": 39.76,
+   "end": 40.0
+  },
+  {
+   "text": "steam,",
+   "start": 40.0,
+   "end": 40.79
+  },
+  {
+   "text": "and",
+   "start": 40.8,
+   "end": 40.95
+  },
+  {
+   "text": "the",
+   "start": 40.96,
+   "end": 41.11
+  },
+  {
+   "text": "steam",
+   "start": 41.12,
+   "end": 41.68
+  },
+  {
+   "text": "spins",
+   "start": 41.68,
+   "end": 42.23
+  },
+  {
+   "text": "a",
+   "start": 42.24,
+   "end": 42.55
+  },
+  {
+   "text": "generator.",
+   "start": 42.56,
+   "end": 43.03
+  },
+  {
+   "text": "Someone",
+   "start": 44.72,
+   "end": 45.27
+  },
+  {
+   "text": "flips",
+   "start": 45.28,
+   "end": 45.75
+  },
+  {
+   "text": "a",
+   "start": 45.76,
+   "end": 46.0
+  },
+  {
+   "text": "switch.",
+   "start": 46.0,
+   "end": 46.45
+  },
+  {
+   "text": "Four",
+   "start": 47.84,
+   "end": 48.31
+  },
+  {
+   "text": "light",
+   "start": 48.32,
+   "end": 48.61
+  },
+  {
+   "text": "bulbs,",
+   "start": 48.72,
+   "end": 49.18
+  },
+  {
+   "text": "hanging",
+   "start": 49.52,
+   "end": 50.0
+  },
+  {
+   "text": "on",
+   "start": 50.0,
+   "end": 50.23
+  },
+  {
+   "text": "a",
+   "start": 50.24,
+   "end": 50.55
+  },
+  {
+   "text": "wire,",
+   "start": 50.56,
+   "end": 50.68
+  },
+  {
+   "text": "begin",
+   "start": 52.16,
+   "end": 52.76
+  },
+  {
+   "text": "to",
+   "start": 52.8,
+   "end": 53.03
+  },
+  {
+   "text": "glow.",
+   "start": 53.04,
+   "end": 53.28
+  },
+  {
+   "text": "It",
+   "start": 54.96,
+   "end": 55.19
+  },
+  {
+   "text": "is",
+   "start": 55.2,
+   "end": 55.4
+  },
+  {
+   "text": "the",
+   "start": 55.44,
+   "end": 55.5
+  },
+  {
+   "text": "first",
+   "start": 55.68,
+   "end": 56.0
+  },
+  {
+   "text": "electricity",
+   "start": 56.0,
+   "end": 56.87
+  },
+  {
+   "text": "ever",
+   "start": 56.96,
+   "end": 57.36
+  },
+  {
+   "text": "made",
+   "start": 57.36,
+   "end": 57.59
+  },
+  {
+   "text": "from",
+   "start": 57.6,
+   "end": 57.84
+  },
+  {
+   "text": "nuclear",
+   "start": 57.84,
+   "end": 58.79
+  },
+  {
+   "text": "power.",
+   "start": 58.8,
+   "end": 58.96
+  },
+  {
+   "text": "Sixteen",
+   "start": 60.4,
+   "end": 61.11
+  },
+  {
+   "text": "men",
+   "start": 61.12,
+   "end": 61.48
+  },
+  {
+   "text": "pick",
+   "start": 61.52,
+   "end": 61.75
+  },
+  {
+   "text": "up",
+   "start": 61.76,
+   "end": 61.88
+  },
+  {
+   "text": "chalk",
+   "start": 61.92,
+   "end": 62.4
+  },
+  {
+   "text": "and",
+   "start": 62.48,
+   "end": 62.71
+  },
+  {
+   "text": "sign",
+   "start": 62.72,
+   "end": 63.19
+  },
+  {
+   "text": "their",
+   "start": 63.2,
+   "end": 63.35
+  },
+  {
+   "text": "names",
+   "start": 63.36,
+   "end": 63.81
+  },
+  {
+   "text": "on",
+   "start": 63.84,
+   "end": 63.91
+  },
+  {
+   "text": "the",
+   "start": 64.0,
+   "end": 64.23
+  },
+  {
+   "text": "wall.",
+   "start": 64.24,
+   "end": 64.43
+  },
+  {
+   "text": "The",
+   "start": 65.84,
+   "end": 66.08
+  },
+  {
+   "text": "next",
+   "start": 66.08,
+   "end": 66.31
+  },
+  {
+   "text": "day,",
+   "start": 66.32,
+   "end": 66.79
+  },
+  {
+   "text": "the",
+   "start": 66.8,
+   "end": 66.95
+  },
+  {
+   "text": "reactor",
+   "start": 66.96,
+   "end": 67.43
+  },
+  {
+   "text": "powers",
+   "start": 67.44,
+   "end": 68.0
+  },
+  {
+   "text": "the",
+   "start": 68.0,
+   "end": 68.23
+  },
+  {
+   "text": "whole",
+   "start": 68.24,
+   "end": 68.63
+  },
+  {
+   "text": "building.",
+   "start": 68.64,
+   "end": 69.04
+  },
+  {
+   "text": "And",
+   "start": 70.56,
+   "end": 70.72
+  },
+  {
+   "text": "those",
+   "start": 70.72,
+   "end": 70.95
+  },
+  {
+   "text": "chalk",
+   "start": 70.96,
+   "end": 71.43
+  },
+  {
+   "text": "signatures",
+   "start": 71.44,
+   "end": 72.08
+  },
+  {
+   "text": "are",
+   "start": 73.12,
+   "end": 73.43
+  },
+  {
+   "text": "still",
+   "start": 73.44,
+   "end": 73.83
+  },
+  {
+   "text": "on",
+   "start": 73.84,
+   "end": 74.08
+  },
+  {
+   "text": "that",
+   "start": 74.08,
+   "end": 74.19
+  },
+  {
+   "text": "wall",
+   "start": 74.24,
+   "end": 74.47
+  },
+  {
+   "text": "today.",
+   "start": 74.64,
+   "end": 75.07
+  }
+ ],
+ "heard": "The atom had already destroyed two cities. On this day, it lit four light bulbs. December 20th, 1951. A small brick building in the Idaho desert. Inside is a strange reactor. The scientists call it Zinn's Infernal Pile. After the bomb, They want to prove the atom can do something gentle. For hours they raise the power slowly. Then the heat turns water into steam and the steam spins a generator. Someone flips a switch. Four light bulbs hanging on a wire begin to glow. It is the first electricity ever made from nuclear power. Sixteen men pick up chalk and sign their names on the wall. The next day, the reactor powers the whole building. And those chalk signatures are still on that wall today.",
+ "missed": 0
+}

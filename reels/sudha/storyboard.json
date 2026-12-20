@@ -1,0 +1,941 @@
+{
+ "id": "sudha",
+ "title": "Sudha Murty's postcard to J. R. D. Tata, 1974",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "job",
+  "\"Lady",
+  "candidates",
+  "need",
+  "not",
+  "apply.\"",
+  "wrote",
+  "powerful",
+  "India.",
+  "April",
+  "1974.",
+  "Bangalore.",
+  "Sudha",
+  "Kulkarni",
+  "only",
+  "girl",
+  "famous",
+  "company",
+  "engineers.",
+  "bottom,",
+  "lady",
+  "apply.",
+  "furious.",
+  "postcard",
+  "J.",
+  "R.",
+  "D.",
+  "Tata",
+  "Women",
+  "half",
+  "country,",
+  "no",
+  "chance,",
+  "cannot",
+  "rise.",
+  "telegram.",
+  "interview.",
+  "panel",
+  "factory",
+  "no",
+  "place",
+  "woman.",
+  "\"You",
+  "start",
+  "somewhere.\"",
+  "job.",
+  "first",
+  "woman",
+  "engineer",
+  "Sudha",
+  "Murty."
+ ],
+ "keywordsAlt": [
+  "advert",
+  "businessman",
+  "computer",
+  "science",
+  "class.",
+  "notice",
+  "board,",
+  "young,",
+  "bright",
+  "small",
+  "line:",
+  "grabs",
+  "writes",
+  "himself.",
+  "says.",
+  "Days",
+  "later,",
+  "called",
+  "gets",
+  "shop",
+  "floor.",
+  "Today",
+  "world",
+  "knows"
+ ],
+ "score": [
+  {
+   "track": "spy-pulse",
+   "from": "hook",
+   "to": "hook",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "wonder",
+   "from": "class",
+   "to": "board",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tension-drone",
+   "from": "line",
+   "to": "argue",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "epic-tension",
+   "from": "telegram",
+   "to": "start",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "triumph",
+   "from": "job",
+   "to": "today",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "sudha": {
+   "name": "Sudha Kulkarni",
+   "role": "MTECH STUDENT, IISC",
+   "skin": "#B98058",
+   "outfit": "#D8573A",
+   "outfitDark": "#A8402A",
+   "trim": "#E9C46A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.92
+  },
+  "sudhaold": {
+   "name": "Sudha Murty",
+   "role": "AUTHOR, PHILANTHROPIST",
+   "skin": "#B98058",
+   "outfit": "#8A5A9A",
+   "outfitDark": "#6A3A7A",
+   "trim": "#E9C46A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "bun",
+   "hairColor": "#4A4A50",
+   "beard": "none",
+   "height": 0.92
+  },
+  "student": {
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#5A7AA6",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#2A2420",
+   "beard": "none",
+   "height": 0.95,
+   "name": "Classmate"
+  },
+  "panel": {
+   "skin": "#C99A70",
+   "outfit": "#2A2A33",
+   "outfitDark": "#1A1A22",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#6A6A70",
+   "beard": "mustache",
+   "height": 1.0,
+   "name": "Interviewer"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "A job advert said, \"Lady candidates need not apply.\" So she wrote to the most powerful businessman in India.",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#B9A47A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "noticeboard",
+     "x": 760,
+     "y": 1300,
+     "scale": 0.75,
+     "text": "WANTED: ENGINEERS|young, bright|hardworking|LADY CANDIDATES NEED NOT APPLY",
+     "fireOnWord": "\"Lady"
+    },
+    {
+     "kind": "postcard",
+     "x": 300,
+     "y": 960,
+     "scale": 0.6,
+     "onWord": "wrote",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 260,
+     "y": 1340,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "\"Lady"
+      },
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "wrote"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "NEED NOT APPLY",
+    "onWord": "need",
+    "y": 400
+   },
+   "punch": {
+    "text": "SO SHE WROTE",
+    "onWord": "wrote",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "\"Lady"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "need"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -12,
+     "onWord": "wrote"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "class",
+   "narration": "April 1974. Bangalore. Sudha Kulkarni is the only girl in her computer science class.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "blackboard",
+     "x": 540,
+     "y": 1000,
+     "scale": 0.7,
+     "text": "COMPUTER SCIENCE"
+    }
+   ],
+   "crowds": [
+    {
+     "who": "student",
+     "x": 520,
+     "y": 1350,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 120,
+     "scale": 0.6,
+     "facing": "left",
+     "expression": "neutral"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 230,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "only"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "APRIL 1974",
+     "title": "BANGALORE",
+     "onWord": "April",
+     "hold": 3.0,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "THE ONLY GIRL",
+    "onWord": "only",
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "1974."
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "onWord": "class."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "board",
+   "narration": "On the notice board, a famous company wants young, bright engineers.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#B9A47A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     640,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "noticeboard",
+     "x": 640,
+     "y": 1320,
+     "scale": 0.95,
+     "text": "WANTED: ENGINEERS|young, bright|hardworking|LADY CANDIDATES NEED NOT APPLY"
+    },
+    {
+     "kind": "palm",
+     "x": 150,
+     "y": 1330,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 230,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "engineers."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A FAMOUS COMPANY",
+     "title": "WANTS ENGINEERS",
+     "onWord": "famous",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "notice"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "engineers."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "line",
+   "narration": "And at the bottom, one small line: lady candidates need not apply.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE6EE",
+    "ground": "#B9A47A",
+    "dressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1200
+    ]
+   },
+   "objects": [
+    {
+     "kind": "noticeboard",
+     "x": 640,
+     "y": 1360,
+     "scale": 1.0,
+     "text": "WANTED: ENGINEERS|young, bright|hardworking|LADY CANDIDATES NEED NOT APPLY",
+     "fireOnWord": "lady"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 200,
+     "y": 1350,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "lady"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "bottom,"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -12,
+     "onWord": "lady"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "write",
+   "narration": "She is furious. She grabs a postcard and writes to J. R. D. Tata himself.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1340,
+     "scale": 0.9
+    },
+    {
+     "kind": "postcard",
+     "x": 560,
+     "y": 1100,
+     "scale": 0.7,
+     "onWord": "postcard",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 240,
+     "y": 1340,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "angry",
+     "anger": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "writes"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "FURIOUS",
+    "onWord": "furious.",
+    "y": 420
+   },
+   "labels": [
+    {
+     "kicker": "TO",
+     "title": "J. R. D. TATA",
+     "onWord": "J.",
+     "hold": 2.4,
+     "y": 600
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "furious."
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -10,
+     "onWord": "writes"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "argue",
+   "narration": "Women are half of this country, she says. If they get no chance, the country cannot rise.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "postcard",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.2,
+     "fireOnWord": "rise."
+    },
+    {
+     "kind": "flag",
+     "x": 900,
+     "y": 1000,
+     "variant": "india",
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 200,
+     "y": 1340,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "cannot"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "WOMEN ARE HALF",
+    "onWord": "half",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "Women"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "rise."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "telegram",
+   "narration": "Days later, a telegram. She is called for an interview.",
+   "transition": "whip",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 780,
+     "y": 1100,
+     "scale": 0.6,
+     "text": "TELEGRAM",
+     "onWord": "telegram.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 300,
+     "y": 1340,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "interview."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "CALLED FOR AN INTERVIEW",
+    "onWord": "interview.",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "morse",
+     "gainDb": -14,
+     "onWord": "telegram."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "interview."
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "panel",
+   "narration": "The panel says a factory floor is no place for a woman.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 720,
+     "y": 1340,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "panel",
+     "x": 600,
+     "y": 1320,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 150,
+     "scale": 0.75,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 200,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "woman."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "\"NO PLACE FOR A WOMAN\"",
+    "onWord": "place",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -20,
+     "onWord": "panel"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "woman."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "start",
+   "narration": "She says, \"You have to start somewhere.\"",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     300,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 760,
+     "y": 1340,
+     "scale": 1.0
+    }
+   ],
+   "crowds": [
+    {
+     "who": "panel",
+     "x": 640,
+     "y": 1320,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 150,
+     "scale": 0.75,
+     "facing": "left",
+     "expression": "shocked",
+     "onWord": "somewhere.\""
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 260,
+     "y": 1340,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "talking": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "start"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "\"YOU HAVE TO START SOMEWHERE\"",
+    "onWord": "\"You",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "\"You"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "somewhere.\""
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "job",
+   "narration": "She gets the job. The first woman engineer on their shop floor.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "factory",
+     "x": 640,
+     "y": 1340,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudha",
+     "x": 140,
+     "y": 1360,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "first"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "FIRST WOMAN ENGINEER",
+    "onWord": "first",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -14,
+     "onWord": "job."
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "first"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "today",
+   "narration": "Today the world knows her as Sudha Murty.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "dressing": [
+     "none"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "books",
+     "x": 820,
+     "y": 1330,
+     "scale": 0.7
+    },
+    {
+     "kind": "postcard",
+     "x": 820,
+     "y": 1020,
+     "scale": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "who": "sudhaold",
+     "x": 360,
+     "y": 1340,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "punch": {
+    "text": "SUDHA MURTY",
+    "onWord": "Sudha",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Sudha"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "Today"
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

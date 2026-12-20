@@ -1,0 +1,677 @@
+[
+ {
+  "text": "A",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "text": "job",
+  "start": 0.48,
+  "end": 0.88
+ },
+ {
+  "text": "advert",
+  "start": 0.88,
+  "end": 1.6
+ },
+ {
+  "text": "said,",
+  "start": 1.6,
+  "end": 2.16
+ },
+ {
+  "text": "lady",
+  "start": 2.16,
+  "end": 2.8
+ },
+ {
+  "text": "candidates",
+  "start": 2.8,
+  "end": 3.68
+ },
+ {
+  "text": "need",
+  "start": 3.68,
+  "end": 4.08
+ },
+ {
+  "text": "not",
+  "start": 4.08,
+  "end": 4.32
+ },
+ {
+  "text": "apply.",
+  "start": 4.32,
+  "end": 5.2
+ },
+ {
+  "text": "So",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "text": "she",
+  "start": 5.36,
+  "end": 5.6
+ },
+ {
+  "text": "wrote",
+  "start": 5.6,
+  "end": 5.92
+ },
+ {
+  "text": "to",
+  "start": 5.92,
+  "end": 6.08
+ },
+ {
+  "text": "the",
+  "start": 6.08,
+  "end": 6.32
+ },
+ {
+  "text": "most",
+  "start": 6.32,
+  "end": 6.56
+ },
+ {
+  "text": "powerful",
+  "start": 6.56,
+  "end": 7.2
+ },
+ {
+  "text": "businessman",
+  "start": 7.2,
+  "end": 8.08
+ },
+ {
+  "text": "in",
+  "start": 8.08,
+  "end": 8.32
+ },
+ {
+  "text": "India.",
+  "start": 8.32,
+  "end": 9.2
+ },
+ {
+  "text": "April",
+  "start": 9.2,
+  "end": 9.76
+ },
+ {
+  "text": "1974,",
+  "start": 9.76,
+  "end": 10.66
+ },
+ {
+  "text": "Bangalore.",
+  "start": 11.52,
+  "end": 12.42
+ },
+ {
+  "text": "Sula",
+  "start": 12.8,
+  "end": 13.28
+ },
+ {
+  "text": "Kulkarney",
+  "start": 13.28,
+  "end": 14.16
+ },
+ {
+  "text": "is",
+  "start": 14.16,
+  "end": 14.32
+ },
+ {
+  "text": "the",
+  "start": 14.32,
+  "end": 14.56
+ },
+ {
+  "text": "only",
+  "start": 14.56,
+  "end": 14.8
+ },
+ {
+  "text": "girl",
+  "start": 14.8,
+  "end": 15.28
+ },
+ {
+  "text": "in",
+  "start": 15.28,
+  "end": 15.44
+ },
+ {
+  "text": "her",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "text": "computer",
+  "start": 15.6,
+  "end": 16.16
+ },
+ {
+  "text": "science",
+  "start": 16.16,
+  "end": 16.64
+ },
+ {
+  "text": "class.",
+  "start": 16.64,
+  "end": 17.36
+ },
+ {
+  "text": "On",
+  "start": 17.36,
+  "end": 17.52
+ },
+ {
+  "text": "the",
+  "start": 17.52,
+  "end": 17.68
+ },
+ {
+  "text": "notice",
+  "start": 17.68,
+  "end": 18.08
+ },
+ {
+  "text": "board,",
+  "start": 18.08,
+  "end": 18.56
+ },
+ {
+  "text": "a",
+  "start": 18.56,
+  "end": 18.72
+ },
+ {
+  "text": "famous",
+  "start": 18.72,
+  "end": 19.12
+ },
+ {
+  "text": "company",
+  "start": 19.12,
+  "end": 19.6
+ },
+ {
+  "text": "wants",
+  "start": 19.6,
+  "end": 20.0
+ },
+ {
+  "text": "young,",
+  "start": 20.0,
+  "end": 20.56
+ },
+ {
+  "text": "bright",
+  "start": 20.56,
+  "end": 20.96
+ },
+ {
+  "text": "engineers.",
+  "start": 20.96,
+  "end": 21.86
+ },
+ {
+  "text": "And",
+  "start": 22.08,
+  "end": 22.24
+ },
+ {
+  "text": "at",
+  "start": 22.24,
+  "end": 22.32
+ },
+ {
+  "text": "the",
+  "start": 22.32,
+  "end": 22.48
+ },
+ {
+  "text": "bottom,",
+  "start": 22.48,
+  "end": 23.2
+ },
+ {
+  "text": "one",
+  "start": 23.2,
+  "end": 23.68
+ },
+ {
+  "text": "small",
+  "start": 23.68,
+  "end": 24.24
+ },
+ {
+  "text": "line,",
+  "start": 24.24,
+  "end": 25.12
+ },
+ {
+  "text": "lady",
+  "start": 25.12,
+  "end": 25.6
+ },
+ {
+  "text": "candidates",
+  "start": 25.6,
+  "end": 26.4
+ },
+ {
+  "text": "need",
+  "start": 26.4,
+  "end": 26.8
+ },
+ {
+  "text": "not",
+  "start": 26.8,
+  "end": 27.04
+ },
+ {
+  "text": "apply.",
+  "start": 27.04,
+  "end": 27.94
+ },
+ {
+  "text": "She",
+  "start": 28.0,
+  "end": 28.16
+ },
+ {
+  "text": "is",
+  "start": 28.16,
+  "end": 28.4
+ },
+ {
+  "text": "furious.",
+  "start": 28.4,
+  "end": 29.3
+ },
+ {
+  "text": "She",
+  "start": 29.44,
+  "end": 29.6
+ },
+ {
+  "text": "grabs",
+  "start": 29.6,
+  "end": 30.0
+ },
+ {
+  "text": "a",
+  "start": 30.0,
+  "end": 30.08
+ },
+ {
+  "text": "postcard",
+  "start": 30.08,
+  "end": 30.64
+ },
+ {
+  "text": "and",
+  "start": 30.64,
+  "end": 30.8
+ },
+ {
+  "text": "writes",
+  "start": 30.8,
+  "end": 31.04
+ },
+ {
+  "text": "to",
+  "start": 31.04,
+  "end": 31.2
+ },
+ {
+  "text": "J.R.D.",
+  "start": 31.2,
+  "end": 31.84
+ },
+ {
+  "text": "Tata",
+  "start": 31.84,
+  "end": 32.48
+ },
+ {
+  "text": "himself.",
+  "start": 32.48,
+  "end": 33.2
+ },
+ {
+  "text": "Women",
+  "start": 33.2,
+  "end": 33.68
+ },
+ {
+  "text": "are",
+  "start": 33.68,
+  "end": 33.92
+ },
+ {
+  "text": "half",
+  "start": 33.92,
+  "end": 34.24
+ },
+ {
+  "text": "of",
+  "start": 34.24,
+  "end": 34.4
+ },
+ {
+  "text": "this",
+  "start": 34.4,
+  "end": 34.56
+ },
+ {
+  "text": "country,",
+  "start": 34.56,
+  "end": 35.12
+ },
+ {
+  "text": "she",
+  "start": 35.12,
+  "end": 35.2
+ },
+ {
+  "text": "says.",
+  "start": 35.2,
+  "end": 35.76
+ },
+ {
+  "text": "If",
+  "start": 35.76,
+  "end": 35.92
+ },
+ {
+  "text": "they",
+  "start": 35.92,
+  "end": 36.08
+ },
+ {
+  "text": "get",
+  "start": 36.08,
+  "end": 36.32
+ },
+ {
+  "text": "no",
+  "start": 36.32,
+  "end": 36.56
+ },
+ {
+  "text": "chance,",
+  "start": 36.56,
+  "end": 37.12
+ },
+ {
+  "text": "the",
+  "start": 37.12,
+  "end": 37.28
+ },
+ {
+  "text": "country",
+  "start": 37.28,
+  "end": 37.68
+ },
+ {
+  "text": "cannot",
+  "start": 37.68,
+  "end": 38.24
+ },
+ {
+  "text": "rise.",
+  "start": 38.24,
+  "end": 39.04
+ },
+ {
+  "text": "Days",
+  "start": 39.04,
+  "end": 39.44
+ },
+ {
+  "text": "later,",
+  "start": 39.44,
+  "end": 39.92
+ },
+ {
+  "text": "a",
+  "start": 39.92,
+  "end": 40.08
+ },
+ {
+  "text": "telegram.",
+  "start": 40.08,
+  "end": 40.96
+ },
+ {
+  "text": "She",
+  "start": 40.96,
+  "end": 41.12
+ },
+ {
+  "text": "is",
+  "start": 41.12,
+  "end": 41.36
+ },
+ {
+  "text": "called",
+  "start": 41.36,
+  "end": 41.68
+ },
+ {
+  "text": "for",
+  "start": 41.68,
+  "end": 41.84
+ },
+ {
+  "text": "an",
+  "start": 41.84,
+  "end": 42.0
+ },
+ {
+  "text": "interview.",
+  "start": 42.0,
+  "end": 42.64
+ },
+ {
+  "text": "The",
+  "start": 42.64,
+  "end": 42.8
+ },
+ {
+  "text": "panel",
+  "start": 42.8,
+  "end": 43.2
+ },
+ {
+  "text": "says",
+  "start": 43.2,
+  "end": 43.52
+ },
+ {
+  "text": "a",
+  "start": 43.52,
+  "end": 43.68
+ },
+ {
+  "text": "factory",
+  "start": 43.68,
+  "end": 44.16
+ },
+ {
+  "text": "floor",
+  "start": 44.16,
+  "end": 44.56
+ },
+ {
+  "text": "is",
+  "start": 44.56,
+  "end": 44.72
+ },
+ {
+  "text": "no",
+  "start": 44.72,
+  "end": 44.96
+ },
+ {
+  "text": "place",
+  "start": 44.96,
+  "end": 45.2
+ },
+ {
+  "text": "for",
+  "start": 45.2,
+  "end": 45.36
+ },
+ {
+  "text": "a",
+  "start": 45.36,
+  "end": 45.52
+ },
+ {
+  "text": "woman.",
+  "start": 45.52,
+  "end": 46.16
+ },
+ {
+  "text": "She",
+  "start": 46.16,
+  "end": 46.4
+ },
+ {
+  "text": "says,",
+  "start": 46.4,
+  "end": 46.96
+ },
+ {
+  "text": "you",
+  "start": 46.96,
+  "end": 47.2
+ },
+ {
+  "text": "have",
+  "start": 47.2,
+  "end": 47.44
+ },
+ {
+  "text": "to",
+  "start": 47.44,
+  "end": 47.68
+ },
+ {
+  "text": "start",
+  "start": 47.68,
+  "end": 48.0
+ },
+ {
+  "text": "somewhere.",
+  "start": 48.0,
+  "end": 48.88
+ },
+ {
+  "text": "She",
+  "start": 48.88,
+  "end": 49.12
+ },
+ {
+  "text": "gets",
+  "start": 49.12,
+  "end": 49.44
+ },
+ {
+  "text": "the",
+  "start": 49.44,
+  "end": 49.68
+ },
+ {
+  "text": "job.",
+  "start": 49.68,
+  "end": 50.56
+ },
+ {
+  "text": "The",
+  "start": 50.56,
+  "end": 50.72
+ },
+ {
+  "text": "first",
+  "start": 50.72,
+  "end": 51.04
+ },
+ {
+  "text": "woman",
+  "start": 51.04,
+  "end": 51.44
+ },
+ {
+  "text": "engineer",
+  "start": 51.44,
+  "end": 52.0
+ },
+ {
+  "text": "on",
+  "start": 52.0,
+  "end": 52.16
+ },
+ {
+  "text": "their",
+  "start": 52.16,
+  "end": 52.32
+ },
+ {
+  "text": "shop",
+  "start": 52.32,
+  "end": 52.64
+ },
+ {
+  "text": "floor.",
+  "start": 52.64,
+  "end": 53.28
+ },
+ {
+  "text": "Today,",
+  "start": 53.28,
+  "end": 53.84
+ },
+ {
+  "text": "the",
+  "start": 53.84,
+  "end": 54.08
+ },
+ {
+  "text": "world",
+  "start": 54.08,
+  "end": 54.4
+ },
+ {
+  "text": "knows",
+  "start": 54.4,
+  "end": 54.8
+ },
+ {
+  "text": "her",
+  "start": 54.8,
+  "end": 55.04
+ },
+ {
+  "text": "as",
+  "start": 55.04,
+  "end": 55.2
+ },
+ {
+  "text": "Sula",
+  "start": 55.2,
+  "end": 55.76
+ },
+ {
+  "text": "Murdy.",
+  "start": 55.76,
+  "end": 56.57
+ }
+]
