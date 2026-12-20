@@ -23,3 +23,11 @@ Budget: at most 5% of the rules and context per week, measured as bytes added or
 - Section intro now names the YouTube channel too. Report: performance/2026-12-13-week3.md.
 - Not changed: 16.2, 16.3 (daytime still needed; slot 13:00 vs 18:30 no difference), 16.4, 16.5 (no daytime puzzle reel yet).
 - Next week: does 16.7 hold for Parliament attack / Vijay Diwas reels; does a two-sided question get comments.
+
+## 2026-12-20 (week 4): 1.5% used
+- 16.1: "provisional" removed. Evidence: 5 universal reels posted in daytime all stalled (47–236) vs Indian 1,340–1,532 the same week; exception Saddam 1,549.
+- 16.5 REVERTED (dropped): Eratosthenes Short 40 views in daytime; Dancing Plague 63, Gage 94, Emu War 153 on Shorts.
+- 16.6 test closed: two-sided questions got 0 comments on 6 reels (as personal prompts did on 8). Only no-question or live-dispute reels got comments.
+- 16.7: added week-4 mixed result (person-led war hooks 2 of 5 broke out) and that the war-story stall is IG-only (Khetarpal Short 744 in 38 h vs IG 148).
+- Report: performance/2026-12-20-week4.md. Not changed: 16.2, 16.3, 16.4.
+- Next week: Ramanujan (22 Dec) and Christmas reels; whether famous-name universal stories (like Saddam) break out on IG.
