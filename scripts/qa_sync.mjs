@@ -254,7 +254,7 @@ const LEX = [
   {re: /\b(moon)\b/, any: ['obj:moon', 'bg:lunar', 'bg:space'], what: 'the moon'},
   {re: /\b(dogs?|puppy)\b/, any: ['animal:dog'], what: 'a dog'},
   {re: /\b(pigs?|boar)\b/, any: ['animal:pig'], what: 'a pig'},
-  {re: /\b(explosion|explodes?|exploded|blast|bomb|bombs|blew)\b/, any: ['obj:burst', 'obj:mushroom', 'obj:smoke', 'impact', 'whiteout', 'obj:depthcharge'], what: 'an explosion'},
+  {re: /\b(explosion|explodes?|exploded|blast|bomb|bombs|blew)\b/, any: ['obj:burst', 'obj:mushroom', 'obj:smoke', 'impact', 'whiteout', 'obj:depthcharge', 'obj:howdah'], what: 'an explosion'},
   {re: /\b(fire|fires|burning|burned|burnt|flames|blaze)\b/, any: ['obj:burst', 'obj:smoke', 'obj:oiltanks', 'dress:embers', 'bg:sea:fire', 'obj:flare'], what: 'fire'},
   {re: /\b(sun|sunlight|sunshine)\b/, any: ['obj:sun', 'obj:sunclouds', 'obj:well', 'obj:gnomon', 'bg:sky', 'bg:sunset'], what: 'the sun'},
   {re: /\b(shadows?)\b/, any: ['obj:gnomon', 'obj:diagram', 'obj:well'], what: 'a shadow'},

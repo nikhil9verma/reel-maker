@@ -1,0 +1,667 @@
+[
+{
+"text": "A",
+"start": 0.134,
+"end": 0.411
+},
+{
+"text": "poor",
+"start": 0.42,
+"end": 0.973
+},
+{
+"text": "clerk",
+"start": 1.062,
+"end": 1.714
+},
+{
+"text": "mailed",
+"start": 1.847,
+"end": 2.481
+},
+{
+"text": "his",
+"start": 2.49,
+"end": 2.606
+},
+{
+"text": "formulas",
+"start": 2.704,
+"end": 3.338
+},
+{
+"text": "to",
+"start": 3.347,
+"end": 3.553
+},
+{
+"text": "Cambridge.",
+"start": 3.562,
+"end": 4.169
+},
+{
+"text": "The",
+"start": 4.42,
+"end": 4.554
+},
+{
+"text": "professor",
+"start": 4.562,
+"end": 5.196
+},
+{
+"text": "who",
+"start": 5.205,
+"end": 5.411
+},
+{
+"text": "read",
+"start": 5.42,
+"end": 5.705
+},
+{
+"text": "them",
+"start": 5.705,
+"end": 5.893
+},
+{
+"text": "thought",
+"start": 6.04,
+"end": 6.317
+},
+{
+"text": "he",
+"start": 6.326,
+"end": 6.54
+},
+{
+"text": "was",
+"start": 6.54,
+"end": 6.746
+},
+{
+"text": "a",
+"start": 6.754,
+"end": 6.96
+},
+{
+"text": "fraud.",
+"start": 6.969,
+"end": 7.54
+},
+{
+"text": "December",
+"start": 7.725,
+"end": 8.279
+},
+{
+"text": "22nd,",
+"start": 8.296,
+"end": 9.011
+},
+{
+"text": "1887.",
+"start": 9.296,
+"end": 10.287
+},
+{
+"text": "Srinivasa",
+"start": 10.671,
+"end": 11.537
+},
+{
+"text": "Ramanujan",
+"start": 11.671,
+"end": 12.474
+},
+{
+"text": "is",
+"start": 12.599,
+"end": 12.742
+},
+{
+"text": "born",
+"start": 12.742,
+"end": 13.09
+},
+{
+"text": "in",
+"start": 13.099,
+"end": 13.304
+},
+{
+"text": "Erode,",
+"start": 13.304,
+"end": 14.139
+},
+{
+"text": "Tamil",
+"start": 14.214,
+"end": 14.571
+},
+{
+"text": "Nadu.",
+"start": 14.571,
+"end": 14.777
+},
+{
+"text": "He",
+"start": 15.186,
+"end": 15.373
+},
+{
+"text": "fails",
+"start": 15.4,
+"end": 15.945
+},
+{
+"text": "college",
+"start": 15.971,
+"end": 16.587
+},
+{
+"text": "twice,",
+"start": 16.614,
+"end": 17.034
+},
+{
+"text": "because",
+"start": 17.043,
+"end": 17.329
+},
+{
+"text": "he",
+"start": 17.329,
+"end": 17.543
+},
+{
+"text": "studies",
+"start": 17.543,
+"end": 18.105
+},
+{
+"text": "nothing",
+"start": 18.114,
+"end": 18.534
+},
+{
+"text": "but",
+"start": 18.543,
+"end": 18.65
+},
+{
+"text": "maths.",
+"start": 18.757,
+"end": 19.373
+},
+{
+"text": "Paper",
+"start": 19.634,
+"end": 20.218
+},
+{
+"text": "is",
+"start": 20.298,
+"end": 20.514
+},
+{
+"text": "costly.",
+"start": 20.523,
+"end": 21.157
+},
+{
+"text": "So",
+"start": 21.477,
+"end": 21.611
+},
+{
+"text": "he",
+"start": 21.62,
+"end": 21.825
+},
+{
+"text": "works",
+"start": 21.834,
+"end": 22.12
+},
+{
+"text": "on",
+"start": 22.12,
+"end": 22.334
+},
+{
+"text": "a",
+"start": 22.334,
+"end": 22.468
+},
+{
+"text": "slate,",
+"start": 22.477,
+"end": 22.852
+},
+{
+"text": "and",
+"start": 22.905,
+"end": 23.111
+},
+{
+"text": "rubs",
+"start": 23.12,
+"end": 23.521
+},
+{
+"text": "it",
+"start": 23.548,
+"end": 23.682
+},
+{
+"text": "clean",
+"start": 23.691,
+"end": 24.048
+},
+{
+"text": "with",
+"start": 24.048,
+"end": 24.254
+},
+{
+"text": "his",
+"start": 24.262,
+"end": 24.468
+},
+{
+"text": "elbow.",
+"start": 24.477,
+"end": 24.914
+},
+{
+"text": "To",
+"start": 25.148,
+"end": 25.315
+},
+{
+"text": "survive,",
+"start": 25.315,
+"end": 25.878
+},
+{
+"text": "he",
+"start": 25.955,
+"end": 26.096
+},
+{
+"text": "becomes",
+"start": 26.105,
+"end": 26.382
+},
+{
+"text": "a",
+"start": 26.391,
+"end": 26.48
+},
+{
+"text": "clerk",
+"start": 26.534,
+"end": 26.954
+},
+{
+"text": "at",
+"start": 26.962,
+"end": 27.096
+},
+{
+"text": "the",
+"start": 27.105,
+"end": 27.141
+},
+{
+"text": "Madras",
+"start": 27.177,
+"end": 27.954
+},
+{
+"text": "port.",
+"start": 27.962,
+"end": 28.123
+},
+{
+"text": "In",
+"start": 28.275,
+"end": 28.48
+},
+{
+"text": "1913,",
+"start": 28.489,
+"end": 29.337
+},
+{
+"text": "he",
+"start": 29.989,
+"end": 30.123
+},
+{
+"text": "writes",
+"start": 30.132,
+"end": 30.427
+},
+{
+"text": "to",
+"start": 30.489,
+"end": 30.623
+},
+{
+"text": "Professor",
+"start": 30.632,
+"end": 31.186
+},
+{
+"text": "Hardy",
+"start": 31.204,
+"end": 31.766
+},
+{
+"text": "at",
+"start": 31.775,
+"end": 31.98
+},
+{
+"text": "Cambridge.",
+"start": 31.989,
+"end": 32.454
+},
+{
+"text": "Hardy",
+"start": 32.713,
+"end": 33.187
+},
+{
+"text": "decides",
+"start": 33.213,
+"end": 33.704
+},
+{
+"text": "these",
+"start": 33.713,
+"end": 33.928
+},
+{
+"text": "must",
+"start": 33.928,
+"end": 34.312
+},
+{
+"text": "be",
+"start": 34.356,
+"end": 34.562
+},
+{
+"text": "true,",
+"start": 34.571,
+"end": 34.892
+},
+{
+"text": "because",
+"start": 35.188,
+"end": 35.465
+},
+{
+"text": "no",
+"start": 35.474,
+"end": 35.751
+},
+{
+"text": "one",
+"start": 35.76,
+"end": 36.037
+},
+{
+"text": "could",
+"start": 36.046,
+"end": 36.26
+},
+{
+"text": "invent",
+"start": 36.331,
+"end": 37.09
+},
+{
+"text": "them.",
+"start": 37.117,
+"end": 37.153
+},
+{
+"text": "In",
+"start": 37.319,
+"end": 37.52
+},
+{
+"text": "England,",
+"start": 37.52,
+"end": 38.073
+},
+{
+"text": "sick",
+"start": 38.222,
+"end": 38.571
+},
+{
+"text": "in",
+"start": 38.579,
+"end": 38.856
+},
+{
+"text": "hospital,",
+"start": 38.865,
+"end": 39.187
+},
+{
+"text": "he",
+"start": 39.488,
+"end": 39.671
+},
+{
+"text": "hears",
+"start": 39.68,
+"end": 40.029
+},
+{
+"text": "Hardy",
+"start": 40.037,
+"end": 40.6
+},
+{
+"text": "call",
+"start": 40.609,
+"end": 40.823
+},
+{
+"text": "his",
+"start": 40.823,
+"end": 41.029
+},
+{
+"text": "taxi",
+"start": 41.038,
+"end": 41.6
+},
+{
+"text": "number,",
+"start": 41.609,
+"end": 42.1
+},
+{
+"text": "1729,",
+"start": 42.109,
+"end": 42.975
+},
+{
+"text": "dull.",
+"start": 43.636,
+"end": 43.912
+},
+{
+"text": "Ramanujan",
+"start": 44.419,
+"end": 45.276
+},
+{
+"text": "says",
+"start": 45.276,
+"end": 45.553
+},
+{
+"text": "no.",
+"start": 45.562,
+"end": 45.776
+},
+{
+"text": "It",
+"start": 46.062,
+"end": 46.196
+},
+{
+"text": "is",
+"start": 46.204,
+"end": 46.338
+},
+{
+"text": "the",
+"start": 46.347,
+"end": 46.481
+},
+{
+"text": "smallest",
+"start": 46.49,
+"end": 47.124
+},
+{
+"text": "number",
+"start": 47.133,
+"end": 47.41
+},
+{
+"text": "you",
+"start": 47.419,
+"end": 47.553
+},
+{
+"text": "can",
+"start": 47.562,
+"end": 47.767
+},
+{
+"text": "write",
+"start": 47.776,
+"end": 47.999
+},
+{
+"text": "as",
+"start": 48.062,
+"end": 48.187
+},
+{
+"text": "two",
+"start": 48.276,
+"end": 48.544
+},
+{
+"text": "cubes",
+"start": 48.562,
+"end": 49.196
+},
+{
+"text": "added",
+"start": 49.204,
+"end": 49.553
+},
+{
+"text": "together,",
+"start": 49.562,
+"end": 50.124
+},
+{
+"text": "in",
+"start": 50.133,
+"end": 50.41
+},
+{
+"text": "two",
+"start": 50.419,
+"end": 50.696
+},
+{
+"text": "different",
+"start": 50.704,
+"end": 51.151
+},
+{
+"text": "ways.",
+"start": 51.204,
+"end": 51.41
+},
+{
+"text": "He",
+"start": 51.645,
+"end": 51.831
+},
+{
+"text": "dies",
+"start": 51.84,
+"end": 52.376
+},
+{
+"text": "at",
+"start": 52.483,
+"end": 52.617
+},
+{
+"text": "just",
+"start": 52.697,
+"end": 52.849
+},
+{
+"text": "thirty-two.",
+"start": 52.912,
+"end": 53.671
+},
+{
+"text": "His",
+"start": 53.888,
+"end": 54.147
+},
+{
+"text": "birthday",
+"start": 54.174,
+"end": 54.71
+},
+{
+"text": "is",
+"start": 54.817,
+"end": 55.031
+},
+{
+"text": "now",
+"start": 55.031,
+"end": 55.246
+},
+{
+"text": "India's",
+"start": 55.317,
+"end": 55.951
+},
+{
+"text": "National",
+"start": 55.96,
+"end": 56.46
+},
+{
+"text": "Mathematics",
+"start": 56.46,
+"end": 57.246
+},
+{
+"text": "Day.",
+"start": 57.317,
+"end": 57.558
+}
+]

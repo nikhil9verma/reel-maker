@@ -1,0 +1,656 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "text": "man",
+   "start": 0.56,
+   "end": 1.03
+  },
+  {
+   "text": "who",
+   "start": 1.04,
+   "end": 1.43
+  },
+  {
+   "text": "bombed",
+   "start": 1.44,
+   "end": 1.99
+  },
+  {
+   "text": "the",
+   "start": 2.0,
+   "end": 2.15
+  },
+  {
+   "text": "Viceroy",
+   "start": 2.16,
+   "end": 2.96
+  },
+  {
+   "text": "of",
+   "start": 2.96,
+   "end": 3.08
+  },
+  {
+   "text": "India",
+   "start": 3.2,
+   "end": 3.9
+  },
+  {
+   "text": "ended",
+   "start": 4.16,
+   "end": 4.63
+  },
+  {
+   "text": "up",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "text": "selling",
+   "start": 4.88,
+   "end": 5.33
+  },
+  {
+   "text": "curry",
+   "start": 5.36,
+   "end": 5.88
+  },
+  {
+   "text": "in",
+   "start": 6.16,
+   "end": 6.41
+  },
+  {
+   "text": "Tokyo.",
+   "start": 6.48,
+   "end": 7.38
+  },
+  {
+   "text": "December",
+   "start": 8.24,
+   "end": 8.88
+  },
+  {
+   "text": "23rd,",
+   "start": 8.88,
+   "end": 9.77
+  },
+  {
+   "text": "1912.",
+   "start": 10.08,
+   "end": 11.02
+  },
+  {
+   "text": "Delhi",
+   "start": 11.84,
+   "end": 12.34
+  },
+  {
+   "text": "is",
+   "start": 12.48,
+   "end": 12.7
+  },
+  {
+   "text": "the",
+   "start": 12.72,
+   "end": 12.96
+  },
+  {
+   "text": "new",
+   "start": 12.96,
+   "end": 13.15
+  },
+  {
+   "text": "capital,",
+   "start": 13.2,
+   "end": 13.92
+  },
+  {
+   "text": "and",
+   "start": 13.92,
+   "end": 14.07
+  },
+  {
+   "text": "Viceroy",
+   "start": 14.08,
+   "end": 14.79
+  },
+  {
+   "text": "Hardinge",
+   "start": 14.8,
+   "end": 15.75
+  },
+  {
+   "text": "rides",
+   "start": 15.76,
+   "end": 16.23
+  },
+  {
+   "text": "in",
+   "start": 16.24,
+   "end": 16.47
+  },
+  {
+   "text": "on",
+   "start": 16.48,
+   "end": 16.71
+  },
+  {
+   "text": "an",
+   "start": 16.72,
+   "end": 16.95
+  },
+  {
+   "text": "elephant.",
+   "start": 16.96,
+   "end": 17.99
+  },
+  {
+   "text": "In",
+   "start": 18.08,
+   "end": 18.12
+  },
+  {
+   "text": "Chandni",
+   "start": 18.12,
+   "end": 18.914
+  },
+  {
+   "text": "Chowk,",
+   "start": 18.983,
+   "end": 19.551
+  },
+  {
+   "text": "a",
+   "start": 19.6,
+   "end": 19.65
+  },
+  {
+   "text": "bomb",
+   "start": 19.76,
+   "end": 20.23
+  },
+  {
+   "text": "lands",
+   "start": 20.24,
+   "end": 20.79
+  },
+  {
+   "text": "in",
+   "start": 20.8,
+   "end": 20.95
+  },
+  {
+   "text": "his",
+   "start": 20.96,
+   "end": 21.19
+  },
+  {
+   "text": "seat.",
+   "start": 21.2,
+   "end": 22.06
+  },
+  {
+   "text": "The",
+   "start": 22.08,
+   "end": 22.23
+  },
+  {
+   "text": "servant",
+   "start": 22.24,
+   "end": 22.78
+  },
+  {
+   "text": "holding",
+   "start": 22.88,
+   "end": 23.27
+  },
+  {
+   "text": "his",
+   "start": 23.28,
+   "end": 23.43
+  },
+  {
+   "text": "umbrella",
+   "start": 23.44,
+   "end": 24.23
+  },
+  {
+   "text": "is",
+   "start": 24.24,
+   "end": 24.36
+  },
+  {
+   "text": "killed.",
+   "start": 24.48,
+   "end": 25.05
+  },
+  {
+   "text": "Hardinge",
+   "start": 25.44,
+   "end": 26.34
+  },
+  {
+   "text": "survives.",
+   "start": 26.48,
+   "end": 27.36
+  },
+  {
+   "text": "The",
+   "start": 27.92,
+   "end": 28.15
+  },
+  {
+   "text": "mastermind",
+   "start": 28.16,
+   "end": 28.88
+  },
+  {
+   "text": "is",
+   "start": 29.04,
+   "end": 29.27
+  },
+  {
+   "text": "Rash",
+   "start": 29.27,
+   "end": 29.686
+  },
+  {
+   "text": "Behari",
+   "start": 29.722,
+   "end": 30.346
+  },
+  {
+   "text": "Bose,",
+   "start": 30.4,
+   "end": 31.11
+  },
+  {
+   "text": "a",
+   "start": 31.12,
+   "end": 31.27
+  },
+  {
+   "text": "quiet",
+   "start": 31.28,
+   "end": 31.67
+  },
+  {
+   "text": "clerk",
+   "start": 31.68,
+   "end": 31.98
+  },
+  {
+   "text": "in",
+   "start": 32.08,
+   "end": 32.23
+  },
+  {
+   "text": "Dehradun.",
+   "start": 32.24,
+   "end": 33.01
+  },
+  {
+   "text": "Legend",
+   "start": 33.84,
+   "end": 34.39
+  },
+  {
+   "text": "says",
+   "start": 34.4,
+   "end": 34.79
+  },
+  {
+   "text": "he",
+   "start": 34.8,
+   "end": 35.04
+  },
+  {
+   "text": "even",
+   "start": 35.04,
+   "end": 35.27
+  },
+  {
+   "text": "held",
+   "start": 35.28,
+   "end": 35.59
+  },
+  {
+   "text": "a",
+   "start": 35.6,
+   "end": 35.75
+  },
+  {
+   "text": "meeting",
+   "start": 35.76,
+   "end": 36.22
+  },
+  {
+   "text": "to",
+   "start": 36.24,
+   "end": 36.37
+  },
+  {
+   "text": "condemn",
+   "start": 36.4,
+   "end": 37.11
+  },
+  {
+   "text": "the",
+   "start": 37.12,
+   "end": 37.43
+  },
+  {
+   "text": "attack.",
+   "start": 37.44,
+   "end": 37.64
+  },
+  {
+   "text": "The",
+   "start": 38.4,
+   "end": 38.55
+  },
+  {
+   "text": "British",
+   "start": 38.56,
+   "end": 39.11
+  },
+  {
+   "text": "hunt",
+   "start": 39.12,
+   "end": 39.52
+  },
+  {
+   "text": "him,",
+   "start": 39.52,
+   "end": 39.88
+  },
+  {
+   "text": "so",
+   "start": 39.92,
+   "end": 40.07
+  },
+  {
+   "text": "in",
+   "start": 40.08,
+   "end": 40.23
+  },
+  {
+   "text": "1915",
+   "start": 40.24,
+   "end": 41.4
+  },
+  {
+   "text": "he",
+   "start": 41.44,
+   "end": 41.6
+  },
+  {
+   "text": "flees",
+   "start": 41.68,
+   "end": 42.15
+  },
+  {
+   "text": "to",
+   "start": 42.16,
+   "end": 42.31
+  },
+  {
+   "text": "Japan,",
+   "start": 42.32,
+   "end": 43.11
+  },
+  {
+   "text": "posing",
+   "start": 43.12,
+   "end": 43.52
+  },
+  {
+   "text": "as",
+   "start": 43.52,
+   "end": 43.68
+  },
+  {
+   "text": "a",
+   "start": 43.68,
+   "end": 43.84
+  },
+  {
+   "text": "relative",
+   "start": 43.84,
+   "end": 44.2
+  },
+  {
+   "text": "of",
+   "start": 44.24,
+   "end": 44.39
+  },
+  {
+   "text": "Rabindranath",
+   "start": 44.4,
+   "end": 45.3
+  },
+  {
+   "text": "Tagore.",
+   "start": 45.36,
+   "end": 46.04
+  },
+  {
+   "text": "In",
+   "start": 46.8,
+   "end": 47.03
+  },
+  {
+   "text": "Tokyo,",
+   "start": 47.04,
+   "end": 47.75
+  },
+  {
+   "text": "a",
+   "start": 47.76,
+   "end": 47.91
+  },
+  {
+   "text": "bakery",
+   "start": 47.92,
+   "end": 48.43
+  },
+  {
+   "text": "called",
+   "start": 48.48,
+   "end": 48.71
+  },
+  {
+   "text": "Nakamuraya",
+   "start": 48.71,
+   "end": 49.823
+  },
+  {
+   "text": "hides",
+   "start": 49.92,
+   "end": 50.23
+  },
+  {
+   "text": "him.",
+   "start": 50.24,
+   "end": 50.79
+  },
+  {
+   "text": "He",
+   "start": 50.8,
+   "end": 50.95
+  },
+  {
+   "text": "marries",
+   "start": 50.96,
+   "end": 51.5
+  },
+  {
+   "text": "the",
+   "start": 51.52,
+   "end": 51.67
+  },
+  {
+   "text": "owner's",
+   "start": 51.68,
+   "end": 52.06
+  },
+  {
+   "text": "daughter,",
+   "start": 52.16,
+   "end": 52.63
+  },
+  {
+   "text": "and",
+   "start": 52.64,
+   "end": 52.78
+  },
+  {
+   "text": "teaches",
+   "start": 52.88,
+   "end": 53.36
+  },
+  {
+   "text": "them",
+   "start": 53.36,
+   "end": 53.68
+  },
+  {
+   "text": "real",
+   "start": 53.68,
+   "end": 53.91
+  },
+  {
+   "text": "Indian",
+   "start": 53.92,
+   "end": 54.59
+  },
+  {
+   "text": "curry.",
+   "start": 54.64,
+   "end": 54.9
+  },
+  {
+   "text": "Later,",
+   "start": 55.92,
+   "end": 56.32
+  },
+  {
+   "text": "he",
+   "start": 56.48,
+   "end": 56.71
+  },
+  {
+   "text": "helps",
+   "start": 56.72,
+   "end": 57.03
+  },
+  {
+   "text": "build",
+   "start": 57.04,
+   "end": 57.36
+  },
+  {
+   "text": "the",
+   "start": 57.36,
+   "end": 57.43
+  },
+  {
+   "text": "Indian",
+   "start": 57.52,
+   "end": 58.0
+  },
+  {
+   "text": "National",
+   "start": 58.0,
+   "end": 58.42
+  },
+  {
+   "text": "Army,",
+   "start": 58.48,
+   "end": 59.03
+  },
+  {
+   "text": "and",
+   "start": 59.04,
+   "end": 59.27
+  },
+  {
+   "text": "hands",
+   "start": 59.28,
+   "end": 59.59
+  },
+  {
+   "text": "it",
+   "start": 59.6,
+   "end": 59.71
+  },
+  {
+   "text": "to",
+   "start": 59.76,
+   "end": 59.91
+  },
+  {
+   "text": "Subhas",
+   "start": 59.91,
+   "end": 60.582
+  },
+  {
+   "text": "Chandra",
+   "start": 60.64,
+   "end": 61.02
+  },
+  {
+   "text": "Bose.",
+   "start": 61.12,
+   "end": 61.64
+  },
+  {
+   "text": "And",
+   "start": 62.16,
+   "end": 62.31
+  },
+  {
+   "text": "that",
+   "start": 62.32,
+   "end": 62.5
+  },
+  {
+   "text": "curry?",
+   "start": 62.56,
+   "end": 62.85
+  },
+  {
+   "text": "They",
+   "start": 63.44,
+   "end": 63.68
+  },
+  {
+   "text": "still",
+   "start": 63.68,
+   "end": 64.0
+  },
+  {
+   "text": "sell",
+   "start": 64.0,
+   "end": 64.44
+  },
+  {
+   "text": "it",
+   "start": 64.48,
+   "end": 64.63
+  },
+  {
+   "text": "today.",
+   "start": 64.64,
+   "end": 64.95
+  }
+ ],
+ "heard": "The man who bombed the Viceroy of India ended up selling curry in Tokyo. December 23rd, 1912. Delhi is the new capital and Viceroy Hardinge rides in on an elephant. In Chongnichoke, a bomb lands in his seat. The servant holding his umbrella is killed. Hardinge survives. The mastermind is Rosh Bihari Bose, a quiet clerk in Dehradun. Legend says he even held a meeting to condemn the attack. The British hunt him, so in 1915 he flees to Japan, posing as a relative of Rabindranath Tagore. In Tokyo, a bakery called Nakamuria hides him. He marries the owner's daughter and teaches them real Indian curry. Later, he helps build the Indian National Army and hands it to Subash Chandra Bose. And that curry? They still sell it today.",
+ "missed": 6
+}

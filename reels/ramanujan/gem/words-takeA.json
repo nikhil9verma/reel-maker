@@ -1,0 +1,671 @@
+{
+ "words": [
+  {
+   "text": "A",
+   "start": 0.32,
+   "end": 0.63
+  },
+  {
+   "text": "poor",
+   "start": 0.64,
+   "end": 1.26
+  },
+  {
+   "text": "clerk",
+   "start": 1.36,
+   "end": 2.09
+  },
+  {
+   "text": "mailed",
+   "start": 2.32,
+   "end": 3.03
+  },
+  {
+   "text": "his",
+   "start": 3.04,
+   "end": 3.17
+  },
+  {
+   "text": "formulas",
+   "start": 3.28,
+   "end": 3.99
+  },
+  {
+   "text": "to",
+   "start": 4.0,
+   "end": 4.23
+  },
+  {
+   "text": "Cambridge.",
+   "start": 4.24,
+   "end": 4.92
+  },
+  {
+   "text": "The",
+   "start": 5.52,
+   "end": 5.67
+  },
+  {
+   "text": "professor",
+   "start": 5.68,
+   "end": 6.39
+  },
+  {
+   "text": "who",
+   "start": 6.4,
+   "end": 6.63
+  },
+  {
+   "text": "read",
+   "start": 6.64,
+   "end": 6.96
+  },
+  {
+   "text": "them",
+   "start": 6.96,
+   "end": 7.17
+  },
+  {
+   "text": "thought",
+   "start": 7.44,
+   "end": 7.75
+  },
+  {
+   "text": "he",
+   "start": 7.76,
+   "end": 8.0
+  },
+  {
+   "text": "was",
+   "start": 8.0,
+   "end": 8.23
+  },
+  {
+   "text": "a",
+   "start": 8.24,
+   "end": 8.47
+  },
+  {
+   "text": "fraud.",
+   "start": 8.48,
+   "end": 9.12
+  },
+  {
+   "text": "December",
+   "start": 10.08,
+   "end": 10.7
+  },
+  {
+   "text": "22nd,",
+   "start": 10.72,
+   "end": 11.52
+  },
+  {
+   "text": "1887.",
+   "start": 11.84,
+   "end": 12.95
+  },
+  {
+   "text": "Srinivasa",
+   "start": 13.6,
+   "end": 14.57
+  },
+  {
+   "text": "Ramanujan",
+   "start": 14.72,
+   "end": 15.62
+  },
+  {
+   "text": "is",
+   "start": 15.76,
+   "end": 15.92
+  },
+  {
+   "text": "born",
+   "start": 15.92,
+   "end": 16.31
+  },
+  {
+   "text": "in",
+   "start": 16.32,
+   "end": 16.55
+  },
+  {
+   "text": "Erode,",
+   "start": 16.55,
+   "end": 17.516
+  },
+  {
+   "text": "Tamil",
+   "start": 17.6,
+   "end": 18.0
+  },
+  {
+   "text": "Nadu.",
+   "start": 18.0,
+   "end": 18.23
+  },
+  {
+   "text": "He",
+   "start": 19.28,
+   "end": 19.49
+  },
+  {
+   "text": "fails",
+   "start": 19.52,
+   "end": 20.13
+  },
+  {
+   "text": "college",
+   "start": 20.16,
+   "end": 20.85
+  },
+  {
+   "text": "twice,",
+   "start": 20.88,
+   "end": 21.35
+  },
+  {
+   "text": "because",
+   "start": 21.36,
+   "end": 21.68
+  },
+  {
+   "text": "he",
+   "start": 21.68,
+   "end": 21.92
+  },
+  {
+   "text": "studies",
+   "start": 21.92,
+   "end": 22.55
+  },
+  {
+   "text": "nothing",
+   "start": 22.56,
+   "end": 23.03
+  },
+  {
+   "text": "but",
+   "start": 23.04,
+   "end": 23.16
+  },
+  {
+   "text": "maths.",
+   "start": 23.28,
+   "end": 23.97
+  },
+  {
+   "text": "Paper",
+   "start": 24.72,
+   "end": 25.43
+  },
+  {
+   "text": "is",
+   "start": 25.52,
+   "end": 25.83
+  },
+  {
+   "text": "costly.",
+   "start": 25.84,
+   "end": 26.55
+  },
+  {
+   "text": "So",
+   "start": 27.04,
+   "end": 27.19
+  },
+  {
+   "text": "he",
+   "start": 27.2,
+   "end": 27.43
+  },
+  {
+   "text": "works",
+   "start": 27.44,
+   "end": 27.76
+  },
+  {
+   "text": "on",
+   "start": 27.76,
+   "end": 28.0
+  },
+  {
+   "text": "a",
+   "start": 28.0,
+   "end": 28.15
+  },
+  {
+   "text": "slate,",
+   "start": 28.16,
+   "end": 28.58
+  },
+  {
+   "text": "and",
+   "start": 28.64,
+   "end": 28.87
+  },
+  {
+   "text": "rubs",
+   "start": 28.88,
+   "end": 29.33
+  },
+  {
+   "text": "it",
+   "start": 29.36,
+   "end": 29.51
+  },
+  {
+   "text": "clean",
+   "start": 29.52,
+   "end": 29.92
+  },
+  {
+   "text": "with",
+   "start": 29.92,
+   "end": 30.15
+  },
+  {
+   "text": "his",
+   "start": 30.16,
+   "end": 30.39
+  },
+  {
+   "text": "elbow.",
+   "start": 30.4,
+   "end": 30.89
+  },
+  {
+   "text": "To",
+   "start": 31.6,
+   "end": 31.84
+  },
+  {
+   "text": "survive,",
+   "start": 31.84,
+   "end": 32.47
+  },
+  {
+   "text": "he",
+   "start": 32.72,
+   "end": 32.95
+  },
+  {
+   "text": "becomes",
+   "start": 32.96,
+   "end": 33.27
+  },
+  {
+   "text": "a",
+   "start": 33.28,
+   "end": 33.38
+  },
+  {
+   "text": "clerk",
+   "start": 33.44,
+   "end": 33.91
+  },
+  {
+   "text": "at",
+   "start": 33.92,
+   "end": 34.07
+  },
+  {
+   "text": "the",
+   "start": 34.08,
+   "end": 34.12
+  },
+  {
+   "text": "Madras",
+   "start": 34.16,
+   "end": 35.03
+  },
+  {
+   "text": "port.",
+   "start": 35.04,
+   "end": 35.22
+  },
+  {
+   "text": "In",
+   "start": 36.16,
+   "end": 36.39
+  },
+  {
+   "text": "1913,",
+   "start": 36.4,
+   "end": 37.35
+  },
+  {
+   "text": "he",
+   "start": 38.08,
+   "end": 38.23
+  },
+  {
+   "text": "writes",
+   "start": 38.24,
+   "end": 38.57
+  },
+  {
+   "text": "to",
+   "start": 38.64,
+   "end": 38.79
+  },
+  {
+   "text": "Professor",
+   "start": 38.8,
+   "end": 39.42
+  },
+  {
+   "text": "Hardy",
+   "start": 39.44,
+   "end": 40.07
+  },
+  {
+   "text": "at",
+   "start": 40.08,
+   "end": 40.31
+  },
+  {
+   "text": "Cambridge.",
+   "start": 40.32,
+   "end": 40.84
+  },
+  {
+   "text": "Hardy",
+   "start": 41.68,
+   "end": 42.21
+  },
+  {
+   "text": "decides",
+   "start": 42.24,
+   "end": 42.79
+  },
+  {
+   "text": "these",
+   "start": 42.8,
+   "end": 43.04
+  },
+  {
+   "text": "must",
+   "start": 43.04,
+   "end": 43.47
+  },
+  {
+   "text": "be",
+   "start": 43.52,
+   "end": 43.75
+  },
+  {
+   "text": "true,",
+   "start": 43.76,
+   "end": 44.12
+  },
+  {
+   "text": "because",
+   "start": 44.64,
+   "end": 44.95
+  },
+  {
+   "text": "no",
+   "start": 44.96,
+   "end": 45.27
+  },
+  {
+   "text": "one",
+   "start": 45.28,
+   "end": 45.59
+  },
+  {
+   "text": "could",
+   "start": 45.6,
+   "end": 45.84
+  },
+  {
+   "text": "invent",
+   "start": 45.92,
+   "end": 46.77
+  },
+  {
+   "text": "them.",
+   "start": 46.8,
+   "end": 46.84
+  },
+  {
+   "text": "In",
+   "start": 47.76,
+   "end": 48.0
+  },
+  {
+   "text": "England,",
+   "start": 48.0,
+   "end": 48.62
+  },
+  {
+   "text": "sick",
+   "start": 48.88,
+   "end": 49.27
+  },
+  {
+   "text": "in",
+   "start": 49.28,
+   "end": 49.59
+  },
+  {
+   "text": "hospital,",
+   "start": 49.6,
+   "end": 49.96
+  },
+  {
+   "text": "he",
+   "start": 50.48,
+   "end": 50.71
+  },
+  {
+   "text": "hears",
+   "start": 50.72,
+   "end": 51.11
+  },
+  {
+   "text": "Hardy",
+   "start": 51.12,
+   "end": 51.75
+  },
+  {
+   "text": "call",
+   "start": 51.76,
+   "end": 52.0
+  },
+  {
+   "text": "his",
+   "start": 52.0,
+   "end": 52.23
+  },
+  {
+   "text": "taxi",
+   "start": 52.24,
+   "end": 52.87
+  },
+  {
+   "text": "number,",
+   "start": 52.88,
+   "end": 53.43
+  },
+  {
+   "text": "1729,",
+   "start": 53.44,
+   "end": 54.41
+  },
+  {
+   "text": "dull.",
+   "start": 55.44,
+   "end": 55.75
+  },
+  {
+   "text": "Ramanujan",
+   "start": 56.88,
+   "end": 57.84
+  },
+  {
+   "text": "says",
+   "start": 57.84,
+   "end": 58.15
+  },
+  {
+   "text": "no.",
+   "start": 58.16,
+   "end": 58.4
+  },
+  {
+   "text": "It",
+   "start": 58.72,
+   "end": 58.87
+  },
+  {
+   "text": "is",
+   "start": 58.88,
+   "end": 59.03
+  },
+  {
+   "text": "the",
+   "start": 59.04,
+   "end": 59.19
+  },
+  {
+   "text": "smallest",
+   "start": 59.2,
+   "end": 59.91
+  },
+  {
+   "text": "number",
+   "start": 59.92,
+   "end": 60.23
+  },
+  {
+   "text": "you",
+   "start": 60.24,
+   "end": 60.39
+  },
+  {
+   "text": "can",
+   "start": 60.4,
+   "end": 60.63
+  },
+  {
+   "text": "write",
+   "start": 60.64,
+   "end": 60.89
+  },
+  {
+   "text": "as",
+   "start": 60.96,
+   "end": 61.1
+  },
+  {
+   "text": "two",
+   "start": 61.2,
+   "end": 61.5
+  },
+  {
+   "text": "cubes",
+   "start": 61.52,
+   "end": 62.23
+  },
+  {
+   "text": "added",
+   "start": 62.24,
+   "end": 62.63
+  },
+  {
+   "text": "together,",
+   "start": 62.64,
+   "end": 63.27
+  },
+  {
+   "text": "in",
+   "start": 63.28,
+   "end": 63.59
+  },
+  {
+   "text": "two",
+   "start": 63.6,
+   "end": 63.91
+  },
+  {
+   "text": "different",
+   "start": 63.92,
+   "end": 64.42
+  },
+  {
+   "text": "ways.",
+   "start": 64.48,
+   "end": 64.71
+  },
+  {
+   "text": "He",
+   "start": 65.68,
+   "end": 65.91
+  },
+  {
+   "text": "dies",
+   "start": 65.92,
+   "end": 66.52
+  },
+  {
+   "text": "at",
+   "start": 66.64,
+   "end": 66.79
+  },
+  {
+   "text": "just",
+   "start": 66.88,
+   "end": 67.05
+  },
+  {
+   "text": "thirty-two.",
+   "start": 67.12,
+   "end": 67.97
+  },
+  {
+   "text": "His",
+   "start": 68.48,
+   "end": 68.77
+  },
+  {
+   "text": "birthday",
+   "start": 68.8,
+   "end": 69.4
+  },
+  {
+   "text": "is",
+   "start": 69.52,
+   "end": 69.76
+  },
+  {
+   "text": "now",
+   "start": 69.76,
+   "end": 70.0
+  },
+  {
+   "text": "India's",
+   "start": 70.08,
+   "end": 70.79
+  },
+  {
+   "text": "National",
+   "start": 70.8,
+   "end": 71.36
+  },
+  {
+   "text": "Mathematics",
+   "start": 71.36,
+   "end": 72.24
+  },
+  {
+   "text": "Day.",
+   "start": 72.32,
+   "end": 72.59
+  }
+ ],
+ "heard": "A poor clerk mailed his formulas to Cambridge. The professor who read them thought he was a fraud. December 22nd, 1887, Srinivasa Ramanujan is born in Erod, Tamil Nadu. He fails college twice because he studies nothing but maths. Paper is costly. So he works on a slate and rubs it clean with his elbow. To survive, he becomes a clerk at the Madras port. In 1913, he writes to Professor Hardy at Cambridge. Hardy decides these must be true, because no one could invent them. In England, sick in hospital, he hears Hardy call his taxi number 1729 dull. Ramanujan says no, it is the smallest number you can write as two cubes added together in two different ways. He dies at just 32. His birthday is now India's National Mathematics Day.",
+ "missed": 1
+}

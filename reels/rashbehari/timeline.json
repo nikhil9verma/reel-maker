@@ -1,0 +1,2554 @@
+{
+  "id": "rashbehari",
+  "fps": 30,
+  "duration": 58.53333333333333,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.138,
+      "end": 0.431
+    },
+    {
+      "text": "man",
+      "start": 0.431,
+      "end": 0.862
+    },
+    {
+      "text": "who",
+      "start": 0.872,
+      "end": 1.229
+    },
+    {
+      "text": "bombed",
+      "start": 1.239,
+      "end": 1.743
+    },
+    {
+      "text": "the",
+      "start": 1.752,
+      "end": 1.89
+    },
+    {
+      "text": "Viceroy",
+      "start": 1.899,
+      "end": 2.633
+    },
+    {
+      "text": "of",
+      "start": 2.633,
+      "end": 2.743
+    },
+    {
+      "text": "India",
+      "start": 2.853,
+      "end": 3.495
+    },
+    {
+      "text": "ended",
+      "start": 3.734,
+      "end": 4.165
+    },
+    {
+      "text": "up",
+      "start": 4.174,
+      "end": 4.394
+    },
+    {
+      "text": "selling",
+      "start": 4.394,
+      "end": 4.807
+    },
+    {
+      "text": "curry",
+      "start": 4.835,
+      "end": 5.312
+    },
+    {
+      "text": "in",
+      "start": 5.569,
+      "end": 5.798
+    },
+    {
+      "text": "Tokyo.",
+      "start": 5.862,
+      "end": 6.688
+    },
+    {
+      "text": "December",
+      "start": 7.477,
+      "end": 8.064
+    },
+    {
+      "text": "23rd,",
+      "start": 8.064,
+      "end": 8.881
+    },
+    {
+      "text": "1912.",
+      "start": 9.165,
+      "end": 10.028
+    },
+    {
+      "text": "Delhi",
+      "start": 10.78,
+      "end": 11.239
+    },
+    {
+      "text": "is",
+      "start": 11.367,
+      "end": 11.569
+    },
+    {
+      "text": "the",
+      "start": 11.587,
+      "end": 11.807
+    },
+    {
+      "text": "new",
+      "start": 11.807,
+      "end": 11.982
+    },
+    {
+      "text": "capital,",
+      "start": 12.028,
+      "end": 12.688
+    },
+    {
+      "text": "and",
+      "start": 12.688,
+      "end": 12.826
+    },
+    {
+      "text": "Viceroy",
+      "start": 12.835,
+      "end": 13.486
+    },
+    {
+      "text": "Hardinge",
+      "start": 13.495,
+      "end": 14.367
+    },
+    {
+      "text": "rides",
+      "start": 14.376,
+      "end": 14.807
+    },
+    {
+      "text": "in",
+      "start": 14.817,
+      "end": 15.028
+    },
+    {
+      "text": "on",
+      "start": 15.037,
+      "end": 15.248
+    },
+    {
+      "text": "an",
+      "start": 15.257,
+      "end": 15.468
+    },
+    {
+      "text": "elephant.",
+      "start": 15.477,
+      "end": 16.311
+    },
+    {
+      "text": "In",
+      "start": 16.394,
+      "end": 16.43
+    },
+    {
+      "text": "Chandni",
+      "start": 16.43,
+      "end": 17.159
+    },
+    {
+      "text": "Chowk,",
+      "start": 17.222,
+      "end": 17.743
+    },
+    {
+      "text": "a",
+      "start": 17.788,
+      "end": 17.834
+    },
+    {
+      "text": "bomb",
+      "start": 17.935,
+      "end": 18.366
+    },
+    {
+      "text": "lands",
+      "start": 18.375,
+      "end": 18.88
+    },
+    {
+      "text": "in",
+      "start": 18.889,
+      "end": 19.027
+    },
+    {
+      "text": "his",
+      "start": 19.036,
+      "end": 19.247
+    },
+    {
+      "text": "seat.",
+      "start": 19.256,
+      "end": 19.889
+    },
+    {
+      "text": "The",
+      "start": 19.907,
+      "end": 20.045
+    },
+    {
+      "text": "servant",
+      "start": 20.054,
+      "end": 20.55
+    },
+    {
+      "text": "holding",
+      "start": 20.641,
+      "end": 20.999
+    },
+    {
+      "text": "his",
+      "start": 21.008,
+      "end": 21.146
+    },
+    {
+      "text": "umbrella",
+      "start": 21.155,
+      "end": 21.88
+    },
+    {
+      "text": "is",
+      "start": 21.889,
+      "end": 21.999
+    },
+    {
+      "text": "killed.",
+      "start": 22.109,
+      "end": 22.632
+    },
+    {
+      "text": "Hardinge",
+      "start": 22.958,
+      "end": 23.783
+    },
+    {
+      "text": "survives.",
+      "start": 23.912,
+      "end": 24.719
+    },
+    {
+      "text": "The",
+      "start": 25.178,
+      "end": 25.389
+    },
+    {
+      "text": "mastermind",
+      "start": 25.398,
+      "end": 26.059
+    },
+    {
+      "text": "is",
+      "start": 26.206,
+      "end": 26.417
+    },
+    {
+      "text": "Rash",
+      "start": 26.417,
+      "end": 26.798
+    },
+    {
+      "text": "Behari",
+      "start": 26.831,
+      "end": 27.404
+    },
+    {
+      "text": "Bose,",
+      "start": 27.453,
+      "end": 28.105
+    },
+    {
+      "text": "a",
+      "start": 28.114,
+      "end": 28.251
+    },
+    {
+      "text": "quiet",
+      "start": 28.261,
+      "end": 28.618
+    },
+    {
+      "text": "clerk",
+      "start": 28.628,
+      "end": 28.903
+    },
+    {
+      "text": "in",
+      "start": 28.994,
+      "end": 29.132
+    },
+    {
+      "text": "Dehradun.",
+      "start": 29.141,
+      "end": 29.848
+    },
+    {
+      "text": "Legend",
+      "start": 30.499,
+      "end": 31.004
+    },
+    {
+      "text": "says",
+      "start": 31.013,
+      "end": 31.371
+    },
+    {
+      "text": "he",
+      "start": 31.38,
+      "end": 31.6
+    },
+    {
+      "text": "even",
+      "start": 31.6,
+      "end": 31.811
+    },
+    {
+      "text": "held",
+      "start": 31.82,
+      "end": 32.105
+    },
+    {
+      "text": "a",
+      "start": 32.114,
+      "end": 32.251
+    },
+    {
+      "text": "meeting",
+      "start": 32.261,
+      "end": 32.683
+    },
+    {
+      "text": "to",
+      "start": 32.701,
+      "end": 32.82
+    },
+    {
+      "text": "condemn",
+      "start": 32.848,
+      "end": 33.499
+    },
+    {
+      "text": "the",
+      "start": 33.508,
+      "end": 33.793
+    },
+    {
+      "text": "attack.",
+      "start": 33.802,
+      "end": 33.985
+    },
+    {
+      "text": "The",
+      "start": 34.154,
+      "end": 34.292
+    },
+    {
+      "text": "British",
+      "start": 34.301,
+      "end": 34.806
+    },
+    {
+      "text": "hunt",
+      "start": 34.815,
+      "end": 35.182
+    },
+    {
+      "text": "him,",
+      "start": 35.182,
+      "end": 35.512
+    },
+    {
+      "text": "so",
+      "start": 35.549,
+      "end": 35.686
+    },
+    {
+      "text": "in",
+      "start": 35.695,
+      "end": 35.833
+    },
+    {
+      "text": "1915",
+      "start": 35.842,
+      "end": 36.906
+    },
+    {
+      "text": "he",
+      "start": 36.943,
+      "end": 37.09
+    },
+    {
+      "text": "flees",
+      "start": 37.163,
+      "end": 37.594
+    },
+    {
+      "text": "to",
+      "start": 37.604,
+      "end": 37.741
+    },
+    {
+      "text": "Japan,",
+      "start": 37.75,
+      "end": 38.475
+    },
+    {
+      "text": "posing",
+      "start": 38.484,
+      "end": 38.851
+    },
+    {
+      "text": "as",
+      "start": 38.851,
+      "end": 38.998
+    },
+    {
+      "text": "a",
+      "start": 38.998,
+      "end": 39.145
+    },
+    {
+      "text": "relative",
+      "start": 39.145,
+      "end": 39.475
+    },
+    {
+      "text": "of",
+      "start": 39.512,
+      "end": 39.65
+    },
+    {
+      "text": "Rabindranath",
+      "start": 39.659,
+      "end": 40.484
+    },
+    {
+      "text": "Tagore.",
+      "start": 40.539,
+      "end": 41.163
+    },
+    {
+      "text": "In",
+      "start": 41.729,
+      "end": 41.94
+    },
+    {
+      "text": "Tokyo,",
+      "start": 41.95,
+      "end": 42.601
+    },
+    {
+      "text": "a",
+      "start": 42.61,
+      "end": 42.748
+    },
+    {
+      "text": "bakery",
+      "start": 42.757,
+      "end": 43.225
+    },
+    {
+      "text": "called",
+      "start": 43.271,
+      "end": 43.482
+    },
+    {
+      "text": "Nakamuraya",
+      "start": 43.482,
+      "end": 44.503
+    },
+    {
+      "text": "hides",
+      "start": 44.592,
+      "end": 44.876
+    },
+    {
+      "text": "him.",
+      "start": 44.885,
+      "end": 45.3
+    },
+    {
+      "text": "He",
+      "start": 45.309,
+      "end": 45.447
+    },
+    {
+      "text": "marries",
+      "start": 45.456,
+      "end": 45.951
+    },
+    {
+      "text": "the",
+      "start": 45.97,
+      "end": 46.107
+    },
+    {
+      "text": "owner's",
+      "start": 46.117,
+      "end": 46.465
+    },
+    {
+      "text": "daughter,",
+      "start": 46.557,
+      "end": 46.988
+    },
+    {
+      "text": "and",
+      "start": 46.997,
+      "end": 47.126
+    },
+    {
+      "text": "teaches",
+      "start": 47.217,
+      "end": 47.658
+    },
+    {
+      "text": "them",
+      "start": 47.658,
+      "end": 47.951
+    },
+    {
+      "text": "real",
+      "start": 47.951,
+      "end": 48.162
+    },
+    {
+      "text": "Indian",
+      "start": 48.172,
+      "end": 48.786
+    },
+    {
+      "text": "curry.",
+      "start": 48.832,
+      "end": 49.071
+    },
+    {
+      "text": "Later,",
+      "start": 49.846,
+      "end": 50.213
+    },
+    {
+      "text": "he",
+      "start": 50.36,
+      "end": 50.571
+    },
+    {
+      "text": "helps",
+      "start": 50.58,
+      "end": 50.864
+    },
+    {
+      "text": "build",
+      "start": 50.873,
+      "end": 51.167
+    },
+    {
+      "text": "the",
+      "start": 51.167,
+      "end": 51.231
+    },
+    {
+      "text": "Indian",
+      "start": 51.314,
+      "end": 51.754
+    },
+    {
+      "text": "National",
+      "start": 51.754,
+      "end": 52.139
+    },
+    {
+      "text": "Army,",
+      "start": 52.194,
+      "end": 52.699
+    },
+    {
+      "text": "and",
+      "start": 52.708,
+      "end": 52.919
+    },
+    {
+      "text": "hands",
+      "start": 52.928,
+      "end": 53.213
+    },
+    {
+      "text": "it",
+      "start": 53.222,
+      "end": 53.323
+    },
+    {
+      "text": "to",
+      "start": 53.369,
+      "end": 53.506
+    },
+    {
+      "text": "Subhas",
+      "start": 53.506,
+      "end": 54.094
+    },
+    {
+      "text": "Chandra",
+      "start": 54.148,
+      "end": 54.496
+    },
+    {
+      "text": "Bose.",
+      "start": 54.588,
+      "end": 55.065
+    },
+    {
+      "text": "And",
+      "start": 55.294,
+      "end": 55.431
+    },
+    {
+      "text": "that",
+      "start": 55.44,
+      "end": 55.606
+    },
+    {
+      "text": "curry?",
+      "start": 55.661,
+      "end": 55.927
+    },
+    {
+      "text": "They",
+      "start": 56.25,
+      "end": 56.47
+    },
+    {
+      "text": "still",
+      "start": 56.47,
+      "end": 56.763
+    },
+    {
+      "text": "sell",
+      "start": 56.763,
+      "end": 57.167
+    },
+    {
+      "text": "it",
+      "start": 57.204,
+      "end": 57.341
+    },
+    {
+      "text": "today.",
+      "start": 57.35,
+      "end": 57.635
+    }
+  ],
+  "keywords": [
+    "bombed",
+    "Viceroy",
+    "India",
+    "curry",
+    "Tokyo.",
+    "December",
+    "23rd,",
+    "1912.",
+    "Delhi",
+    "capital,",
+    "Hardinge",
+    "elephant.",
+    "Chandni",
+    "Chowk,",
+    "bomb",
+    "seat.",
+    "servant",
+    "umbrella",
+    "killed.",
+    "survives.",
+    "mastermind",
+    "Rash",
+    "Behari",
+    "Bose,",
+    "clerk",
+    "Dehradun.",
+    "Legend",
+    "meeting",
+    "condemn",
+    "attack.",
+    "British",
+    "hunt",
+    "1915",
+    "Japan,",
+    "relative",
+    "Rabindranath",
+    "Tagore.",
+    "Tokyo,",
+    "bakery",
+    "Nakamuraya",
+    "marries",
+    "daughter,",
+    "real",
+    "Indian",
+    "curry.",
+    "build",
+    "National",
+    "Army,",
+    "Subhas",
+    "Chandra",
+    "Bose.",
+    "curry?",
+    "still",
+    "today."
+  ],
+  "keywordsAlt": [
+    "man",
+    "ended",
+    "selling",
+    "new",
+    "rides",
+    "lands",
+    "holding",
+    "quiet",
+    "held",
+    "flees",
+    "posing",
+    "hides",
+    "owner",
+    "teaches",
+    "helps",
+    "hands",
+    "sell"
+  ],
+  "cast": {
+    "rash": {
+      "skin": "#B98058",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#C9C3B4",
+      "trim": "#8A6A3A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1,
+      "name": "Rash Behari Bose",
+      "role": "REVOLUTIONARY",
+      "glasses": true
+    },
+    "hardinge": {
+      "name": "Lord Hardinge",
+      "role": "VICEROY OF INDIA",
+      "skin": "#F0C8A8",
+      "outfit": "#2E2E36",
+      "outfitDark": "#1E1E24",
+      "trim": "#E2BE52",
+      "eyeColor": "#2B2B33",
+      "headgear": "bicorne",
+      "headgearColor": "#1E1E24",
+      "hair": "short",
+      "hairColor": "#8A8A8A",
+      "beard": "mustache",
+      "height": 1
+    },
+    "officer": {
+      "name": "British officer",
+      "skin": "#F0C8A8",
+      "outfit": "#B8322E",
+      "outfitDark": "#8A1F2A",
+      "trim": "#E2BE52",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#2E2E36",
+      "hair": "short",
+      "hairColor": "#8A6A3A",
+      "beard": "mustache",
+      "height": 1.02
+    },
+    "onlooker": {
+      "skin": "#B98058",
+      "outfit": "#E8D6B4",
+      "outfitDark": "#B8A88A",
+      "trim": "#8A6A3A",
+      "eyeColor": "#2B2B33",
+      "headgear": "turban",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 1,
+      "name": "Onlooker",
+      "headgearColor": "#E8822A"
+    },
+    "toshiko": {
+      "name": "Toshiko Soma",
+      "role": "HIS WIFE",
+      "skin": "#F2D4B8",
+      "outfit": "#C8506A",
+      "outfitDark": "#8A2E44",
+      "trim": "#E2BE52",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "bun",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 0.9
+    },
+    "subhas": {
+      "name": "Subhas Chandra Bose",
+      "role": "NETAJI",
+      "skin": "#C69068",
+      "outfit": "#8A7A4A",
+      "outfitDark": "#5E5232",
+      "trim": "#E2BE52",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#6E6234",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "none",
+      "height": 1.02,
+      "glasses": true
+    },
+    "sepoy": {
+      "name": "INA soldier",
+      "skin": "#A87048",
+      "outfit": "#8A7A4A",
+      "outfitDark": "#5E5232",
+      "trim": "#5E5232",
+      "eyeColor": "#2B2B33",
+      "headgear": "peaked-cap",
+      "headgearColor": "#6E6234",
+      "hair": "short",
+      "hairColor": "#1A1620",
+      "beard": "mustache",
+      "height": 0.98
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "The man who bombed the Viceroy of India ended up selling curry in Tokyo.",
+      "background": {
+        "kind": "sunset"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "burst",
+          "x": 220,
+          "y": 900,
+          "scale": 0.9,
+          "fireOnWord": "bombed"
+        },
+        {
+          "kind": "curry",
+          "x": 760,
+          "y": 1000,
+          "scale": 1.1,
+          "onWord": "curry",
+          "enter": "pop"
+        },
+        {
+          "kind": "flag",
+          "x": 900,
+          "y": 760,
+          "variant": "jp",
+          "scale": 0.5,
+          "onWord": "Tokyo.",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "rash",
+          "x": 480,
+          "y": 1340,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "hold",
+              "onWord": "curry"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "BOMB TO CURRY",
+        "onWord": "curry",
+        "y": 400
+      },
+      "sfx": [
+        {
+          "sfx": "impact-boom",
+          "gainDb": -14,
+          "onWord": "bombed"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -12,
+          "onWord": "curry"
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -14,
+          "onWord": "Tokyo."
+        }
+      ],
+      "delivery": "tense",
+      "start": 0,
+      "end": 7.357,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.138,
+          "end": 0.431
+        },
+        {
+          "text": "man",
+          "start": 0.431,
+          "end": 0.862
+        },
+        {
+          "text": "who",
+          "start": 0.872,
+          "end": 1.229
+        },
+        {
+          "text": "bombed",
+          "start": 1.239,
+          "end": 1.743
+        },
+        {
+          "text": "the",
+          "start": 1.752,
+          "end": 1.89
+        },
+        {
+          "text": "Viceroy",
+          "start": 1.899,
+          "end": 2.633
+        },
+        {
+          "text": "of",
+          "start": 2.633,
+          "end": 2.743
+        },
+        {
+          "text": "India",
+          "start": 2.853,
+          "end": 3.495
+        },
+        {
+          "text": "ended",
+          "start": 3.734,
+          "end": 4.165
+        },
+        {
+          "text": "up",
+          "start": 4.174,
+          "end": 4.394
+        },
+        {
+          "text": "selling",
+          "start": 4.394,
+          "end": 4.807
+        },
+        {
+          "text": "curry",
+          "start": 4.835,
+          "end": 5.312
+        },
+        {
+          "text": "in",
+          "start": 5.569,
+          "end": 5.798
+        },
+        {
+          "text": "Tokyo.",
+          "start": 5.862,
+          "end": 6.688
+        }
+      ],
+      "t": {
+        "stamp": 4.835,
+        "react:0:0": 4.835,
+        "fire:0": 1.239,
+        "obj:1": 4.835,
+        "obj:2": 5.862
+      }
+    },
+    {
+      "id": "entry",
+      "narration": "December 23rd, 1912. Delhi is the new capital, and Viceroy Hardinge rides in on an elephant.",
+      "transition": "ink",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "howdah",
+          "x": 620,
+          "y": 1330,
+          "scale": 1,
+          "onWord": "rides",
+          "enter": "rise"
+        },
+        {
+          "kind": "flag",
+          "x": 140,
+          "y": 1000,
+          "variant": "uk",
+          "scale": 0.55
+        }
+      ],
+      "characters": [
+        {
+          "who": "hardinge",
+          "x": 600,
+          "y": 905,
+          "scale": 0.5,
+          "facing": "left",
+          "expression": "happy"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "onlooker",
+          "x": 100,
+          "y": 1380,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 150,
+          "scale": 0.6,
+          "facing": "right",
+          "expression": "neutral"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "DECEMBER 23RD",
+          "title": "1912",
+          "onWord": "December",
+          "hold": 2.6,
+          "y": 370
+        },
+        {
+          "kicker": "DELHI",
+          "title": "THE NEW CAPITAL",
+          "onWord": "Delhi",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -18,
+          "onWord": "Delhi"
+        },
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -16,
+          "onWord": "elephant."
+        }
+      ],
+      "delivery": "normal",
+      "start": 7.357,
+      "end": 16.273999999999997,
+      "words": [
+        {
+          "text": "December",
+          "start": 7.477,
+          "end": 8.064
+        },
+        {
+          "text": "23rd,",
+          "start": 8.064,
+          "end": 8.881
+        },
+        {
+          "text": "1912.",
+          "start": 9.165,
+          "end": 10.028
+        },
+        {
+          "text": "Delhi",
+          "start": 10.78,
+          "end": 11.239
+        },
+        {
+          "text": "is",
+          "start": 11.367,
+          "end": 11.569
+        },
+        {
+          "text": "the",
+          "start": 11.587,
+          "end": 11.807
+        },
+        {
+          "text": "new",
+          "start": 11.807,
+          "end": 11.982
+        },
+        {
+          "text": "capital,",
+          "start": 12.028,
+          "end": 12.688
+        },
+        {
+          "text": "and",
+          "start": 12.688,
+          "end": 12.826
+        },
+        {
+          "text": "Viceroy",
+          "start": 12.835,
+          "end": 13.486
+        },
+        {
+          "text": "Hardinge",
+          "start": 13.495,
+          "end": 14.367
+        },
+        {
+          "text": "rides",
+          "start": 14.376,
+          "end": 14.807
+        },
+        {
+          "text": "in",
+          "start": 14.817,
+          "end": 15.028
+        },
+        {
+          "text": "on",
+          "start": 15.037,
+          "end": 15.248
+        },
+        {
+          "text": "an",
+          "start": 15.257,
+          "end": 15.468
+        },
+        {
+          "text": "elephant.",
+          "start": 15.477,
+          "end": 16.311
+        }
+      ],
+      "t": {
+        "label:0": 7.477,
+        "label:1": 10.78,
+        "obj:0": 14.376
+      }
+    },
+    {
+      "id": "bomb",
+      "narration": "In Chandni Chowk, a bomb lands in his seat. The servant holding his umbrella is killed. Hardinge survives.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "shake",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "howdah",
+          "x": 620,
+          "y": 1330,
+          "scale": 1,
+          "fireOnWord": "bomb"
+        }
+      ],
+      "characters": [
+        {
+          "who": "hardinge",
+          "x": 600,
+          "y": 905,
+          "scale": 0.5,
+          "facing": "left",
+          "expression": "happy",
+          "react": [
+            {
+              "expression": "shocked",
+              "sweat": true,
+              "onWord": "bomb"
+            },
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "killed."
+            },
+            {
+              "expression": "relieved",
+              "sweat": true,
+              "onWord": "survives."
+            }
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "who": "onlooker",
+          "x": 100,
+          "y": 1380,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 150,
+          "scale": 0.6,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "bomb"
+            },
+            {
+              "expression": "grief",
+              "onWord": "killed."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "CHANDNI CHOWK",
+          "title": "A BOMB",
+          "onWord": "Chandni",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "punch": {
+        "text": "HARDINGE SURVIVES",
+        "onWord": "survives.",
+        "y": 460
+      },
+      "sfx": [
+        {
+          "sfx": "impact-boom",
+          "gainDb": -10,
+          "onWord": "bomb"
+        },
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -16,
+          "onWord": "servant"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -14,
+          "onWord": "killed."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 16.273999999999997,
+      "end": 25.058,
+      "words": [
+        {
+          "text": "In",
+          "start": 16.394,
+          "end": 16.43
+        },
+        {
+          "text": "Chandni",
+          "start": 16.43,
+          "end": 17.159
+        },
+        {
+          "text": "Chowk,",
+          "start": 17.222,
+          "end": 17.743
+        },
+        {
+          "text": "a",
+          "start": 17.788,
+          "end": 17.834
+        },
+        {
+          "text": "bomb",
+          "start": 17.935,
+          "end": 18.366
+        },
+        {
+          "text": "lands",
+          "start": 18.375,
+          "end": 18.88
+        },
+        {
+          "text": "in",
+          "start": 18.889,
+          "end": 19.027
+        },
+        {
+          "text": "his",
+          "start": 19.036,
+          "end": 19.247
+        },
+        {
+          "text": "seat.",
+          "start": 19.256,
+          "end": 19.889
+        },
+        {
+          "text": "The",
+          "start": 19.907,
+          "end": 20.045
+        },
+        {
+          "text": "servant",
+          "start": 20.054,
+          "end": 20.55
+        },
+        {
+          "text": "holding",
+          "start": 20.641,
+          "end": 20.999
+        },
+        {
+          "text": "his",
+          "start": 21.008,
+          "end": 21.146
+        },
+        {
+          "text": "umbrella",
+          "start": 21.155,
+          "end": 21.88
+        },
+        {
+          "text": "is",
+          "start": 21.889,
+          "end": 21.999
+        },
+        {
+          "text": "killed.",
+          "start": 22.109,
+          "end": 22.632
+        },
+        {
+          "text": "Hardinge",
+          "start": 22.958,
+          "end": 23.783
+        },
+        {
+          "text": "survives.",
+          "start": 23.912,
+          "end": 24.719
+        }
+      ],
+      "t": {
+        "label:0": 16.43,
+        "punch": 23.912,
+        "react:0:0": 17.935,
+        "react:0:1": 22.109,
+        "react:0:2": 23.912,
+        "fire:0": 17.935
+      }
+    },
+    {
+      "id": "clerk",
+      "narration": "The mastermind is Rash Behari Bose, a quiet clerk in Dehradun.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "objects": [
+        {
+          "kind": "desk",
+          "x": 620,
+          "y": 1340,
+          "scale": 0.9
+        },
+        {
+          "kind": "books",
+          "x": 880,
+          "y": 1330,
+          "scale": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "who": "rash",
+          "x": 380,
+          "y": 1340,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "tender",
+              "pose": "hold",
+              "onWord": "clerk"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE MASTERMIND",
+          "title": "RASH BEHARI BOSE",
+          "onWord": "Rash",
+          "hold": 2.4,
+          "y": 370
+        },
+        {
+          "kicker": "A QUIET CLERK",
+          "title": "DEHRADUN",
+          "onWord": "clerk",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "gainDb": -20,
+          "onWord": "mastermind"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -16,
+          "onWord": "clerk"
+        }
+      ],
+      "delivery": "normal",
+      "start": 25.058,
+      "end": 30.378999999999998,
+      "words": [
+        {
+          "text": "The",
+          "start": 25.178,
+          "end": 25.389
+        },
+        {
+          "text": "mastermind",
+          "start": 25.398,
+          "end": 26.059
+        },
+        {
+          "text": "is",
+          "start": 26.206,
+          "end": 26.417
+        },
+        {
+          "text": "Rash",
+          "start": 26.417,
+          "end": 26.798
+        },
+        {
+          "text": "Behari",
+          "start": 26.831,
+          "end": 27.404
+        },
+        {
+          "text": "Bose,",
+          "start": 27.453,
+          "end": 28.105
+        },
+        {
+          "text": "a",
+          "start": 28.114,
+          "end": 28.251
+        },
+        {
+          "text": "quiet",
+          "start": 28.261,
+          "end": 28.618
+        },
+        {
+          "text": "clerk",
+          "start": 28.628,
+          "end": 28.903
+        },
+        {
+          "text": "in",
+          "start": 28.994,
+          "end": 29.132
+        },
+        {
+          "text": "Dehradun.",
+          "start": 29.141,
+          "end": 29.848
+        }
+      ],
+      "t": {
+        "label:0": 26.417,
+        "label:1": 28.628,
+        "react:0:0": 28.628
+      }
+    },
+    {
+      "id": "meeting",
+      "narration": "Legend says he even held a meeting to condemn the attack.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "stage",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.1
+        }
+      ],
+      "characters": [
+        {
+          "who": "rash",
+          "x": 540,
+          "y": 1150,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "pose": "facepalm",
+              "onWord": "condemn"
+            }
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "who": "onlooker",
+          "x": 120,
+          "y": 1400,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 210,
+          "scale": 0.6,
+          "facing": "right",
+          "expression": "neutral"
+        }
+      ],
+      "punch": {
+        "text": "CONDEMN THE ATTACK",
+        "onWord": "condemn",
+        "y": 460
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -18,
+          "onWord": "meeting"
+        },
+        {
+          "sfx": "boing-soft",
+          "gainDb": -16,
+          "onWord": "condemn"
+        }
+      ],
+      "delivery": "punchline",
+      "start": 30.378999999999998,
+      "end": 34.034000000000006,
+      "words": [
+        {
+          "text": "Legend",
+          "start": 30.499,
+          "end": 31.004
+        },
+        {
+          "text": "says",
+          "start": 31.013,
+          "end": 31.371
+        },
+        {
+          "text": "he",
+          "start": 31.38,
+          "end": 31.6
+        },
+        {
+          "text": "even",
+          "start": 31.6,
+          "end": 31.811
+        },
+        {
+          "text": "held",
+          "start": 31.82,
+          "end": 32.105
+        },
+        {
+          "text": "a",
+          "start": 32.114,
+          "end": 32.251
+        },
+        {
+          "text": "meeting",
+          "start": 32.261,
+          "end": 32.683
+        },
+        {
+          "text": "to",
+          "start": 32.701,
+          "end": 32.82
+        },
+        {
+          "text": "condemn",
+          "start": 32.848,
+          "end": 33.499
+        },
+        {
+          "text": "the",
+          "start": 33.508,
+          "end": 33.793
+        },
+        {
+          "text": "attack.",
+          "start": 33.802,
+          "end": 33.985
+        }
+      ],
+      "t": {
+        "punch": 32.848,
+        "react:0:0": 32.848
+      }
+    },
+    {
+      "id": "flee",
+      "narration": "The British hunt him, so in 1915 he flees to Japan, posing as a relative of Rabindranath Tagore.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "liner",
+          "x": 720,
+          "y": 1150,
+          "scale": 0.6,
+          "onWord": "flees",
+          "enter": "slide"
+        },
+        {
+          "kind": "flag",
+          "x": 940,
+          "y": 820,
+          "variant": "jp",
+          "scale": 0.5,
+          "onWord": "Japan,",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "officer",
+          "x": 180,
+          "y": 1340,
+          "scale": 1,
+          "facing": "right",
+          "expression": "angry",
+          "react": [
+            {
+              "expression": "angry",
+              "pose": "point",
+              "onWord": "hunt"
+            }
+          ]
+        },
+        {
+          "who": "rash",
+          "x": 460,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "scared",
+          "sweat": true,
+          "react": [
+            {
+              "expression": "tender",
+              "pose": "wave",
+              "onWord": "posing"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "1915",
+          "title": "TO JAPAN",
+          "onWord": "1915",
+          "hold": 2.2,
+          "y": 370
+        },
+        {
+          "kicker": "POSING AS",
+          "title": "A TAGORE RELATIVE",
+          "onWord": "relative",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -16,
+          "onWord": "hunt"
+        },
+        {
+          "sfx": "sea-night",
+          "gainDb": -18,
+          "onWord": "flees"
+        },
+        {
+          "sfx": "whoosh",
+          "gainDb": -14,
+          "onWord": "Japan,"
+        }
+      ],
+      "delivery": "action",
+      "start": 34.034000000000006,
+      "end": 41.609,
+      "words": [
+        {
+          "text": "The",
+          "start": 34.154,
+          "end": 34.292
+        },
+        {
+          "text": "British",
+          "start": 34.301,
+          "end": 34.806
+        },
+        {
+          "text": "hunt",
+          "start": 34.815,
+          "end": 35.182
+        },
+        {
+          "text": "him,",
+          "start": 35.182,
+          "end": 35.512
+        },
+        {
+          "text": "so",
+          "start": 35.549,
+          "end": 35.686
+        },
+        {
+          "text": "in",
+          "start": 35.695,
+          "end": 35.833
+        },
+        {
+          "text": "1915",
+          "start": 35.842,
+          "end": 36.906
+        },
+        {
+          "text": "he",
+          "start": 36.943,
+          "end": 37.09
+        },
+        {
+          "text": "flees",
+          "start": 37.163,
+          "end": 37.594
+        },
+        {
+          "text": "to",
+          "start": 37.604,
+          "end": 37.741
+        },
+        {
+          "text": "Japan,",
+          "start": 37.75,
+          "end": 38.475
+        },
+        {
+          "text": "posing",
+          "start": 38.484,
+          "end": 38.851
+        },
+        {
+          "text": "as",
+          "start": 38.851,
+          "end": 38.998
+        },
+        {
+          "text": "a",
+          "start": 38.998,
+          "end": 39.145
+        },
+        {
+          "text": "relative",
+          "start": 39.145,
+          "end": 39.475
+        },
+        {
+          "text": "of",
+          "start": 39.512,
+          "end": 39.65
+        },
+        {
+          "text": "Rabindranath",
+          "start": 39.659,
+          "end": 40.484
+        },
+        {
+          "text": "Tagore.",
+          "start": 40.539,
+          "end": 41.163
+        }
+      ],
+      "t": {
+        "label:0": 35.842,
+        "label:1": 39.145,
+        "react:0:0": 34.815,
+        "react:1:0": 38.484,
+        "obj:0": 37.163,
+        "obj:1": 37.75
+      }
+    },
+    {
+      "id": "bakery",
+      "narration": "In Tokyo, a bakery called Nakamuraya hides him.",
+      "transition": "ink",
+      "background": {
+        "kind": "town",
+        "color": "dusk"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "bakery",
+          "x": 560,
+          "y": 1320,
+          "scale": 1
+        },
+        {
+          "kind": "flag",
+          "x": 140,
+          "y": 1000,
+          "variant": "jp",
+          "scale": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "who": "rash",
+          "x": 200,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "relieved",
+              "sweat": false,
+              "onWord": "hides"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "TOKYO",
+          "title": "NAKAMURAYA",
+          "onWord": "Nakamuraya",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footstep",
+          "gainDb": -16,
+          "onWord": "Tokyo,"
+        },
+        {
+          "sfx": "thud",
+          "gainDb": -16,
+          "onWord": "hides"
+        }
+      ],
+      "delivery": "normal",
+      "start": 41.609,
+      "end": 45.189,
+      "words": [
+        {
+          "text": "In",
+          "start": 41.729,
+          "end": 41.94
+        },
+        {
+          "text": "Tokyo,",
+          "start": 41.95,
+          "end": 42.601
+        },
+        {
+          "text": "a",
+          "start": 42.61,
+          "end": 42.748
+        },
+        {
+          "text": "bakery",
+          "start": 42.757,
+          "end": 43.225
+        },
+        {
+          "text": "called",
+          "start": 43.271,
+          "end": 43.482
+        },
+        {
+          "text": "Nakamuraya",
+          "start": 43.482,
+          "end": 44.503
+        },
+        {
+          "text": "hides",
+          "start": 44.592,
+          "end": 44.876
+        },
+        {
+          "text": "him.",
+          "start": 44.885,
+          "end": 45.3
+        }
+      ],
+      "t": {
+        "label:0": 43.482,
+        "react:0:0": 44.592
+      }
+    },
+    {
+      "id": "curry",
+      "narration": "He marries the owner's daughter, and teaches them real Indian curry.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "curry",
+          "x": 540,
+          "y": 1000,
+          "scale": 1.2,
+          "onWord": "curry.",
+          "enter": "pop"
+        },
+        {
+          "kind": "gift",
+          "x": 860,
+          "y": 1330,
+          "scale": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "who": "rash",
+          "x": 260,
+          "y": 1340,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "tender",
+          "react": [
+            {
+              "expression": "tender",
+              "pose": "hold",
+              "onWord": "teaches"
+            }
+          ]
+        },
+        {
+          "who": "toshiko",
+          "x": 800,
+          "y": 1340,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "tender",
+          "onWord": "daughter,",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "curry."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "REAL INDIAN CURRY",
+        "onWord": "real",
+        "y": 460
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "marries"
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -12,
+          "onWord": "curry."
+        }
+      ],
+      "delivery": "normal",
+      "start": 45.189,
+      "end": 49.726,
+      "words": [
+        {
+          "text": "He",
+          "start": 45.309,
+          "end": 45.447
+        },
+        {
+          "text": "marries",
+          "start": 45.456,
+          "end": 45.951
+        },
+        {
+          "text": "the",
+          "start": 45.97,
+          "end": 46.107
+        },
+        {
+          "text": "owner's",
+          "start": 46.117,
+          "end": 46.465
+        },
+        {
+          "text": "daughter,",
+          "start": 46.557,
+          "end": 46.988
+        },
+        {
+          "text": "and",
+          "start": 46.997,
+          "end": 47.126
+        },
+        {
+          "text": "teaches",
+          "start": 47.217,
+          "end": 47.658
+        },
+        {
+          "text": "them",
+          "start": 47.658,
+          "end": 47.951
+        },
+        {
+          "text": "real",
+          "start": 47.951,
+          "end": 48.162
+        },
+        {
+          "text": "Indian",
+          "start": 48.172,
+          "end": 48.786
+        },
+        {
+          "text": "curry.",
+          "start": 48.832,
+          "end": 49.071
+        }
+      ],
+      "t": {
+        "punch": 47.951,
+        "react:0:0": 47.217,
+        "char:1": 46.557,
+        "react:1:0": 48.832,
+        "obj:0": 48.832
+      }
+    },
+    {
+      "id": "ina",
+      "narration": "Later, he helps build the Indian National Army, and hands it to Subhas Chandra Bose.",
+      "transition": "cut",
+      "background": {
+        "kind": "jungle"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "x": 540,
+          "y": 880,
+          "variant": "india",
+          "scale": 0.6
+        }
+      ],
+      "crowds": [
+        {
+          "who": "sepoy",
+          "x": 120,
+          "y": 1360,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 210,
+          "scale": 0.72,
+          "facing": "right",
+          "expression": "determined"
+        }
+      ],
+      "characters": [
+        {
+          "who": "rash",
+          "x": 300,
+          "y": 1300,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "hold",
+              "onWord": "hands"
+            }
+          ]
+        },
+        {
+          "who": "subhas",
+          "x": 780,
+          "y": 1300,
+          "scale": 1,
+          "facing": "left",
+          "expression": "determined",
+          "onWord": "Subhas"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "INDIAN",
+          "title": "NATIONAL ARMY",
+          "onWord": "Indian",
+          "hold": 2.2,
+          "y": 370
+        },
+        {
+          "kicker": "HANDED TO",
+          "title": "SUBHAS CHANDRA BOSE",
+          "onWord": "Subhas",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -14,
+          "onWord": "build"
+        },
+        {
+          "sfx": "riser-short",
+          "gainDb": -16,
+          "onWord": "hands"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 49.726,
+      "end": 55.174,
+      "words": [
+        {
+          "text": "Later,",
+          "start": 49.846,
+          "end": 50.213
+        },
+        {
+          "text": "he",
+          "start": 50.36,
+          "end": 50.571
+        },
+        {
+          "text": "helps",
+          "start": 50.58,
+          "end": 50.864
+        },
+        {
+          "text": "build",
+          "start": 50.873,
+          "end": 51.167
+        },
+        {
+          "text": "the",
+          "start": 51.167,
+          "end": 51.231
+        },
+        {
+          "text": "Indian",
+          "start": 51.314,
+          "end": 51.754
+        },
+        {
+          "text": "National",
+          "start": 51.754,
+          "end": 52.139
+        },
+        {
+          "text": "Army,",
+          "start": 52.194,
+          "end": 52.699
+        },
+        {
+          "text": "and",
+          "start": 52.708,
+          "end": 52.919
+        },
+        {
+          "text": "hands",
+          "start": 52.928,
+          "end": 53.213
+        },
+        {
+          "text": "it",
+          "start": 53.222,
+          "end": 53.323
+        },
+        {
+          "text": "to",
+          "start": 53.369,
+          "end": 53.506
+        },
+        {
+          "text": "Subhas",
+          "start": 53.506,
+          "end": 54.094
+        },
+        {
+          "text": "Chandra",
+          "start": 54.148,
+          "end": 54.496
+        },
+        {
+          "text": "Bose.",
+          "start": 54.588,
+          "end": 55.065
+        }
+      ],
+      "t": {
+        "label:0": 51.314,
+        "label:1": 53.506,
+        "react:0:0": 52.928,
+        "char:1": 53.506
+      }
+    },
+    {
+      "id": "today",
+      "narration": "And that curry? They still sell it today.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "dusk"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.16,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "bakery",
+          "x": 540,
+          "y": 1330,
+          "scale": 0.9
+        },
+        {
+          "kind": "curry",
+          "x": 540,
+          "y": 760,
+          "scale": 0.9,
+          "fireAt": 0
+        }
+      ],
+      "punch": {
+        "text": "THEY STILL SELL IT",
+        "onWord": "still",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -14,
+          "onWord": "today."
+        }
+      ],
+      "delivery": "punchline",
+      "start": 55.174,
+      "end": 58.53333333333333,
+      "words": [
+        {
+          "text": "And",
+          "start": 55.294,
+          "end": 55.431
+        },
+        {
+          "text": "that",
+          "start": 55.44,
+          "end": 55.606
+        },
+        {
+          "text": "curry?",
+          "start": 55.661,
+          "end": 55.927
+        },
+        {
+          "text": "They",
+          "start": 56.25,
+          "end": 56.47
+        },
+        {
+          "text": "still",
+          "start": 56.47,
+          "end": 56.763
+        },
+        {
+          "text": "sell",
+          "start": 56.763,
+          "end": 57.167
+        },
+        {
+          "text": "it",
+          "start": 57.204,
+          "end": 57.341
+        },
+        {
+          "text": "today.",
+          "start": 57.35,
+          "end": 57.635
+        }
+      ],
+      "t": {
+        "punch": 56.47,
+        "fire:1": 55.174
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "impact-boom",
+      "at": 1.239,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 4.835,
+      "gainDb": -12
+    },
+    {
+      "file": "pop",
+      "at": 5.862,
+      "gainDb": -14
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 10.78,
+      "gainDb": -18
+    },
+    {
+      "file": "footsteps-march",
+      "at": 15.477,
+      "gainDb": -16
+    },
+    {
+      "file": "impact-boom",
+      "at": 17.935,
+      "gainDb": -10
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 20.054,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 22.109,
+      "gainDb": -14
+    },
+    {
+      "file": "tension-drone",
+      "at": 25.398,
+      "gainDb": -20
+    },
+    {
+      "file": "stamp",
+      "at": 28.628,
+      "gainDb": -16
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 32.261,
+      "gainDb": -18
+    },
+    {
+      "file": "boing-soft",
+      "at": 32.848,
+      "gainDb": -16
+    },
+    {
+      "file": "footsteps-march",
+      "at": 34.815,
+      "gainDb": -16
+    },
+    {
+      "file": "sea-night",
+      "at": 37.163,
+      "gainDb": -18
+    },
+    {
+      "file": "whoosh",
+      "at": 37.75,
+      "gainDb": -14
+    },
+    {
+      "file": "footstep",
+      "at": 41.95,
+      "gainDb": -16
+    },
+    {
+      "file": "thud",
+      "at": 44.592,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 45.456,
+      "gainDb": -16
+    },
+    {
+      "file": "pop",
+      "at": 48.832,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps-march",
+      "at": 50.873,
+      "gainDb": -14
+    },
+    {
+      "file": "riser-short",
+      "at": 52.928,
+      "gainDb": -16
+    },
+    {
+      "file": "ding",
+      "at": 57.35,
+      "gainDb": -14
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "spy-pulse",
+      "from": "hook",
+      "to": "hook",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 0,
+      "end": 7.357
+    },
+    {
+      "track": "epic-tension",
+      "from": "entry",
+      "to": "bomb",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 7.357,
+      "end": 25.058
+    },
+    {
+      "track": "stealth",
+      "from": "clerk",
+      "to": "flee",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 25.058,
+      "end": 41.609
+    },
+    {
+      "track": "tender",
+      "from": "bakery",
+      "to": "curry",
+      "gainDb": -21,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 41.609,
+      "end": 49.726
+    },
+    {
+      "track": "triumph",
+      "from": "ina",
+      "to": "ina",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.3,
+      "start": 49.726,
+      "end": 55.174
+    },
+    {
+      "track": "mischief",
+      "from": "today",
+      "to": "today",
+      "gainDb": -21,
+      "fadeIn": 0.1,
+      "fadeOut": 1.5,
+      "start": 55.174,
+      "end": 58.53333333333333
+    }
+  ],
+  "audio": "reels/rashbehari/mix.wav",
+  "showSafeArea": false
+}

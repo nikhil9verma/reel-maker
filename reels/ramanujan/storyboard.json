@@ -1,0 +1,978 @@
+{
+ "id": "ramanujan",
+ "title": "Ramanujan: the clerk whose formulas Cambridge thought were a fraud (born 22 Dec 1887)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "poor",
+  "clerk",
+  "formulas",
+  "Cambridge.",
+  "professor",
+  "fraud.",
+  "December",
+  "22nd,",
+  "1887.",
+  "Srinivasa",
+  "Ramanujan",
+  "born",
+  "Erode,",
+  "fails",
+  "college",
+  "twice,",
+  "nothing",
+  "maths.",
+  "Paper",
+  "costly.",
+  "slate,",
+  "clean",
+  "elbow.",
+  "survive,",
+  "clerk",
+  "Madras",
+  "port.",
+  "1913,",
+  "writes",
+  "Hardy",
+  "Cambridge.",
+  "true,",
+  "invent",
+  "England,",
+  "hospital,",
+  "taxi",
+  "1729,",
+  "dull.",
+  "no.",
+  "smallest",
+  "two",
+  "cubes",
+  "different",
+  "ways.",
+  "dies",
+  "thirty-two.",
+  "birthday",
+  "National",
+  "Mathematics",
+  "Day."
+ ],
+ "keywordsAlt": [
+  "mailed",
+  "read",
+  "thought",
+  "studies",
+  "works",
+  "rubs",
+  "becomes",
+  "decides",
+  "hears",
+  "says",
+  "write",
+  "added",
+  "together,",
+  "India"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "born",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "tender",
+   "from": "fails",
+   "to": "clerk",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "wonder",
+   "from": "writes",
+   "to": "true",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "mischief",
+   "from": "taxi",
+   "to": "cubes",
+   "gainDb": -22,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "somber",
+   "from": "dies",
+   "to": "dies",
+   "gainDb": -20,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "triumph",
+   "from": "mathsday",
+   "to": "mathsday",
+   "gainDb": -20,
+   "fadeIn": 0.1,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "ram": {
+   "skin": "#A87048",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 1.0,
+   "name": "Srinivasa Ramanujan",
+   "role": "MATHEMATICIAN"
+  },
+  "hardy": {
+   "name": "G. H. Hardy",
+   "role": "CAMBRIDGE PROFESSOR",
+   "skin": "#F0C8A8",
+   "outfit": "#5A4A3A",
+   "outfitDark": "#3A2E24",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#3A2E24",
+   "beard": "none",
+   "height": 1.02
+  },
+  "boss": {
+   "name": "Port officer",
+   "skin": "#F0C8A8",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#2E2E36",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#E8D6B4",
+   "hair": "short",
+   "hairColor": "#8A6A3A",
+   "beard": "mustache",
+   "height": 1.02
+  },
+  "kid": {
+   "skin": "#C69068",
+   "outfit": "#2F3E8A",
+   "outfitDark": "#1E2A60",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "long",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 0.75,
+   "name": "Student"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "A poor clerk mailed his formulas to Cambridge. The professor who read them thought he was a fraud.",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 540,
+     "y": 820,
+     "scale": 0.8,
+     "text": "FORMULAS",
+     "onWord": "mailed",
+     "enter": "pop"
+    },
+    {
+     "kind": "books",
+     "x": 880,
+     "y": 1320,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "ram",
+     "x": 220,
+     "y": 1340,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "sad",
+       "pose": "hold",
+       "onWord": "mailed"
+      }
+     ]
+    },
+    {
+     "who": "hardy",
+     "x": 820,
+     "y": 1340,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-crossed",
+       "onWord": "fraud."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "FRAUD?",
+    "onWord": "fraud.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "mailed"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -12,
+     "onWord": "fraud."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "born",
+   "narration": "December 22nd, 1887. Srinivasa Ramanujan is born in Erode, Tamil Nadu.",
+   "transition": "ink",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "gopuram",
+     "x": 220,
+     "y": 1320,
+     "scale": 0.7
+    },
+    {
+     "kind": "cradle",
+     "x": 720,
+     "y": 1300,
+     "scale": 0.9,
+     "onWord": "born",
+     "enter": "pop"
+    },
+    {
+     "kind": "palm",
+     "x": 960,
+     "y": 1320,
+     "scale": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DECEMBER 22ND",
+     "title": "1887",
+     "onWord": "December",
+     "hold": 2.6,
+     "y": 370
+    },
+    {
+     "kicker": "SRINIVASA RAMANUJAN",
+     "title": "ERODE, TAMIL NADU",
+     "onWord": "Erode,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "birds",
+     "gainDb": -18,
+     "onWord": "born"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -18,
+     "onWord": "1887."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "fails",
+   "narration": "He fails college twice, because he studies nothing but maths.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "blackboard",
+     "x": 700,
+     "y": 1080,
+     "scale": 0.9,
+     "text": "Σ  π  √|∞  ∫"
+    },
+    {
+     "kind": "books",
+     "x": 880,
+     "y": 1330,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "ram",
+     "x": 300,
+     "y": 1340,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "maths."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "FAILS TWICE",
+    "onWord": "fails",
+    "y": 360
+   },
+   "punch": {
+    "text": "NOTHING BUT MATHS",
+    "onWord": "nothing",
+    "y": 640
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -12,
+     "onWord": "fails"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "maths."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "slate",
+   "narration": "Paper is costly. So he works on a slate, and rubs it clean with his elbow.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "slate",
+     "x": 600,
+     "y": 980,
+     "scale": 1.2,
+     "text": "Σ  π|√ ∞|∫ x",
+     "fireOnWord": "rubs"
+    },
+    {
+     "kind": "books",
+     "x": 180,
+     "y": 1330,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "ram",
+     "x": 260,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "elbow."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "PAPER IS COSTLY",
+     "title": "A SLATE",
+     "onWord": "Paper",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "punch": {
+    "text": "HIS ELBOW",
+    "onWord": "elbow.",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "works"
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -12,
+     "onWord": "rubs"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "clerk",
+   "narration": "To survive, he becomes a clerk at the Madras port.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "cargo",
+     "x": 820,
+     "y": 1180,
+     "scale": 0.7
+    },
+    {
+     "kind": "crates",
+     "x": 860,
+     "y": 1330,
+     "scale": 0.6
+    },
+    {
+     "kind": "desk",
+     "x": 380,
+     "y": 1340,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "ram",
+     "x": 380,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "sad"
+    },
+    {
+     "who": "boss",
+     "x": 700,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "onWord": "clerk"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A CLERK",
+     "title": "MADRAS PORT",
+     "onWord": "clerk",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "gainDb": -20,
+     "onWord": "survive,"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "clerk"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "writes",
+   "narration": "In 1913, he writes to Professor Hardy at Cambridge.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 560,
+     "y": 900,
+     "scale": 0.75,
+     "text": "TO PROF. HARDY",
+     "onWord": "writes",
+     "enter": "pop"
+    },
+    {
+     "kind": "chapel",
+     "x": 880,
+     "y": 1280,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "ram",
+     "x": 240,
+     "y": 1340,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "scared",
+       "pose": "hold",
+       "sweat": true,
+       "onWord": "Hardy"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1913",
+     "title": "TO CAMBRIDGE",
+     "onWord": "1913,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "writes"
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -14,
+     "onWord": "Cambridge."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "true",
+   "narration": "Hardy decides these must be true, because no one could invent them.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 300,
+     "y": 900,
+     "scale": 0.7,
+     "text": "FORMULAS"
+    },
+    {
+     "kind": "blackboard",
+     "x": 760,
+     "y": 960,
+     "scale": 0.8,
+     "text": "Σ  π  √|∞"
+    }
+   ],
+   "characters": [
+    {
+     "who": "hardy",
+     "x": 420,
+     "y": 1340,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "true,"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "MUST BE TRUE",
+    "onWord": "true,",
+    "y": 460
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "decides"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "true,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "taxi",
+   "narration": "In England, sick in hospital, he hears Hardy call his taxi number, 1729, dull.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "sickbed",
+     "x": 620,
+     "y": 1300,
+     "scale": 1.0
+    },
+    {
+     "kind": "taxi",
+     "x": 300,
+     "y": 820,
+     "scale": 0.6,
+     "text": "1729",
+     "onWord": "taxi",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "ram",
+     "x": 700,
+     "y": 1280,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "sad",
+     "sweat": true
+    },
+    {
+     "who": "hardy",
+     "x": 220,
+     "y": 1340,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "sad",
+       "pose": "shrug",
+       "onWord": "dull."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1729",
+     "title": "\"DULL\"",
+     "onWord": "1729,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "train-arrive",
+     "gainDb": -22,
+     "onWord": "taxi"
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -16,
+     "onWord": "dull."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "cubes",
+   "narration": "Ramanujan says no. It is the smallest number you can write as two cubes added together, in two different ways.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "dim"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "taxi",
+     "x": 540,
+     "y": 800,
+     "scale": 0.8,
+     "text": ""
+    },
+    {
+     "kind": "sickbed",
+     "x": 760,
+     "y": 1340,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "ram",
+     "x": 760,
+     "y": 1290,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "point",
+       "onWord": "no."
+      }
+     ]
+    },
+    {
+     "who": "hardy",
+     "x": 240,
+     "y": 1340,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "smallest"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "TWO CUBES, TWO WAYS",
+    "onWord": "different",
+    "y": 460
+   },
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -12,
+     "onWord": "no."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "different"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "dies",
+   "narration": "He dies at just thirty-two.",
+   "transition": "ink",
+   "background": {
+    "kind": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "slate",
+     "x": 540,
+     "y": 960,
+     "scale": 0.9,
+     "text": "Σ  π|∞"
+    },
+    {
+     "kind": "grave",
+     "x": 540,
+     "y": 1320,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "hardy",
+     "x": 220,
+     "y": 1340,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "grief"
+    }
+   ],
+   "stamp": {
+    "text": "THIRTY-TWO",
+    "onWord": "thirty-two.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "dies"
+    }
+   ],
+   "delivery": "weighty",
+   "pauseAfter": 0.7
+  },
+  {
+   "id": "mathsday",
+   "narration": "His birthday is now India's National Mathematics Day.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 160,
+     "y": 1000,
+     "variant": "india",
+     "scale": 0.6
+    },
+    {
+     "kind": "slate",
+     "x": 620,
+     "y": 960,
+     "scale": 1.0,
+     "text": "Σ  π|√ ∞"
+    },
+    {
+     "kind": "cradle",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.5
+    }
+   ],
+   "crowds": [
+    {
+     "who": "kid",
+     "x": 260,
+     "y": 1380,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 280,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "onWord": "National"
+    }
+   ],
+   "characters": [
+    {
+     "who": "hardy",
+     "x": 900,
+     "y": 1340,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "National"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "NATIONAL MATHEMATICS DAY",
+    "onWord": "National",
+    "y": 440
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "National"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "Day."
+    }
+   ],
+   "delivery": "normal"
+  }
+ ]
+}

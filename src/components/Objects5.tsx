@@ -15,6 +15,12 @@ const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const WATER = '#7EC3E0';
 
 export const BOX5: Record<string, [number, number]> = {
+  slate: [460, 340],
+  taxi: [620, 300],
+  sickbed: [560, 300],
+  bakery: [760, 640],
+  curry: [420, 220],
+  howdah: [720, 820],
   watertap: [320, 460],
   pour: [360, 900],
   sack: [320, 90],
@@ -1589,6 +1595,135 @@ const BrickHall: React.FC<{t: number}> = ({t}) => (
   </g>
 );
 
+
+/** School slate in a wooden frame with chalk formulas (text lines split by "|", no digits). fireOnWord = an elbow wipes it clean. Box 460 x 340. */
+const Slate: React.FC<{t: number; fire?: number; text?: string}> = ({t, fire, text}) => {
+  const k = fire !== undefined && t >= fire ? clamp((t - fire) / 1.0) : 0;
+  const lines = (text ?? 'Σ 1/n²|π ≈ √…|∞').split('|');
+  const ex = 40 + k * 380;
+  return (
+    <g>
+      <rect x={10} y={10} width={440} height={320} rx={14} fill="#A8784A" {...S} />
+      <rect x={36} y={36} width={388} height={268} fill="#2E3236" stroke={INK} strokeWidth={4} />
+      <clipPath id="slateclip"><rect x={36} y={36} width={388} height={268} /></clipPath>
+      <g clipPath="url(#slateclip)">
+        {lines.map((l, i) => <text key={i} x={230} y={110 + i * 72} textAnchor="middle" fontFamily={CHALK} fontSize={46} fill="#E8E8E0">{l}</text>)}
+        {k > 0 && <rect x={36} y={36} width={ex - 36} height={268} fill="#3A3E42" opacity={0.96} />}
+      </g>
+      {k > 0 && k < 1 && (
+        <g transform={`translate(${ex} ${170 + Math.sin(t * 22) * 40})`}>
+          <ellipse rx={46} ry={34} fill="#8A5A3A" {...S} />
+          <path d="M 30 -10 L 120 -60" stroke="#F4F1EA" strokeWidth={40} strokeLinecap="round" />
+          <path d="M 30 -10 L 120 -60" stroke={INK} strokeWidth={46} strokeLinecap="round" opacity={0.0} />
+          {[0, 1, 2].map((i) => <circle key={i} cx={-40 - i * 20} cy={(i - 1) * 30} r={10} fill="#E8E8E0" opacity={0.5} />)}
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Old London black taxi cab facing right with a number plate (`text`). Box 620 x 300. */
+const Taxi: React.FC<{t: number; text?: string}> = ({t, text}) => {
+  const bob = Math.sin(t * 6) * 1.5;
+  return (
+    <g transform={`translate(0 ${bob})`}>
+      <path d="M 40 210 L 40 150 Q 60 120 120 118 L 170 40 Q 180 26 200 26 L 420 26 Q 440 26 450 40 L 500 118 Q 570 122 584 160 L 584 210 Z" fill="#2E2E34" {...S} />
+      <rect x={200} y={46} width={100} height={66} rx={6} fill="#BFD8E6" stroke={INK} strokeWidth={4} />
+      <rect x={320} y={46} width={110} height={66} rx={6} fill="#BFD8E6" stroke={INK} strokeWidth={4} />
+      <rect x={270} y={6} width={70} height={22} rx={4} fill="#F2C94C" stroke={INK} strokeWidth={4} />
+      <text x={305} y={23} textAnchor="middle" fontFamily={HEAD} fontSize={14} fill={INK}>TAXI</text>
+      <circle cx={560} cy={160} r={14} fill="#F2E6A0" stroke={INK} strokeWidth={4} />
+      {[150, 470].map((x) => (
+        <g key={x}>
+          <circle cx={x} cy={220} r={52} fill={INK} />
+          <circle cx={x} cy={220} r={24} fill="#B8B2A4" stroke={INK} strokeWidth={4} />
+        </g>
+      ))}
+      <rect x={250} y={180} width={140} height={46} rx={6} fill="#F4F1EA" stroke={INK} strokeWidth={5} />
+      <text x={320} y={216} textAnchor="middle" fontFamily={HEAD} fontSize={34} fill={INK}>{text ?? ''}</text>
+    </g>
+  );
+};
+
+/** Iron hospital bed with white sheets, pillow and a medicine table. Box 560 x 300. */
+const SickBed: React.FC<{t: number}> = () => (
+  <g>
+    <path d="M 30 40 L 30 290 M 530 120 L 530 290" stroke="#5A6470" strokeWidth={14} strokeLinecap="round" />
+    <path d="M 30 60 Q 30 30 70 30 L 70 160" fill="none" stroke="#5A6470" strokeWidth={10} />
+    <rect x={30} y={160} width={500} height={50} rx={8} fill="#E8E4DA" {...S} />
+    <path d="M 120 150 Q 300 110 520 150 L 520 200 L 120 200 Z" fill="#FFFFFF" {...S} strokeWidth={5} />
+    <rect x={44} y={118} width={120} height={46} rx={18} fill="#FFFFFF" {...S} strokeWidth={5} />
+    <rect x={36} y={206} width={488} height={10} fill="#5A6470" />
+  </g>
+);
+
+/** Japanese bakery shopfront (Nakamuraya, Tokyo): tiled roof, noren curtains, sign `text`, warm lit window. Box 760 x 640. */
+const Bakery: React.FC<{t: number; text?: string}> = ({t, text}) => (
+  <g>
+    <rect x={60} y={200} width={640} height={430} fill="#E8D6B4" {...S} />
+    <path d="M 20 210 L 380 70 L 740 210 Z" fill="#4A5260" {...S} />
+    {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M ${70 + i * 110} 205 L ${120 + i * 104} 160`} stroke="#2E343E" strokeWidth={4} />)}
+    <rect x={180} y={230} width={400} height={70} rx={6} fill="#3A2A20" {...S} />
+    <text x={380} y={280} textAnchor="middle" fontFamily={HEAD} fontSize={40} fill="#F2C94C">{text ?? 'NAKAMURAYA'}</text>
+    <rect x={100} y={340} width={240} height={180} fill="#F6D98A" stroke={INK} strokeWidth={5} opacity={0.9 + Math.sin(t * 3) * 0.05} />
+    <path d="M 220 340 L 220 520 M 100 430 L 340 430" stroke={INK} strokeWidth={4} />
+    <rect x={420} y={340} width={220} height={290} fill="#3A2A20" {...S} />
+    {[0, 1, 2].map((i) => <rect key={i} x={424 + i * 72} y={344} width={68} height={120} fill="#2F3E8A" stroke={INK} strokeWidth={3} />)}
+    <circle cx={530} cy={396} r={20} fill="#F4F1EA" />
+  </g>
+);
+
+/** Plate of Indian curry and rice with rising steam. Box 420 x 220. */
+const Curry: React.FC<{t: number}> = ({t}) => (
+  <g>
+    {[0, 1, 2].map((i) => {
+      const p = (t * 0.6 + i * 0.33) % 1;
+      return <path key={i} d={`M ${150 + i * 60} ${110 - p * 90} q 14 -16 0 -32 q -14 -16 0 -32`} fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinecap="round" opacity={0.7 * (1 - p)} />;
+    })}
+    <ellipse cx={210} cy={160} rx={200} ry={56} fill="#F4F1EA" {...S} />
+    <ellipse cx={150} cy={148} rx={96} ry={34} fill="#FFFDF4" stroke={INK} strokeWidth={4} />
+    <ellipse cx={270} cy={150} rx={100} ry={34} fill="#C9782A" stroke={INK} strokeWidth={4} />
+    {[0, 1, 2, 3].map((i) => <circle key={i} cx={235 + i * 22} cy={144 + (i % 2) * 10} r={9} fill="#8A4A1A" />)}
+    <circle cx={300} cy={136} r={6} fill="#4E8F3A" />
+  </g>
+);
+
+/** Ceremonial elephant (faces left) carrying a gold howdah with a gold parasol held over the rider. fireOnWord = a bomb bursts on the howdah, the parasol flies off, smoke rises. Box 720 x 820 (elephant sits in the bottom 620). */
+const Howdah: React.FC<{t: number; fire?: number}> = ({t, fire}) => {
+  const k = fire !== undefined && t >= fire ? t - fire : -1;
+  const flash = k >= 0 ? clamp(1 - k / 0.5) : 0;
+  const fly = k >= 0 ? clamp(k / 1.2) : 0;
+  return (
+    <g>
+      <g transform="translate(0 200)"><Elephant t={t} /></g>
+      <g transform="translate(720 0) scale(-1 1)">
+        <path d="M 230 400 L 240 300 L 470 300 L 480 400 Z" fill="#E2BE52" {...S} />
+        <path d="M 250 300 Q 355 250 460 300" fill="#C8323A" {...S} />
+        {[270, 330, 390, 450].map((x) => <circle key={x} cx={x} cy={350} r={10} fill="#C8323A" stroke={INK} strokeWidth={3} />)}
+        <g transform={`translate(${380 + fly * 160} ${fly * -160}) rotate(${fly * 120})`} opacity={1 - fly * 0.3}>
+          <path d="M 0 300 L 0 140" stroke={INK} strokeWidth={6} />
+          <path d="M -90 150 Q 0 70 90 150 Z" fill="#E2BE52" {...S} />
+          {[-60, -20, 20, 60].map((x) => <path key={x} d={`M ${x} 150 l 0 16`} stroke="#C8323A" strokeWidth={5} />)}
+        </g>
+      </g>
+      {k >= 0 && [0, 1, 2, 3, 4].map((i) => {
+        const p = ((t - fire!) * 0.5 + i * 0.2) % 1;
+        return <circle key={i} cx={360 + Math.sin(i * 2) * 60} cy={320 - p * 300} r={40 + p * 70} fill="#5A5A60" opacity={0.6 * (1 - p) * clamp(k * 3)} />;
+      })}
+      {flash > 0 && (
+        <g opacity={flash}>
+          <circle cx={360} cy={330} r={60 + (1 - flash) * 200} fill="#F6D98A" />
+          <circle cx={360} cy={330} r={40 + (1 - flash) * 120} fill="#FFFFFF" />
+          {Array.from({length: 10}, (_, i) => {
+            const a = (i / 10) * Math.PI * 2;
+            return <path key={i} d={`M ${360 + Math.cos(a) * 80} ${330 + Math.sin(a) * 80} L ${360 + Math.cos(a) * (140 + (1 - flash) * 160)} ${330 + Math.sin(a) * (140 + (1 - flash) * 160)}`} stroke="#E8822A" strokeWidth={10} strokeLinecap="round" />;
+          })}
+        </g>
+      )}
+    </g>
+  );
+};
+
 export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): React.ReactNode {
   const {t, fire} = p;
   switch (o.kind as string) {
@@ -1728,6 +1863,18 @@ export function renderObject5(o: SceneObject, p: {t: number; fire?: number}): Re
       return <BrickHall t={t} />;
     case 'chalkwall':
       return <ChalkWall t={t} fire={fire} text={o.text} />;
+    case 'slate':
+      return <Slate t={t} fire={fire} text={o.text} />;
+    case 'taxi':
+      return <Taxi t={t} text={o.text} />;
+    case 'sickbed':
+      return <SickBed t={t} />;
+    case 'bakery':
+      return <Bakery t={t} text={o.text} />;
+    case 'curry':
+      return <Curry t={t} />;
+    case 'howdah':
+      return <Howdah t={t} fire={fire} />;
     case 'statemap':
       return <StateMap t={t} fire={fire} drawn={o.variant === 'drawn'} />;
     default:
