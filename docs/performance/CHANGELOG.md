@@ -31,3 +31,8 @@ Budget: at most 5% of the rules and context per week, measured as bytes added or
 - 16.7: added week-4 mixed result (person-led war hooks 2 of 5 broke out) and that the war-story stall is IG-only (Khetarpal Short 744 in 38 h vs IG 148).
 - Report: performance/2026-12-20-week4.md. Not changed: 16.2, 16.3, 16.4.
 - Next week: Ramanujan (22 Dec) and Christmas reels; whether famous-name universal stories (like Saddam) break out on IG.
+
+## 2026-12-27 (week 5): about 1% used
+- 16.1: YouTube note revised. December universal Shorts median ~100 views (Wright 7, Amundsen 31, Atom light 81, Carol 103) vs Indian ~270 (Rash Behari 1,050, Parliament attack 1,156, Patel 967, Sudha 832).
+- New 16.8 (watch): Instagram slump. 0 of 10 IG reels broke out since 17 Dec, including rule-fitting Indian person-led reels (Sudha 197, Ramanujan 169, Rash Behari 10), while their Shorts did well. Treat 5+ IG-only stalls in a row as an account reach issue; check Account Status.
+- Reels were stopped by nikhi on 22 Dec; only 4 new IG reels this week. Report: performance/2026-12-27-week5.md.
