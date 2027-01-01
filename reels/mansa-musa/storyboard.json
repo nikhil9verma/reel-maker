@@ -1,0 +1,1112 @@
+{
+ "id": "mansa-musa",
+ "title": "The king so rich he crashed an economy (Mansa Musa, 1324)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1324.",
+  "Mecca.",
+  "richest",
+  "gold.",
+  "away.",
+  "value.",
+  "less.",
+  "crashed",
+  "interest.",
+  "Mali.",
+  "golden",
+  "giving."
+ ],
+ "keywordsAlt": [
+  "Mansa",
+  "Musa",
+  "caravan",
+  "Thousands",
+  "Cairo,",
+  "poor.",
+  "officials.",
+  "years,",
+  "home,",
+  "European"
+ ],
+ "score": [
+  {
+   "track": "desert",
+   "from": "hook",
+   "to": "camels",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "mischief",
+   "from": "cairo",
+   "to": "crashed",
+   "gainDb": -23,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "spy-pulse",
+   "from": "borrow",
+   "to": "borrow",
+   "gainDb": -23,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "seen",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "musa": {
+   "name": "Mansa Musa",
+   "role": "EMPEROR OF MALI",
+   "skin": "#7A4E30",
+   "outfit": "#F2C14E",
+   "outfitDark": "#C9962A",
+   "trim": "#D7372B",
+   "eyeColor": "#2B2B33",
+   "headgear": "crown",
+   "headgearColor": "#F2C14E",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 1.1,
+   "girth": 1.1,
+   "cape": true,
+   "capeColor": "#8A2A6A"
+  },
+  "musaorb": {
+   "name": "Mansa Musa",
+   "skin": "#7A4E30",
+   "outfit": "#F2C14E",
+   "outfitDark": "#C9962A",
+   "trim": "#D7372B",
+   "eyeColor": "#2B2B33",
+   "headgear": "crown",
+   "headgearColor": "#F2C14E",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 1.1,
+   "girth": 1.1,
+   "cape": true,
+   "capeColor": "#8A2A6A",
+   "prop": "orb"
+  },
+  "servant": {
+   "name": "Attendant",
+   "skin": "#6A4028",
+   "outfit": "#F2EEE2",
+   "outfitDark": "#C9C3B4",
+   "trim": "#E9B83A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F2EEE2",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "height": 0.95
+  },
+  "poor": {
+   "name": "Beggar",
+   "skin": "#C08A60",
+   "outfit": "#8A7A5A",
+   "outfitDark": "#6A5A3E",
+   "trim": "#6A5A3E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#2A2420",
+   "beard": "stubble",
+   "height": 0.92
+  },
+  "official": {
+   "name": "Official",
+   "skin": "#C9946A",
+   "outfit": "#2E5A8A",
+   "outfitDark": "#22446A",
+   "trim": "#E9B83A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#FFFFFF",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 1.0
+  },
+  "merchant": {
+   "name": "Merchant",
+   "skin": "#C9946A",
+   "outfit": "#7A3A5A",
+   "outfitDark": "#5A2A42",
+   "trim": "#E9B83A",
+   "eyeColor": "#2B2B33",
+   "headgear": "fez",
+   "headgearColor": "#C8323A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0,
+   "girth": 1.15
+  },
+  "lender": {
+   "name": "Moneylender",
+   "skin": "#D9A878",
+   "outfit": "#3A5A3A",
+   "outfitDark": "#2A422A",
+   "trim": "#E9B83A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E9B83A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "long",
+   "height": 1.0,
+   "girth": 1.2,
+   "prop": "scroll"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "1324. A king from West Africa sets out for Mecca.",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "map": {
+    "land": [
+     {
+      "d": "M 60 700 Q 300 560 620 600 Q 760 560 820 640 Q 880 760 900 900 Q 860 1100 760 1240 Q 640 1500 560 1760 Q 460 1700 420 1500 Q 380 1300 260 1200 Q 100 1120 60 980 Z",
+      "fill": "#E2C27A",
+      "label": "AFRICA",
+      "labelAt": [
+       560,
+       1300
+      ]
+     },
+     {
+      "d": "M 900 640 Q 980 600 1080 620 L 1080 900 Q 1000 880 940 800 Q 900 720 900 640 Z",
+      "fill": "#D9B48A",
+      "label": "ARABIA",
+      "labelAt": [
+       1000,
+       760
+      ]
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        260,
+        900
+       ],
+       [
+        420,
+        860
+       ],
+       [
+        600,
+        780
+       ],
+       [
+        780,
+        690
+       ],
+       [
+        960,
+        760
+       ]
+      ],
+      "onWord": "sets",
+      "duration": 2.4
+     }
+    ],
+    "markers": [
+     {
+      "x": 260,
+      "y": 900,
+      "label": "MALI",
+      "onWord": "West",
+      "color": "#D7372B"
+     },
+     {
+      "x": 780,
+      "y": 690,
+      "label": "CAIRO",
+      "onWord": "out",
+      "color": "#2E7A4A"
+     },
+     {
+      "x": 960,
+      "y": 760,
+      "label": "MECCA",
+      "onWord": "Mecca.",
+      "color": "#2E7A4A"
+     }
+    ]
+   },
+   "stamp": {
+    "text": "1324",
+    "sub": "a pilgrimage",
+    "onWord": "1324.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "1324."
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "sets"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "musa",
+   "narration": "Mansa Musa of Mali.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "goldpile",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "musa",
+     "x": 460,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "smug"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "EMPEROR OF MALI",
+     "title": "MANSA MUSA",
+     "onWord": "Mansa",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tape-rip",
+     "gainDb": -14,
+     "onWord": "Mansa"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -16,
+     "onWord": "Mali."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "richest",
+   "narration": "Often called the richest man in history.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "goldpile",
+     "x": 300,
+     "y": 1330,
+     "scale": 0.9
+    },
+    {
+     "kind": "goldpile",
+     "x": 800,
+     "y": 1330,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "musa",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "richest"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "RICHEST EVER?",
+    "sub": "by many estimates",
+    "onWord": "richest",
+    "y": 500
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "richest"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -14,
+     "onWord": "history."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "caravan",
+   "narration": "His caravan stretches past the horizon. Thousands of people.",
+   "transition": "whip",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "camel",
+     "x": 180,
+     "y": 1250,
+     "scale": 0.5,
+     "drift": 40
+    },
+    {
+     "kind": "camel",
+     "x": 420,
+     "y": 1220,
+     "scale": 0.43,
+     "drift": 40
+    },
+    {
+     "kind": "camel",
+     "x": 640,
+     "y": 1190,
+     "scale": 0.36,
+     "drift": 40
+    },
+    {
+     "kind": "camel",
+     "x": 840,
+     "y": 1160,
+     "scale": 0.29,
+     "drift": 40
+    }
+   ],
+   "crowds": [
+    {
+     "who": "servant",
+     "x": 60,
+     "y": 1360,
+     "rows": 1,
+     "cols": 7,
+     "spacingX": 160,
+     "scale": 0.5,
+     "facing": "right",
+     "march": true,
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE CARAVAN",
+     "title": "THOUSANDS",
+     "onWord": "Thousands",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "gainDb": -14,
+     "onWord": "caravan"
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "Thousands"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "camels",
+   "narration": "Camels loaded with gold.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "camel",
+     "x": 330,
+     "y": 1330,
+     "scale": 1.1,
+     "drift": 20
+    },
+    {
+     "kind": "camel",
+     "x": 790,
+     "y": 1310,
+     "scale": 0.9,
+     "drift": 20
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -10,
+     "onWord": "gold."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "cairo",
+   "narration": "In Cairo, he gives it away.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "pyramids",
+     "x": 540,
+     "y": 1150,
+     "scale": 0.8
+    },
+    {
+     "kind": "coin",
+     "x": 200,
+     "y": 300,
+     "scale": 0.5,
+     "text": "$",
+     "onWord": "gives",
+     "fall": 500
+    },
+    {
+     "kind": "coin",
+     "x": 420,
+     "y": 300,
+     "scale": 0.5,
+     "text": "$",
+     "onWord": "gives",
+     "fall": 500
+    },
+    {
+     "kind": "coin",
+     "x": 640,
+     "y": 300,
+     "scale": 0.5,
+     "text": "$",
+     "onWord": "gives",
+     "fall": 500
+    },
+    {
+     "kind": "coin",
+     "x": 860,
+     "y": 300,
+     "scale": 0.5,
+     "text": "$",
+     "onWord": "gives",
+     "fall": 500
+    }
+   ],
+   "characters": [
+    {
+     "who": "musa",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "gives"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1324",
+     "title": "CAIRO, EGYPT",
+     "onWord": "Cairo,",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -8,
+     "onWord": "gives"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "everyone",
+   "narration": "To the poor. To officials. To almost everyone he meets.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "characters": [
+    {
+     "who": "poor",
+     "x": 200,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "happy",
+       "tears": true,
+       "onWord": "poor."
+      }
+     ]
+    },
+    {
+     "who": "official",
+     "x": 440,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "officials."
+      }
+     ]
+    },
+    {
+     "who": "musa",
+     "x": 800,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "wave",
+       "onWord": "everyone"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "servant",
+     "x": 100,
+     "y": 1100,
+     "rows": 1,
+     "cols": 5,
+     "spacingX": 170,
+     "scale": 0.45,
+     "facing": "right",
+     "expression": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -14,
+     "onWord": "poor."
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -14,
+     "onWord": "officials."
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "everyone"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "floods",
+   "narration": "So much gold floods the city that it loses its value.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.15,
+     "text": "VALUE OF GOLD|CAIRO, 1324",
+     "fireOnWord": "loses"
+    }
+   ],
+   "characters": [
+    {
+     "who": "merchant",
+     "x": 860,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "loses"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "floods"
+    },
+    {
+     "sfx": "comedic-slide",
+     "gainDb": -12,
+     "onWord": "loses"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "years",
+   "narration": "For years, gold in Cairo is worth less.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.15,
+     "text": "VALUE OF GOLD|CAIRO, 1324",
+     "fireAt": 0
+    }
+   ],
+   "characters": [
+    {
+     "who": "merchant",
+     "x": 860,
+     "y": 1300,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "onWord": "less."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "~12 YEARS",
+    "sub": "said al-Umari",
+    "onWord": "years,",
+    "y": 1560
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "years,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "crashed",
+   "narration": "One man's generosity crashed a market.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "crashed"
+   },
+   "objects": [
+    {
+     "kind": "goldpile",
+     "x": 540,
+     "y": 1340,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "musa",
+     "x": 540,
+     "y": 1250,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "crashed"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "CRASHED",
+    "onWord": "crashed",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "crashed"
+    },
+    {
+     "sfx": "record-scratch",
+     "gainDb": -16,
+     "onWord": "crashed"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "borrow",
+   "narration": "On the way home, he borrowed gold back from Cairo's lenders, at huge interest.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "pyramids",
+     "x": 540,
+     "y": 1150,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "musa",
+     "x": 320,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "sly",
+       "pose": "shrug",
+       "onWord": "borrowed"
+      }
+     ]
+    },
+    {
+     "who": "lender",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "sly",
+     "react": [
+      {
+       "expression": "smug",
+       "pose": "point",
+       "onWord": "interest."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ON THE WAY HOME",
+     "title": "BORROWED AT HIGH INTEREST",
+     "onWord": "borrowed",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -16,
+     "onWord": "back"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "interest."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "seen",
+   "narration": "But the world had seen Mali.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     300,
+     900
+    ]
+   },
+   "map": {
+    "land": [
+     {
+      "d": "M 60 700 Q 300 560 620 600 Q 760 560 820 640 Q 880 760 900 900 Q 860 1100 760 1240 Q 640 1500 560 1760 Q 460 1700 420 1500 Q 380 1300 260 1200 Q 100 1120 60 980 Z",
+      "fill": "#E2C27A",
+      "label": "AFRICA",
+      "labelAt": [
+       560,
+       1300
+      ]
+     },
+     {
+      "d": "M 900 640 Q 980 600 1080 620 L 1080 900 Q 1000 880 940 800 Q 900 720 900 640 Z",
+      "fill": "#D9B48A",
+      "label": "ARABIA",
+      "labelAt": [
+       1000,
+       760
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "x": 260,
+      "y": 900,
+      "label": "MALI",
+      "color": "#D7372B"
+     }
+    ]
+   },
+   "objects": [
+    {
+     "kind": "goldpile",
+     "x": 300,
+     "y": 1020,
+     "scale": 0.5,
+     "onWord": "Mali."
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "world"
+    },
+    {
+     "sfx": "coins",
+     "gainDb": -12,
+     "onWord": "Mali."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "atlas",
+   "narration": "Fifty years later, a European map drew him on his throne, holding a golden nugget.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "musaorb",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.4,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "hold",
+       "onWord": "golden"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "CATALAN ATLAS · 1375",
+     "title": "THE KING OF GOLD",
+     "onWord": "European",
+     "hold": 2.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "map"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "golden"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "end",
+   "narration": "A king so rich... he broke an economy just by giving.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "goldpile",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "musa",
+     "x": 460,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "giving."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "JUST BY GIVING",
+    "onWord": "giving.",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "coins",
+     "gainDb": -12,
+     "onWord": "giving."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

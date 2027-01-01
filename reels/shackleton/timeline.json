@@ -1,0 +1,2409 @@
+{
+  "id": "shackleton",
+  "fps": 30,
+  "duration": 54.6,
+  "words": [
+    {
+      "text": "1915.",
+      "start": 0.144,
+      "end": 1.067
+    },
+    {
+      "text": "Antarctica.",
+      "start": 2.161,
+      "end": 3.036
+    },
+    {
+      "text": "Ernest",
+      "start": 3.407,
+      "end": 4.013
+    },
+    {
+      "text": "Shackleton's",
+      "start": 4.022,
+      "end": 4.859
+    },
+    {
+      "text": "ship,",
+      "start": 4.868,
+      "end": 5.128
+    },
+    {
+      "text": "the",
+      "start": 5.253,
+      "end": 5.397
+    },
+    {
+      "text": "Endurance,",
+      "start": 5.407,
+      "end": 6.253
+    },
+    {
+      "text": "is",
+      "start": 6.376,
+      "end": 6.587
+    },
+    {
+      "text": "trapped",
+      "start": 6.607,
+      "end": 7.136
+    },
+    {
+      "text": "in",
+      "start": 7.145,
+      "end": 7.289
+    },
+    {
+      "text": "the",
+      "start": 7.299,
+      "end": 7.511
+    },
+    {
+      "text": "ice.",
+      "start": 7.53,
+      "end": 7.899
+    },
+    {
+      "text": "For",
+      "start": 7.957,
+      "end": 8.178
+    },
+    {
+      "text": "months,",
+      "start": 8.188,
+      "end": 8.87
+    },
+    {
+      "text": "the",
+      "start": 8.88,
+      "end": 9.101
+    },
+    {
+      "text": "ice",
+      "start": 9.111,
+      "end": 9.418
+    },
+    {
+      "text": "squeezes",
+      "start": 9.418,
+      "end": 10.562
+    },
+    {
+      "text": "her...",
+      "start": 10.572,
+      "end": 10.678
+    },
+    {
+      "text": "until",
+      "start": 11.034,
+      "end": 11.486
+    },
+    {
+      "text": "she",
+      "start": 11.495,
+      "end": 11.639
+    },
+    {
+      "text": "cracks,",
+      "start": 11.726,
+      "end": 12.389
+    },
+    {
+      "text": "and",
+      "start": 12.474,
+      "end": 12.741
+    },
+    {
+      "text": "sinks.",
+      "start": 12.741,
+      "end": 13.424
+    },
+    {
+      "text": "Twenty-eight",
+      "start": 13.865,
+      "end": 14.712
+    },
+    {
+      "text": "men.",
+      "start": 14.712,
+      "end": 15.311
+    },
+    {
+      "text": "No",
+      "start": 15.416,
+      "end": 15.638
+    },
+    {
+      "text": "ship.",
+      "start": 15.647,
+      "end": 16.303
+    },
+    {
+      "text": "No",
+      "start": 16.332,
+      "end": 16.562
+    },
+    {
+      "text": "radio.",
+      "start": 16.562,
+      "end": 17.111
+    },
+    {
+      "text": "No",
+      "start": 17.435,
+      "end": 17.656
+    },
+    {
+      "text": "one",
+      "start": 17.665,
+      "end": 17.973
+    },
+    {
+      "text": "knows",
+      "start": 17.973,
+      "end": 18.502
+    },
+    {
+      "text": "where",
+      "start": 18.512,
+      "end": 18.733
+    },
+    {
+      "text": "they",
+      "start": 18.742,
+      "end": 19.012
+    },
+    {
+      "text": "are.",
+      "start": 19.05,
+      "end": 19.088
+    },
+    {
+      "text": "They",
+      "start": 19.333,
+      "end": 19.563
+    },
+    {
+      "text": "drag",
+      "start": 19.563,
+      "end": 20.092
+    },
+    {
+      "text": "their",
+      "start": 20.102,
+      "end": 20.323
+    },
+    {
+      "text": "lifeboats",
+      "start": 20.333,
+      "end": 21.063
+    },
+    {
+      "text": "across",
+      "start": 21.102,
+      "end": 21.4
+    },
+    {
+      "text": "the",
+      "start": 21.41,
+      "end": 21.563
+    },
+    {
+      "text": "ice,",
+      "start": 21.563,
+      "end": 22.015
+    },
+    {
+      "text": "then",
+      "start": 22.025,
+      "end": 22.246
+    },
+    {
+      "text": "row",
+      "start": 22.256,
+      "end": 22.708
+    },
+    {
+      "text": "to",
+      "start": 22.717,
+      "end": 22.862
+    },
+    {
+      "text": "a",
+      "start": 22.871,
+      "end": 23.015
+    },
+    {
+      "text": "tiny",
+      "start": 23.025,
+      "end": 23.467
+    },
+    {
+      "text": "island",
+      "start": 23.563,
+      "end": 24.092
+    },
+    {
+      "text": "of",
+      "start": 24.102,
+      "end": 24.323
+    },
+    {
+      "text": "rock.",
+      "start": 24.333,
+      "end": 24.592
+    },
+    {
+      "text": "But",
+      "start": 24.793,
+      "end": 25.091
+    },
+    {
+      "text": "nobody",
+      "start": 25.101,
+      "end": 25.591
+    },
+    {
+      "text": "will",
+      "start": 25.639,
+      "end": 25.793
+    },
+    {
+      "text": "ever",
+      "start": 25.887,
+      "end": 26.258
+    },
+    {
+      "text": "search",
+      "start": 26.267,
+      "end": 26.873
+    },
+    {
+      "text": "there.",
+      "start": 26.883,
+      "end": 26.931
+    },
+    {
+      "text": "So",
+      "start": 27.347,
+      "end": 27.568
+    },
+    {
+      "text": "Shackleton",
+      "start": 27.578,
+      "end": 28.414
+    },
+    {
+      "text": "takes",
+      "start": 28.424,
+      "end": 28.674
+    },
+    {
+      "text": "five",
+      "start": 28.732,
+      "end": 29.116
+    },
+    {
+      "text": "men,",
+      "start": 29.116,
+      "end": 29.337
+    },
+    {
+      "text": "and",
+      "start": 29.655,
+      "end": 29.886
+    },
+    {
+      "text": "sails",
+      "start": 29.886,
+      "end": 30.414
+    },
+    {
+      "text": "a",
+      "start": 30.424,
+      "end": 30.568
+    },
+    {
+      "text": "small",
+      "start": 30.578,
+      "end": 30.991
+    },
+    {
+      "text": "open",
+      "start": 31.039,
+      "end": 31.482
+    },
+    {
+      "text": "boat",
+      "start": 31.501,
+      "end": 31.799
+    },
+    {
+      "text": "eight",
+      "start": 31.799,
+      "end": 32.157
+    },
+    {
+      "text": "hundred",
+      "start": 32.193,
+      "end": 32.776
+    },
+    {
+      "text": "miles,",
+      "start": 32.827,
+      "end": 33.519
+    },
+    {
+      "text": "across",
+      "start": 33.519,
+      "end": 34.029
+    },
+    {
+      "text": "the",
+      "start": 34.058,
+      "end": 34.279
+    },
+    {
+      "text": "wildest",
+      "start": 34.288,
+      "end": 34.981
+    },
+    {
+      "text": "sea",
+      "start": 34.981,
+      "end": 35.356
+    },
+    {
+      "text": "on",
+      "start": 35.365,
+      "end": 35.596
+    },
+    {
+      "text": "Earth.",
+      "start": 35.596,
+      "end": 36.08
+    },
+    {
+      "text": "Sixteen",
+      "start": 36.089,
+      "end": 36.878
+    },
+    {
+      "text": "days",
+      "start": 36.936,
+      "end": 37.349
+    },
+    {
+      "text": "of",
+      "start": 37.397,
+      "end": 37.657
+    },
+    {
+      "text": "storms.",
+      "start": 37.705,
+      "end": 38.349
+    },
+    {
+      "text": "Then",
+      "start": 38.732,
+      "end": 39.03
+    },
+    {
+      "text": "they",
+      "start": 39.039,
+      "end": 39.164
+    },
+    {
+      "text": "cross",
+      "start": 39.193,
+      "end": 39.568
+    },
+    {
+      "text": "frozen",
+      "start": 39.578,
+      "end": 40.193
+    },
+    {
+      "text": "mountains",
+      "start": 40.193,
+      "end": 40.722
+    },
+    {
+      "text": "on",
+      "start": 40.732,
+      "end": 40.818
+    },
+    {
+      "text": "foot,",
+      "start": 40.962,
+      "end": 41.232
+    },
+    {
+      "text": "to",
+      "start": 41.318,
+      "end": 41.427
+    },
+    {
+      "text": "a",
+      "start": 41.437,
+      "end": 41.658
+    },
+    {
+      "text": "whaling",
+      "start": 41.667,
+      "end": 42.312
+    },
+    {
+      "text": "station.",
+      "start": 42.36,
+      "end": 42.523
+    },
+    {
+      "text": "It",
+      "start": 42.95,
+      "end": 43.162
+    },
+    {
+      "text": "takes",
+      "start": 43.181,
+      "end": 43.527
+    },
+    {
+      "text": "four",
+      "start": 43.719,
+      "end": 44.017
+    },
+    {
+      "text": "tries",
+      "start": 44.027,
+      "end": 44.633
+    },
+    {
+      "text": "to",
+      "start": 44.642,
+      "end": 44.787
+    },
+    {
+      "text": "get",
+      "start": 44.796,
+      "end": 44.835
+    },
+    {
+      "text": "back",
+      "start": 44.95,
+      "end": 45.094
+    },
+    {
+      "text": "to",
+      "start": 45.104,
+      "end": 45.325
+    },
+    {
+      "text": "the",
+      "start": 45.335,
+      "end": 45.565
+    },
+    {
+      "text": "island.",
+      "start": 45.565,
+      "end": 45.825
+    },
+    {
+      "text": "Shackleton",
+      "start": 46.148,
+      "end": 46.908
+    },
+    {
+      "text": "shouts:",
+      "start": 46.917,
+      "end": 47.446
+    },
+    {
+      "text": "are",
+      "start": 47.456,
+      "end": 47.6
+    },
+    {
+      "text": "you",
+      "start": 47.61,
+      "end": 47.908
+    },
+    {
+      "text": "all",
+      "start": 47.917,
+      "end": 48.215
+    },
+    {
+      "text": "well?",
+      "start": 48.225,
+      "end": 48.369
+    },
+    {
+      "text": "And",
+      "start": 48.57,
+      "end": 48.772
+    },
+    {
+      "text": "they",
+      "start": 48.801,
+      "end": 48.936
+    },
+    {
+      "text": "answer:",
+      "start": 48.955,
+      "end": 49.349
+    },
+    {
+      "text": "all",
+      "start": 49.444,
+      "end": 49.819
+    },
+    {
+      "text": "safe,",
+      "start": 49.829,
+      "end": 50.262
+    },
+    {
+      "text": "all",
+      "start": 50.368,
+      "end": 50.897
+    },
+    {
+      "text": "well.",
+      "start": 50.907,
+      "end": 51.003
+    },
+    {
+      "text": "Not",
+      "start": 51.326,
+      "end": 51.576
+    },
+    {
+      "text": "one",
+      "start": 51.864,
+      "end": 52.47
+    },
+    {
+      "text": "man",
+      "start": 52.48,
+      "end": 52.768
+    },
+    {
+      "text": "was",
+      "start": 52.788,
+      "end": 53.047
+    },
+    {
+      "text": "lost.",
+      "start": 53.095,
+      "end": 53.701
+    }
+  ],
+  "keywords": [
+    "1915.",
+    "trapped",
+    "cracks,",
+    "sinks.",
+    "Twenty-eight",
+    "radio.",
+    "nobody",
+    "eight",
+    "hundred",
+    "miles,",
+    "Sixteen",
+    "storms.",
+    "four",
+    "well?",
+    "safe,",
+    "lost."
+  ],
+  "keywordsAlt": [
+    "Shackleton's",
+    "Endurance,",
+    "Shackleton",
+    "five",
+    "mountains",
+    "whaling",
+    "island."
+  ],
+  "cast": {
+    "shackleton": {
+      "name": "Ernest Shackleton",
+      "role": "EXPEDITION LEADER",
+      "skin": "#EAC7A4",
+      "outfit": "#5A5248",
+      "outfitDark": "#3E3830",
+      "trim": "#C9A23A",
+      "eyeColor": "#4A5A6A",
+      "headgear": "ushanka",
+      "headgearColor": "#3E3830",
+      "hair": "short",
+      "hairColor": "#3A2A1E",
+      "beard": "stubble",
+      "height": 1.05
+    },
+    "crew": {
+      "name": "Crewman",
+      "skin": "#F0CFAE",
+      "outfit": "#7A5A3A",
+      "outfitDark": "#5A4028",
+      "trim": "#C8323A",
+      "eyeColor": "#2B2B33",
+      "headgear": "hood",
+      "headgearColor": "#8A7A5A",
+      "beard": "long",
+      "hair": "short",
+      "hairColor": "#8A5A3A",
+      "height": 1
+    },
+    "crew2": {
+      "name": "Crewman",
+      "skin": "#E8C29A",
+      "outfit": "#4A5A6A",
+      "outfitDark": "#34404C",
+      "trim": "#E8DCC0",
+      "eyeColor": "#2B2B33",
+      "headgear": "ushanka",
+      "headgearColor": "#5A5248",
+      "beard": "short",
+      "hair": "short",
+      "hairColor": "#2A2420",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "1915. Antarctica.",
+      "background": {
+        "kind": "snow",
+        "color": "day"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "endurance",
+          "x": 540,
+          "y": 1360,
+          "scale": 1
+        },
+        {
+          "kind": "ice",
+          "x": 540,
+          "y": 1440,
+          "scale": 1,
+          "behind": false
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "1915 · WEDDELL SEA",
+          "title": "ANTARCTICA",
+          "onWord": "1915.",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -14,
+          "at": 0
+        }
+      ],
+      "delivery": "weighty",
+      "start": 0,
+      "end": 3.287,
+      "words": [
+        {
+          "text": "1915.",
+          "start": 0.144,
+          "end": 1.067
+        },
+        {
+          "text": "Antarctica.",
+          "start": 2.161,
+          "end": 3.036
+        }
+      ],
+      "t": {
+        "label:0": 0.144
+      }
+    },
+    {
+      "id": "trapped",
+      "narration": "Ernest Shackleton's ship, the Endurance, is trapped in the ice.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "color": "day"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "endurance",
+          "x": 700,
+          "y": 1300,
+          "scale": 0.8
+        },
+        {
+          "kind": "ice",
+          "x": 540,
+          "y": 1440,
+          "scale": 1,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "shackleton",
+          "x": 280,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "skeptical",
+              "pop": false,
+              "onWord": "trapped"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "THE BOSS",
+          "title": "ERNEST SHACKLETON",
+          "onWord": "Ernest",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "hull-creak",
+          "gainDb": -14,
+          "onWord": "trapped"
+        }
+      ],
+      "delivery": "normal",
+      "start": 3.287,
+      "end": 7.837,
+      "words": [
+        {
+          "text": "Ernest",
+          "start": 3.407,
+          "end": 4.013
+        },
+        {
+          "text": "Shackleton's",
+          "start": 4.022,
+          "end": 4.859
+        },
+        {
+          "text": "ship,",
+          "start": 4.868,
+          "end": 5.128
+        },
+        {
+          "text": "the",
+          "start": 5.253,
+          "end": 5.397
+        },
+        {
+          "text": "Endurance,",
+          "start": 5.407,
+          "end": 6.253
+        },
+        {
+          "text": "is",
+          "start": 6.376,
+          "end": 6.587
+        },
+        {
+          "text": "trapped",
+          "start": 6.607,
+          "end": 7.136
+        },
+        {
+          "text": "in",
+          "start": 7.145,
+          "end": 7.289
+        },
+        {
+          "text": "the",
+          "start": 7.299,
+          "end": 7.511
+        },
+        {
+          "text": "ice.",
+          "start": 7.53,
+          "end": 7.899
+        }
+      ],
+      "t": {
+        "label:0": 3.407,
+        "react:0:0": 6.607
+      }
+    },
+    {
+      "id": "crush",
+      "narration": "For months, the ice squeezes her... until she cracks, and sinks.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "color": "day"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1100
+        ],
+        "shakeOnWord": "cracks,"
+      },
+      "objects": [
+        {
+          "kind": "endurance",
+          "x": 540,
+          "y": 1340,
+          "scale": 1.05,
+          "fireOnWord": "cracks,",
+          "sinkAfter": 0.9
+        },
+        {
+          "kind": "ice",
+          "x": 540,
+          "y": 1440,
+          "scale": 1,
+          "behind": false,
+          "fireOnWord": "squeezes"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "ice-crack",
+          "gainDb": -10,
+          "onWord": "squeezes"
+        },
+        {
+          "sfx": "ice-crack",
+          "gainDb": -6,
+          "onWord": "cracks,"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -12,
+          "onWord": "sinks."
+        },
+        {
+          "sfx": "water-splash",
+          "gainDb": -12,
+          "onWord": "sinks."
+        }
+      ],
+      "delivery": "tense",
+      "start": 7.837,
+      "end": 13.745000000000001,
+      "words": [
+        {
+          "text": "For",
+          "start": 7.957,
+          "end": 8.178
+        },
+        {
+          "text": "months,",
+          "start": 8.188,
+          "end": 8.87
+        },
+        {
+          "text": "the",
+          "start": 8.88,
+          "end": 9.101
+        },
+        {
+          "text": "ice",
+          "start": 9.111,
+          "end": 9.418
+        },
+        {
+          "text": "squeezes",
+          "start": 9.418,
+          "end": 10.562
+        },
+        {
+          "text": "her...",
+          "start": 10.572,
+          "end": 10.678
+        },
+        {
+          "text": "until",
+          "start": 11.034,
+          "end": 11.486
+        },
+        {
+          "text": "she",
+          "start": 11.495,
+          "end": 11.639
+        },
+        {
+          "text": "cracks,",
+          "start": 11.726,
+          "end": 12.389
+        },
+        {
+          "text": "and",
+          "start": 12.474,
+          "end": 12.741
+        },
+        {
+          "text": "sinks.",
+          "start": 12.741,
+          "end": 13.424
+        }
+      ],
+      "t": {
+        "fire:0": 11.726,
+        "fire:1": 9.418,
+        "shake": 11.726
+      }
+    },
+    {
+      "id": "stranded",
+      "narration": "Twenty-eight men. No ship. No radio. No one knows where they are.",
+      "transition": "ink",
+      "background": {
+        "kind": "snow",
+        "color": "blizzard"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "crowds": [
+        {
+          "who": "crew2",
+          "x": 140,
+          "y": 1150,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 200,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "scared"
+        }
+      ],
+      "characters": [
+        {
+          "who": "crew",
+          "x": 360,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "radio."
+            }
+          ]
+        },
+        {
+          "who": "shackleton",
+          "x": 720,
+          "y": 1300,
+          "scale": 1.15,
+          "facing": "left",
+          "expression": "determined",
+          "react": [
+            {
+              "expression": "sad",
+              "pop": false,
+              "onWord": "knows"
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "28 MEN",
+        "sub": "alone on the ice",
+        "onWord": "Twenty-eight",
+        "y": 540
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "Twenty-eight"
+        },
+        {
+          "sfx": "wind",
+          "gainDb": -12,
+          "onWord": "ship."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 13.745000000000001,
+      "end": 19.212999999999997,
+      "words": [
+        {
+          "text": "Twenty-eight",
+          "start": 13.865,
+          "end": 14.712
+        },
+        {
+          "text": "men.",
+          "start": 14.712,
+          "end": 15.311
+        },
+        {
+          "text": "No",
+          "start": 15.416,
+          "end": 15.638
+        },
+        {
+          "text": "ship.",
+          "start": 15.647,
+          "end": 16.303
+        },
+        {
+          "text": "No",
+          "start": 16.332,
+          "end": 16.562
+        },
+        {
+          "text": "radio.",
+          "start": 16.562,
+          "end": 17.111
+        },
+        {
+          "text": "No",
+          "start": 17.435,
+          "end": 17.656
+        },
+        {
+          "text": "one",
+          "start": 17.665,
+          "end": 17.973
+        },
+        {
+          "text": "knows",
+          "start": 17.973,
+          "end": 18.502
+        },
+        {
+          "text": "where",
+          "start": 18.512,
+          "end": 18.733
+        },
+        {
+          "text": "they",
+          "start": 18.742,
+          "end": 19.012
+        },
+        {
+          "text": "are.",
+          "start": 19.05,
+          "end": 19.088
+        }
+      ],
+      "t": {
+        "stamp": 13.865,
+        "react:0:0": 16.562,
+        "react:1:0": 17.973
+      }
+    },
+    {
+      "id": "drag",
+      "narration": "They drag their lifeboats across the ice, then row to a tiny island of rock.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "color": "day"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "lifeboat",
+          "x": 600,
+          "y": 1330,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "crew",
+          "x": 300,
+          "y": 1300,
+          "scale": 1,
+          "facing": "right",
+          "expression": "exhausted",
+          "walk": true,
+          "sweat": true
+        },
+        {
+          "who": "crew2",
+          "x": 870,
+          "y": 1300,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "exhausted",
+          "walk": true,
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "row"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "gainDb": -14,
+          "onWord": "drag"
+        },
+        {
+          "sfx": "water-splash",
+          "gainDb": -16,
+          "onWord": "row"
+        }
+      ],
+      "delivery": "normal",
+      "start": 19.212999999999997,
+      "end": 24.673,
+      "words": [
+        {
+          "text": "They",
+          "start": 19.333,
+          "end": 19.563
+        },
+        {
+          "text": "drag",
+          "start": 19.563,
+          "end": 20.092
+        },
+        {
+          "text": "their",
+          "start": 20.102,
+          "end": 20.323
+        },
+        {
+          "text": "lifeboats",
+          "start": 20.333,
+          "end": 21.063
+        },
+        {
+          "text": "across",
+          "start": 21.102,
+          "end": 21.4
+        },
+        {
+          "text": "the",
+          "start": 21.41,
+          "end": 21.563
+        },
+        {
+          "text": "ice,",
+          "start": 21.563,
+          "end": 22.015
+        },
+        {
+          "text": "then",
+          "start": 22.025,
+          "end": 22.246
+        },
+        {
+          "text": "row",
+          "start": 22.256,
+          "end": 22.708
+        },
+        {
+          "text": "to",
+          "start": 22.717,
+          "end": 22.862
+        },
+        {
+          "text": "a",
+          "start": 22.871,
+          "end": 23.015
+        },
+        {
+          "text": "tiny",
+          "start": 23.025,
+          "end": 23.467
+        },
+        {
+          "text": "island",
+          "start": 23.563,
+          "end": 24.092
+        },
+        {
+          "text": "of",
+          "start": 24.102,
+          "end": 24.323
+        },
+        {
+          "text": "rock.",
+          "start": 24.333,
+          "end": 24.592
+        }
+      ],
+      "t": {
+        "react:1:0": 22.256
+      }
+    },
+    {
+      "id": "nobody",
+      "narration": "But nobody will ever search there.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1330,
+          "scale": 0.75
+        }
+      ],
+      "characters": [
+        {
+          "who": "crew2",
+          "x": 540,
+          "y": 1300,
+          "scale": 0.8,
+          "facing": "right",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "grief",
+              "pop": false,
+              "onWord": "search"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "ELEPHANT ISLAND",
+          "title": "NO ONE WILL COME",
+          "onWord": "nobody",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -12,
+          "onWord": "nobody"
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "search"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 24.673,
+      "end": 27.227,
+      "words": [
+        {
+          "text": "But",
+          "start": 24.793,
+          "end": 25.091
+        },
+        {
+          "text": "nobody",
+          "start": 25.101,
+          "end": 25.591
+        },
+        {
+          "text": "will",
+          "start": 25.639,
+          "end": 25.793
+        },
+        {
+          "text": "ever",
+          "start": 25.887,
+          "end": 26.258
+        },
+        {
+          "text": "search",
+          "start": 26.267,
+          "end": 26.873
+        },
+        {
+          "text": "there.",
+          "start": 26.883,
+          "end": 26.931
+        }
+      ],
+      "t": {
+        "label:0": 25.101,
+        "react:0:0": 26.267
+      }
+    },
+    {
+      "id": "boat",
+      "narration": "So Shackleton takes five men, and sails a small open boat eight hundred miles, across the wildest sea on Earth.",
+      "transition": "ink",
+      "background": {
+        "kind": "parchment"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "map": {
+        "land": [
+          {
+            "d": "M 0 1500 Q 120 1300 260 1240 Q 360 1220 420 1300 Q 380 1420 300 1520 Q 200 1700 0 1760 Z",
+            "fill": "#EEF5FA",
+            "label": "ANTARCTICA",
+            "labelAt": [
+              170,
+              1600
+            ]
+          },
+          {
+            "d": "M 300 980 Q 330 960 360 975 Q 370 1000 340 1010 Q 310 1010 300 980 Z",
+            "fill": "#D9C7A8",
+            "label": "ELEPHANT IS.",
+            "labelAt": [
+              200,
+              940
+            ]
+          },
+          {
+            "d": "M 820 560 Q 880 530 960 560 Q 990 590 940 610 Q 870 620 820 560 Z",
+            "fill": "#D9C7A8",
+            "label": "SOUTH GEORGIA",
+            "labelAt": [
+              700,
+              500
+            ]
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                340,
+                990
+              ],
+              [
+                520,
+                850
+              ],
+              [
+                700,
+                700
+              ],
+              [
+                860,
+                590
+              ]
+            ],
+            "onWord": "sails",
+            "duration": 3
+          }
+        ],
+        "markers": [
+          {
+            "x": 340,
+            "y": 990,
+            "label": "22 WAIT",
+            "onWord": "five",
+            "color": "#D7372B"
+          },
+          {
+            "x": 880,
+            "y": 585,
+            "label": "HELP",
+            "onWord": "Earth.",
+            "color": "#2E7A4A"
+          }
+        ]
+      },
+      "objects": [
+        {
+          "kind": "lifeboat",
+          "x": 640,
+          "y": 880,
+          "scale": 0.45,
+          "variant": "storm",
+          "onWord": "boat",
+          "enter": "pop"
+        }
+      ],
+      "stamp": {
+        "text": "800 MILES",
+        "sub": "in an open boat",
+        "onWord": "hundred",
+        "y": 1660
+      },
+      "sfx": [
+        {
+          "sfx": "swoosh-ink",
+          "gainDb": -14,
+          "onWord": "sails"
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "hundred"
+        }
+      ],
+      "delivery": "tense",
+      "start": 27.227,
+      "end": 35.969,
+      "words": [
+        {
+          "text": "So",
+          "start": 27.347,
+          "end": 27.568
+        },
+        {
+          "text": "Shackleton",
+          "start": 27.578,
+          "end": 28.414
+        },
+        {
+          "text": "takes",
+          "start": 28.424,
+          "end": 28.674
+        },
+        {
+          "text": "five",
+          "start": 28.732,
+          "end": 29.116
+        },
+        {
+          "text": "men,",
+          "start": 29.116,
+          "end": 29.337
+        },
+        {
+          "text": "and",
+          "start": 29.655,
+          "end": 29.886
+        },
+        {
+          "text": "sails",
+          "start": 29.886,
+          "end": 30.414
+        },
+        {
+          "text": "a",
+          "start": 30.424,
+          "end": 30.568
+        },
+        {
+          "text": "small",
+          "start": 30.578,
+          "end": 30.991
+        },
+        {
+          "text": "open",
+          "start": 31.039,
+          "end": 31.482
+        },
+        {
+          "text": "boat",
+          "start": 31.501,
+          "end": 31.799
+        },
+        {
+          "text": "eight",
+          "start": 31.799,
+          "end": 32.157
+        },
+        {
+          "text": "hundred",
+          "start": 32.193,
+          "end": 32.776
+        },
+        {
+          "text": "miles,",
+          "start": 32.827,
+          "end": 33.519
+        },
+        {
+          "text": "across",
+          "start": 33.519,
+          "end": 34.029
+        },
+        {
+          "text": "the",
+          "start": 34.058,
+          "end": 34.279
+        },
+        {
+          "text": "wildest",
+          "start": 34.288,
+          "end": 34.981
+        },
+        {
+          "text": "sea",
+          "start": 34.981,
+          "end": 35.356
+        },
+        {
+          "text": "on",
+          "start": 35.365,
+          "end": 35.596
+        },
+        {
+          "text": "Earth.",
+          "start": 35.596,
+          "end": 36.08
+        }
+      ],
+      "t": {
+        "stamp": 32.193,
+        "route:0": 29.886,
+        "marker:0": 28.732,
+        "marker:1": 35.596,
+        "obj:0": 31.501
+      }
+    },
+    {
+      "id": "storm",
+      "narration": "Sixteen days of storms.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea",
+        "color": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "shakeOnWord": "storms."
+      },
+      "objects": [
+        {
+          "kind": "wave",
+          "x": 820,
+          "y": 1450,
+          "scale": 1.2
+        },
+        {
+          "kind": "lifeboat",
+          "x": 430,
+          "y": 1350,
+          "scale": 1.1,
+          "variant": "storm"
+        },
+        {
+          "kind": "wave",
+          "x": 200,
+          "y": 1520,
+          "scale": 0.9,
+          "behind": false
+        }
+      ],
+      "stamp": {
+        "text": "16 DAYS",
+        "sub": "of storms",
+        "onWord": "Sixteen",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -8,
+          "onWord": "Sixteen"
+        },
+        {
+          "sfx": "water-splash",
+          "gainDb": -10,
+          "onWord": "days"
+        },
+        {
+          "sfx": "thunder",
+          "gainDb": -12,
+          "onWord": "storms."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 35.969,
+      "end": 38.612,
+      "words": [
+        {
+          "text": "Sixteen",
+          "start": 36.089,
+          "end": 36.878
+        },
+        {
+          "text": "days",
+          "start": 36.936,
+          "end": 37.349
+        },
+        {
+          "text": "of",
+          "start": 37.397,
+          "end": 37.657
+        },
+        {
+          "text": "storms.",
+          "start": 37.705,
+          "end": 38.349
+        }
+      ],
+      "t": {
+        "stamp": 36.089,
+        "shake": 37.705
+      }
+    },
+    {
+      "id": "mountains",
+      "narration": "Then they cross frozen mountains on foot, to a whaling station.",
+      "transition": "ink",
+      "background": {
+        "kind": "snow",
+        "color": "day"
+      },
+      "camera": {
+        "move": "pan-right",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "mountains",
+          "x": 540,
+          "y": 1300,
+          "scale": 1
+        },
+        {
+          "kind": "cabin",
+          "x": 880,
+          "y": 1310,
+          "scale": 0.7,
+          "onWord": "whaling",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "shackleton",
+          "x": 260,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "exhausted",
+          "walk": true,
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "whaling"
+            }
+          ]
+        },
+        {
+          "who": "crew",
+          "x": 470,
+          "y": 1300,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "exhausted",
+          "walk": true,
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "station."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "36 HOURS",
+          "title": "ACROSS SOUTH GEORGIA",
+          "onWord": "mountains",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -14,
+          "onWord": "cross"
+        },
+        {
+          "sfx": "footstep",
+          "gainDb": -14,
+          "onWord": "foot,"
+        },
+        {
+          "sfx": "ding",
+          "gainDb": -16,
+          "onWord": "station."
+        }
+      ],
+      "delivery": "normal",
+      "start": 38.612,
+      "end": 42.830000000000005,
+      "words": [
+        {
+          "text": "Then",
+          "start": 38.732,
+          "end": 39.03
+        },
+        {
+          "text": "they",
+          "start": 39.039,
+          "end": 39.164
+        },
+        {
+          "text": "cross",
+          "start": 39.193,
+          "end": 39.568
+        },
+        {
+          "text": "frozen",
+          "start": 39.578,
+          "end": 40.193
+        },
+        {
+          "text": "mountains",
+          "start": 40.193,
+          "end": 40.722
+        },
+        {
+          "text": "on",
+          "start": 40.732,
+          "end": 40.818
+        },
+        {
+          "text": "foot,",
+          "start": 40.962,
+          "end": 41.232
+        },
+        {
+          "text": "to",
+          "start": 41.318,
+          "end": 41.427
+        },
+        {
+          "text": "a",
+          "start": 41.437,
+          "end": 41.658
+        },
+        {
+          "text": "whaling",
+          "start": 41.667,
+          "end": 42.312
+        },
+        {
+          "text": "station.",
+          "start": 42.36,
+          "end": 42.523
+        }
+      ],
+      "t": {
+        "label:0": 40.193,
+        "react:0:0": 41.667,
+        "react:1:0": 42.36,
+        "obj:1": 41.667
+      }
+    },
+    {
+      "id": "tries",
+      "narration": "It takes four tries to get back to the island.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "ship",
+          "x": 200,
+          "y": 1300,
+          "scale": 0.8,
+          "drift": 40,
+          "bob": true
+        },
+        {
+          "kind": "ice",
+          "x": 540,
+          "y": 1460,
+          "scale": 0.7,
+          "behind": false
+        }
+      ],
+      "stamp": {
+        "text": "TRY #4",
+        "sub": "August 1916",
+        "onWord": "four",
+        "y": 560
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -10,
+          "onWord": "four"
+        },
+        {
+          "sfx": "blip",
+          "gainDb": -16,
+          "onWord": "tries"
+        }
+      ],
+      "delivery": "normal",
+      "start": 42.830000000000005,
+      "end": 46.028000000000006,
+      "words": [
+        {
+          "text": "It",
+          "start": 42.95,
+          "end": 43.162
+        },
+        {
+          "text": "takes",
+          "start": 43.181,
+          "end": 43.527
+        },
+        {
+          "text": "four",
+          "start": 43.719,
+          "end": 44.017
+        },
+        {
+          "text": "tries",
+          "start": 44.027,
+          "end": 44.633
+        },
+        {
+          "text": "to",
+          "start": 44.642,
+          "end": 44.787
+        },
+        {
+          "text": "get",
+          "start": 44.796,
+          "end": 44.835
+        },
+        {
+          "text": "back",
+          "start": 44.95,
+          "end": 45.094
+        },
+        {
+          "text": "to",
+          "start": 45.104,
+          "end": 45.325
+        },
+        {
+          "text": "the",
+          "start": 45.335,
+          "end": 45.565
+        },
+        {
+          "text": "island.",
+          "start": 45.565,
+          "end": 45.825
+        }
+      ],
+      "t": {
+        "stamp": 43.719
+      }
+    },
+    {
+      "id": "shouts",
+      "narration": "Shackleton shouts: are you all well?",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "lifeboat",
+          "x": 540,
+          "y": 1480,
+          "scale": 1.5,
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "shackleton",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "scared",
+          "talking": true,
+          "sweat": true,
+          "react": [
+            {
+              "expression": "hopeful",
+              "pop": false,
+              "onWord": "well?"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -10,
+          "onWord": "shouts:"
+        }
+      ],
+      "delivery": "tense",
+      "start": 46.028000000000006,
+      "end": 48.45,
+      "words": [
+        {
+          "text": "Shackleton",
+          "start": 46.148,
+          "end": 46.908
+        },
+        {
+          "text": "shouts:",
+          "start": 46.917,
+          "end": 47.446
+        },
+        {
+          "text": "are",
+          "start": 47.456,
+          "end": 47.6
+        },
+        {
+          "text": "you",
+          "start": 47.61,
+          "end": 47.908
+        },
+        {
+          "text": "all",
+          "start": 47.917,
+          "end": 48.215
+        },
+        {
+          "text": "well?",
+          "start": 48.225,
+          "end": 48.369
+        }
+      ],
+      "t": {
+        "react:0:0": 48.225
+      }
+    },
+    {
+      "id": "answer",
+      "narration": "And they answer: all safe, all well.",
+      "transition": "cut",
+      "background": {
+        "kind": "snow",
+        "color": "day"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "crowds": [
+        {
+          "who": "crew2",
+          "x": 150,
+          "y": 1150,
+          "rows": 1,
+          "cols": 5,
+          "spacingX": 190,
+          "scale": 0.55,
+          "facing": "right",
+          "expression": "happy"
+        }
+      ],
+      "characters": [
+        {
+          "who": "crew",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "arms-up",
+              "tears": true,
+              "onWord": "safe,"
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "ALL SAFE!",
+        "onWord": "safe,",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -10,
+          "onWord": "safe,"
+        }
+      ],
+      "delivery": "light",
+      "start": 48.45,
+      "end": 51.206,
+      "words": [
+        {
+          "text": "And",
+          "start": 48.57,
+          "end": 48.772
+        },
+        {
+          "text": "they",
+          "start": 48.801,
+          "end": 48.936
+        },
+        {
+          "text": "answer:",
+          "start": 48.955,
+          "end": 49.349
+        },
+        {
+          "text": "all",
+          "start": 49.444,
+          "end": 49.819
+        },
+        {
+          "text": "safe,",
+          "start": 49.829,
+          "end": 50.262
+        },
+        {
+          "text": "all",
+          "start": 50.368,
+          "end": 50.897
+        },
+        {
+          "text": "well.",
+          "start": 50.907,
+          "end": 51.003
+        }
+      ],
+      "t": {
+        "punch": 49.829,
+        "react:0:0": 49.829
+      }
+    },
+    {
+      "id": "end",
+      "narration": "Not one man was lost.",
+      "transition": "ink",
+      "background": {
+        "kind": "snow",
+        "color": "day"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "characters": [
+        {
+          "who": "shackleton",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "tender",
+          "react": [
+            {
+              "expression": "relieved",
+              "tears": true,
+              "onWord": "lost."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "28 / 28",
+        "sub": "every man home",
+        "onWord": "lost.",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -8,
+          "onWord": "lost."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.206,
+      "end": 54.6,
+      "words": [
+        {
+          "text": "Not",
+          "start": 51.326,
+          "end": 51.576
+        },
+        {
+          "text": "one",
+          "start": 51.864,
+          "end": 52.47
+        },
+        {
+          "text": "man",
+          "start": 52.48,
+          "end": 52.768
+        },
+        {
+          "text": "was",
+          "start": 52.788,
+          "end": 53.047
+        },
+        {
+          "text": "lost.",
+          "start": 53.095,
+          "end": 53.701
+        }
+      ],
+      "t": {
+        "stamp": 53.095,
+        "react:0:0": 53.095
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "wind",
+      "at": 0,
+      "gainDb": -14
+    },
+    {
+      "file": "hull-creak",
+      "at": 6.607,
+      "gainDb": -14
+    },
+    {
+      "file": "ice-crack",
+      "at": 9.418,
+      "gainDb": -10
+    },
+    {
+      "file": "ice-crack",
+      "at": 11.726,
+      "gainDb": -6
+    },
+    {
+      "file": "impact-boom",
+      "at": 12.741,
+      "gainDb": -12
+    },
+    {
+      "file": "water-splash",
+      "at": 12.741,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 13.865,
+      "gainDb": -10
+    },
+    {
+      "file": "wind",
+      "at": 15.647,
+      "gainDb": -12
+    },
+    {
+      "file": "footsteps-march",
+      "at": 19.563,
+      "gainDb": -14
+    },
+    {
+      "file": "water-splash",
+      "at": 22.256,
+      "gainDb": -16
+    },
+    {
+      "file": "wind",
+      "at": 25.101,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 26.267,
+      "gainDb": -12
+    },
+    {
+      "file": "swoosh-ink",
+      "at": 29.886,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 32.193,
+      "gainDb": -10
+    },
+    {
+      "file": "wind",
+      "at": 36.089,
+      "gainDb": -8
+    },
+    {
+      "file": "water-splash",
+      "at": 36.936,
+      "gainDb": -10
+    },
+    {
+      "file": "thunder",
+      "at": 37.705,
+      "gainDb": -12
+    },
+    {
+      "file": "wind",
+      "at": 39.193,
+      "gainDb": -14
+    },
+    {
+      "file": "footstep",
+      "at": 40.962,
+      "gainDb": -14
+    },
+    {
+      "file": "ding",
+      "at": 42.36,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 43.719,
+      "gainDb": -10
+    },
+    {
+      "file": "blip",
+      "at": 44.027,
+      "gainDb": -16
+    },
+    {
+      "file": "heartbeat",
+      "at": 46.917,
+      "gainDb": -10
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 49.829,
+      "gainDb": -10
+    },
+    {
+      "file": "stamp",
+      "at": 53.095,
+      "gainDb": -8
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "mountain",
+      "from": "hook",
+      "to": "trapped",
+      "gainDb": -21,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "start": 0,
+      "end": 7.837
+    },
+    {
+      "track": "epic-tension",
+      "from": "crush",
+      "to": "stranded",
+      "gainDb": -22,
+      "fadeIn": 0.2,
+      "fadeOut": 0.8,
+      "start": 7.837,
+      "end": 19.212999999999997
+    },
+    {
+      "track": "somber",
+      "from": "drag",
+      "to": "nobody",
+      "gainDb": -20,
+      "fadeIn": 0.5,
+      "fadeOut": 0.8,
+      "start": 19.212999999999997,
+      "end": 27.227
+    },
+    {
+      "track": "battle",
+      "from": "boat",
+      "to": "storm",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8,
+      "start": 27.227,
+      "end": 38.612
+    },
+    {
+      "track": "mountain-reprise",
+      "from": "mountains",
+      "to": "tries",
+      "gainDb": -21,
+      "fadeIn": 0.5,
+      "fadeOut": 0.6,
+      "start": 38.612,
+      "end": 46.028000000000006
+    },
+    {
+      "track": "tension-drone",
+      "from": "shouts",
+      "to": "shouts",
+      "gainDb": -20,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4,
+      "start": 46.028000000000006,
+      "end": 48.45
+    },
+    {
+      "track": "triumph",
+      "from": "answer",
+      "to": "end",
+      "gainDb": -18,
+      "fadeIn": 0.2,
+      "fadeOut": 1.5,
+      "start": 48.45,
+      "end": 54.6
+    }
+  ],
+  "audio": "reels/shackleton/mix.wav",
+  "showSafeArea": false
+}

@@ -1,0 +1,988 @@
+{
+ "id": "bhagat-singh",
+ "title": "Bhagat Singh: bombs that killed no one, and a hanging at 23",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1929.",
+  "Assembly",
+  "stand",
+  "Bhagat",
+  "twenty-one.",
+  "bombs...",
+  "benches.",
+  "Nobody",
+  "plan.",
+  "deaf",
+  "run.",
+  "Inquilab",
+  "revolution.",
+  "stage,",
+  "convicted",
+  "1931.",
+  "hanged,",
+  "earlier",
+  "twenty-three."
+ ],
+ "keywordsAlt": [
+  "Delhi,",
+  "April",
+  "8th,",
+  "session.",
+  "gallery.",
+  "Punjab.",
+  "Leaflets",
+  "loud",
+  "Zindabad.",
+  "newspapers",
+  "Lahore.",
+  "March",
+  "jail.",
+  "Rajguru",
+  "Sukhdev",
+  "planned."
+ ],
+ "score": [
+  {
+   "track": "spy-pulse",
+   "from": "hook",
+   "to": "bhagat",
+   "gainDb": -22,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "battle",
+   "from": "bombs",
+   "to": "nobody",
+   "gainDb": -21,
+   "fadeIn": 0.1,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "leaflets",
+   "to": "court",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "convicted",
+   "to": "hanged",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "end",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "bhagat": {
+   "name": "Bhagat Singh",
+   "role": "REVOLUTIONARY",
+   "skin": "#C99A70",
+   "outfit": "#E8DCC0",
+   "outfitDark": "#C9B89A",
+   "trim": "#6A4A2A",
+   "eyeColor": "#2B2B33",
+   "headgear": "wide-hat",
+   "headgearColor": "#5A4A3A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "bhagatJail": {
+   "name": "Bhagat Singh",
+   "role": "REVOLUTIONARY",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#6A4A2A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#5A4A3A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "dutt": {
+   "name": "Batukeshwar Dutt",
+   "role": "REVOLUTIONARY",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#6A4A2A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#5A4A3A",
+   "hair": "short",
+   "hairColor": "#2A1E16",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "rajguru": {
+   "name": "Rajguru",
+   "role": "REVOLUTIONARY",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#6A4A2A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#5A4A3A",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "none",
+   "height": 1.0
+  },
+  "sukhdev": {
+   "name": "Sukhdev",
+   "role": "REVOLUTIONARY",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#6A4A2A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "headgearColor": "#5A4A3A",
+   "hair": "curly",
+   "hairColor": "#1A1620",
+   "beard": "stubble",
+   "height": 1.0
+  },
+  "member": {
+   "name": "Assembly member",
+   "skin": "#EAC29C",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1A1E26",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#C9C3B4",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "member2": {
+   "name": "Assembly member",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#C9C3B4",
+   "height": 1.0
+  },
+  "judge": {
+   "name": "Judge",
+   "skin": "#EAC29C",
+   "outfit": "#1A1A26",
+   "outfitDark": "#0E0E16",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#F4F1EA",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Delhi, April 8th, 1929.",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "chamber",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.0,
+     "variant": "full"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "DELHI",
+     "title": "APRIL 8TH, 1929",
+     "onWord": "April",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -22,
+     "at": 0
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "session",
+   "narration": "The Central Legislative Assembly is in session.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "chamber",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.0,
+     "variant": "full"
+    }
+   ],
+   "characters": [
+    {
+     "who": "member",
+     "x": 220,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "smug"
+    },
+    {
+     "who": "member2",
+     "x": 860,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE CENTRAL",
+     "title": "LEGISLATIVE ASSEMBLY",
+     "onWord": "Assembly",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "onWord": "session."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "stand",
+   "narration": "Two young men stand up in the visitors' gallery.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gallery",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "bhagat",
+     "x": 380,
+     "y": 1250,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "stand"
+      }
+     ]
+    },
+    {
+     "who": "dutt",
+     "x": 700,
+     "y": 1250,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "stand"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE VISITORS' GALLERY",
+     "title": "TWO YOUNG MEN",
+     "onWord": "young",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "stand"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "bhagat",
+   "narration": "One is Bhagat Singh, from Punjab. He is twenty-one.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     460,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gallery",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "bhagat",
+     "x": 440,
+     "y": 1250,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "twenty-one."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "FROM PUNJAB",
+     "title": "BHAGAT SINGH",
+     "onWord": "Bhagat",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "AGE 21",
+    "onWord": "twenty-one.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "twenty-one."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "bombs",
+   "narration": "They throw two bombs... onto empty benches.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "shakeOnWord": "onto"
+   },
+   "objects": [
+    {
+     "kind": "chamber",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.0,
+     "fireOnWord": "onto"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "TWO BOMBS",
+     "title": "ONTO EMPTY BENCHES",
+     "onWord": "empty",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -14,
+     "onWord": "throw"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -8,
+     "onWord": "onto"
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "nobody",
+   "narration": "Nobody is killed. That is the plan.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "chamber",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.0
+    },
+    {
+     "kind": "smoke",
+     "x": 300,
+     "y": 1050,
+     "scale": 0.7
+    }
+   ],
+   "characters": [
+    {
+     "who": "member",
+     "x": 740,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "terrified",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "plan."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "NOBODY KILLED",
+    "onWord": "Nobody",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "plan."
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "leaflets",
+   "narration": "Leaflets float down: It takes a loud voice to make the deaf hear.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "leaflets",
+     "x": 540,
+     "y": 900,
+     "scale": 1.2,
+     "onWord": "Leaflets",
+     "enter": "pop"
+    },
+    {
+     "kind": "letter",
+     "x": 540,
+     "y": 1180,
+     "scale": 0.9,
+     "text": "TO MAKE THE DEAF HEAR",
+     "onWord": "loud",
+     "enter": "pop"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THE LEAFLETS",
+     "title": "A LOUD VOICE TO MAKE THE DEAF HEAR",
+     "onWord": "loud",
+     "hold": 3.0,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "Leaflets"
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "deaf"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "norun",
+   "narration": "They do not run. They shout: Inquilab Zindabad. Long live the revolution.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8DCC0",
+    "ground": "#6A3E24"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gallery",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.0,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "bhagat",
+     "x": 380,
+     "y": 1250,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "Inquilab"
+      }
+     ]
+    },
+    {
+     "who": "dutt",
+     "x": 700,
+     "y": 1250,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "arms-up",
+       "onWord": "Inquilab"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "INQUILAB ZINDABAD",
+    "onWord": "Inquilab",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "Inquilab"
+    },
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "revolution."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "court",
+   "narration": "In court, Bhagat Singh turns his trial into a stage, and newspapers print every word.",
+   "transition": "ink",
+   "background": {
+    "kind": "interior",
+    "color": "#D9C9A8",
+    "ground": "#4A2A18"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 800,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "letter",
+     "x": 260,
+     "y": 1100,
+     "scale": 0.75,
+     "text": "BHAGAT SINGH ON TRIAL",
+     "onWord": "newspapers",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bhagat",
+     "x": 520,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "smug",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "stage,"
+      }
+     ]
+    },
+    {
+     "who": "judge",
+     "x": 820,
+     "y": 1150,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "skeptical"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS TRIAL",
+     "title": "BECOMES A STAGE",
+     "onWord": "stage,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "newspapers"
+    },
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -18,
+     "onWord": "word."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "convicted",
+   "narration": "He is also convicted of killing a British police officer in Lahore.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#D9C9A8",
+    "ground": "#4A2A18"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 780,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "letter",
+     "x": 780,
+     "y": 1120,
+     "scale": 0.6,
+     "text": "GUILTY",
+     "onWord": "convicted",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bhagat",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "convicted"
+      }
+     ]
+    },
+    {
+     "who": "judge",
+     "x": 780,
+     "y": 1150,
+     "scale": 0.9,
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ALSO CONVICTED",
+     "title": "A POLICE OFFICER IN LAHORE",
+     "onWord": "Lahore.",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "convicted"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "date",
+   "narration": "March 23rd, 1931. Lahore jail.",
+   "transition": "ink",
+   "background": {
+    "kind": "cell"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "books",
+     "x": 820,
+     "y": 1320,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "bhagatJail",
+     "x": 480,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "tender"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MARCH 23RD, 1931",
+     "title": "LAHORE JAIL",
+     "onWord": "Lahore",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "jail."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "hanged",
+   "narration": "Bhagat Singh, Rajguru and Sukhdev are hanged, a day earlier than planned.",
+   "transition": "cut",
+   "background": {
+    "kind": "cell"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "characters": [
+    {
+     "who": "rajguru",
+     "x": 260,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "determined"
+    },
+    {
+     "who": "bhagatJail",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "hanged,"
+      }
+     ]
+    },
+    {
+     "who": "sukhdev",
+     "x": 820,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "RAJGURU · BHAGAT SINGH · SUKHDEV",
+     "title": "A DAY EARLIER THAN PLANNED",
+     "onWord": "earlier",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "hanged,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "Bhagat Singh was twenty-three.",
+   "transition": "whiteout",
+   "background": {
+    "kind": "sunset",
+    "ground": "#9A7A4A",
+    "addDressing": [
+     "birds"
+    ]
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "pedestal",
+     "x": 540,
+     "y": 1320,
+     "scale": 0.9,
+     "text": "BHAGAT SINGH"
+    }
+   ],
+   "characters": [
+    {
+     "who": "bhagat",
+     "x": 540,
+     "y": 1130,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "determined"
+    }
+   ],
+   "stamp": {
+    "text": "23",
+    "sub": "years old",
+    "onWord": "twenty-three.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "twenty-three."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

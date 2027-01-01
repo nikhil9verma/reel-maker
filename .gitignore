@@ -9,3 +9,4 @@ build/
 public/reels/*/voice-raw.*
 public/reels/*/mix-pre.wav
 __pycache__/
+reels/arkhipov/el/*.wav

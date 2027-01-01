@@ -1,0 +1,592 @@
+[
+ {
+  "text": "1915",
+  "start": 0.24,
+  "end": 1.14
+ },
+ {
+  "text": "Antarctica.",
+  "start": 2.16,
+  "end": 3.06
+ },
+ {
+  "text": "Ernest",
+  "start": 3.44,
+  "end": 4.0
+ },
+ {
+  "text": "Shackleton's",
+  "start": 4.0,
+  "end": 4.88
+ },
+ {
+  "text": "ship,",
+  "start": 4.88,
+  "end": 5.28
+ },
+ {
+  "text": "the",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "text": "Endurance,",
+  "start": 5.44,
+  "end": 6.34
+ },
+ {
+  "text": "is",
+  "start": 6.4,
+  "end": 6.64
+ },
+ {
+  "text": "trapped",
+  "start": 6.64,
+  "end": 7.12
+ },
+ {
+  "text": "in",
+  "start": 7.12,
+  "end": 7.28
+ },
+ {
+  "text": "the",
+  "start": 7.28,
+  "end": 7.44
+ },
+ {
+  "text": "ice.",
+  "start": 7.44,
+  "end": 8.0
+ },
+ {
+  "text": "For",
+  "start": 8.0,
+  "end": 8.24
+ },
+ {
+  "text": "months,",
+  "start": 8.24,
+  "end": 8.88
+ },
+ {
+  "text": "the",
+  "start": 8.88,
+  "end": 9.12
+ },
+ {
+  "text": "ice",
+  "start": 9.12,
+  "end": 9.44
+ },
+ {
+  "text": "squeezes",
+  "start": 9.44,
+  "end": 10.34
+ },
+ {
+  "text": "her",
+  "start": 10.56,
+  "end": 11.12
+ },
+ {
+  "text": "until",
+  "start": 11.12,
+  "end": 11.52
+ },
+ {
+  "text": "she",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "text": "cracks",
+  "start": 11.76,
+  "end": 12.48
+ },
+ {
+  "text": "and",
+  "start": 12.48,
+  "end": 12.72
+ },
+ {
+  "text": "sinks.",
+  "start": 12.72,
+  "end": 13.62
+ },
+ {
+  "text": "28",
+  "start": 13.92,
+  "end": 14.72
+ },
+ {
+  "text": "men.",
+  "start": 14.72,
+  "end": 15.44
+ },
+ {
+  "text": "No",
+  "start": 15.44,
+  "end": 15.68
+ },
+ {
+  "text": "ship,",
+  "start": 15.68,
+  "end": 16.32
+ },
+ {
+  "text": "no",
+  "start": 16.32,
+  "end": 16.56
+ },
+ {
+  "text": "radio,",
+  "start": 16.56,
+  "end": 17.46
+ },
+ {
+  "text": "no",
+  "start": 17.52,
+  "end": 17.76
+ },
+ {
+  "text": "one",
+  "start": 17.76,
+  "end": 18.0
+ },
+ {
+  "text": "knows",
+  "start": 18.0,
+  "end": 18.32
+ },
+ {
+  "text": "where",
+  "start": 18.32,
+  "end": 18.56
+ },
+ {
+  "text": "they",
+  "start": 18.56,
+  "end": 18.8
+ },
+ {
+  "text": "are.",
+  "start": 18.8,
+  "end": 19.44
+ },
+ {
+  "text": "They",
+  "start": 19.44,
+  "end": 19.68
+ },
+ {
+  "text": "drag",
+  "start": 19.68,
+  "end": 20.08
+ },
+ {
+  "text": "their",
+  "start": 20.08,
+  "end": 20.32
+ },
+ {
+  "text": "lifeboats",
+  "start": 20.32,
+  "end": 21.12
+ },
+ {
+  "text": "across",
+  "start": 21.12,
+  "end": 21.44
+ },
+ {
+  "text": "the",
+  "start": 21.44,
+  "end": 21.6
+ },
+ {
+  "text": "ice,",
+  "start": 21.6,
+  "end": 22.08
+ },
+ {
+  "text": "then",
+  "start": 22.08,
+  "end": 22.32
+ },
+ {
+  "text": "row",
+  "start": 22.32,
+  "end": 22.72
+ },
+ {
+  "text": "to",
+  "start": 22.72,
+  "end": 22.88
+ },
+ {
+  "text": "a",
+  "start": 22.88,
+  "end": 23.04
+ },
+ {
+  "text": "tiny",
+  "start": 23.04,
+  "end": 23.52
+ },
+ {
+  "text": "island",
+  "start": 23.52,
+  "end": 24.0
+ },
+ {
+  "text": "of",
+  "start": 24.0,
+  "end": 24.24
+ },
+ {
+  "text": "rock.",
+  "start": 24.24,
+  "end": 24.88
+ },
+ {
+  "text": "But",
+  "start": 24.88,
+  "end": 25.12
+ },
+ {
+  "text": "nobody",
+  "start": 25.12,
+  "end": 25.6
+ },
+ {
+  "text": "will",
+  "start": 25.6,
+  "end": 25.92
+ },
+ {
+  "text": "ever",
+  "start": 25.92,
+  "end": 26.24
+ },
+ {
+  "text": "search",
+  "start": 26.24,
+  "end": 26.72
+ },
+ {
+  "text": "there.",
+  "start": 26.72,
+  "end": 27.36
+ },
+ {
+  "text": "So",
+  "start": 27.36,
+  "end": 27.6
+ },
+ {
+  "text": "Shackleton",
+  "start": 27.6,
+  "end": 28.4
+ },
+ {
+  "text": "takes",
+  "start": 28.4,
+  "end": 28.72
+ },
+ {
+  "text": "five",
+  "start": 28.72,
+  "end": 29.12
+ },
+ {
+  "text": "men",
+  "start": 29.12,
+  "end": 29.68
+ },
+ {
+  "text": "and",
+  "start": 29.68,
+  "end": 29.92
+ },
+ {
+  "text": "sails",
+  "start": 29.92,
+  "end": 30.4
+ },
+ {
+  "text": "a",
+  "start": 30.4,
+  "end": 30.64
+ },
+ {
+  "text": "small",
+  "start": 30.64,
+  "end": 31.12
+ },
+ {
+  "text": "open",
+  "start": 31.12,
+  "end": 31.44
+ },
+ {
+  "text": "boat",
+  "start": 31.44,
+  "end": 31.92
+ },
+ {
+  "text": "800",
+  "start": 31.92,
+  "end": 32.82
+ },
+ {
+  "text": "miles",
+  "start": 32.88,
+  "end": 33.6
+ },
+ {
+  "text": "across",
+  "start": 33.6,
+  "end": 34.08
+ },
+ {
+  "text": "the",
+  "start": 34.08,
+  "end": 34.32
+ },
+ {
+  "text": "wildest",
+  "start": 34.32,
+  "end": 34.96
+ },
+ {
+  "text": "sea",
+  "start": 34.96,
+  "end": 35.28
+ },
+ {
+  "text": "on",
+  "start": 35.28,
+  "end": 35.52
+ },
+ {
+  "text": "earth.",
+  "start": 35.52,
+  "end": 36.16
+ },
+ {
+  "text": "16",
+  "start": 36.16,
+  "end": 36.88
+ },
+ {
+  "text": "days",
+  "start": 36.88,
+  "end": 37.36
+ },
+ {
+  "text": "of",
+  "start": 37.36,
+  "end": 37.68
+ },
+ {
+  "text": "storms.",
+  "start": 37.68,
+  "end": 38.58
+ },
+ {
+  "text": "Then",
+  "start": 38.8,
+  "end": 39.04
+ },
+ {
+  "text": "they",
+  "start": 39.04,
+  "end": 39.2
+ },
+ {
+  "text": "cross",
+  "start": 39.2,
+  "end": 39.6
+ },
+ {
+  "text": "frozen",
+  "start": 39.6,
+  "end": 40.16
+ },
+ {
+  "text": "mountains",
+  "start": 40.16,
+  "end": 40.72
+ },
+ {
+  "text": "on",
+  "start": 40.72,
+  "end": 40.96
+ },
+ {
+  "text": "foot",
+  "start": 40.96,
+  "end": 41.28
+ },
+ {
+  "text": "to",
+  "start": 41.28,
+  "end": 41.52
+ },
+ {
+  "text": "a",
+  "start": 41.52,
+  "end": 41.68
+ },
+ {
+  "text": "whaling",
+  "start": 41.68,
+  "end": 42.32
+ },
+ {
+  "text": "station.",
+  "start": 42.32,
+  "end": 43.04
+ },
+ {
+  "text": "It",
+  "start": 43.04,
+  "end": 43.28
+ },
+ {
+  "text": "takes",
+  "start": 43.28,
+  "end": 43.68
+ },
+ {
+  "text": "four",
+  "start": 43.68,
+  "end": 44.16
+ },
+ {
+  "text": "tries",
+  "start": 44.16,
+  "end": 44.64
+ },
+ {
+  "text": "to",
+  "start": 44.64,
+  "end": 44.8
+ },
+ {
+  "text": "get",
+  "start": 44.8,
+  "end": 44.96
+ },
+ {
+  "text": "back",
+  "start": 44.96,
+  "end": 45.12
+ },
+ {
+  "text": "to",
+  "start": 45.12,
+  "end": 45.28
+ },
+ {
+  "text": "the",
+  "start": 45.28,
+  "end": 45.44
+ },
+ {
+  "text": "island.",
+  "start": 45.44,
+  "end": 46.16
+ },
+ {
+  "text": "Shackleton",
+  "start": 46.16,
+  "end": 46.96
+ },
+ {
+  "text": "shouts,",
+  "start": 46.96,
+  "end": 47.44
+ },
+ {
+  "text": "are",
+  "start": 47.44,
+  "end": 47.6
+ },
+ {
+  "text": "you",
+  "start": 47.6,
+  "end": 47.84
+ },
+ {
+  "text": "all",
+  "start": 47.84,
+  "end": 48.08
+ },
+ {
+  "text": "well?",
+  "start": 48.08,
+  "end": 48.64
+ },
+ {
+  "text": "And",
+  "start": 48.64,
+  "end": 48.8
+ },
+ {
+  "text": "they",
+  "start": 48.8,
+  "end": 48.96
+ },
+ {
+  "text": "answer,",
+  "start": 48.96,
+  "end": 49.6
+ },
+ {
+  "text": "all",
+  "start": 49.6,
+  "end": 49.84
+ },
+ {
+  "text": "safe,",
+  "start": 49.84,
+  "end": 50.48
+ },
+ {
+  "text": "all",
+  "start": 50.48,
+  "end": 50.8
+ },
+ {
+  "text": "well.",
+  "start": 50.8,
+  "end": 51.44
+ },
+ {
+  "text": "Not",
+  "start": 51.44,
+  "end": 51.92
+ },
+ {
+  "text": "one",
+  "start": 51.92,
+  "end": 52.48
+ },
+ {
+  "text": "man",
+  "start": 52.48,
+  "end": 52.8
+ },
+ {
+  "text": "was",
+  "start": 52.8,
+  "end": 53.12
+ },
+ {
+  "text": "lost.",
+  "start": 53.12,
+  "end": 53.85
+ }
+]

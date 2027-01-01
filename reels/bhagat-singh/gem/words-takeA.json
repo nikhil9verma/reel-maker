@@ -1,0 +1,586 @@
+{
+ "words": [
+  {
+   "text": "Delhi,",
+   "start": 0.24,
+   "end": 0.84
+  },
+  {
+   "text": "April",
+   "start": 1.28,
+   "end": 1.79
+  },
+  {
+   "text": "8th,",
+   "start": 1.84,
+   "end": 2.63
+  },
+  {
+   "text": "1929.",
+   "start": 2.63,
+   "end": 4.479
+  },
+  {
+   "text": "The",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "text": "Central",
+   "start": 4.88,
+   "end": 5.44
+  },
+  {
+   "text": "Legislative",
+   "start": 5.44,
+   "end": 6.23
+  },
+  {
+   "text": "Assembly",
+   "start": 6.24,
+   "end": 6.87
+  },
+  {
+   "text": "is",
+   "start": 6.88,
+   "end": 7.11
+  },
+  {
+   "text": "in",
+   "start": 7.12,
+   "end": 7.35
+  },
+  {
+   "text": "session.",
+   "start": 7.36,
+   "end": 7.87
+  },
+  {
+   "text": "Two",
+   "start": 8.56,
+   "end": 8.96
+  },
+  {
+   "text": "young",
+   "start": 8.96,
+   "end": 9.35
+  },
+  {
+   "text": "men",
+   "start": 9.36,
+   "end": 9.76
+  },
+  {
+   "text": "stand",
+   "start": 9.76,
+   "end": 10.15
+  },
+  {
+   "text": "up",
+   "start": 10.16,
+   "end": 10.35
+  },
+  {
+   "text": "in",
+   "start": 10.4,
+   "end": 10.55
+  },
+  {
+   "text": "the",
+   "start": 10.56,
+   "end": 10.71
+  },
+  {
+   "text": "visitors'",
+   "start": 10.72,
+   "end": 11.35
+  },
+  {
+   "text": "gallery.",
+   "start": 11.36,
+   "end": 11.79
+  },
+  {
+   "text": "One",
+   "start": 12.4,
+   "end": 12.87
+  },
+  {
+   "text": "is",
+   "start": 12.88,
+   "end": 13.19
+  },
+  {
+   "text": "Bhagat",
+   "start": 13.2,
+   "end": 13.92
+  },
+  {
+   "text": "Singh,",
+   "start": 13.92,
+   "end": 14.29
+  },
+  {
+   "text": "from",
+   "start": 14.48,
+   "end": 14.63
+  },
+  {
+   "text": "Punjab.",
+   "start": 14.64,
+   "end": 15.45
+  },
+  {
+   "text": "He",
+   "start": 16.0,
+   "end": 16.15
+  },
+  {
+   "text": "is",
+   "start": 16.16,
+   "end": 16.39
+  },
+  {
+   "text": "twenty-one.",
+   "start": 16.48,
+   "end": 17.34
+  },
+  {
+   "text": "They",
+   "start": 18.16,
+   "end": 18.39
+  },
+  {
+   "text": "throw",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "text": "two",
+   "start": 18.88,
+   "end": 19.19
+  },
+  {
+   "text": "bombs...",
+   "start": 19.2,
+   "end": 19.9
+  },
+  {
+   "text": "onto",
+   "start": 20.08,
+   "end": 20.48
+  },
+  {
+   "text": "empty",
+   "start": 20.56,
+   "end": 20.95
+  },
+  {
+   "text": "benches.",
+   "start": 20.96,
+   "end": 21.61
+  },
+  {
+   "text": "Nobody",
+   "start": 22.16,
+   "end": 22.63
+  },
+  {
+   "text": "is",
+   "start": 22.64,
+   "end": 22.8
+  },
+  {
+   "text": "killed.",
+   "start": 22.88,
+   "end": 23.26
+  },
+  {
+   "text": "That",
+   "start": 23.6,
+   "end": 23.83
+  },
+  {
+   "text": "is",
+   "start": 23.84,
+   "end": 24.07
+  },
+  {
+   "text": "the",
+   "start": 24.08,
+   "end": 24.39
+  },
+  {
+   "text": "plan.",
+   "start": 24.4,
+   "end": 25.34
+  },
+  {
+   "text": "Leaflets",
+   "start": 25.36,
+   "end": 26.11
+  },
+  {
+   "text": "float",
+   "start": 26.16,
+   "end": 26.71
+  },
+  {
+   "text": "down:",
+   "start": 26.72,
+   "end": 27.35
+  },
+  {
+   "text": "It",
+   "start": 27.36,
+   "end": 27.51
+  },
+  {
+   "text": "takes",
+   "start": 27.52,
+   "end": 27.84
+  },
+  {
+   "text": "a",
+   "start": 27.84,
+   "end": 28.07
+  },
+  {
+   "text": "loud",
+   "start": 28.08,
+   "end": 28.47
+  },
+  {
+   "text": "voice",
+   "start": 28.48,
+   "end": 28.87
+  },
+  {
+   "text": "to",
+   "start": 28.88,
+   "end": 29.03
+  },
+  {
+   "text": "make",
+   "start": 29.04,
+   "end": 29.21
+  },
+  {
+   "text": "the",
+   "start": 29.28,
+   "end": 29.43
+  },
+  {
+   "text": "deaf",
+   "start": 29.44,
+   "end": 30.0
+  },
+  {
+   "text": "hear.",
+   "start": 30.0,
+   "end": 30.35
+  },
+  {
+   "text": "They",
+   "start": 30.96,
+   "end": 31.19
+  },
+  {
+   "text": "do",
+   "start": 31.2,
+   "end": 31.43
+  },
+  {
+   "text": "not",
+   "start": 31.44,
+   "end": 31.63
+  },
+  {
+   "text": "run.",
+   "start": 31.68,
+   "end": 32.31
+  },
+  {
+   "text": "They",
+   "start": 32.32,
+   "end": 32.55
+  },
+  {
+   "text": "shout:",
+   "start": 32.56,
+   "end": 32.99
+  },
+  {
+   "text": "Inquilab",
+   "start": 32.99,
+   "end": 33.846
+  },
+  {
+   "text": "Zindabad.",
+   "start": 33.92,
+   "end": 34.81
+  },
+  {
+   "text": "Long",
+   "start": 35.2,
+   "end": 35.59
+  },
+  {
+   "text": "live",
+   "start": 35.6,
+   "end": 36.0
+  },
+  {
+   "text": "the",
+   "start": 36.0,
+   "end": 36.15
+  },
+  {
+   "text": "revolution.",
+   "start": 36.16,
+   "end": 37.06
+  },
+  {
+   "text": "In",
+   "start": 37.76,
+   "end": 38.0
+  },
+  {
+   "text": "court,",
+   "start": 38.0,
+   "end": 38.44
+  },
+  {
+   "text": "Bhagat",
+   "start": 38.44,
+   "end": 38.992
+  },
+  {
+   "text": "Singh",
+   "start": 39.04,
+   "end": 39.52
+  },
+  {
+   "text": "turns",
+   "start": 39.52,
+   "end": 39.75
+  },
+  {
+   "text": "his",
+   "start": 39.76,
+   "end": 39.86
+  },
+  {
+   "text": "trial",
+   "start": 39.92,
+   "end": 40.47
+  },
+  {
+   "text": "into",
+   "start": 40.48,
+   "end": 40.71
+  },
+  {
+   "text": "a",
+   "start": 40.72,
+   "end": 40.87
+  },
+  {
+   "text": "stage,",
+   "start": 40.88,
+   "end": 41.48
+  },
+  {
+   "text": "and",
+   "start": 41.68,
+   "end": 41.91
+  },
+  {
+   "text": "newspapers",
+   "start": 41.92,
+   "end": 42.6
+  },
+  {
+   "text": "print",
+   "start": 42.64,
+   "end": 42.91
+  },
+  {
+   "text": "every",
+   "start": 43.12,
+   "end": 43.68
+  },
+  {
+   "text": "word.",
+   "start": 43.68,
+   "end": 44.04
+  },
+  {
+   "text": "He",
+   "start": 44.64,
+   "end": 44.69
+  },
+  {
+   "text": "is",
+   "start": 44.8,
+   "end": 45.03
+  },
+  {
+   "text": "also",
+   "start": 45.04,
+   "end": 45.27
+  },
+  {
+   "text": "convicted",
+   "start": 45.28,
+   "end": 45.75
+  },
+  {
+   "text": "of",
+   "start": 45.76,
+   "end": 45.87
+  },
+  {
+   "text": "killing",
+   "start": 45.92,
+   "end": 46.23
+  },
+  {
+   "text": "a",
+   "start": 46.24,
+   "end": 46.35
+  },
+  {
+   "text": "British",
+   "start": 46.4,
+   "end": 46.69
+  },
+  {
+   "text": "police",
+   "start": 46.72,
+   "end": 47.11
+  },
+  {
+   "text": "officer",
+   "start": 47.12,
+   "end": 47.52
+  },
+  {
+   "text": "in",
+   "start": 47.52,
+   "end": 47.68
+  },
+  {
+   "text": "Lahore.",
+   "start": 47.68,
+   "end": 48.27
+  },
+  {
+   "text": "March",
+   "start": 49.12,
+   "end": 49.57
+  },
+  {
+   "text": "23rd,",
+   "start": 49.6,
+   "end": 50.37
+  },
+  {
+   "text": "1931.",
+   "start": 50.72,
+   "end": 51.75
+  },
+  {
+   "text": "Lahore",
+   "start": 52.24,
+   "end": 52.95
+  },
+  {
+   "text": "jail.",
+   "start": 52.96,
+   "end": 53.31
+  },
+  {
+   "text": "Bhagat",
+   "start": 53.31,
+   "end": 54.386
+  },
+  {
+   "text": "Singh,",
+   "start": 54.48,
+   "end": 54.83
+  },
+  {
+   "text": "Rajguru",
+   "start": 54.83,
+   "end": 56.054
+  },
+  {
+   "text": "and",
+   "start": 56.16,
+   "end": 56.23
+  },
+  {
+   "text": "Sukhdev",
+   "start": 56.24,
+   "end": 57.11
+  },
+  {
+   "text": "are",
+   "start": 57.12,
+   "end": 57.36
+  },
+  {
+   "text": "hanged,",
+   "start": 57.36,
+   "end": 57.81
+  },
+  {
+   "text": "a",
+   "start": 58.32,
+   "end": 58.55
+  },
+  {
+   "text": "day",
+   "start": 58.56,
+   "end": 58.8
+  },
+  {
+   "text": "earlier",
+   "start": 58.88,
+   "end": 59.43
+  },
+  {
+   "text": "than",
+   "start": 59.44,
+   "end": 59.68
+  },
+  {
+   "text": "planned.",
+   "start": 59.68,
+   "end": 60.1
+  },
+  {
+   "text": "Bhagat",
+   "start": 60.1,
+   "end": 61.406
+  },
+  {
+   "text": "Singh",
+   "start": 61.52,
+   "end": 61.68
+  },
+  {
+   "text": "was",
+   "start": 62.16,
+   "end": 62.47
+  },
+  {
+   "text": "twenty-three.",
+   "start": 62.48,
+   "end": 63.1
+  }
+ ],
+ "heard": "Delhi, april eighth, nineteen twenty-nine. The Central Legislative Assembly is in session. Two young men stand up in the visitors' gallery. One is Bhagat Singh from Punjab. He is twenty-one. They throw two bombs onto empty benches. Nobody is killed. That is the plan. Leaflets float down. It takes a loud voice to make the deaf hear. They do not run. They shout In Kalab Zindabad. Long live the revolution. In court, Bagat Singh turns his trial into a stage and newspapers print every word. He is also convicted of killing a British police officer in Lahore. March 23rd, 1931. Lahore Jail. Bagat Singh, Raj Guru, and Sukhdev are hanged a day earlier than planned. Bagat Singh was 23.",
+ "missed": 6
+}

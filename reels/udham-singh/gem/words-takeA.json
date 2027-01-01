@@ -1,0 +1,566 @@
+{
+ "words": [
+  {
+   "text": "Amritsar,",
+   "start": 0.24,
+   "end": 1.565
+  },
+  {
+   "text": "April",
+   "start": 1.68,
+   "end": 2.24
+  },
+  {
+   "text": "13th,",
+   "start": 2.24,
+   "end": 3.15
+  },
+  {
+   "text": "1919.",
+   "start": 3.15,
+   "end": 5.698
+  },
+  {
+   "text": "Thousands",
+   "start": 5.92,
+   "end": 6.63
+  },
+  {
+   "text": "gather",
+   "start": 6.64,
+   "end": 7.03
+  },
+  {
+   "text": "in",
+   "start": 7.04,
+   "end": 7.19
+  },
+  {
+   "text": "Jallianwala",
+   "start": 7.19,
+   "end": 8.654
+  },
+  {
+   "text": "Bagh.",
+   "start": 8.781,
+   "end": 9.314
+  },
+  {
+   "text": "General",
+   "start": 9.36,
+   "end": 9.92
+  },
+  {
+   "text": "Dyer",
+   "start": 9.92,
+   "end": 10.47
+  },
+  {
+   "text": "blocks",
+   "start": 10.56,
+   "end": 10.96
+  },
+  {
+   "text": "the",
+   "start": 10.96,
+   "end": 11.11
+  },
+  {
+   "text": "exit,",
+   "start": 11.12,
+   "end": 11.44
+  },
+  {
+   "text": "and",
+   "start": 11.84,
+   "end": 12.07
+  },
+  {
+   "text": "orders",
+   "start": 12.08,
+   "end": 12.63
+  },
+  {
+   "text": "his",
+   "start": 12.64,
+   "end": 12.81
+  },
+  {
+   "text": "troops",
+   "start": 12.88,
+   "end": 13.67
+  },
+  {
+   "text": "to",
+   "start": 13.68,
+   "end": 14.0
+  },
+  {
+   "text": "fire.",
+   "start": 14.0,
+   "end": 14.34
+  },
+  {
+   "text": "For",
+   "start": 14.96,
+   "end": 15.18
+  },
+  {
+   "text": "ten",
+   "start": 15.28,
+   "end": 15.91
+  },
+  {
+   "text": "minutes.",
+   "start": 16.4,
+   "end": 17.15
+  },
+  {
+   "text": "Hundreds",
+   "start": 18.32,
+   "end": 18.95
+  },
+  {
+   "text": "are",
+   "start": 18.96,
+   "end": 19.19
+  },
+  {
+   "text": "killed.",
+   "start": 19.2,
+   "end": 19.68
+  },
+  {
+   "text": "The",
+   "start": 20.32,
+   "end": 20.47
+  },
+  {
+   "text": "Governor",
+   "start": 20.48,
+   "end": 20.87
+  },
+  {
+   "text": "of",
+   "start": 20.88,
+   "end": 20.95
+  },
+  {
+   "text": "Punjab,",
+   "start": 20.96,
+   "end": 21.81
+  },
+  {
+   "text": "Michael",
+   "start": 21.92,
+   "end": 22.45
+  },
+  {
+   "text": "O'Dwyer,",
+   "start": 22.48,
+   "end": 23.3
+  },
+  {
+   "text": "backs",
+   "start": 23.6,
+   "end": 24.04
+  },
+  {
+   "text": "the",
+   "start": 24.08,
+   "end": 24.31
+  },
+  {
+   "text": "general.",
+   "start": 24.32,
+   "end": 24.58
+  },
+  {
+   "text": "A",
+   "start": 25.68,
+   "end": 25.92
+  },
+  {
+   "text": "young",
+   "start": 25.92,
+   "end": 26.39
+  },
+  {
+   "text": "orphan",
+   "start": 26.4,
+   "end": 27.05
+  },
+  {
+   "text": "named",
+   "start": 27.2,
+   "end": 27.65
+  },
+  {
+   "text": "Udham",
+   "start": 27.65,
+   "end": 28.584
+  },
+  {
+   "text": "Singh",
+   "start": 28.665,
+   "end": 29.599
+  },
+  {
+   "text": "never",
+   "start": 29.68,
+   "end": 30.13
+  },
+  {
+   "text": "forgets.",
+   "start": 30.16,
+   "end": 30.93
+  },
+  {
+   "text": "For",
+   "start": 32.24,
+   "end": 32.52
+  },
+  {
+   "text": "twenty-one",
+   "start": 32.64,
+   "end": 33.84
+  },
+  {
+   "text": "years,",
+   "start": 33.84,
+   "end": 34.2
+  },
+  {
+   "text": "he",
+   "start": 35.04,
+   "end": 35.27
+  },
+  {
+   "text": "waits.",
+   "start": 35.28,
+   "end": 36.0
+  },
+  {
+   "text": "March",
+   "start": 37.44,
+   "end": 37.99
+  },
+  {
+   "text": "13th,",
+   "start": 38.0,
+   "end": 38.6
+  },
+  {
+   "text": "1940.",
+   "start": 38.6,
+   "end": 40.624
+  },
+  {
+   "text": "Caxton",
+   "start": 40.8,
+   "end": 41.59
+  },
+  {
+   "text": "Hall,",
+   "start": 41.6,
+   "end": 42.39
+  },
+  {
+   "text": "London.",
+   "start": 42.4,
+   "end": 42.87
+  },
+  {
+   "text": "O'Dwyer",
+   "start": 43.76,
+   "end": 44.6
+  },
+  {
+   "text": "is",
+   "start": 44.88,
+   "end": 45.11
+  },
+  {
+   "text": "giving",
+   "start": 45.12,
+   "end": 45.59
+  },
+  {
+   "text": "a",
+   "start": 45.6,
+   "end": 45.69
+  },
+  {
+   "text": "speech.",
+   "start": 45.76,
+   "end": 46.21
+  },
+  {
+   "text": "Udham",
+   "start": 46.21,
+   "end": 48.151
+  },
+  {
+   "text": "walks",
+   "start": 48.32,
+   "end": 48.67
+  },
+  {
+   "text": "in",
+   "start": 48.72,
+   "end": 48.78
+  },
+  {
+   "text": "with",
+   "start": 49.04,
+   "end": 49.36
+  },
+  {
+   "text": "a",
+   "start": 49.36,
+   "end": 49.59
+  },
+  {
+   "text": "revolver,",
+   "start": 49.6,
+   "end": 50.1
+  },
+  {
+   "text": "hidden",
+   "start": 50.72,
+   "end": 51.22
+  },
+  {
+   "text": "inside",
+   "start": 51.6,
+   "end": 52.07
+  },
+  {
+   "text": "a",
+   "start": 52.08,
+   "end": 52.33
+  },
+  {
+   "text": "book.",
+   "start": 52.4,
+   "end": 52.6
+  },
+  {
+   "text": "He",
+   "start": 53.84,
+   "end": 54.07
+  },
+  {
+   "text": "fires.",
+   "start": 54.08,
+   "end": 54.8
+  },
+  {
+   "text": "O'Dwyer",
+   "start": 55.84,
+   "end": 56.69
+  },
+  {
+   "text": "falls",
+   "start": 57.04,
+   "end": 57.75
+  },
+  {
+   "text": "dead.",
+   "start": 57.76,
+   "end": 57.93
+  },
+  {
+   "text": "Udham",
+   "start": 57.93,
+   "end": 60.129
+  },
+  {
+   "text": "does",
+   "start": 60.32,
+   "end": 60.63
+  },
+  {
+   "text": "not",
+   "start": 60.64,
+   "end": 61.21
+  },
+  {
+   "text": "run.",
+   "start": 61.28,
+   "end": 61.32
+  },
+  {
+   "text": "At",
+   "start": 62.56,
+   "end": 62.87
+  },
+  {
+   "text": "his",
+   "start": 62.88,
+   "end": 63.08
+  },
+  {
+   "text": "trial,",
+   "start": 63.12,
+   "end": 63.53
+  },
+  {
+   "text": "he",
+   "start": 64.0,
+   "end": 64.23
+  },
+  {
+   "text": "calls",
+   "start": 64.24,
+   "end": 64.63
+  },
+  {
+   "text": "himself",
+   "start": 64.64,
+   "end": 65.04
+  },
+  {
+   "text": "Ram",
+   "start": 65.04,
+   "end": 65.441
+  },
+  {
+   "text": "Mohammad",
+   "start": 65.476,
+   "end": 66.547
+  },
+  {
+   "text": "Singh",
+   "start": 66.64,
+   "end": 67.04
+  },
+  {
+   "text": "Azad.",
+   "start": 67.2,
+   "end": 67.86
+  },
+  {
+   "text": "Hindu,",
+   "start": 68.72,
+   "end": 69.08
+  },
+  {
+   "text": "Muslim,",
+   "start": 69.68,
+   "end": 70.36
+  },
+  {
+   "text": "Sikh...",
+   "start": 70.64,
+   "end": 71.18
+  },
+  {
+   "text": "and",
+   "start": 72.08,
+   "end": 72.34
+  },
+  {
+   "text": "free.",
+   "start": 72.4,
+   "end": 72.67
+  },
+  {
+   "text": "On",
+   "start": 74.4,
+   "end": 74.72
+  },
+  {
+   "text": "July",
+   "start": 74.72,
+   "end": 75.15
+  },
+  {
+   "text": "31st,",
+   "start": 75.2,
+   "end": 75.92
+  },
+  {
+   "text": "1940,",
+   "start": 75.92,
+   "end": 77.613
+  },
+  {
+   "text": "he",
+   "start": 77.76,
+   "end": 77.91
+  },
+  {
+   "text": "is",
+   "start": 77.92,
+   "end": 78.15
+  },
+  {
+   "text": "hanged",
+   "start": 78.16,
+   "end": 78.65
+  },
+  {
+   "text": "in",
+   "start": 78.72,
+   "end": 78.94
+  },
+  {
+   "text": "London.",
+   "start": 78.96,
+   "end": 79.24
+  },
+  {
+   "text": "Today,",
+   "start": 80.64,
+   "end": 81.17
+  },
+  {
+   "text": "his",
+   "start": 81.76,
+   "end": 82.08
+  },
+  {
+   "text": "name",
+   "start": 82.08,
+   "end": 82.47
+  },
+  {
+   "text": "is",
+   "start": 82.48,
+   "end": 82.63
+  },
+  {
+   "text": "on",
+   "start": 82.64,
+   "end": 82.95
+  },
+  {
+   "text": "statues",
+   "start": 82.96,
+   "end": 83.59
+  },
+  {
+   "text": "and",
+   "start": 83.6,
+   "end": 83.83
+  },
+  {
+   "text": "streets",
+   "start": 83.84,
+   "end": 84.4
+  },
+  {
+   "text": "across",
+   "start": 84.48,
+   "end": 84.95
+  },
+  {
+   "text": "Punjab.",
+   "start": 84.96,
+   "end": 85.74
+  }
+ ],
+ "heard": "Amritzar, april thirteenth, nineteen nineteen. Thousands gather in Jalianwala Bag. General Dyer blocks the exit and orders his troops to fire for ten minutes. Hundreds are killed. The governor of Punjab, Michael O'Dwyer, backs the general. A young orphan named Udum Sing never forgets. For twenty-one years he waits. March thirteenth, nineteen forty, Caxton Hall, London. O'Dwyer is giving a speech. Udom walks in with a revolver hidden inside a book. He fires. O'Dwyer falls dead. Udom does not run. At his trial, he calls himself Rom Mohammed Singh Azad, Hindu, Muslim, Sikh, and free. On july thirty-first, nineteen forty, he is hanged in London. Today, his name is on statues and streets across Punjab.",
+ "missed": 12
+}

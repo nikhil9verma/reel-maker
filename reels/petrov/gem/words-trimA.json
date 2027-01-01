@@ -1,0 +1,627 @@
+[
+{
+"text": "Midnight.",
+"start": 0.15,
+"end": 1.12
+},
+{
+"text": "A",
+"start": 1.503,
+"end": 1.733
+},
+{
+"text": "siren",
+"start": 1.743,
+"end": 2.623
+},
+{
+"text": "screams.",
+"start": 2.623,
+"end": 3.463
+},
+{
+"text": "The",
+"start": 3.883,
+"end": 4.113
+},
+{
+"text": "screen",
+"start": 4.123,
+"end": 4.673
+},
+{
+"text": "flashes",
+"start": 4.683,
+"end": 5.403
+},
+{
+"text": "one",
+"start": 5.403,
+"end": 5.713
+},
+{
+"text": "word:",
+"start": 5.723,
+"end": 6.273
+},
+{
+"text": "LAUNCH.",
+"start": 6.469,
+"end": 7.289
+},
+{
+"text": "America",
+"start": 7.474,
+"end": 8.181
+},
+{
+"text": "has",
+"start": 8.181,
+"end": 8.371
+},
+{
+"text": "fired",
+"start": 8.421,
+"end": 8.811
+},
+{
+"text": "a",
+"start": 8.821,
+"end": 8.981
+},
+{
+"text": "nuclear",
+"start": 8.981,
+"end": 9.451
+},
+{
+"text": "missile",
+"start": 9.461,
+"end": 10.021
+},
+{
+"text": "at",
+"start": 10.021,
+"end": 10.071
+},
+{
+"text": "the",
+"start": 10.101,
+"end": 10.251
+},
+{
+"text": "Soviet",
+"start": 10.261,
+"end": 10.971
+},
+{
+"text": "Union.",
+"start": 10.981,
+"end": 11.371
+},
+{
+"text": "September",
+"start": 11.816,
+"end": 12.536
+},
+{
+"text": "1983.",
+"start": 12.536,
+"end": 13.416
+},
+{
+"text": "Weeks",
+"start": 14.356,
+"end": 14.806
+},
+{
+"text": "earlier,",
+"start": 14.836,
+"end": 15.376
+},
+{
+"text": "the",
+"start": 15.476,
+"end": 15.626
+},
+{
+"text": "Soviets",
+"start": 15.636,
+"end": 16.186
+},
+{
+"text": "shot",
+"start": 16.196,
+"end": 16.396
+},
+{
+"text": "down",
+"start": 16.516,
+"end": 16.666
+},
+{
+"text": "a",
+"start": 16.676,
+"end": 16.746
+},
+{
+"text": "passenger",
+"start": 16.836,
+"end": 17.546
+},
+{
+"text": "jet.",
+"start": 17.556,
+"end": 17.796
+},
+{
+"text": "The",
+"start": 18.237,
+"end": 18.467
+},
+{
+"text": "world",
+"start": 18.477,
+"end": 18.967
+},
+{
+"text": "is",
+"start": 19.037,
+"end": 19.347
+},
+{
+"text": "on",
+"start": 19.357,
+"end": 19.667
+},
+{
+"text": "edge.",
+"start": 19.677,
+"end": 20.187
+},
+{
+"text": "In",
+"start": 20.354,
+"end": 20.505
+},
+{
+"text": "a",
+"start": 20.515,
+"end": 20.665
+},
+{
+"text": "bunker",
+"start": 20.675,
+"end": 21.145
+},
+{
+"text": "near",
+"start": 21.155,
+"end": 21.385
+},
+{
+"text": "Moscow,",
+"start": 21.395,
+"end": 22.055
+},
+{
+"text": "the",
+"start": 22.355,
+"end": 22.505
+},
+{
+"text": "officer",
+"start": 22.515,
+"end": 23.065
+},
+{
+"text": "on",
+"start": 23.075,
+"end": 23.305
+},
+{
+"text": "duty",
+"start": 23.315,
+"end": 23.555
+},
+{
+"text": "is",
+"start": 23.715,
+"end": 23.865
+},
+{
+"text": "Stanislav",
+"start": 23.875,
+"end": 24.775
+},
+{
+"text": "Petrov.",
+"start": 24.835,
+"end": 25.625
+},
+{
+"text": "Then",
+"start": 25.971,
+"end": 26.201
+},
+{
+"text": "a",
+"start": 26.211,
+"end": 26.441
+},
+{
+"text": "second",
+"start": 26.451,
+"end": 26.761
+},
+{
+"text": "missile.",
+"start": 26.771,
+"end": 27.241
+},
+{
+"text": "A",
+"start": 27.739,
+"end": 27.859
+},
+{
+"text": "third.",
+"start": 27.899,
+"end": 28.489
+},
+{
+"text": "Five.",
+"start": 28.827,
+"end": 29.557
+},
+{
+"text": "His",
+"start": 29.917,
+"end": 30.227
+},
+{
+"text": "orders:",
+"start": 30.237,
+"end": 30.727
+},
+{
+"text": "report",
+"start": 30.848,
+"end": 31.398
+},
+{
+"text": "it.",
+"start": 31.408,
+"end": 31.558
+},
+{
+"text": "Moscow",
+"start": 31.956,
+"end": 32.586
+},
+{
+"text": "would",
+"start": 32.596,
+"end": 32.756
+},
+{
+"text": "fire",
+"start": 32.836,
+"end": 33.356
+},
+{
+"text": "back.",
+"start": 33.396,
+"end": 33.876
+},
+{
+"text": "Millions",
+"start": 33.876,
+"end": 34.806
+},
+{
+"text": "would",
+"start": 34.836,
+"end": 35.146
+},
+{
+"text": "die.",
+"start": 35.156,
+"end": 35.496
+},
+{
+"text": "But",
+"start": 35.659,
+"end": 36.156
+},
+{
+"text": "something",
+"start": 36.166,
+"end": 36.416
+},
+{
+"text": "feels",
+"start": 36.486,
+"end": 37.116
+},
+{
+"text": "wrong.",
+"start": 37.126,
+"end": 37.606
+},
+{
+"text": "Why",
+"start": 37.97,
+"end": 38.28
+},
+{
+"text": "would",
+"start": 38.29,
+"end": 38.44
+},
+{
+"text": "America",
+"start": 38.45,
+"end": 39.01
+},
+{
+"text": "start",
+"start": 39.01,
+"end": 39.24
+},
+{
+"text": "a",
+"start": 39.25,
+"end": 39.4
+},
+{
+"text": "war",
+"start": 39.41,
+"end": 39.68
+},
+{
+"text": "with",
+"start": 39.73,
+"end": 39.96
+},
+{
+"text": "only",
+"start": 39.97,
+"end": 40.16
+},
+{
+"text": "five",
+"start": 40.29,
+"end": 40.76
+},
+{
+"text": "missiles?",
+"start": 40.77,
+"end": 41.31
+},
+{
+"text": "And",
+"start": 41.722,
+"end": 41.952
+},
+{
+"text": "ground",
+"start": 41.962,
+"end": 42.352
+},
+{
+"text": "radar",
+"start": 42.362,
+"end": 42.832
+},
+{
+"text": "sees",
+"start": 42.842,
+"end": 43.412
+},
+{
+"text": "nothing.",
+"start": 43.482,
+"end": 43.732
+},
+{
+"text": "He",
+"start": 44.001,
+"end": 44.001
+},
+{
+"text": "picks",
+"start": 44.169,
+"end": 44.559
+},
+{
+"text": "up",
+"start": 44.569,
+"end": 44.609
+},
+{
+"text": "the",
+"start": 44.729,
+"end": 45.009
+},
+{
+"text": "phone...",
+"start": 45.049,
+"end": 45.269
+},
+{
+"text": "and",
+"start": 45.728,
+"end": 46.038
+},
+{
+"text": "says:",
+"start": 46.048,
+"end": 46.458
+},
+{
+"text": "false",
+"start": 46.569,
+"end": 47.279
+},
+{
+"text": "alarm.",
+"start": 47.289,
+"end": 47.499
+},
+{
+"text": "Then",
+"start": 48.017,
+"end": 48.312
+},
+{
+"text": "he",
+"start": 48.322,
+"end": 48.472
+},
+{
+"text": "waits.",
+"start": 48.482,
+"end": 49.002
+},
+{
+"text": "Twenty-three",
+"start": 49.208,
+"end": 50.158
+},
+{
+"text": "minutes.",
+"start": 50.328,
+"end": 50.818
+},
+{
+"text": "Nothing",
+"start": 51.075,
+"end": 51.455
+},
+{
+"text": "hits.",
+"start": 51.635,
+"end": 52.125
+},
+{
+"text": "The",
+"start": 52.398,
+"end": 52.638
+},
+{
+"text": "satellite",
+"start": 52.638,
+"end": 53.278
+},
+{
+"text": "had",
+"start": 53.278,
+"end": 53.428
+},
+{
+"text": "mistaken",
+"start": 53.438,
+"end": 53.998
+},
+{
+"text": "sunlight",
+"start": 53.998,
+"end": 54.638
+},
+{
+"text": "on",
+"start": 54.638,
+"end": 54.858
+},
+{
+"text": "clouds",
+"start": 54.878,
+"end": 55.428
+},
+{
+"text": "for",
+"start": 55.438,
+"end": 55.678
+},
+{
+"text": "rockets.",
+"start": 55.678,
+"end": 56.178
+},
+{
+"text": "Petrov",
+"start": 56.479,
+"end": 57.146
+},
+{
+"text": "got",
+"start": 57.146,
+"end": 57.376
+},
+{
+"text": "no",
+"start": 57.386,
+"end": 57.526
+},
+{
+"text": "medal.",
+"start": 57.546,
+"end": 57.996
+},
+{
+"text": "Only",
+"start": 58.297,
+"end": 58.607
+},
+{
+"text": "a",
+"start": 58.617,
+"end": 58.847
+},
+{
+"text": "reprimand.",
+"start": 58.857,
+"end": 59.687
+},
+{
+"text": "The",
+"start": 59.942,
+"end": 60.138
+},
+{
+"text": "machine",
+"start": 60.148,
+"end": 60.858
+},
+{
+"text": "said",
+"start": 60.868,
+"end": 61.258
+},
+{
+"text": "launch.",
+"start": 61.268,
+"end": 61.848
+},
+{
+"text": "One",
+"start": 62.151,
+"end": 62.621
+},
+{
+"text": "man",
+"start": 62.631,
+"end": 63.151
+},
+{
+"text": "said...",
+"start": 63.191,
+"end": 63.411
+},
+{
+"text": "no.",
+"start": 64.084,
+"end": 64.714
+}
+]

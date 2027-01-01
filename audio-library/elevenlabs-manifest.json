@@ -1,18 +1,250 @@
 [
-  {"kind": "sfx", "name": "battle-ambience", "seconds": 10, "prompt": "distant ancient battlefield ambience, clashing swords and shields, shouting soldiers far away, no music"},
-  {"kind": "sfx", "name": "sword-clash-real", "seconds": 1.5, "prompt": "two steel swords clash once, sharp metallic ring"},
-  {"kind": "sfx", "name": "crowd-gasp", "seconds": 2, "prompt": "a crowd of people gasping in shock at the same time"},
-  {"kind": "sfx", "name": "crowd-laugh", "seconds": 3, "prompt": "small crowd laughing heartily"},
-  {"kind": "sfx", "name": "crowd-cheer-real", "seconds": 3, "prompt": "large ancient crowd cheering and roaring in victory"},
-  {"kind": "sfx", "name": "horse-gallop", "seconds": 4, "prompt": "several horses galloping past on dirt"},
-  {"kind": "sfx", "name": "war-horn", "seconds": 3, "prompt": "deep ancient war horn blast, single long note"},
-  {"kind": "sfx", "name": "arrows-volley", "seconds": 2.5, "prompt": "volley of many arrows whistling through the air then thudding into wood"},
-  {"kind": "sfx", "name": "ship-creak", "seconds": 5, "prompt": "wooden sailing ship creaking on waves, sea ambience"},
-  {"kind": "sfx", "name": "explosion-big", "seconds": 3, "prompt": "big cinematic explosion with debris"},
-  {"kind": "sfx", "name": "cartoon-gulp", "seconds": 1, "prompt": "cartoon nervous gulp sound"},
-  {"kind": "sfx", "name": "dramatic-hit", "seconds": 2, "prompt": "cinematic trailer braam hit, deep and dramatic"},
-  {"kind": "music", "name": "el-epic-drums", "seconds": 60, "prompt": "instrumental cinematic epic history documentary bed, taiko drums and low strings ostinato, tense and driving, 95 bpm, no vocals, leaves room for narration"},
-  {"kind": "music", "name": "el-mischief", "seconds": 60, "prompt": "instrumental playful mischievous pizzicato strings and bassoon, comedic sneaky cartoon underscore, 110 bpm, no vocals"},
-  {"kind": "music", "name": "el-somber", "seconds": 60, "prompt": "instrumental somber reflective piano and soft strings, slow, emotional history documentary, no vocals"},
-  {"kind": "music", "name": "el-triumph", "seconds": 60, "prompt": "instrumental triumphant orchestral brass fanfare building to victory, cinematic, no vocals"}
+  {
+    "kind": "sfx",
+    "name": "battle-ambience",
+    "seconds": 10,
+    "prompt": "distant ancient battlefield ambience, clashing swords and shields, shouting soldiers far away, no music"
+  },
+  {
+    "kind": "sfx",
+    "name": "sword-clash-real",
+    "seconds": 1.5,
+    "prompt": "two steel swords clash once, sharp metallic ring"
+  },
+  {
+    "kind": "sfx",
+    "name": "crowd-gasp",
+    "seconds": 2,
+    "prompt": "a crowd of people gasping in shock at the same time"
+  },
+  {
+    "kind": "sfx",
+    "name": "crowd-laugh",
+    "seconds": 3,
+    "prompt": "small crowd laughing heartily"
+  },
+  {
+    "kind": "sfx",
+    "name": "crowd-cheer-real",
+    "seconds": 3,
+    "prompt": "large ancient crowd cheering and roaring in victory"
+  },
+  {
+    "kind": "sfx",
+    "name": "horse-gallop",
+    "seconds": 4,
+    "prompt": "several horses galloping past on dirt"
+  },
+  {
+    "kind": "sfx",
+    "name": "war-horn",
+    "seconds": 3,
+    "prompt": "deep ancient war horn blast, single long note"
+  },
+  {
+    "kind": "sfx",
+    "name": "arrows-volley",
+    "seconds": 2.5,
+    "prompt": "volley of many arrows whistling through the air then thudding into wood"
+  },
+  {
+    "kind": "sfx",
+    "name": "ship-creak",
+    "seconds": 5,
+    "prompt": "wooden sailing ship creaking on waves, sea ambience"
+  },
+  {
+    "kind": "sfx",
+    "name": "explosion-big",
+    "seconds": 3,
+    "prompt": "big cinematic explosion with debris"
+  },
+  {
+    "kind": "sfx",
+    "name": "cartoon-gulp",
+    "seconds": 1,
+    "prompt": "cartoon nervous gulp sound"
+  },
+  {
+    "kind": "sfx",
+    "name": "dramatic-hit",
+    "seconds": 2,
+    "prompt": "cinematic trailer braam hit, deep and dramatic"
+  },
+  {
+    "kind": "sfx",
+    "name": "musket-shot",
+    "seconds": 1.5,
+    "prompt": "single old black powder musket gunshot outdoors, short echo"
+  },
+  {
+    "kind": "sfx",
+    "name": "pig-oink",
+    "seconds": 1.5,
+    "prompt": "a happy farm pig oinking and snorting twice, close up"
+  },
+  {
+    "kind": "sfx",
+    "name": "steam-whistle",
+    "seconds": 2.5,
+    "prompt": "old 19th century steamship whistle blast, single long tone, harbour"
+  },
+  {
+    "kind": "sfx",
+    "name": "glass-clink",
+    "seconds": 1.2,
+    "prompt": "two glasses clinking together in a cheers toast, light chatter"
+  },
+  {
+    "kind": "sfx",
+    "name": "seagulls-waves",
+    "seconds": 5,
+    "prompt": "calm sea waves lapping on a pebble beach with a few seagulls, ambience"
+  },
+  {
+    "kind": "music",
+    "name": "el-epic-drums",
+    "seconds": 60,
+    "prompt": "instrumental cinematic epic history documentary bed, taiko drums and low strings ostinato, tense and driving, 95 bpm, no vocals, leaves room for narration"
+  },
+  {
+    "kind": "music",
+    "name": "el-mischief",
+    "seconds": 60,
+    "prompt": "instrumental playful mischievous pizzicato strings and bassoon, comedic sneaky cartoon underscore, 110 bpm, no vocals"
+  },
+  {
+    "kind": "music",
+    "name": "el-somber",
+    "seconds": 60,
+    "prompt": "instrumental somber reflective piano and soft strings, slow, emotional history documentary, no vocals"
+  },
+  {
+    "kind": "music",
+    "name": "el-triumph",
+    "seconds": 60,
+    "prompt": "instrumental triumphant orchestral brass fanfare building to victory, cinematic, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-story-intro",
+    "seconds": 22,
+    "dir": "music",
+    "prompt": "cinematic documentary storytelling underscore, curious plucked strings and soft clarinet over warm low strings, 19th century frontier folk feel, gently intriguing, steady tempo, no vocals, no drums"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-escalation",
+    "seconds": 22,
+    "dir": "music",
+    "prompt": "cinematic military march underscore building tension, steady snare drum pattern, low strings ostinato, french horn swells, rising stakes, documentary film score, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-war-looms",
+    "seconds": 16,
+    "dir": "music",
+    "prompt": "intense epic war drums and pounding timpani, dark low brass, tense string tremolo, cinematic standoff before battle, building to a peak, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "score-resolution",
+    "seconds": 22,
+    "dir": "music",
+    "prompt": "warm hopeful orchestral strings and gentle piano, relief after tension, calm and slightly whimsical, documentary film ending, no vocals, no drums"
+  },
+  {
+    "kind": "sfx",
+    "name": "snare-roll",
+    "seconds": 3,
+    "prompt": "military snare drum roll crescendo ending in one hard hit"
+  },
+  {
+    "kind": "sfx",
+    "name": "bugle-call",
+    "seconds": 3,
+    "prompt": "old army bugle call, short rallying call to arms, outdoor"
+  },
+  {
+    "kind": "sfx",
+    "name": "timpani-crescendo",
+    "seconds": 3,
+    "prompt": "orchestral timpani roll crescendo with cymbal swell ending in a huge hit"
+  },
+  {
+    "kind": "sfx",
+    "name": "sad-trombone",
+    "seconds": 2.5,
+    "prompt": "comedic sad trombone wah wah wah waaah"
+  },
+  {
+    "kind": "sfx",
+    "name": "soldiers-shout",
+    "seconds": 2.5,
+    "prompt": "group of soldiers shouting a short battle cry hooah together, outdoors"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-mystery",
+    "seconds": 20,
+    "prompt": "cinematic documentary underscore, soft tense pulse, low cello drone, gentle plucked santoor and tabla ticks, curious and mysterious, Indian coastal night, steady tempo, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-church",
+    "seconds": 18,
+    "prompt": "warm reverent underscore, soft harmonium chords and gentle strings, quiet church in an Indian village, hopeful and emotional, slow, no vocals, no drums"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-countdown",
+    "seconds": 14,
+    "prompt": "tense countdown underscore, ticking clock, deep heartbeat drum pulse, rising string tremolo building to a peak, cinematic rocket launch suspense, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "dir": "music",
+    "name": "score-thumba-triumph",
+    "seconds": 22,
+    "prompt": "triumphant cinematic orchestral swell with Indian bansuri flute melody, big drums and brass, soaring and proud, space achievement, no vocals"
+  },
+  {
+    "kind": "sfx",
+    "name": "bicycle-bell",
+    "seconds": 1.5,
+    "prompt": "old bicycle bell ring twice, ding ding"
+  },
+  {
+    "kind": "sfx",
+    "name": "church-bell",
+    "seconds": 4,
+    "prompt": "single deep church bell toll ringing out, village church"
+  },
+  {
+    "kind": "sfx",
+    "name": "rocket-launch",
+    "seconds": 5,
+    "prompt": "small rocket ignition and launch roar, whoosh rising into the sky and fading, cinematic"
+  },
+  {
+    "kind": "sfx",
+    "name": "countdown-beep",
+    "seconds": 1,
+    "prompt": "single electronic mission control beep"
+  },
+  {
+    "kind": "sfx",
+    "name": "newspaper-slap",
+    "seconds": 1.5,
+    "prompt": "newspaper slapped down hard on a table, paper rustle"
+  },
+  {
+    "kind": "sfx",
+    "name": "mission-control-cheer",
+    "seconds": 4,
+    "prompt": "room full of scientists erupting in cheers and applause, celebration"
+  }
 ]

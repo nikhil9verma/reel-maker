@@ -1,0 +1,562 @@
+[
+{
+"text": "December",
+"start": 0.15,
+"end": 0.9
+},
+{
+"text": "1971.",
+"start": 0.95,
+"end": 2.11
+},
+{
+"text": "A",
+"start": 2.647,
+"end": 2.867
+},
+{
+"text": "plane",
+"start": 2.887,
+"end": 3.357
+},
+{
+"text": "over",
+"start": 3.367,
+"end": 3.597
+},
+{
+"text": "the",
+"start": 3.607,
+"end": 3.767
+},
+{
+"text": "Amazon",
+"start": 3.767,
+"end": 4.477
+},
+{
+"text": "flies",
+"start": 4.487,
+"end": 4.877
+},
+{
+"text": "into",
+"start": 4.887,
+"end": 5.117
+},
+{
+"text": "a",
+"start": 5.127,
+"end": 5.357
+},
+{
+"text": "storm.",
+"start": 5.367,
+"end": 5.827
+},
+{
+"text": "Lightning",
+"start": 6.056,
+"end": 6.846
+},
+{
+"text": "strikes.",
+"start": 6.856,
+"end": 7.376
+},
+{
+"text": "The",
+"start": 7.612,
+"end": 7.752
+},
+{
+"text": "plane",
+"start": 7.772,
+"end": 8.192
+},
+{
+"text": "breaks",
+"start": 8.252,
+"end": 8.742
+},
+{
+"text": "apart.",
+"start": 8.812,
+"end": 9.142
+},
+{
+"text": "Seventeen-year-old",
+"start": 9.142,
+"end": 10.45
+},
+{
+"text": "Juliane",
+"start": 10.6,
+"end": 11.353
+},
+{
+"text": "Koepcke",
+"start": 11.419,
+"end": 12.172
+},
+{
+"text": "falls",
+"start": 12.238,
+"end": 12.798
+},
+{
+"text": "two",
+"start": 12.798,
+"end": 13.268
+},
+{
+"text": "miles...",
+"start": 13.278,
+"end": 13.848
+},
+{
+"text": "still",
+"start": 14.398,
+"end": 14.708
+},
+{
+"text": "strapped",
+"start": 14.718,
+"end": 15.168
+},
+{
+"text": "to",
+"start": 15.198,
+"end": 15.348
+},
+{
+"text": "her",
+"start": 15.358,
+"end": 15.588
+},
+{
+"text": "seat.",
+"start": 15.598,
+"end": 15.768
+},
+{
+"text": "She",
+"start": 15.935,
+"end": 16.167
+},
+{
+"text": "wakes",
+"start": 16.167,
+"end": 16.557
+},
+{
+"text": "up",
+"start": 16.567,
+"end": 16.717
+},
+{
+"text": "on",
+"start": 16.727,
+"end": 16.797
+},
+{
+"text": "the",
+"start": 16.807,
+"end": 16.877
+},
+{
+"text": "jungle",
+"start": 16.887,
+"end": 17.357
+},
+{
+"text": "floor.",
+"start": 17.367,
+"end": 17.647
+},
+{
+"text": "Alone.",
+"start": 17.92,
+"end": 18.49
+},
+{
+"text": "Collarbone",
+"start": 18.684,
+"end": 19.484
+},
+{
+"text": "broken.",
+"start": 19.484,
+"end": 19.814
+},
+{
+"text": "One",
+"start": 20.06,
+"end": 20.45
+},
+{
+"text": "shoe.",
+"start": 20.46,
+"end": 20.77
+},
+{
+"text": "No",
+"start": 21.012,
+"end": 21.482
+},
+{
+"text": "glasses.",
+"start": 21.492,
+"end": 21.862
+},
+{
+"text": "Her",
+"start": 22.054,
+"end": 22.524
+},
+{
+"text": "mother",
+"start": 22.534,
+"end": 22.734
+},
+{
+"text": "is",
+"start": 22.865,
+"end": 23.185
+},
+{
+"text": "gone.",
+"start": 23.185,
+"end": 23.495
+},
+{
+"text": "But",
+"start": 23.682,
+"end": 23.878
+},
+{
+"text": "her",
+"start": 23.888,
+"end": 24.128
+},
+{
+"text": "father",
+"start": 24.128,
+"end": 24.548
+},
+{
+"text": "once",
+"start": 24.608,
+"end": 24.878
+},
+{
+"text": "told",
+"start": 24.928,
+"end": 25.318
+},
+{
+"text": "her:",
+"start": 25.328,
+"end": 25.368
+},
+{
+"text": "if",
+"start": 25.463,
+"end": 25.592
+},
+{
+"text": "you're",
+"start": 25.602,
+"end": 25.912
+},
+{
+"text": "lost",
+"start": 25.922,
+"end": 26.232
+},
+{
+"text": "in",
+"start": 26.242,
+"end": 26.312
+},
+{
+"text": "the",
+"start": 26.322,
+"end": 26.472
+},
+{
+"text": "jungle,",
+"start": 26.482,
+"end": 26.732
+},
+{
+"text": "find",
+"start": 27.121,
+"end": 27.431
+},
+{
+"text": "water.",
+"start": 27.441,
+"end": 27.961
+},
+{
+"text": "Water",
+"start": 28.271,
+"end": 28.751
+},
+{
+"text": "leads",
+"start": 28.751,
+"end": 29.541
+},
+{
+"text": "to",
+"start": 29.551,
+"end": 29.811
+},
+{
+"text": "people.",
+"start": 29.871,
+"end": 29.911
+},
+{
+"text": "So",
+"start": 30.105,
+"end": 30.255
+},
+{
+"text": "she",
+"start": 30.265,
+"end": 30.505
+},
+{
+"text": "finds",
+"start": 30.505,
+"end": 30.815
+},
+{
+"text": "a",
+"start": 30.825,
+"end": 30.965
+},
+{
+"text": "stream.",
+"start": 30.985,
+"end": 31.365
+},
+{
+"text": "And",
+"start": 31.558,
+"end": 31.718
+},
+{
+"text": "she",
+"start": 31.718,
+"end": 31.938
+},
+{
+"text": "follows",
+"start": 31.958,
+"end": 32.508
+},
+{
+"text": "it.",
+"start": 32.598,
+"end": 32.598
+},
+{
+"text": "Day",
+"start": 32.616,
+"end": 33.016
+},
+{
+"text": "after",
+"start": 33.121,
+"end": 33.671
+},
+{
+"text": "day.",
+"start": 33.681,
+"end": 33.901
+},
+{
+"text": "Through",
+"start": 34.146,
+"end": 34.466
+},
+{
+"text": "rain,",
+"start": 34.466,
+"end": 35.006
+},
+{
+"text": "leeches,",
+"start": 35.186,
+"end": 35.976
+},
+{
+"text": "and",
+"start": 35.986,
+"end": 36.136
+},
+{
+"text": "a",
+"start": 36.146,
+"end": 36.306
+},
+{
+"text": "wound",
+"start": 36.306,
+"end": 36.686
+},
+{
+"text": "full",
+"start": 36.706,
+"end": 36.946
+},
+{
+"text": "of",
+"start": 36.946,
+"end": 37.106
+},
+{
+"text": "maggots.",
+"start": 37.106,
+"end": 37.746
+},
+{
+"text": "On",
+"start": 37.904,
+"end": 38.092
+},
+{
+"text": "the",
+"start": 38.102,
+"end": 38.252
+},
+{
+"text": "ninth",
+"start": 38.262,
+"end": 38.732
+},
+{
+"text": "day,",
+"start": 38.742,
+"end": 38.872
+},
+{
+"text": "she",
+"start": 38.973,
+"end": 39.096
+},
+{
+"text": "finds",
+"start": 39.106,
+"end": 39.426
+},
+{
+"text": "a",
+"start": 39.426,
+"end": 39.586
+},
+{
+"text": "hut.",
+"start": 39.586,
+"end": 39.816
+},
+{
+"text": "Then",
+"start": 39.977,
+"end": 40.204
+},
+{
+"text": "loggers",
+"start": 40.214,
+"end": 41.004
+},
+{
+"text": "find",
+"start": 41.014,
+"end": 41.264
+},
+{
+"text": "her.",
+"start": 41.334,
+"end": 41.374
+},
+{
+"text": "Ninety-two",
+"start": 41.535,
+"end": 42.555
+},
+{
+"text": "people",
+"start": 42.815,
+"end": 43.035
+},
+{
+"text": "were",
+"start": 43.055,
+"end": 43.285
+},
+{
+"text": "on",
+"start": 43.295,
+"end": 43.525
+},
+{
+"text": "that",
+"start": 43.535,
+"end": 43.765
+},
+{
+"text": "plane.",
+"start": 43.775,
+"end": 44.135
+},
+{
+"text": "Only",
+"start": 44.369,
+"end": 44.919
+},
+{
+"text": "one",
+"start": 44.929,
+"end": 45.159
+},
+{
+"text": "survived.",
+"start": 45.249,
+"end": 46.099
+},
+{
+"text": "Because",
+"start": 46.26,
+"end": 46.561
+},
+{
+"text": "she",
+"start": 46.571,
+"end": 46.811
+},
+{
+"text": "remembered...",
+"start": 46.811,
+"end": 47.341
+},
+{
+"text": "follow",
+"start": 47.891,
+"end": 48.431
+},
+{
+"text": "the",
+"start": 48.611,
+"end": 48.851
+},
+{
+"text": "water.",
+"start": 48.851,
+"end": 49.191
+}
+]

@@ -1,0 +1,1038 @@
+{
+ "id": "yamaguchi",
+ "title": "The man who survived both atomic bombs (Tsutomu Yamaguchi, 1945)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "atomic",
+  "Nagasaki.",
+  "flash...",
+  "sun.",
+  "burst.",
+  "burned.",
+  "bodies,",
+  "white.",
+  "Again.",
+  "rubble.",
+  "burns.",
+  "second."
+ ],
+ "keywordsAlt": [
+  "Tsutomu",
+  "Yamaguchi.",
+  "Hiroshima.",
+  "wife",
+  "son.",
+  "alive.",
+  "medicine...",
+  "saved",
+  "family"
+ ],
+ "score": [
+  {
+   "track": "score-thumba-mystery",
+   "from": "hook",
+   "to": "hook2",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "score-story-intro",
+   "from": "intro",
+   "to": "family",
+   "gainDb": -21,
+   "fadeIn": 0.6,
+   "fadeOut": 0.3
+  },
+  {
+   "track": "somber",
+   "from": "hurt",
+   "to": "river",
+   "gainDb": -19,
+   "fadeIn": 1.0,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "score-war-looms",
+   "from": "work",
+   "to": "boss",
+   "gainDb": -22,
+   "fadeIn": 0.6,
+   "fadeOut": 0.2
+  },
+  {
+   "track": "score-escalation",
+   "from": "run",
+   "to": "run",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.4
+  },
+  {
+   "track": "score-resolution",
+   "from": "alive",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.6,
+   "fadeOut": 1.8
+  }
+ ],
+ "cast": {
+  "yamaguchi": {
+   "name": "Tsutomu Yamaguchi",
+   "role": "SHIP ENGINEER, 29",
+   "skin": "#EFC7A0",
+   "outfit": "#A89260",
+   "outfitDark": "#7A6840",
+   "trim": "#F1EEE6",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#1E1E26",
+   "height": 1.05
+  },
+  "boss": {
+   "name": "His boss",
+   "skin": "#E8BE96",
+   "outfit": "#5E667A",
+   "outfitDark": "#3E4558",
+   "trim": "#F1EEE6",
+   "eyeColor": "#2B2B33",
+   "hair": "short",
+   "hairColor": "#8A8A90",
+   "beard": "mustache",
+   "girth": 1.12,
+   "height": 1.0
+  },
+  "hisako": {
+   "name": "Hisako",
+   "skin": "#F0C9A6",
+   "outfit": "#7B6A9A",
+   "outfitDark": "#55477A",
+   "trim": "#E9B44C",
+   "eyeColor": "#2B2B33",
+   "hair": "bun",
+   "hairColor": "#1E1E26",
+   "height": 0.95
+  },
+  "baby": {
+   "name": "Katsutoshi",
+   "skin": "#F6D2B4",
+   "outfit": "#F1EEE6",
+   "outfitDark": "#C9C3B4",
+   "trim": "#9ED8F5",
+   "eyeColor": "#2B2B33",
+   "hair": "none",
+   "height": 0.5,
+   "girth": 1.1
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "This man survives an atomic bomb.",
+   "background": {
+    "kind": "town",
+    "color": "ruins"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     540,
+     1000
+    ],
+    "shakeOnWord": "atomic"
+   },
+   "objects": [
+    {
+     "kind": "mushroom",
+     "x": 360,
+     "y": 1180,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 720,
+     "y": 1274,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "terrified",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "exhausted",
+       "onWord": "survives",
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "at": 0.0,
+     "gainDb": -4
+    },
+    {
+     "sfx": "tension-drone",
+     "at": 0.2,
+     "gainDb": -14,
+     "dur": 3.0
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "hook2",
+   "narration": "Then he takes the train home... to Nagasaki.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pan-right"
+   },
+   "objects": [
+    {
+     "kind": "train",
+     "x": 460,
+     "y": 1230,
+     "scale": 1.0,
+     "variant": "night",
+     "drift": 60
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 820,
+     "y": 1298,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "exhausted",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "home..."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "NAGASAKI",
+    "sub": "his hometown",
+    "onWord": "Nagasaki",
+    "x": 540,
+    "y": 460
+   },
+   "sfx": [
+    {
+     "sfx": "steam-whistle",
+     "onWord": "train",
+     "gainDb": -12
+    },
+    {
+     "sfx": "stamp",
+     "onWord": "Nagasaki",
+     "gainDb": -3
+    },
+    {
+     "sfx": "heartbeat",
+     "onWord": "Nagasaki",
+     "gainDb": -9,
+     "dur": 1.4
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "intro",
+   "narration": "Tsutomu Yamaguchi. Twenty-nine. A ship engineer, on his last day in Hiroshima.",
+   "transition": "ink",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1300
+    ]
+   },
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 540,
+     "y": 1274,
+     "scale": 1.4,
+     "facing": "right",
+     "expression": "neutral",
+     "pose": "idle",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "last",
+       "pose": "wave"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ship engineer, 29",
+     "title": "TSUTOMU YAMAGUCHI",
+     "onWord": "Tsutomu",
+     "x": 90,
+     "y": 300,
+     "hold": 3.2
+    }
+   ],
+   "stamp": {
+    "text": "HIROSHIMA",
+    "sub": "6 august 1945",
+    "onWord": "Hiroshima",
+    "x": 540,
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "at": 0.0,
+     "gainDb": -10
+    },
+    {
+     "sfx": "stamp",
+     "onWord": "Hiroshima",
+     "gainDb": -3
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "family",
+   "narration": "Tomorrow, he goes home to his wife and baby son.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.05,
+     "onWord": "wife",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 540,
+     "y": 1298,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "hopeful",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "wife"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "onWord": "wife",
+     "gainDb": -12
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "flash",
+   "narration": "Eight fifteen in the morning. A flash... brighter than the sun.",
+   "transition": "cut",
+   "background": {
+    "kind": "town"
+   },
+   "camera": {
+    "move": "rise",
+    "shakeOnWord": "brighter"
+   },
+   "objects": [
+    {
+     "kind": "plane",
+     "x": -100,
+     "y": 520,
+     "scale": 0.8,
+     "drift": 260
+    },
+    {
+     "kind": "parachute",
+     "x": 640,
+     "y": 560,
+     "scale": 0.8,
+     "onWord": "morning",
+     "enter": "none",
+     "fall": 70
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 380,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "morning"
+      },
+      {
+       "expression": "terrified",
+       "onWord": "flash...",
+       "pose": "arms-up"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "6 august 1945",
+     "title": "8:15 AM",
+     "onWord": "Eight",
+     "x": 90,
+     "y": 300,
+     "hold": 2.0
+    }
+   ],
+   "whiteoutOnWord": "flash...",
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "onWord": "A",
+     "gainDb": -10
+    },
+    {
+     "sfx": "impact-boom",
+     "onWord": "flash...",
+     "gainDb": -1
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "hurt",
+   "narration": "His eardrums burst. His face and arms are burned.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "ruins"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.2,
+    "focus": [
+     540,
+     1250
+    ],
+    "shakeOnWord": "burst."
+   },
+   "objects": [
+    {
+     "kind": "smoke",
+     "x": 200,
+     "y": 1200,
+     "scale": 1.4
+    },
+    {
+     "kind": "smoke",
+     "x": 880,
+     "y": 1200,
+     "scale": 1.2
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 540,
+     "y": 1282,
+     "scale": 1.5,
+     "facing": "right",
+     "expression": "pain",
+     "pose": "idle",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "burned.",
+       "pose": "idle",
+       "tears": true,
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "at": 0.0,
+     "gainDb": -12,
+     "dur": 3.6
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "river",
+   "narration": "He crosses a river of bodies, and takes the night train home.",
+   "transition": "ink",
+   "background": {
+    "kind": "town",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pan-left"
+   },
+   "objects": [
+    {
+     "kind": "train",
+     "x": 1500,
+     "y": 1230,
+     "scale": 1.0,
+     "variant": "night",
+     "onWord": "train",
+     "enter": "slide-right"
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 380,
+     "y": 1290,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "grief",
+     "walk": true,
+     "tears": true,
+     "bandage": true,
+     "react": [
+      {
+       "expression": "exhausted",
+       "onWord": "night",
+       "tears": false,
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "steam-whistle",
+     "onWord": "train",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "work",
+   "narration": "Three days later, bandaged, he's back at work, telling his boss: one bomb... destroyed a whole city.",
+   "transition": "ink",
+   "background": {
+    "kind": "office"
+   },
+   "camera": {
+    "move": "drift"
+   },
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 320,
+     "y": 1274,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "bandage": true,
+     "talking": true,
+     "pose": "point",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "destroyed",
+       "pose": "arms-up",
+       "sweat": true
+      }
+     ]
+    },
+    {
+     "who": "boss",
+     "x": 800,
+     "y": 1274,
+     "scale": 1.25,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "bomb...",
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "9 AUG 1945",
+    "sub": "nagasaki",
+    "onWord": "later,",
+    "x": 540,
+    "y": 330
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "onWord": "later,",
+     "gainDb": -4
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "boss",
+   "narration": "His boss doesn't believe him.",
+   "transition": "cut",
+   "background": {
+    "kind": "office"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     800,
+     1300
+    ]
+   },
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 320,
+     "y": 1274,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "sad",
+     "bandage": true
+    },
+    {
+     "who": "boss",
+     "x": 800,
+     "y": 1274,
+     "scale": 1.25,
+     "facing": "left",
+     "expression": "skeptical",
+     "pose": "arms-crossed",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "believe",
+       "pose": "shrug"
+      }
+     ]
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "flash2",
+   "narration": "And then... the room turns white. Again.",
+   "transition": "cut",
+   "background": {
+    "kind": "office"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ],
+    "shakeOnWord": "white."
+   },
+   "objects": [
+    {
+     "kind": "mushroom",
+     "x": 540,
+     "y": 850,
+     "scale": 0.34,
+     "onWord": "white.",
+     "enter": "none"
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 320,
+     "y": 1274,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "sad",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "then..."
+      },
+      {
+       "expression": "terrified",
+       "onWord": "white.",
+       "pose": "arms-up"
+      }
+     ]
+    },
+    {
+     "who": "boss",
+     "x": 800,
+     "y": 1274,
+     "scale": 1.25,
+     "facing": "left",
+     "expression": "skeptical",
+     "pose": "arms-crossed",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "then..."
+      },
+      {
+       "expression": "terrified",
+       "onWord": "white.",
+       "pose": "arms-up"
+      }
+     ]
+    }
+   ],
+   "whiteoutOnWord": "white.",
+   "punch": {
+    "text": "AGAIN.",
+    "onWord": "Again.",
+    "y": 560,
+    "color": "#D7372B"
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "onWord": "And",
+     "gainDb": -11
+    },
+    {
+     "sfx": "heartbeat",
+     "onWord": "then...",
+     "gainDb": -8,
+     "dur": 1.3
+    },
+    {
+     "sfx": "impact-boom",
+     "onWord": "white.",
+     "gainDb": -1
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "run",
+   "narration": "He runs home. His house is half rubble.",
+   "transition": "whip",
+   "background": {
+    "kind": "town",
+    "color": "rubble"
+   },
+   "camera": {
+    "move": "pan-right"
+   },
+   "objects": [
+    {
+     "kind": "rubble",
+     "x": 700,
+     "y": 1290,
+     "scale": 1.1
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 300,
+     "y": 1298,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "scared",
+     "walk": true,
+     "enter": "slide-left",
+     "bandage": true,
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "onWord": "rubble.",
+       "sweat": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "footsteps-march",
+     "at": 0.0,
+     "gainDb": -12,
+     "dur": 1.6
+    },
+    {
+     "sfx": "thud",
+     "onWord": "rubble.",
+     "gainDb": -8
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "alive",
+   "narration": "But his wife and son... are alive.",
+   "transition": "cut",
+   "background": {
+    "kind": "town",
+    "color": "rubble"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1300
+    ]
+   },
+   "objects": [
+    {
+     "kind": "rubble",
+     "x": 900,
+     "y": 1270,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 330,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "grief",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "alive.",
+       "tears": true
+      }
+     ]
+    },
+    {
+     "who": "hisako",
+     "x": 720,
+     "y": 1290,
+     "scale": 1.25,
+     "facing": "left",
+     "expression": "relieved",
+     "onWord": "son...",
+     "enter": "pop",
+     "tears": true
+    },
+    {
+     "who": "baby",
+     "x": 860,
+     "y": 1294,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "happy",
+     "onWord": "son...",
+     "enter": "pop"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "onWord": "son...",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "medicine",
+   "narration": "She'd gone out to find medicine... for his burns.",
+   "transition": "ink",
+   "background": {
+    "kind": "tunnel"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1300
+    ]
+   },
+   "objects": [
+    {
+     "kind": "ointment",
+     "x": 430,
+     "y": 1310,
+     "scale": 1.2,
+     "onWord": "medicine...",
+     "enter": "pop",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "hisako",
+     "x": 600,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "left",
+     "expression": "scared",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "burns.",
+       "pop": false
+      }
+     ]
+    },
+    {
+     "who": "baby",
+     "x": 820,
+     "y": 1298,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "her shelter",
+     "title": "A TUNNEL",
+     "onWord": "gone",
+     "x": 90,
+     "y": 300,
+     "hold": 2.0
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "The first bomb burned him. And those burns... saved his family from the second.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.15,
+    "focus": [
+     540,
+     1300
+    ]
+   },
+   "objects": [
+    {
+     "kind": "mushroom",
+     "x": 230,
+     "y": 1150,
+     "scale": 0.45,
+     "variant": "far",
+     "onWord": "first",
+     "enter": "pop"
+    },
+    {
+     "kind": "mushroom",
+     "x": 850,
+     "y": 1150,
+     "scale": 0.45,
+     "variant": "far",
+     "onWord": "second.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "yamaguchi",
+     "x": 380,
+     "y": 1298,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "grief",
+     "bandage": true,
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "saved",
+       "pop": false
+      }
+     ]
+    },
+    {
+     "who": "hisako",
+     "x": 680,
+     "y": 1298,
+     "scale": 1.25,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "saved",
+       "pop": false
+      }
+     ]
+    },
+    {
+     "who": "baby",
+     "x": 830,
+     "y": 1302,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1916 \u2013 2010",
+     "title": "TSUTOMU YAMAGUCHI",
+     "onWord": "second.",
+     "x": 90,
+     "y": 300,
+     "hold": 2.5
+    }
+   ],
+   "pauseAfter": 1.2,
+   "delivery": "weighty"
+  }
+ ]
+}

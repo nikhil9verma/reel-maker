@@ -1,0 +1,647 @@
+[
+ {
+  "text": "Iran",
+  "start": 0.24,
+  "end": 1.14
+ },
+ {
+  "text": "1942",
+  "start": 1.2,
+  "end": 2.1
+ },
+ {
+  "text": "Polish",
+  "start": 3.12,
+  "end": 3.68
+ },
+ {
+  "text": "soldiers",
+  "start": 3.68,
+  "end": 4.24
+ },
+ {
+  "text": "buy",
+  "start": 4.24,
+  "end": 4.56
+ },
+ {
+  "text": "an",
+  "start": 4.56,
+  "end": 4.64
+ },
+ {
+  "text": "orphaned",
+  "start": 4.64,
+  "end": 5.2
+ },
+ {
+  "text": "bear",
+  "start": 5.2,
+  "end": 5.6
+ },
+ {
+  "text": "cub",
+  "start": 5.6,
+  "end": 6.08
+ },
+ {
+  "text": "from",
+  "start": 6.08,
+  "end": 6.24
+ },
+ {
+  "text": "a",
+  "start": 6.24,
+  "end": 6.4
+ },
+ {
+  "text": "boy.",
+  "start": 6.4,
+  "end": 7.12
+ },
+ {
+  "text": "They",
+  "start": 7.12,
+  "end": 7.28
+ },
+ {
+  "text": "feed",
+  "start": 7.28,
+  "end": 7.6
+ },
+ {
+  "text": "him",
+  "start": 7.6,
+  "end": 7.76
+ },
+ {
+  "text": "milk",
+  "start": 7.76,
+  "end": 8.16
+ },
+ {
+  "text": "from",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "text": "a",
+  "start": 8.32,
+  "end": 8.48
+ },
+ {
+  "text": "vodka",
+  "start": 8.48,
+  "end": 9.04
+ },
+ {
+  "text": "bottle",
+  "start": 9.04,
+  "end": 9.52
+ },
+ {
+  "text": "and",
+  "start": 9.52,
+  "end": 9.68
+ },
+ {
+  "text": "name",
+  "start": 9.68,
+  "end": 10.0
+ },
+ {
+  "text": "him",
+  "start": 10.0,
+  "end": 10.32
+ },
+ {
+  "text": "Woitek.",
+  "start": 10.32,
+  "end": 11.22
+ },
+ {
+  "text": "He",
+  "start": 11.36,
+  "end": 11.52
+ },
+ {
+  "text": "wrestles",
+  "start": 11.52,
+  "end": 12.24
+ },
+ {
+  "text": "the",
+  "start": 12.24,
+  "end": 12.4
+ },
+ {
+  "text": "soldiers,",
+  "start": 12.4,
+  "end": 13.04
+ },
+ {
+  "text": "drinks",
+  "start": 13.04,
+  "end": 13.52
+ },
+ {
+  "text": "their",
+  "start": 13.52,
+  "end": 13.68
+ },
+ {
+  "text": "beer",
+  "start": 13.68,
+  "end": 14.32
+ },
+ {
+  "text": "and",
+  "start": 14.32,
+  "end": 14.48
+ },
+ {
+  "text": "even",
+  "start": 14.48,
+  "end": 14.72
+ },
+ {
+  "text": "eats",
+  "start": 14.72,
+  "end": 15.04
+ },
+ {
+  "text": "their",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "text": "cigarettes.",
+  "start": 15.2,
+  "end": 16.1
+ },
+ {
+  "text": "In",
+  "start": 16.32,
+  "end": 16.56
+ },
+ {
+  "text": "1944",
+  "start": 16.56,
+  "end": 17.46
+ },
+ {
+  "text": "the",
+  "start": 17.92,
+  "end": 18.08
+ },
+ {
+  "text": "army",
+  "start": 18.08,
+  "end": 18.56
+ },
+ {
+  "text": "must",
+  "start": 18.56,
+  "end": 18.88
+ },
+ {
+  "text": "sail",
+  "start": 18.88,
+  "end": 19.2
+ },
+ {
+  "text": "to",
+  "start": 19.2,
+  "end": 19.36
+ },
+ {
+  "text": "Italy",
+  "start": 19.36,
+  "end": 20.16
+ },
+ {
+  "text": "and",
+  "start": 20.16,
+  "end": 20.4
+ },
+ {
+  "text": "pets",
+  "start": 20.4,
+  "end": 20.96
+ },
+ {
+  "text": "are",
+  "start": 20.96,
+  "end": 21.2
+ },
+ {
+  "text": "not",
+  "start": 21.2,
+  "end": 21.44
+ },
+ {
+  "text": "allowed",
+  "start": 21.44,
+  "end": 21.92
+ },
+ {
+  "text": "on",
+  "start": 21.92,
+  "end": 22.08
+ },
+ {
+  "text": "board.",
+  "start": 22.08,
+  "end": 22.8
+ },
+ {
+  "text": "So",
+  "start": 22.8,
+  "end": 22.96
+ },
+ {
+  "text": "they",
+  "start": 22.96,
+  "end": 23.2
+ },
+ {
+  "text": "make",
+  "start": 23.2,
+  "end": 23.44
+ },
+ {
+  "text": "him",
+  "start": 23.44,
+  "end": 23.68
+ },
+ {
+  "text": "a",
+  "start": 23.68,
+  "end": 23.84
+ },
+ {
+  "text": "soldier,",
+  "start": 23.84,
+  "end": 24.64
+ },
+ {
+  "text": "Private",
+  "start": 24.64,
+  "end": 25.2
+ },
+ {
+  "text": "Wojtek,",
+  "start": 25.2,
+  "end": 26.1
+ },
+ {
+  "text": "with",
+  "start": 26.24,
+  "end": 26.4
+ },
+ {
+  "text": "a",
+  "start": 26.4,
+  "end": 26.56
+ },
+ {
+  "text": "rank",
+  "start": 26.56,
+  "end": 26.96
+ },
+ {
+  "text": "and",
+  "start": 26.96,
+  "end": 27.2
+ },
+ {
+  "text": "a",
+  "start": 27.2,
+  "end": 27.36
+ },
+ {
+  "text": "number.",
+  "start": 27.36,
+  "end": 28.24
+ },
+ {
+  "text": "May",
+  "start": 28.24,
+  "end": 28.64
+ },
+ {
+  "text": "1944",
+  "start": 28.64,
+  "end": 29.54
+ },
+ {
+  "text": "Monte",
+  "start": 30.16,
+  "end": 30.72
+ },
+ {
+  "text": "Cassino.",
+  "start": 30.72,
+  "end": 31.6
+ },
+ {
+  "text": "Shells",
+  "start": 31.6,
+  "end": 32.08
+ },
+ {
+  "text": "are",
+  "start": 32.08,
+  "end": 32.24
+ },
+ {
+  "text": "falling",
+  "start": 32.24,
+  "end": 32.72
+ },
+ {
+  "text": "everywhere.",
+  "start": 32.72,
+  "end": 33.62
+ },
+ {
+  "text": "And",
+  "start": 33.76,
+  "end": 33.92
+ },
+ {
+  "text": "soldiers",
+  "start": 33.92,
+  "end": 34.48
+ },
+ {
+  "text": "swear",
+  "start": 34.48,
+  "end": 34.96
+ },
+ {
+  "text": "they",
+  "start": 34.96,
+  "end": 35.12
+ },
+ {
+  "text": "saw",
+  "start": 35.12,
+  "end": 35.36
+ },
+ {
+  "text": "a",
+  "start": 35.36,
+  "end": 35.6
+ },
+ {
+  "text": "bear",
+  "start": 35.6,
+  "end": 36.16
+ },
+ {
+  "text": "carrying",
+  "start": 36.16,
+  "end": 36.72
+ },
+ {
+  "text": "crates",
+  "start": 36.72,
+  "end": 37.2
+ },
+ {
+  "text": "of",
+  "start": 37.2,
+  "end": 37.44
+ },
+ {
+  "text": "shells.",
+  "start": 37.44,
+  "end": 38.34
+ },
+ {
+  "text": "Without",
+  "start": 38.4,
+  "end": 38.8
+ },
+ {
+  "text": "dropping",
+  "start": 38.8,
+  "end": 39.28
+ },
+ {
+  "text": "a",
+  "start": 39.28,
+  "end": 39.44
+ },
+ {
+  "text": "single",
+  "start": 39.44,
+  "end": 39.92
+ },
+ {
+  "text": "one,",
+  "start": 39.92,
+  "end": 40.48
+ },
+ {
+  "text": "he",
+  "start": 40.48,
+  "end": 40.64
+ },
+ {
+  "text": "is",
+  "start": 40.64,
+  "end": 40.88
+ },
+ {
+  "text": "made",
+  "start": 40.88,
+  "end": 41.12
+ },
+ {
+  "text": "a",
+  "start": 41.12,
+  "end": 41.36
+ },
+ {
+  "text": "corporal,",
+  "start": 41.36,
+  "end": 42.08
+ },
+ {
+  "text": "and",
+  "start": 42.08,
+  "end": 42.24
+ },
+ {
+  "text": "his",
+  "start": 42.24,
+  "end": 42.4
+ },
+ {
+  "text": "unit's",
+  "start": 42.4,
+  "end": 42.8
+ },
+ {
+  "text": "new",
+  "start": 42.8,
+  "end": 43.04
+ },
+ {
+  "text": "badge",
+  "start": 43.04,
+  "end": 43.52
+ },
+ {
+  "text": "is",
+  "start": 43.52,
+  "end": 43.76
+ },
+ {
+  "text": "a",
+  "start": 43.76,
+  "end": 43.92
+ },
+ {
+  "text": "bear",
+  "start": 43.92,
+  "end": 44.48
+ },
+ {
+  "text": "holding",
+  "start": 44.48,
+  "end": 44.88
+ },
+ {
+  "text": "a",
+  "start": 44.88,
+  "end": 45.04
+ },
+ {
+  "text": "shell.",
+  "start": 45.04,
+  "end": 45.76
+ },
+ {
+  "text": "A",
+  "start": 45.76,
+  "end": 46.08
+ },
+ {
+  "text": "war,",
+  "start": 46.08,
+  "end": 46.56
+ },
+ {
+  "text": "Wojtek",
+  "start": 46.56,
+  "end": 47.36
+ },
+ {
+  "text": "lives",
+  "start": 47.36,
+  "end": 47.6
+ },
+ {
+  "text": "in",
+  "start": 47.6,
+  "end": 47.68
+ },
+ {
+  "text": "a",
+  "start": 47.68,
+  "end": 47.76
+ },
+ {
+  "text": "Scottish",
+  "start": 47.76,
+  "end": 48.24
+ },
+ {
+  "text": "zoo",
+  "start": 48.24,
+  "end": 48.8
+ },
+ {
+  "text": "until",
+  "start": 48.8,
+  "end": 49.2
+ },
+ {
+  "text": "1963,",
+  "start": 49.2,
+  "end": 50.1
+ },
+ {
+  "text": "and",
+  "start": 50.64,
+  "end": 50.8
+ },
+ {
+  "text": "whenever",
+  "start": 50.8,
+  "end": 51.12
+ },
+ {
+  "text": "an",
+  "start": 51.12,
+  "end": 51.28
+ },
+ {
+  "text": "old",
+  "start": 51.28,
+  "end": 51.52
+ },
+ {
+  "text": "soldier",
+  "start": 51.52,
+  "end": 52.08
+ },
+ {
+  "text": "calls",
+  "start": 52.08,
+  "end": 52.4
+ },
+ {
+  "text": "to",
+  "start": 52.4,
+  "end": 52.56
+ },
+ {
+  "text": "him",
+  "start": 52.56,
+  "end": 52.72
+ },
+ {
+  "text": "in",
+  "start": 52.72,
+  "end": 52.88
+ },
+ {
+  "text": "Polish,",
+  "start": 52.88,
+  "end": 53.78
+ },
+ {
+  "text": "the",
+  "start": 53.84,
+  "end": 54.08
+ },
+ {
+  "text": "bear",
+  "start": 54.08,
+  "end": 54.56
+ },
+ {
+  "text": "comes",
+  "start": 54.56,
+  "end": 54.96
+ },
+ {
+  "text": "running.",
+  "start": 54.96,
+  "end": 55.69
+ }
+]

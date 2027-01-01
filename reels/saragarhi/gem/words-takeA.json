@@ -1,0 +1,611 @@
+{
+ "words": [
+  {
+   "text": "September",
+   "start": 0.24,
+   "end": 0.98
+  },
+  {
+   "text": "12th,",
+   "start": 1.04,
+   "end": 1.75
+  },
+  {
+   "text": "1897.",
+   "start": 2.08,
+   "end": 3.06
+  },
+  {
+   "text": "Saragarhi,",
+   "start": 3.06,
+   "end": 5.618
+  },
+  {
+   "text": "a",
+   "start": 5.84,
+   "end": 6.0
+  },
+  {
+   "text": "small",
+   "start": 6.0,
+   "end": 6.31
+  },
+  {
+   "text": "signal",
+   "start": 6.32,
+   "end": 6.89
+  },
+  {
+   "text": "post",
+   "start": 6.96,
+   "end": 7.33
+  },
+  {
+   "text": "in",
+   "start": 7.36,
+   "end": 7.51
+  },
+  {
+   "text": "the",
+   "start": 7.52,
+   "end": 7.59
+  },
+  {
+   "text": "hills",
+   "start": 7.6,
+   "end": 8.0
+  },
+  {
+   "text": "of",
+   "start": 8.0,
+   "end": 8.15
+  },
+  {
+   "text": "the",
+   "start": 8.16,
+   "end": 8.31
+  },
+  {
+   "text": "frontier.",
+   "start": 8.32,
+   "end": 8.95
+  },
+  {
+   "text": "Inside:",
+   "start": 9.76,
+   "end": 10.49
+  },
+  {
+   "text": "twenty-one",
+   "start": 10.72,
+   "end": 11.67
+  },
+  {
+   "text": "Sikh",
+   "start": 11.68,
+   "end": 12.31
+  },
+  {
+   "text": "soldiers.",
+   "start": 12.32,
+   "end": 12.97
+  },
+  {
+   "text": "Outside:",
+   "start": 13.6,
+   "end": 14.38
+  },
+  {
+   "text": "thousands",
+   "start": 14.96,
+   "end": 15.58
+  },
+  {
+   "text": "of",
+   "start": 15.68,
+   "end": 15.91
+  },
+  {
+   "text": "tribal",
+   "start": 15.92,
+   "end": 16.55
+  },
+  {
+   "text": "fighters.",
+   "start": 16.56,
+   "end": 17.03
+  },
+  {
+   "text": "The",
+   "start": 17.84,
+   "end": 18.07
+  },
+  {
+   "text": "nearest",
+   "start": 18.08,
+   "end": 18.55
+  },
+  {
+   "text": "fort",
+   "start": 18.56,
+   "end": 18.9
+  },
+  {
+   "text": "can",
+   "start": 18.96,
+   "end": 19.27
+  },
+  {
+   "text": "see",
+   "start": 19.28,
+   "end": 19.5
+  },
+  {
+   "text": "them...",
+   "start": 19.6,
+   "end": 19.65
+  },
+  {
+   "text": "but",
+   "start": 20.16,
+   "end": 20.42
+  },
+  {
+   "text": "cannot",
+   "start": 20.48,
+   "end": 21.18
+  },
+  {
+   "text": "reach",
+   "start": 21.2,
+   "end": 21.56
+  },
+  {
+   "text": "them.",
+   "start": 21.76,
+   "end": 21.81
+  },
+  {
+   "text": "Havildar",
+   "start": 22.72,
+   "end": 23.58
+  },
+  {
+   "text": "Ishar",
+   "start": 23.6,
+   "end": 24.23
+  },
+  {
+   "text": "Singh",
+   "start": 24.24,
+   "end": 24.58
+  },
+  {
+   "text": "is",
+   "start": 24.8,
+   "end": 25.07
+  },
+  {
+   "text": "told",
+   "start": 25.12,
+   "end": 25.43
+  },
+  {
+   "text": "to",
+   "start": 25.44,
+   "end": 25.68
+  },
+  {
+   "text": "hold",
+   "start": 25.68,
+   "end": 26.15
+  },
+  {
+   "text": "the",
+   "start": 26.16,
+   "end": 26.38
+  },
+  {
+   "text": "post.",
+   "start": 26.4,
+   "end": 26.71
+  },
+  {
+   "text": "He",
+   "start": 27.68,
+   "end": 28.22
+  },
+  {
+   "text": "does.",
+   "start": 28.24,
+   "end": 28.45
+  },
+  {
+   "text": "For",
+   "start": 29.52,
+   "end": 29.76
+  },
+  {
+   "text": "hours,",
+   "start": 29.76,
+   "end": 30.39
+  },
+  {
+   "text": "they",
+   "start": 30.4,
+   "end": 30.54
+  },
+  {
+   "text": "fight.",
+   "start": 30.56,
+   "end": 31.19
+  },
+  {
+   "text": "Attack",
+   "start": 31.2,
+   "end": 31.67
+  },
+  {
+   "text": "after",
+   "start": 31.68,
+   "end": 32.07
+  },
+  {
+   "text": "attack",
+   "start": 32.08,
+   "end": 32.52
+  },
+  {
+   "text": "is",
+   "start": 32.56,
+   "end": 32.71
+  },
+  {
+   "text": "beaten",
+   "start": 32.72,
+   "end": 33.39
+  },
+  {
+   "text": "back.",
+   "start": 33.44,
+   "end": 33.5
+  },
+  {
+   "text": "Signalman",
+   "start": 34.32,
+   "end": 35.04
+  },
+  {
+   "text": "Gurmukh",
+   "start": 35.04,
+   "end": 35.555
+  },
+  {
+   "text": "Singh",
+   "start": 35.6,
+   "end": 36.0
+  },
+  {
+   "text": "flashes",
+   "start": 36.0,
+   "end": 36.47
+  },
+  {
+   "text": "every",
+   "start": 36.48,
+   "end": 36.71
+  },
+  {
+   "text": "moment",
+   "start": 36.72,
+   "end": 37.1
+  },
+  {
+   "text": "to",
+   "start": 37.12,
+   "end": 37.27
+  },
+  {
+   "text": "the",
+   "start": 37.28,
+   "end": 37.38
+  },
+  {
+   "text": "fort,",
+   "start": 37.44,
+   "end": 37.92
+  },
+  {
+   "text": "with",
+   "start": 38.08,
+   "end": 38.31
+  },
+  {
+   "text": "a",
+   "start": 38.32,
+   "end": 38.47
+  },
+  {
+   "text": "mirror",
+   "start": 38.48,
+   "end": 38.95
+  },
+  {
+   "text": "and",
+   "start": 39.2,
+   "end": 39.43
+  },
+  {
+   "text": "the",
+   "start": 39.44,
+   "end": 39.68
+  },
+  {
+   "text": "sun.",
+   "start": 39.68,
+   "end": 39.94
+  },
+  {
+   "text": "Then",
+   "start": 41.52,
+   "end": 42.03
+  },
+  {
+   "text": "the",
+   "start": 42.64,
+   "end": 42.95
+  },
+  {
+   "text": "wall",
+   "start": 42.96,
+   "end": 43.43
+  },
+  {
+   "text": "is",
+   "start": 43.44,
+   "end": 43.58
+  },
+  {
+   "text": "breached.",
+   "start": 43.6,
+   "end": 44.15
+  },
+  {
+   "text": "One",
+   "start": 45.36,
+   "end": 45.84
+  },
+  {
+   "text": "by",
+   "start": 45.84,
+   "end": 46.39
+  },
+  {
+   "text": "one,",
+   "start": 46.48,
+   "end": 46.52
+  },
+  {
+   "text": "the",
+   "start": 47.12,
+   "end": 47.36
+  },
+  {
+   "text": "soldiers",
+   "start": 47.36,
+   "end": 48.23
+  },
+  {
+   "text": "fall.",
+   "start": 48.24,
+   "end": 48.37
+  },
+  {
+   "text": "Gurmukh",
+   "start": 48.37,
+   "end": 50.164
+  },
+  {
+   "text": "asks",
+   "start": 50.32,
+   "end": 50.63
+  },
+  {
+   "text": "permission",
+   "start": 50.64,
+   "end": 51.03
+  },
+  {
+   "text": "to",
+   "start": 51.04,
+   "end": 51.19
+  },
+  {
+   "text": "leave",
+   "start": 51.2,
+   "end": 51.59
+  },
+  {
+   "text": "his",
+   "start": 51.6,
+   "end": 51.91
+  },
+  {
+   "text": "post...",
+   "start": 51.92,
+   "end": 52.34
+  },
+  {
+   "text": "and",
+   "start": 52.8,
+   "end": 53.11
+  },
+  {
+   "text": "picks",
+   "start": 53.12,
+   "end": 53.52
+  },
+  {
+   "text": "up",
+   "start": 53.52,
+   "end": 53.68
+  },
+  {
+   "text": "his",
+   "start": 53.68,
+   "end": 53.9
+  },
+  {
+   "text": "rifle.",
+   "start": 53.92,
+   "end": 54.21
+  },
+  {
+   "text": "Twenty-one",
+   "start": 56.0,
+   "end": 56.87
+  },
+  {
+   "text": "soldiers.",
+   "start": 56.88,
+   "end": 57.54
+  },
+  {
+   "text": "Not",
+   "start": 58.24,
+   "end": 58.63
+  },
+  {
+   "text": "one",
+   "start": 58.64,
+   "end": 58.95
+  },
+  {
+   "text": "surrendered.",
+   "start": 58.96,
+   "end": 59.62
+  },
+  {
+   "text": "Every",
+   "start": 60.48,
+   "end": 60.87
+  },
+  {
+   "text": "one",
+   "start": 60.88,
+   "end": 61.11
+  },
+  {
+   "text": "of",
+   "start": 61.12,
+   "end": 61.27
+  },
+  {
+   "text": "them",
+   "start": 61.28,
+   "end": 61.52
+  },
+  {
+   "text": "received",
+   "start": 61.52,
+   "end": 61.91
+  },
+  {
+   "text": "the",
+   "start": 61.92,
+   "end": 62.15
+  },
+  {
+   "text": "highest",
+   "start": 62.16,
+   "end": 62.55
+  },
+  {
+   "text": "bravery",
+   "start": 62.56,
+   "end": 63.11
+  },
+  {
+   "text": "award",
+   "start": 63.12,
+   "end": 63.52
+  },
+  {
+   "text": "an",
+   "start": 63.52,
+   "end": 63.75
+  },
+  {
+   "text": "Indian",
+   "start": 63.76,
+   "end": 64.15
+  },
+  {
+   "text": "soldier",
+   "start": 64.16,
+   "end": 64.72
+  },
+  {
+   "text": "could",
+   "start": 64.72,
+   "end": 65.03
+  },
+  {
+   "text": "win.",
+   "start": 65.04,
+   "end": 65.21
+  },
+  {
+   "text": "And",
+   "start": 66.48,
+   "end": 66.63
+  },
+  {
+   "text": "every",
+   "start": 66.72,
+   "end": 67.11
+  },
+  {
+   "text": "September",
+   "start": 67.12,
+   "end": 67.72
+  },
+  {
+   "text": "12th,",
+   "start": 67.76,
+   "end": 68.38
+  },
+  {
+   "text": "the",
+   "start": 68.72,
+   "end": 68.95
+  },
+  {
+   "text": "Sikh",
+   "start": 68.95,
+   "end": 69.401
+  },
+  {
+   "text": "Regiment",
+   "start": 69.44,
+   "end": 69.88
+  },
+  {
+   "text": "still",
+   "start": 70.32,
+   "end": 70.79
+  },
+  {
+   "text": "remembers",
+   "start": 70.8,
+   "end": 71.61
+  },
+  {
+   "text": "Saragarhi.",
+   "start": 71.61,
+   "end": 72.677
+  }
+ ],
+ "heard": "September 12th, 1897. Saragari, a small signal post in the hills of the frontier. Inside, 21 Sikh soldiers. Outside, thousands of tribal fighters. The nearest fort can see them, but cannot reach them. Havildar Ishar Singh is told to hold the post. He does. For hours they fight. Attack after attack is beaten back. Signalman Gurmuk Singh flashes every moment to the fort with a mirror and the sun. Then the wall is breached. One by one, the soldiers fall. Gurmuk asks permission to leave his post and picks up his rifle. Twenty-one soldiers. Not one surrendered. Every one of them received the highest bravery award an Indian soldier could win. And every September 12th, the Sik regiment still remembers Saragari.",
+ "missed": 5
+}

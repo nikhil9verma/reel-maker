@@ -1,0 +1,1323 @@
+{
+ "id": "navyday",
+ "title": "Three tiny boats set Karachi on fire (Operation Trident, 1971)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "aircraft!",
+  "aircraft.",
+  "war.",
+  "Karachi.",
+  "tiny",
+  "dark.",
+  "fires.",
+  "Two",
+  "hits.",
+  "blows",
+  "fire.",
+  "lost.",
+  "Navy",
+  "Day."
+ ],
+ "keywordsAlt": [
+  "no",
+  "Yadav",
+  "Nirghat",
+  "Khaibar",
+  "plane.",
+  "Nipat",
+  "Veer",
+  "ninety",
+  "not",
+  "one",
+  "fourth",
+  "Happy"
+ ],
+ "score": [
+  {
+   "track": "epic-tension",
+   "from": "hook",
+   "to": "hook2",
+   "gainDb": -24,
+   "fadeIn": 0.2,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "stealth",
+   "from": "war",
+   "to": "dark",
+   "gainDb": -21,
+   "fadeIn": 0.5,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "battle",
+   "from": "fire",
+   "to": "tanks",
+   "gainDb": -19,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "naval-fanfare",
+   "from": "lost",
+   "to": "end",
+   "gainDb": -18,
+   "fadeIn": 1.0,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "pak": {
+   "name": "Radio officer",
+   "role": "PNS KHAIBAR",
+   "skin": "#C9946A",
+   "outfit": "#E4DFD0",
+   "outfitDark": "#B8B2A0",
+   "trim": "#1F6B3A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#F1EEE6",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.02
+  },
+  "yadav": {
+   "name": "Cdr Babru Bhan Yadav",
+   "role": "25TH MISSILE BOAT SQUADRON",
+   "skin": "#BE865E",
+   "outfit": "#F1EEE6",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9A23A",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#F1EEE6",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 1.1,
+   "prop": "telescope"
+  },
+  "sailor": {
+   "name": "Sailor",
+   "skin": "#B98058",
+   "outfit": "#F1EEE6",
+   "outfitDark": "#C9C3B4",
+   "trim": "#22397A",
+   "eyeColor": "#2B2B33",
+   "headgear": "round-helmet",
+   "headgearColor": "#22397A",
+   "height": 0.95
+  },
+  "sailor2": {
+   "name": "Sailor",
+   "skin": "#C69068",
+   "outfit": "#F1EEE6",
+   "outfitDark": "#C9C3B4",
+   "trim": "#22397A",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "curly",
+   "hairColor": "#1A1620",
+   "beard": "mustache",
+   "height": 0.98
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "The destroyer's radio screamed: \"Enemy aircraft! Boiler hit! Ship stopped!\"",
+   "background": {
+    "kind": "subinterior"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1050
+    ],
+    "shakeOnWord": "Boiler"
+   },
+   "objects": [
+    {
+     "kind": "radio",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.1,
+     "variant": "on"
+    }
+   ],
+   "characters": [
+    {
+     "who": "pak",
+     "x": 380,
+     "y": 1290,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "terrified",
+     "react": [
+      {
+       "expression": "pain",
+       "onWord": "Boiler",
+       "pose": "arms-up",
+       "sweat": true
+      },
+      {
+       "expression": "terrified",
+       "onWord": "stopped!",
+       "sweat": true
+      }
+     ],
+     "sweat": true,
+     "talking": false
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "4 DEC 1971 \u00b7 10:45 PM",
+     "title": "PNS KHAIBAR",
+     "onWord": "radio",
+     "hold": 2.2,
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "radio-static",
+     "at": 0.0,
+     "gainDb": -16
+    },
+    {
+     "sfx": "klaxon",
+     "onWord": "Enemy",
+     "gainDb": -18
+    },
+    {
+     "sfx": "ship-explosion",
+     "onWord": "Boiler",
+     "gainDb": -10
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "hook2",
+   "narration": "But there were no aircraft.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "rise",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "destroyer",
+     "x": 680,
+     "y": 1320,
+     "scale": 0.95,
+     "facing": "right",
+     "fireAt": 0.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "pak",
+     "x": 210,
+     "y": 1290,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "shocked",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "no",
+       "pop": false
+      },
+      {
+       "expression": "scared",
+       "onWord": "aircraft."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "onWord": "no",
+     "gainDb": -10
+    },
+    {
+     "sfx": "sea-night",
+     "at": 0.0,
+     "gainDb": -18
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "war",
+   "narration": "December 1971. India and Pakistan are at war.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "variant": "india",
+     "x": 260,
+     "y": 1180,
+     "scale": 1.2,
+     "onWord": "India",
+     "enter": "pop"
+    },
+    {
+     "kind": "flag",
+     "variant": "pak",
+     "x": 860,
+     "y": 1180,
+     "scale": 1.2,
+     "facing": "left",
+     "onWord": "Pakistan",
+     "enter": "pop"
+    }
+   ],
+   "stamp": {
+    "text": "1971",
+    "sub": "3 December \u00b7 war",
+    "onWord": "1971.",
+    "y": 600
+   },
+   "impactOnWord": "war.",
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "onWord": "war.",
+     "gainDb": -8
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "karachi",
+   "narration": "Karachi. Pakistan's biggest port, and home of its navy.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     440,
+     760
+    ]
+   },
+   "map": {
+    "land": [
+     {
+      "d": "M 0 300 L 420 300 Q 380 520 440 700 Q 520 760 480 860 Q 580 980 640 1040 Q 700 1200 640 1500 L 0 1500 Z",
+      "fill": "#E2CFA1"
+     }
+    ],
+    "markers": [
+     {
+      "x": 440,
+      "y": 720,
+      "label": "KARACHI",
+      "onWord": "Karachi.",
+      "color": "#D7372B"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "kicker": "PAKISTAN'S NAVY",
+     "title": "HOME PORT",
+     "onWord": "home",
+     "hold": 2.0,
+     "x": 640,
+     "y": 860
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "onWord": "Karachi.",
+     "gainDb": -10
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "boats",
+   "narration": "India sends three tiny missile boats.",
+   "transition": "whip",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 330,
+     "y": 1350,
+     "scale": 0.62,
+     "bob": true,
+     "text": "K86",
+     "onWord": "three",
+     "enter": "slide-left"
+    },
+    {
+     "kind": "missileboat",
+     "x": 620,
+     "y": 1420,
+     "scale": 0.7,
+     "bob": true,
+     "text": "K89",
+     "onWord": "tiny",
+     "enter": "slide-left"
+    },
+    {
+     "kind": "missileboat",
+     "x": 860,
+     "y": 1340,
+     "scale": 0.6,
+     "bob": true,
+     "text": "K82",
+     "onWord": "missile",
+     "enter": "slide-left"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sailor",
+     "x": 210,
+     "y": 1290,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "sly",
+       "onWord": "missile",
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "OSA-CLASS",
+     "title": "NIPAT \u00b7 NIRGHAT \u00b7 VEER",
+     "onWord": "missile",
+     "hold": 2.4,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "onWord": "three",
+     "gainDb": -14
+    },
+    {
+     "sfx": "pop",
+     "onWord": "tiny",
+     "gainDb": -12
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "tiny",
+   "narration": "Built to guard coasts, not to cross a sea.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.25
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 540,
+     "y": 1420,
+     "scale": 0.42,
+     "bob": true,
+     "text": "K89"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sailor2",
+     "x": 820,
+     "y": 1290,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "sea.",
+       "sweat": true
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "water-splash",
+     "onWord": "sea.",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "escort",
+   "narration": "So bigger warships escort them.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "drift"
+   },
+   "objects": [
+    {
+     "kind": "destroyer",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.0,
+     "variant": "india",
+     "text": "P79",
+     "drift": 30,
+     "onWord": "warships",
+     "enter": "slide-left",
+     "bob": true
+    },
+    {
+     "kind": "missileboat",
+     "x": 380,
+     "y": 1480,
+     "scale": 0.5,
+     "bob": true,
+     "drift": 30,
+     "text": "K89"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sailor2",
+     "x": 880,
+     "y": 1290,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "relieved",
+       "onWord": "escort",
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh",
+     "onWord": "warships",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "yadav",
+   "narration": "Commander Babru Bhan Yadav leads them in.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#2F6F96"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     480,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 800,
+     "y": 1440,
+     "scale": 0.55,
+     "bob": true,
+     "text": "K89"
+    }
+   ],
+   "characters": [
+    {
+     "who": "yadav",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.4,
+     "facing": "right",
+     "expression": "determined",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "COMMANDER",
+     "title": "BABRU BHAN YADAV",
+     "onWord": "Babru",
+     "hold": 2.4,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tape-rip",
+     "onWord": "Babru",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "dark",
+   "narration": "In the dark.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 300,
+     "y": 1400,
+     "scale": 0.5,
+     "bob": true,
+     "drift": 40
+    },
+    {
+     "kind": "missileboat",
+     "x": 620,
+     "y": 1460,
+     "scale": 0.55,
+     "bob": true,
+     "drift": 40
+    },
+    {
+     "kind": "missileboat",
+     "x": 880,
+     "y": 1390,
+     "scale": 0.48,
+     "bob": true,
+     "drift": 40
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "at": 0.0,
+     "gainDb": -14
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "fire",
+   "narration": "Ten forty-five p.m. Nirghat fires.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     560,
+     1250
+    ],
+    "shakeOnWord": "fires."
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 480,
+     "y": 1440,
+     "scale": 1.15,
+     "bob": true,
+     "text": "K89",
+     "fireOnWord": "fires."
+    }
+   ],
+   "characters": [
+    {
+     "who": "yadav",
+     "x": 230,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "angry",
+       "onWord": "fires.",
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "10:45",
+    "sub": "p.m.",
+    "onWord": "Ten",
+    "x": 560,
+    "y": 600
+   },
+   "sfx": [
+    {
+     "sfx": "missile-launch",
+     "onWord": "fires.",
+     "gainDb": -6
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "skim",
+   "narration": "A missile skims the waves.",
+   "transition": "whip",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "missile",
+     "x": 120,
+     "y": 1290,
+     "scale": 1.6,
+     "drift": 330
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "onWord": "skims",
+     "gainDb": -10
+    }
+   ],
+   "delivery": "action",
+   "labels": [
+    {
+     "kicker": "STYX MISSILE",
+     "title": "FLIES JUST ABOVE THE SEA",
+     "onWord": "skims",
+     "hold": 1.8,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "id": "khaibar",
+   "narration": "The destroyer Khaibar thinks it's a plane.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "destroyer",
+     "x": 680,
+     "y": 1330,
+     "scale": 0.95
+    },
+    {
+     "kind": "missile",
+     "x": -120,
+     "y": 1300,
+     "scale": 0.7,
+     "drift": 220,
+     "onWord": "thinks"
+    }
+   ],
+   "characters": [
+    {
+     "who": "pak",
+     "x": 200,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "scared",
+       "onWord": "thinks",
+       "pose": "point",
+       "sweat": true
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "PAKISTAN NAVY",
+     "title": "PNS KHAIBAR",
+     "onWord": "Khaibar",
+     "hold": 1.0,
+     "y": 420
+    },
+    {
+     "kicker": "NOT A PLANE",
+     "title": "A SEA-SKIMMING MISSILE",
+     "onWord": "plane.",
+     "hold": 1.4,
+     "y": 560
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "plane-drone",
+     "onWord": "plane.",
+     "gainDb": -16
+    },
+    {
+     "sfx": "whoosh-fast",
+     "onWord": "thinks",
+     "gainDb": -10
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "hits",
+   "narration": "Two hits. It sinks.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "static",
+    "shakeOnWord": "Two"
+   },
+   "objects": [
+    {
+     "kind": "destroyer",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.05,
+     "fireOnWord": "Two",
+     "sinkAfter": 0.9
+    },
+    {
+     "kind": "burst",
+     "x": 620,
+     "y": 1260,
+     "scale": 1.0,
+     "fireOnWord": "hits."
+    }
+   ],
+   "punch": {
+    "text": "2 HITS",
+    "onWord": "Two",
+    "y": 650
+   },
+   "sfx": [
+    {
+     "sfx": "ship-explosion",
+     "onWord": "Two",
+     "gainDb": -4
+    },
+    {
+     "sfx": "ship-explosion",
+     "onWord": "hits.",
+     "gainDb": -7
+    },
+    {
+     "sfx": "water-splash",
+     "onWord": "sinks.",
+     "gainDb": -10
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "nipat",
+   "narration": "Nipat hits an ammunition ship. It blows apart.",
+   "transition": "whip",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "static",
+    "shakeOnWord": "blows"
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 250,
+     "y": 1520,
+     "scale": 0.6,
+     "bob": true,
+     "text": "K86",
+     "fireOnWord": "Nipat"
+    },
+    {
+     "kind": "cargo",
+     "x": 640,
+     "y": 1340,
+     "scale": 0.95,
+     "fireOnWord": "blows"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "INS NIPAT",
+     "title": "AMMO SHIP",
+     "onWord": "ammunition",
+     "hold": 1.6,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "missile-launch",
+     "onWord": "Nipat",
+     "gainDb": -10
+    },
+    {
+     "sfx": "ship-explosion",
+     "onWord": "blows",
+     "gainDb": -2
+    }
+   ],
+   "impactOnWord": "blows",
+   "delivery": "action"
+  },
+  {
+   "id": "veer",
+   "narration": "Veer sinks a minesweeper.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 260,
+     "y": 1520,
+     "scale": 0.6,
+     "bob": true,
+     "text": "K82",
+     "at": 0.0,
+     "fireAt": 0.05
+    },
+    {
+     "kind": "destroyer",
+     "x": 700,
+     "y": 1320,
+     "scale": 0.62,
+     "fireOnWord": "minesweeper.",
+     "sinkAfter": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "INS VEER",
+     "title": "PNS MUHAFIZ",
+     "onWord": "sinks",
+     "hold": 1.6,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "missile-launch",
+     "at": 0.0,
+     "gainDb": -10
+    },
+    {
+     "sfx": "ship-explosion",
+     "onWord": "minesweeper.",
+     "gainDb": -5
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "tanks",
+   "narration": "Then, Karachi's oil tanks. The harbour is on fire.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea",
+    "color": "fire"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.15,
+    "shakeOnWord": "tanks."
+   },
+   "objects": [
+    {
+     "kind": "missile",
+     "x": -100,
+     "y": 900,
+     "scale": 0.7,
+     "drift": 420
+    },
+    {
+     "kind": "oiltanks",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.05,
+     "fireOnWord": "tanks."
+    }
+   ],
+   "characters": [
+    {
+     "who": "sailor",
+     "x": 150,
+     "y": 1290,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "fire."
+      }
+     ]
+    },
+    {
+     "who": "sailor2",
+     "x": 930,
+     "y": 1290,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "determined",
+       "onWord": "fire.",
+       "pop": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ship-explosion",
+     "onWord": "tanks.",
+     "gainDb": -3
+    },
+    {
+     "sfx": "wind",
+     "onWord": "harbour",
+     "gainDb": -18
+    },
+    {
+     "sfx": "impact-boom",
+     "onWord": "tanks.",
+     "gainDb": -6
+    },
+    {
+     "sfx": "ship-explosion",
+     "onWord": "harbour",
+     "gainDb": -10
+    }
+   ],
+   "delivery": "tense",
+   "impactOnWord": "tanks."
+  },
+  {
+   "id": "lost",
+   "narration": "In ninety minutes... not one Indian sailor is lost.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#2F6F96"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "missileboat",
+     "x": 540,
+     "y": 1470,
+     "scale": 0.75,
+     "bob": true,
+     "text": "K89"
+    }
+   ],
+   "characters": [
+    {
+     "who": "yadav",
+     "x": 320,
+     "y": 1290,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "lost."
+      }
+     ]
+    },
+    {
+     "who": "sailor",
+     "x": 560,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "lost."
+      }
+     ]
+    },
+    {
+     "who": "sailor2",
+     "x": 780,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "lost.",
+       "tears": true
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "0",
+    "sub": "Indian sailors lost",
+    "onWord": "lost.",
+    "x": 540,
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "onWord": "not",
+     "gainDb": -14
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "navyday",
+   "narration": "That night is why, every fourth of December, India celebrates Navy Day.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "rise",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "variant": "navy",
+     "x": 200,
+     "y": 1200,
+     "scale": 1.2
+    },
+    {
+     "kind": "destroyer",
+     "x": 600,
+     "y": 1230,
+     "scale": 0.7,
+     "variant": "india",
+     "bob": true
+    },
+    {
+     "kind": "missileboat",
+     "x": 800,
+     "y": 1460,
+     "scale": 0.5,
+     "bob": true,
+     "text": "K89"
+    }
+   ],
+   "characters": [
+    {
+     "who": "sailor",
+     "x": 420,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "celebrates",
+       "pose": "arms-up"
+      }
+     ]
+    },
+    {
+     "who": "sailor2",
+     "x": 700,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "celebrates",
+       "pose": "wave"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "EVERY YEAR",
+     "title": "4 DECEMBER",
+     "onWord": "fourth",
+     "hold": 2.4,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-cheer",
+     "onWord": "celebrates",
+     "gainDb": -16
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "end",
+   "narration": "Happy Navy Day.",
+   "transition": "flash",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.05
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "variant": "navy",
+     "x": 150,
+     "y": 1180,
+     "scale": 1.1
+    },
+    {
+     "kind": "flag",
+     "variant": "india",
+     "x": 930,
+     "y": 1180,
+     "scale": 1.1,
+     "facing": "left"
+    }
+   ],
+   "characters": [
+    {
+     "who": "yadav",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "relieved",
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "Happy",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "who": "sailor",
+     "x": 320,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "pose": "arms-up"
+    },
+    {
+     "who": "sailor2",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "happy",
+     "pose": "wave"
+    }
+   ],
+   "endCard": {
+    "title": "Happy|Navy Day",
+    "sub": "4 December \u00b7 Indian Navy",
+    "onWord": "Happy"
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "onWord": "Happy",
+     "gainDb": -10
+    }
+   ],
+   "pauseAfter": 1.5,
+   "delivery": "punchline"
+  }
+ ]
+}

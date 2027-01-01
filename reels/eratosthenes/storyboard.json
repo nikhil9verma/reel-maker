@@ -1,0 +1,819 @@
+{
+ "id": "eratosthenes",
+ "title": "He measured the Earth with a stick (Eratosthenes, c. 240 BC)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "240",
+  "strange.",
+  "Syene,",
+  "straight",
+  "No",
+  "shadow",
+  "round.",
+  "seven",
+  "fiftieth",
+  "five",
+  "fifty",
+  "forty",
+  "Forty",
+  "thousand.",
+  "curious",
+  "mind."
+ ],
+ "keywordsAlt": [
+  "Eratosthenes",
+  "Alexandria.",
+  "well.",
+  "stick",
+  "flat,",
+  "telescope.",
+  "satellite."
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "syene",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "fairytale-reprise",
+   "from": "well",
+   "to": "flat",
+   "gainDb": -21,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "round",
+   "to": "distance",
+   "gainDb": -22,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "triumph",
+   "from": "answer",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "erat": {
+   "name": "Eratosthenes",
+   "role": "LIBRARIAN OF ALEXANDRIA",
+   "skin": "#D9A878",
+   "outfit": "#F2EEE2",
+   "outfitDark": "#C9C3B4",
+   "trim": "#4F86B8",
+   "eyeColor": "#3A2A1A",
+   "headgear": "laurel",
+   "hair": "curly",
+   "hairColor": "#5A5A5A",
+   "beard": "long",
+   "height": 1.05,
+   "prop": "scroll"
+  },
+  "traveler": {
+   "name": "Traveller",
+   "skin": "#B9825A",
+   "outfit": "#C8823A",
+   "outfitDark": "#9A6028",
+   "trim": "#F2EEE2",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F2EEE2",
+   "hair": "short",
+   "hairColor": "#1A1620",
+   "beard": "short",
+   "height": 0.98
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Egypt, around 240 BC.",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "pyramids",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.0
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ANCIENT EGYPT",
+     "title": "AROUND 240 BC",
+     "onWord": "Egypt,",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -20,
+     "at": 0
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "library",
+   "narration": "Eratosthenes runs the greatest library in the world, in Alexandria.",
+   "transition": "ink",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "books",
+     "x": 820,
+     "y": 1300,
+     "scale": 1.0
+    },
+    {
+     "kind": "books",
+     "x": 200,
+     "y": 1300,
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "who": "erat",
+     "x": 480,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "smug",
+       "pop": false,
+       "onWord": "greatest"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HEAD OF THE LIBRARY OF ALEXANDRIA",
+     "title": "ERATOSTHENES",
+     "onWord": "Eratosthenes",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tape-rip",
+     "gainDb": -16,
+     "onWord": "Eratosthenes"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "strange",
+   "narration": "He hears something strange.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     480,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "traveler",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "hopeful",
+     "talking": true
+    },
+    {
+     "who": "erat",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "skeptical",
+       "onWord": "strange."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "strange."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "syene",
+   "narration": "Far to the south, in the town of Syene, at noon on the longest day,",
+   "transition": "whip",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "map": {
+    "land": [
+     {
+      "d": "M 0 0 L 1080 0 L 1080 1920 L 0 1920 Z",
+      "fill": "#E8D3A0"
+     },
+     {
+      "d": "M 380 560 Q 420 800 470 1000 Q 520 1200 560 1420 Q 590 1560 600 1700 L 640 1700 Q 630 1560 600 1420 Q 560 1200 510 1000 Q 460 800 420 560 Z",
+      "fill": "#4F86B8"
+     },
+     {
+      "d": "M 0 420 Q 300 520 540 470 Q 800 420 1080 480 L 1080 0 L 0 0 Z",
+      "fill": "#4F86B8",
+      "label": "MEDITERRANEAN SEA",
+      "labelAt": [
+       540,
+       300
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "x": 410,
+      "y": 600,
+      "label": "ALEXANDRIA",
+      "color": "#2E7A4A"
+     },
+     {
+      "x": 600,
+      "y": 1640,
+      "label": "SYENE",
+      "onWord": "Syene,",
+      "color": "#D7372B"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        410,
+        620
+       ],
+       [
+        470,
+        1000
+       ],
+       [
+        560,
+        1420
+       ],
+       [
+        600,
+        1620
+       ]
+      ],
+      "onWord": "south,",
+      "duration": 1.6
+     }
+    ]
+   },
+   "labels": [
+    {
+     "kicker": "21 JUNE",
+     "title": "THE LONGEST DAY",
+     "onWord": "longest",
+     "hold": 2.0,
+     "y": 1780
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "south,"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "well",
+   "narration": "the sun shines straight down a well. No shadow at all.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "sun",
+     "x": 540,
+     "y": 560,
+     "scale": 1.0
+    },
+    {
+     "kind": "well",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.2,
+     "variant": "sun",
+     "fireOnWord": "straight"
+    }
+   ],
+   "punch": {
+    "text": "NO SHADOW",
+    "onWord": "No",
+    "y": 760
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -16,
+     "onWord": "sun"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "straight"
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "stick",
+   "narration": "But in Alexandria, at that same moment, a stick still casts a shadow.",
+   "transition": "cut",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "sun",
+     "x": 260,
+     "y": 600,
+     "scale": 0.8
+    },
+    {
+     "kind": "gnomon",
+     "x": 560,
+     "y": 1320,
+     "scale": 1.1
+    }
+   ],
+   "characters": [
+    {
+     "who": "erat",
+     "x": 860,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "shadow."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SAME MOMENT",
+     "title": "ALEXANDRIA",
+     "onWord": "Alexandria,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "stick"
+    },
+    {
+     "sfx": "boing-soft",
+     "gainDb": -16,
+     "onWord": "shadow."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "flat",
+   "narration": "If the Earth were flat, both would match.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "gnomon",
+     "x": 330,
+     "y": 1300,
+     "scale": 0.8,
+     "variant": "noshadow"
+    },
+    {
+     "kind": "gnomon",
+     "x": 750,
+     "y": 1300,
+     "scale": 0.8,
+     "variant": "noshadow"
+    },
+    {
+     "kind": "sun",
+     "x": 800,
+     "y": 780,
+     "scale": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "IF THE EARTH WERE FLAT",
+     "title": "THE SAME SHADOWS",
+     "onWord": "flat,",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "both"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "round",
+   "narration": "So the Earth must be round.",
+   "transition": "cut",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "diagram",
+     "x": 540,
+     "y": 1400,
+     "scale": 0.95
+    }
+   ],
+   "punch": {
+    "text": "ROUND!",
+    "onWord": "round.",
+    "y": 300
+   },
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "round."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "measure",
+   "narration": "He measures the shadow. About seven degrees. One fiftieth of a circle.",
+   "transition": "ink",
+   "background": {
+    "kind": "sky",
+    "color": "#BFE3F0",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gnomon",
+     "x": 440,
+     "y": 1320,
+     "scale": 1.1,
+     "fireOnWord": "seven",
+     "text": "7°"
+    }
+   ],
+   "characters": [
+    {
+     "who": "erat",
+     "x": 860,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "point",
+       "onWord": "fiftieth"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "7.2° × 50 = 360°",
+     "title": "1/50 OF A CIRCLE",
+     "onWord": "fiftieth",
+     "hold": 2.0,
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "measures"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "seven"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "distance",
+   "narration": "Syene is five thousand stadia away. So the whole Earth is fifty times that.",
+   "transition": "cut",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "diagram",
+     "x": 540,
+     "y": 1400,
+     "scale": 0.95,
+     "fireOnWord": "Syene"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SYENE → ALEXANDRIA",
+     "title": "5,000 STADIA",
+     "onWord": "five",
+     "hold": 2.0,
+     "y": 330
+    }
+   ],
+   "stamp": {
+    "text": "× 50",
+    "sub": "the whole Earth",
+    "onWord": "fifty",
+    "y": 1620
+   },
+   "sfx": [
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -16,
+     "onWord": "Syene"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "fifty"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "answer",
+   "narration": "His answer works out to roughly forty thousand kilometres.",
+   "transition": "cut",
+   "background": {
+    "kind": "study"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "erat",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "forty"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "40,000 KM",
+    "sub": "roughly",
+    "onWord": "forty",
+    "y": 480
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "forty"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "real",
+   "narration": "The real answer? Forty thousand.",
+   "transition": "whip",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "globe",
+     "x": 540,
+     "y": 1320,
+     "scale": 1.1
+    }
+   ],
+   "punch": {
+    "text": "40,075 KM",
+    "onWord": "Forty",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "real"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "Forty"
+    }
+   ],
+   "delivery": "punchline"
+  },
+  {
+   "id": "end",
+   "narration": "No telescope. No satellite. Just a stick, a shadow... and a curious mind.",
+   "transition": "ink",
+   "background": {
+    "kind": "sunset",
+    "ground": "#E2C890"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "gnomon",
+     "x": 780,
+     "y": 1320,
+     "scale": 0.9
+    }
+   ],
+   "characters": [
+    {
+     "who": "erat",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "curious"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "NO",
+     "title": "TELESCOPE",
+     "onWord": "telescope.",
+     "hold": 1.0,
+     "y": 340
+    },
+    {
+     "kicker": "NO",
+     "title": "SATELLITE",
+     "onWord": "satellite.",
+     "hold": 1.0,
+     "y": 340
+    }
+   ],
+   "punch": {
+    "text": "A CURIOUS MIND",
+    "onWord": "curious",
+    "y": 420
+   },
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "telescope."
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -16,
+     "onWord": "satellite."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "mind."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

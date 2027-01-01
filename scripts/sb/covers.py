@@ -1,0 +1,33 @@
+import json,sys
+sys.path.insert(0,'scripts/sb')
+from common import C,O
+def cover(id,bg,objects,chars,title,sub):
+    sb=json.load(open(f'reels/{id}/storyboard.json'))
+    t={'endcard':0.0}
+    for j,o in enumerate(objects):
+        if 'fireAt' in o: t[f'fire:{j}']=o['fireAt']
+    tl=dict(id=f'{id}-cover',fps=30,duration=3,keywords=[],keywordsAlt=[],sfx=[],words=[],cast=sb['cast'],
+        scenes=[dict(id='cover',narration='',start=0,end=3,words=[],t=t,background=bg,camera=dict(move='static'),objects=objects,characters=chars,
+                     endCard=dict(title=title,sub=sub),labels=[])])
+    json.dump(dict(timeline=tl,muted=True),open(f'reels/{id}/cover-props.json','w'))
+cover('christmas-truce',dict(kind='snow',color='night'),[O('xmastree',300,1430,scale=0.8,variant='lit'),O('xmastree',800,1430,scale=0.7,variant='lit')],
+      [C('tommy',380,1840,1.2,'right','tender'),C('fritz',720,1840,1.2,'left','tender')],'The night the|war stopped','Christmas Truce · 1914')
+cover('koepcke',dict(kind='jungle'),[O('stream',540,1920,scale=1.0)],[C('juliane',540,1840,1.4,'right','determined',bandage=True)],'She fell|2 miles','and walked out alive · 1971')
+cover('apollo13',dict(kind='space'),[O('capsule',540,1450,scale=1.2,fireAt=0)],[C('lovell',540,1840,1.3,'right','scared',sweat=True)],'Houston, we\'ve|had a problem','Apollo 13 · 1970')
+cover('hachiko',dict(kind='town',color='evening'),[O('stationsign',760,1450,scale=0.7)],[C('hachi',540,1840,1.4,'right','hopeful')],'He waited|10 years','Hachiko · Shibuya Station')
+cover('shackleton',dict(kind='snow',color='day'),[O('endurance',540,1500,scale=0.9),O('ice',540,1560,scale=1.0)],[C('shackleton',540,1840,1.3,'right','determined')],'Not one man|was lost','Shackleton · 1915')
+cover('eratosthenes',dict(kind='sky',color='#BFE3F0',ground='#E2C890'),[O('sun',260,1100,scale=0.8),O('gnomon',760,1840,scale=1.0)],[C('erat',420,1840,1.3,'right','smug')],'He measured|the Earth','with a stick · 240 BC')
+cover('mansa-musa',dict(kind='sunset',ground='#E2C890'),[O('goldpile',820,1860,scale=0.9)],[C('musa',480,1840,1.4,'right','smug')],'So rich he|crashed a market','Mansa Musa · 1324')
+cover('violet',dict(kind='sea'),[O('liner',540,1500,scale=0.9,variant='titanic'),O('iceberg',150,1560,scale=0.7)],[C('violet',540,1840,1.4,'right','determined')],'She survived|3 ship disasters','Violet Jessop · Titanic · Britannic')
+cover('wojtek',dict(kind='sky',color='#B8C8D0',ground='#8A8F6A'),[O('crates',820,1860,scale=0.8)],[C('bearCrate',480,1840,1.4,'right','smug')],'The bear who|went to war','Private Wojtek · 1944')
+cover('manjhi',dict(kind='sunset',ground='#D9A060'),[O('ridge',540,1800,scale=0.85,variant='road')],[C('manjhiHammer',360,1840,1.3,'right','determined')],'He cut through|a mountain','alone · for 22 years')
+cover('dancing-plague',dict(kind='sky',color='#BFDCEB',ground='#B8A68A'),[O('medievalhouses',540,1700,scale=1.0)],[C('frau',540,1840,1.4,'right','terrified',pose='arms-up')],'They could not|stop dancing','Strasbourg · 1518')
+cover('emu-war',dict(kind='sky',color='#BFDCEB',ground='#C9733E'),[O('lewisgun',820,1800,scale=0.8,variant='jammed')],[C('emu2',420,1840,1.4,'right','smug')],'The army lost|to emus','The Great Emu War · 1932')
+cover('gage',dict(kind='parchment'),[O('skull',540,1760,scale=1.3),O('rod',540,1600,scale=0.9)],[],'An iron rod|through his skull','Phineas Gage · 1848')
+cover('duleep-singh',dict(kind='interior',color='#E8C890',ground='#8A3A2A'),[O('throne',540,1860,scale=1.1),O('diamond',820,1560,scale=0.8)],[C('duleepBoy',540,1790,1.1,'right','sad')],'The boy king|who lost Punjab','Duleep Singh · the last Maharaja')
+cover('saragarhi',dict(kind='sky',color='#C9DCE6',ground='#B89A6A'),[O('fortpost',760,1860,scale=0.8)],[C('ishar',380,1840,1.4,'right','determined')],'21 soldiers.|Not one surrendered','Saragarhi · 1897')
+cover('komagata-maru',dict(kind='sea',addDressing=['skyline']),[O('liner',540,1560,scale=0.85,variant='carpathia',text='KOMAGATA MARU')],[C('gurdit',380,1840,1.3,'right','sad')],'The ship Canada|turned away','Komagata Maru · 1914')
+cover('udham-singh',dict(kind='interior',color='#C9B89A',ground='#5A3A2A'),[O('gunbook',800,1820,scale=1.2)],[C('udham',420,1840,1.4,'right','determined')],'He waited|21 years','Udham Singh · Jallianwala Bagh')
+cover('bhagat-singh',dict(kind='interior',color='#E8DCC0',ground='#6A3E24'),[O('leaflets',540,1300,scale=1.1)],[C('bhagat',540,1840,1.4,'right','determined')],'Inquilab|Zindabad','Bhagat Singh · hanged at 23')
+cover('radcliffe-line',dict(kind='parchment'),[O('punjabmap',540,1880,scale=0.95,variant='drawn',text='PAKISTAN|INDIA')],[],'One line.|Five weeks.','The Radcliffe Line · Punjab 1947')
+print('ok')

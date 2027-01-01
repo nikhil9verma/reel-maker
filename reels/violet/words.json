@@ -1,0 +1,642 @@
+[
+{
+"text": "In",
+"start": 0.142,
+"end": 0.345
+},
+{
+"text": "1911,",
+"start": 0.354,
+"end": 1.664
+},
+{
+"text": "stewardess",
+"start": 1.815,
+"end": 2.567
+},
+{
+"text": "Violet",
+"start": 2.735,
+"end": 3.231
+},
+{
+"text": "Jessop",
+"start": 3.231,
+"end": 4.078
+},
+{
+"text": "works",
+"start": 4.151,
+"end": 4.567
+},
+{
+"text": "on",
+"start": 4.576,
+"end": 4.78
+},
+{
+"text": "the",
+"start": 4.788,
+"end": 4.93
+},
+{
+"text": "biggest",
+"start": 4.996,
+"end": 5.579
+},
+{
+"text": "ship",
+"start": 5.588,
+"end": 6.074
+},
+{
+"text": "in",
+"start": 6.083,
+"end": 6.366
+},
+{
+"text": "the",
+"start": 6.366,
+"end": 6.641
+},
+{
+"text": "world.",
+"start": 6.65,
+"end": 6.995
+},
+{
+"text": "The",
+"start": 7.129,
+"end": 7.328
+},
+{
+"text": "Olympic.",
+"start": 7.328,
+"end": 7.983
+},
+{
+"text": "A",
+"start": 8.29,
+"end": 8.423
+},
+{
+"text": "warship",
+"start": 8.432,
+"end": 9.131
+},
+{
+"text": "rams",
+"start": 9.14,
+"end": 9.697
+},
+{
+"text": "it.",
+"start": 9.706,
+"end": 9.786
+},
+{
+"text": "Violet",
+"start": 9.986,
+"end": 10.614
+},
+{
+"text": "walks",
+"start": 10.623,
+"end": 11.048
+},
+{
+"text": "away",
+"start": 11.048,
+"end": 11.172
+},
+{
+"text": "without",
+"start": 11.262,
+"end": 11.58
+},
+{
+"text": "a",
+"start": 11.588,
+"end": 11.863
+},
+{
+"text": "scratch.",
+"start": 11.872,
+"end": 12.412
+},
+{
+"text": "The",
+"start": 12.719,
+"end": 12.922
+},
+{
+"text": "next",
+"start": 12.931,
+"end": 13.205
+},
+{
+"text": "spring,",
+"start": 13.214,
+"end": 13.621
+},
+{
+"text": "she",
+"start": 13.719,
+"end": 13.922
+},
+{
+"text": "joins",
+"start": 13.931,
+"end": 14.347
+},
+{
+"text": "its",
+"start": 14.356,
+"end": 14.559
+},
+{
+"text": "sister",
+"start": 14.568,
+"end": 15.055
+},
+{
+"text": "ship...",
+"start": 15.064,
+"end": 15.303
+},
+{
+"text": "the",
+"start": 15.688,
+"end": 15.882
+},
+{
+"text": "Titanic.",
+"start": 15.9,
+"end": 16.626
+},
+{
+"text": "April",
+"start": 17.179,
+"end": 17.665
+},
+{
+"text": "1912.",
+"start": 17.674,
+"end": 18.665
+},
+{
+"text": "An",
+"start": 19.088,
+"end": 19.283
+},
+{
+"text": "iceberg.",
+"start": 19.301,
+"end": 20.044
+},
+{
+"text": "Fifteen",
+"start": 20.044,
+"end": 20.625
+},
+{
+"text": "hundred",
+"start": 20.728,
+"end": 21.917
+},
+{
+"text": "people",
+"start": 22.02,
+"end": 22.295
+},
+{
+"text": "die.",
+"start": 22.304,
+"end": 22.728
+},
+{
+"text": "Violet",
+"start": 23.045,
+"end": 23.576
+},
+{
+"text": "is",
+"start": 23.612,
+"end": 23.727
+},
+{
+"text": "ordered",
+"start": 23.753,
+"end": 24.036
+},
+{
+"text": "into",
+"start": 24.036,
+"end": 24.24
+},
+{
+"text": "lifeboat",
+"start": 24.249,
+"end": 24.877
+},
+{
+"text": "sixteen,",
+"start": 24.886,
+"end": 25.408
+},
+{
+"text": "and",
+"start": 25.533,
+"end": 25.736
+},
+{
+"text": "an",
+"start": 25.745,
+"end": 25.851
+},
+{
+"text": "officer",
+"start": 25.887,
+"end": 26.365
+},
+{
+"text": "drops",
+"start": 26.382,
+"end": 26.878
+},
+{
+"text": "a",
+"start": 26.878,
+"end": 26.975
+},
+{
+"text": "baby",
+"start": 27.019,
+"end": 27.506
+},
+{
+"text": "into",
+"start": 27.515,
+"end": 27.789
+},
+{
+"text": "her",
+"start": 27.798,
+"end": 28.002
+},
+{
+"text": "lap.",
+"start": 28.011,
+"end": 28.17
+},
+{
+"text": "At",
+"start": 28.404,
+"end": 28.643
+},
+{
+"text": "dawn,",
+"start": 28.688,
+"end": 29.068
+},
+{
+"text": "on",
+"start": 29.141,
+"end": 29.141
+},
+{
+"text": "the",
+"start": 29.194,
+"end": 29.335
+},
+{
+"text": "rescue",
+"start": 29.335,
+"end": 29.902
+},
+{
+"text": "ship,",
+"start": 29.902,
+"end": 30.026
+},
+{
+"text": "a",
+"start": 30.108,
+"end": 30.255
+},
+{
+"text": "woman",
+"start": 30.264,
+"end": 30.68
+},
+{
+"text": "snatches",
+"start": 30.688,
+"end": 31.326
+},
+{
+"text": "the",
+"start": 31.326,
+"end": 31.45
+},
+{
+"text": "baby",
+"start": 31.467,
+"end": 31.865
+},
+{
+"text": "and",
+"start": 32.008,
+"end": 32.282
+},
+{
+"text": "runs,",
+"start": 32.291,
+"end": 32.681
+},
+{
+"text": "without",
+"start": 32.763,
+"end": 33.11
+},
+{
+"text": "a",
+"start": 33.119,
+"end": 33.384
+},
+{
+"text": "word.",
+"start": 33.402,
+"end": 33.543
+},
+{
+"text": "In",
+"start": 33.804,
+"end": 34.008
+},
+{
+"text": "the",
+"start": 34.017,
+"end": 34.22
+},
+{
+"text": "war,",
+"start": 34.229,
+"end": 34.539
+},
+{
+"text": "Violet",
+"start": 34.647,
+"end": 35.204
+},
+{
+"text": "nurses",
+"start": 35.213,
+"end": 35.682
+},
+{
+"text": "on",
+"start": 35.709,
+"end": 35.842
+},
+{
+"text": "the",
+"start": 35.85,
+"end": 35.939
+},
+{
+"text": "third",
+"start": 35.992,
+"end": 36.488
+},
+{
+"text": "sister.",
+"start": 36.488,
+"end": 36.859
+},
+{
+"text": "The",
+"start": 36.98,
+"end": 37.125
+},
+{
+"text": "Britannic.",
+"start": 37.134,
+"end": 37.877
+},
+{
+"text": "November",
+"start": 38.212,
+"end": 38.849
+},
+{
+"text": "1916.",
+"start": 38.849,
+"end": 39.725
+},
+{
+"text": "A",
+"start": 40.249,
+"end": 40.594
+},
+{
+"text": "mine.",
+"start": 40.603,
+"end": 41.16
+},
+{
+"text": "The",
+"start": 41.281,
+"end": 41.491
+},
+{
+"text": "ship",
+"start": 41.491,
+"end": 41.765
+},
+{
+"text": "sinks",
+"start": 41.774,
+"end": 42.261
+},
+{
+"text": "in",
+"start": 42.27,
+"end": 42.367
+},
+{
+"text": "fifty-five",
+"start": 42.482,
+"end": 43.535
+},
+{
+"text": "minutes.",
+"start": 43.544,
+"end": 43.863
+},
+{
+"text": "Violet",
+"start": 44.182,
+"end": 44.811
+},
+{
+"text": "runs",
+"start": 44.819,
+"end": 45.067
+},
+{
+"text": "back",
+"start": 45.103,
+"end": 45.288
+},
+{
+"text": "for",
+"start": 45.315,
+"end": 45.793
+},
+{
+"text": "one",
+"start": 45.811,
+"end": 46.014
+},
+{
+"text": "thing...",
+"start": 46.094,
+"end": 46.173
+},
+{
+"text": "her",
+"start": 46.534,
+"end": 46.764
+},
+{
+"text": "toothbrush.",
+"start": 46.888,
+"end": 47.596
+},
+{
+"text": "She",
+"start": 47.884,
+"end": 48.096
+},
+{
+"text": "jumps.",
+"start": 48.096,
+"end": 48.592
+},
+{
+"text": "The",
+"start": 48.711,
+"end": 48.914
+},
+{
+"text": "sea",
+"start": 48.923,
+"end": 49.268
+},
+{
+"text": "drags",
+"start": 49.277,
+"end": 49.835
+},
+{
+"text": "her",
+"start": 49.843,
+"end": 50.047
+},
+{
+"text": "under.",
+"start": 50.056,
+"end": 50.415
+},
+{
+"text": "Her",
+"start": 50.424,
+"end": 50.698
+},
+{
+"text": "skull",
+"start": 50.707,
+"end": 51.123
+},
+{
+"text": "is",
+"start": 51.132,
+"end": 51.247
+},
+{
+"text": "fractured.",
+"start": 51.273,
+"end": 51.866
+},
+{
+"text": "She",
+"start": 52.02,
+"end": 52.304
+},
+{
+"text": "survives.",
+"start": 52.304,
+"end": 53.073
+},
+{
+"text": "Again.",
+"start": 53.368,
+"end": 53.979
+},
+{
+"text": "Three",
+"start": 54.319,
+"end": 54.735
+},
+{
+"text": "sisters.",
+"start": 54.743,
+"end": 55.257
+},
+{
+"text": "Three",
+"start": 55.612,
+"end": 56.027
+},
+{
+"text": "disasters.",
+"start": 56.036,
+"end": 56.771
+},
+{
+"text": "Violet",
+"start": 57.065,
+"end": 57.622
+},
+{
+"text": "walked",
+"start": 57.631,
+"end": 57.976
+},
+{
+"text": "away",
+"start": 57.985,
+"end": 58.259
+},
+{
+"text": "from",
+"start": 58.268,
+"end": 58.365
+},
+{
+"text": "all",
+"start": 58.452,
+"end": 58.656
+},
+{
+"text": "of",
+"start": 58.665,
+"end": 58.78
+},
+{
+"text": "them.",
+"start": 58.806,
+"end": 59.054
+}
+]

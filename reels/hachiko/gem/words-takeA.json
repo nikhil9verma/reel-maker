@@ -1,0 +1,596 @@
+{
+ "words": [
+  {
+   "text": "Tokyo,",
+   "start": 0.24,
+   "end": 0.98
+  },
+  {
+   "text": "1924.",
+   "start": 1.52,
+   "end": 2.37
+  },
+  {
+   "text": "Every",
+   "start": 4.32,
+   "end": 4.71
+  },
+  {
+   "text": "evening,",
+   "start": 4.72,
+   "end": 5.08
+  },
+  {
+   "text": "a",
+   "start": 5.36,
+   "end": 5.59
+  },
+  {
+   "text": "dog",
+   "start": 5.6,
+   "end": 6.07
+  },
+  {
+   "text": "named",
+   "start": 6.08,
+   "end": 6.55
+  },
+  {
+   "text": "Hachiko",
+   "start": 6.56,
+   "end": 7.31
+  },
+  {
+   "text": "waits",
+   "start": 7.68,
+   "end": 8.15
+  },
+  {
+   "text": "at",
+   "start": 8.16,
+   "end": 8.39
+  },
+  {
+   "text": "Shibuya",
+   "start": 8.4,
+   "end": 9.26
+  },
+  {
+   "text": "Station.",
+   "start": 9.44,
+   "end": 9.6
+  },
+  {
+   "text": "When",
+   "start": 11.12,
+   "end": 11.43
+  },
+  {
+   "text": "the",
+   "start": 11.44,
+   "end": 11.59
+  },
+  {
+   "text": "train",
+   "start": 11.6,
+   "end": 11.97
+  },
+  {
+   "text": "pulls",
+   "start": 12.0,
+   "end": 12.39
+  },
+  {
+   "text": "in,",
+   "start": 12.4,
+   "end": 12.88
+  },
+  {
+   "text": "his",
+   "start": 12.88,
+   "end": 13.15
+  },
+  {
+   "text": "owner,",
+   "start": 13.2,
+   "end": 13.55
+  },
+  {
+   "text": "Professor",
+   "start": 13.84,
+   "end": 14.47
+  },
+  {
+   "text": "Ueno,",
+   "start": 14.48,
+   "end": 15.11
+  },
+  {
+   "text": "steps",
+   "start": 15.6,
+   "end": 16.22
+  },
+  {
+   "text": "off.",
+   "start": 16.4,
+   "end": 16.44
+  },
+  {
+   "text": "And",
+   "start": 18.0,
+   "end": 18.23
+  },
+  {
+   "text": "Hachiko",
+   "start": 18.24,
+   "end": 19.03
+  },
+  {
+   "text": "runs",
+   "start": 20.4,
+   "end": 21.03
+  },
+  {
+   "text": "to",
+   "start": 21.04,
+   "end": 21.21
+  },
+  {
+   "text": "him.",
+   "start": 21.36,
+   "end": 21.4
+  },
+  {
+   "text": "Then,",
+   "start": 22.96,
+   "end": 23.39
+  },
+  {
+   "text": "one",
+   "start": 23.76,
+   "end": 24.07
+  },
+  {
+   "text": "day",
+   "start": 24.08,
+   "end": 24.47
+  },
+  {
+   "text": "in",
+   "start": 24.48,
+   "end": 24.63
+  },
+  {
+   "text": "May",
+   "start": 24.64,
+   "end": 25.03
+  },
+  {
+   "text": "1925,",
+   "start": 25.04,
+   "end": 26.23
+  },
+  {
+   "text": "the",
+   "start": 27.92,
+   "end": 27.97
+  },
+  {
+   "text": "professor",
+   "start": 28.08,
+   "end": 28.87
+  },
+  {
+   "text": "doesn't",
+   "start": 28.88,
+   "end": 29.43
+  },
+  {
+   "text": "come",
+   "start": 29.44,
+   "end": 29.63
+  },
+  {
+   "text": "home.",
+   "start": 29.76,
+   "end": 29.81
+  },
+  {
+   "text": "He",
+   "start": 31.36,
+   "end": 31.57
+  },
+  {
+   "text": "died",
+   "start": 31.6,
+   "end": 32.39
+  },
+  {
+   "text": "at",
+   "start": 32.4,
+   "end": 32.61
+  },
+  {
+   "text": "work.",
+   "start": 32.72,
+   "end": 32.76
+  },
+  {
+   "text": "Hachiko",
+   "start": 34.64,
+   "end": 35.52
+  },
+  {
+   "text": "waits",
+   "start": 35.6,
+   "end": 36.31
+  },
+  {
+   "text": "anyway.",
+   "start": 36.32,
+   "end": 36.43
+  },
+  {
+   "text": "The",
+   "start": 38.56,
+   "end": 38.79
+  },
+  {
+   "text": "next",
+   "start": 38.8,
+   "end": 39.27
+  },
+  {
+   "text": "evening.",
+   "start": 39.28,
+   "end": 39.38
+  },
+  {
+   "text": "And",
+   "start": 41.12,
+   "end": 41.42
+  },
+  {
+   "text": "the",
+   "start": 41.44,
+   "end": 41.73
+  },
+  {
+   "text": "next.",
+   "start": 41.76,
+   "end": 41.97
+  },
+  {
+   "text": "Station",
+   "start": 43.92,
+   "end": 44.47
+  },
+  {
+   "text": "workers",
+   "start": 44.48,
+   "end": 44.95
+  },
+  {
+   "text": "chase",
+   "start": 44.96,
+   "end": 45.43
+  },
+  {
+   "text": "him",
+   "start": 45.44,
+   "end": 45.75
+  },
+  {
+   "text": "away.",
+   "start": 45.76,
+   "end": 45.8
+  },
+  {
+   "text": "He",
+   "start": 47.36,
+   "end": 47.68
+  },
+  {
+   "text": "comes",
+   "start": 47.68,
+   "end": 48.25
+  },
+  {
+   "text": "back.",
+   "start": 48.32,
+   "end": 48.36
+  },
+  {
+   "text": "Same",
+   "start": 50.32,
+   "end": 50.83
+  },
+  {
+   "text": "station.",
+   "start": 50.88,
+   "end": 51.15
+  },
+  {
+   "text": "Same",
+   "start": 52.96,
+   "end": 53.52
+  },
+  {
+   "text": "hour.",
+   "start": 53.52,
+   "end": 53.8
+  },
+  {
+   "text": "For",
+   "start": 55.36,
+   "end": 55.59
+  },
+  {
+   "text": "almost",
+   "start": 55.6,
+   "end": 56.12
+  },
+  {
+   "text": "ten",
+   "start": 56.24,
+   "end": 57.17
+  },
+  {
+   "text": "years.",
+   "start": 57.2,
+   "end": 57.45
+  },
+  {
+   "text": "A",
+   "start": 59.44,
+   "end": 59.55
+  },
+  {
+   "text": "newspaper",
+   "start": 59.6,
+   "end": 60.26
+  },
+  {
+   "text": "tells",
+   "start": 60.32,
+   "end": 60.71
+  },
+  {
+   "text": "his",
+   "start": 60.72,
+   "end": 61.03
+  },
+  {
+   "text": "story,",
+   "start": 61.04,
+   "end": 61.12
+  },
+  {
+   "text": "and",
+   "start": 62.64,
+   "end": 62.79
+  },
+  {
+   "text": "all",
+   "start": 62.88,
+   "end": 63.19
+  },
+  {
+   "text": "of",
+   "start": 63.2,
+   "end": 63.35
+  },
+  {
+   "text": "Japan",
+   "start": 63.36,
+   "end": 63.96
+  },
+  {
+   "text": "falls",
+   "start": 64.0,
+   "end": 64.47
+  },
+  {
+   "text": "in",
+   "start": 64.48,
+   "end": 64.63
+  },
+  {
+   "text": "love",
+   "start": 64.64,
+   "end": 64.95
+  },
+  {
+   "text": "with",
+   "start": 64.96,
+   "end": 65.08
+  },
+  {
+   "text": "him.",
+   "start": 65.28,
+   "end": 65.32
+  },
+  {
+   "text": "They",
+   "start": 66.8,
+   "end": 67.04
+  },
+  {
+   "text": "build",
+   "start": 67.04,
+   "end": 67.36
+  },
+  {
+   "text": "him",
+   "start": 67.36,
+   "end": 67.51
+  },
+  {
+   "text": "a",
+   "start": 67.52,
+   "end": 67.68
+  },
+  {
+   "text": "bronze",
+   "start": 67.68,
+   "end": 68.15
+  },
+  {
+   "text": "statue,",
+   "start": 68.16,
+   "end": 68.61
+  },
+  {
+   "text": "right",
+   "start": 68.88,
+   "end": 69.05
+  },
+  {
+   "text": "where",
+   "start": 69.12,
+   "end": 69.36
+  },
+  {
+   "text": "he",
+   "start": 69.36,
+   "end": 69.59
+  },
+  {
+   "text": "waits.",
+   "start": 69.6,
+   "end": 69.97
+  },
+  {
+   "text": "In",
+   "start": 71.92,
+   "end": 71.96
+  },
+  {
+   "text": "March",
+   "start": 72.16,
+   "end": 72.71
+  },
+  {
+   "text": "1935,",
+   "start": 72.72,
+   "end": 73.91
+  },
+  {
+   "text": "Hachiko",
+   "start": 75.44,
+   "end": 76.4
+  },
+  {
+   "text": "dies",
+   "start": 76.4,
+   "end": 76.72
+  },
+  {
+   "text": "near",
+   "start": 76.72,
+   "end": 77.04
+  },
+  {
+   "text": "the",
+   "start": 77.04,
+   "end": 77.27
+  },
+  {
+   "text": "station.",
+   "start": 77.28,
+   "end": 77.45
+  },
+  {
+   "text": "Still",
+   "start": 79.12,
+   "end": 79.46
+  },
+  {
+   "text": "waiting.",
+   "start": 79.52,
+   "end": 79.82
+  },
+  {
+   "text": "Today,",
+   "start": 82.0,
+   "end": 82.55
+  },
+  {
+   "text": "people",
+   "start": 83.04,
+   "end": 83.51
+  },
+  {
+   "text": "still",
+   "start": 83.52,
+   "end": 83.83
+  },
+  {
+   "text": "meet",
+   "start": 83.84,
+   "end": 84.31
+  },
+  {
+   "text": "at",
+   "start": 84.32,
+   "end": 84.63
+  },
+  {
+   "text": "that",
+   "start": 84.64,
+   "end": 84.87
+  },
+  {
+   "text": "spot...",
+   "start": 84.88,
+   "end": 85.05
+  },
+  {
+   "text": "the",
+   "start": 86.96,
+   "end": 87.19
+  },
+  {
+   "text": "statue",
+   "start": 87.2,
+   "end": 87.75
+  },
+  {
+   "text": "of",
+   "start": 87.76,
+   "end": 88.0
+  },
+  {
+   "text": "the",
+   "start": 88.0,
+   "end": 88.31
+  },
+  {
+   "text": "dog",
+   "start": 88.32,
+   "end": 88.44
+  },
+  {
+   "text": "who",
+   "start": 89.92,
+   "end": 90.31
+  },
+  {
+   "text": "never",
+   "start": 90.32,
+   "end": 90.63
+  },
+  {
+   "text": "stopped",
+   "start": 90.64,
+   "end": 91.14
+  },
+  {
+   "text": "waiting.",
+   "start": 91.2,
+   "end": 91.41
+  }
+ ],
+ "heard": "Tokyo, 1924. Every evening, a dog named Hachiko waits at Shibuya Station. When the train pulls in, his owner, Professor Ueno, steps off. And Hachiko runs to him. Then, one day in May 1925, the professor doesn't come home. He died at work. Hachiko waits anyway. The next evening and the next, station workers chase him away. He comes back. Same station, same hour. For almost 10 years. A newspaper tells his story. And all of Japan falls in love with him. They build him a bronze statue right where he waits. In March 1935, Hachiko dies near the station, still waiting. Today, people still meet at that spot. The statue of the dog who never stopped waiting.",
+ "missed": 0
+}

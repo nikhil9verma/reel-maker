@@ -24,6 +24,15 @@ def find_audio(name, kind):
                 return p
     return None
 
+_LUFS = {}
+def track_lufs(path):
+    """Integrated loudness of a music file (cached), so score gains can be relative to a reference level."""
+    if path not in _LUFS:
+        r = subprocess.run(['ffmpeg', '-v', 'info', '-i', path, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True)
+        vals = re.findall(r'I:\s+(-?[0-9.]+) LUFS', r.stderr)
+        _LUFS[path] = float(vals[-1]) if vals else None
+    return _LUFS[path]
+
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -58,7 +67,33 @@ def main():
     mix_labels = ['[v]']
     idx = 1
     music = tl.get('music') or {}
-    if not a.no_music and music.get('track'):
+    score = tl.get('score') or []
+    if not a.no_music and score:
+        labels = []
+        for j, c in enumerate(score):
+            mpath = find_audio(c['track'], 'music')
+            if not mpath:
+                print(f"[mix] score track '{c['track']}' not found, skipped")
+                continue
+            length = max(0.1, c['end'] - c['start'])
+            fi, fo = c.get('fadeIn', 0.3), c.get('fadeOut', 0.6)
+            ms = int(round(c['start'] * 1000))
+            inputs += ['-stream_loop', '-1', '-i', mpath]
+            st = c.get('startAt', 0)
+            gain = c.get('gainDb', -15)
+            ref = tl.get('scoreLufs')
+            if ref is not None and track_lufs(mpath) is not None:
+                # storyboard scoreLufs: every cue is first matched to this loudness, then gainDb applies
+                gain += ref - track_lufs(mpath)
+            fc.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,atrim={st}:{st + length},asetpts=PTS-STARTPTS,"
+                      f"volume={gain:.2f}dB,afade=t=in:d={fi},afade=t=out:st={max(0, length - fo)}:d={fo},adelay={ms}|{ms}[sc{j}]")
+            labels.append(f'[sc{j}]')
+            idx += 1
+        if labels:
+            fc.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:dropout_transition=0,apad=whole_dur={dur},atrim=0:{dur}[mraw]")
+            fc.append('[mraw][vkey]sidechaincompress=threshold=0.05:ratio=3:attack=20:release=350:makeup=1:knee=6[m]')
+            mix_labels.append('[m]')
+    elif not a.no_music and music.get('track'):
         mpath = find_audio(music['track'], 'music')
         if not mpath:
             print(f"[mix] music '{music['track']}' not found, mixing without music")
@@ -84,7 +119,8 @@ def main():
             continue
         inputs += ['-i', p]
         ms = max(0, int(round(c['at'] * 1000)))
-        fc.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,volume={c.get('gainDb', 0) - 6}dB,adelay={ms}|{ms}[s{i}]")
+        cut = f"atrim=0:{c['dur']},afade=t=out:st={max(0, c['dur'] - 0.08)}:d=0.08," if c.get('dur') else ''
+        fc.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,{cut}volume={c.get('gainDb', 0) - 6}dB,adelay={ms}|{ms}[s{i}]")
         mix_labels.append(f'[s{i}]')
         idx += 1
     if missing:

@@ -1,0 +1,1437 @@
+{
+ "id": "petrov",
+ "title": "The man who said no to nuclear war (Stanislav Petrov, 1983)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "LAUNCH.",
+  "nuclear",
+  "1983.",
+  "jet.",
+  "edge.",
+  "Five.",
+  "report",
+  "die.",
+  "wrong.",
+  "nothing.",
+  "false",
+  "alarm.",
+  "Nothing",
+  "sunlight",
+  "reprimand.",
+  "no."
+ ],
+ "keywordsAlt": [
+  "Stanislav",
+  "Petrov.",
+  "five",
+  "Twenty-three",
+  "clouds",
+  "medal.",
+  "machine",
+  "One",
+  "man"
+ ],
+ "score": [
+  {
+   "track": "epic-tension",
+   "from": "hook",
+   "to": "missile",
+   "gainDb": -24,
+   "fadeIn": 0.2,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "spy-pulse",
+   "from": "date",
+   "to": "petrov",
+   "gainDb": -22,
+   "fadeIn": 0.5,
+   "fadeOut": 0.5
+  },
+  {
+   "track": "battle",
+   "from": "more",
+   "to": "fireback",
+   "gainDb": -21,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "somber",
+   "from": "wrong",
+   "to": "call",
+   "gainDb": -21,
+   "fadeIn": 0.8,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "requiem",
+   "from": "wait",
+   "to": "end",
+   "gainDb": -19,
+   "fadeIn": 1.0,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "petrov": {
+   "name": "Stanislav Petrov",
+   "role": "LT. COLONEL · SOVIET AIR DEFENCE",
+   "skin": "#EAC7A4",
+   "outfit": "#5E6B52",
+   "outfitDark": "#454F3C",
+   "trim": "#C9A23A",
+   "eyeColor": "#4A5A6A",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#4A3424",
+   "height": 1.08
+  },
+  "operator": {
+   "name": "Operator",
+   "skin": "#F0CFAE",
+   "outfit": "#6A7760",
+   "outfitDark": "#4F5A46",
+   "trim": "#B8382E",
+   "eyeColor": "#2B2B33",
+   "headgear": "none",
+   "hair": "short",
+   "hairColor": "#9A7448",
+   "height": 0.95
+  },
+  "general": {
+   "name": "General",
+   "skin": "#E2B898",
+   "outfit": "#4F5A46",
+   "outfitDark": "#3A4234",
+   "trim": "#D7372B",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#4F5A46",
+   "hair": "short",
+   "hairColor": "#B8B2A8",
+   "beard": "none",
+   "height": 1.1,
+   "girth": 1.2
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Midnight. A siren screams. The screen flashes one word: LAUNCH.",
+   "background": {
+    "kind": "bunker",
+    "color": "alarm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     800
+    ],
+    "shakeOnWord": "LAUNCH."
+   },
+   "objects": [
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 980,
+     "scale": 0.95,
+     "fireOnWord": "flashes",
+     "text": "LAUNCH"
+    },
+    {
+     "kind": "console",
+     "x": 560,
+     "y": 1840,
+     "scale": 1.15,
+     "variant": "alarm",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 300,
+     "y": 1290,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "sweat": true,
+       "onWord": "siren"
+      },
+      {
+       "expression": "scared",
+       "sweat": true,
+       "pop": false,
+       "onWord": "screen"
+      },
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "sweat": true,
+       "onWord": "LAUNCH."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "26 SEPTEMBER 1983",
+     "title": "SOVIET EARLY WARNING",
+     "onWord": "Midnight.",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tension-drone",
+     "gainDb": -20,
+     "at": 0
+    },
+    {
+     "sfx": "klaxon",
+     "gainDb": -14,
+     "onWord": "siren"
+    },
+    {
+     "sfx": "klaxon",
+     "gainDb": -12,
+     "onWord": "LAUNCH."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "LAUNCH."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "missile",
+   "narration": "America has fired a nuclear missile at the Soviet Union.",
+   "transition": "whip",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     900
+    ]
+   },
+   "map": {
+    "land": [
+     {
+      "d": "M 0 900 Q 200 840 420 880 Q 600 920 720 1020 Q 700 1180 560 1220 Q 380 1260 180 1230 Q 60 1210 0 1240 Z",
+      "fill": "#E2CFA1",
+      "label": "USA",
+      "labelAt": [
+       300,
+       1100
+      ]
+     },
+     {
+      "d": "M 260 260 Q 520 180 820 220 Q 1040 260 1080 340 L 1080 640 Q 900 700 700 640 Q 480 600 360 540 Q 240 440 260 260 Z",
+      "fill": "#D9B48A",
+      "label": "USSR",
+      "labelAt": [
+       700,
+       430
+      ]
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        400,
+        1000
+       ],
+       [
+        300,
+        800
+       ],
+       [
+        420,
+        620
+       ],
+       [
+        620,
+        480
+       ]
+      ],
+      "onWord": "fired",
+      "duration": 2.0
+     }
+    ],
+    "markers": [
+     {
+      "x": 400,
+      "y": 1000,
+      "label": "LAUNCH",
+      "onWord": "America",
+      "color": "#D7372B"
+     },
+     {
+      "x": 620,
+      "y": 480,
+      "label": "TARGET",
+      "onWord": "Soviet",
+      "color": "#D7372B"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "sfx": "whoosh-fast",
+     "gainDb": -10,
+     "onWord": "fired"
+    },
+    {
+     "sfx": "riser",
+     "gainDb": -16,
+     "onWord": "nuclear"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "date",
+   "narration": "September 1983.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "stamp": {
+    "text": "1983",
+    "sub": "the Cold War",
+    "onWord": "1983.",
+    "y": 760
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 260,
+     "y": 1300,
+     "variant": "us",
+     "scale": 1.1,
+     "onWord": "September",
+     "enter": "pop"
+    },
+    {
+     "kind": "flag",
+     "x": 820,
+     "y": 1300,
+     "variant": "ussr",
+     "facing": "left",
+     "scale": 1.1,
+     "onWord": "1983.",
+     "enter": "pop"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "1983."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "jet",
+   "narration": "Weeks earlier, the Soviets shot down a passenger jet.",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "drift"
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 540,
+     "y": 1260,
+     "scale": 1.05,
+     "variant": "header:SEPT 1983",
+     "text": "SOVIET JETS|SHOOT DOWN|KOREAN AIRLINER|269 DEAD",
+     "onWord": "shot",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "operator",
+     "x": 880,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "shot"
+      },
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "jet."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1 SEPT 1983 · WEEKS EARLIER",
+     "title": "FLIGHT KAL 007",
+     "onWord": "Weeks",
+     "hold": 3.0,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "shot"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "down"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "edge",
+   "narration": "The world is on edge.",
+   "transition": "cut",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "globe",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.1,
+     "fireOnWord": "world"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "world"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "petrov",
+   "narration": "In a bunker near Moscow, the officer on duty is Stanislav Petrov.",
+   "transition": "ink",
+   "background": {
+    "kind": "bunker"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     440,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 980,
+     "scale": 0.95
+    },
+    {
+     "kind": "console",
+     "x": 600,
+     "y": 1840,
+     "scale": 1.1,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 380,
+     "y": 1290,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pop": false,
+       "onWord": "officer"
+      },
+      {
+       "expression": "determined",
+       "onWord": "Stanislav"
+      }
+     ]
+    },
+    {
+     "who": "operator",
+     "x": 860,
+     "y": 1290,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "scared",
+       "pop": false,
+       "onWord": "duty"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "LT. COLONEL",
+     "title": "STANISLAV PETROV",
+     "onWord": "Stanislav",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "tape-rip",
+     "gainDb": -14,
+     "onWord": "Stanislav"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -18,
+     "onWord": "bunker"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "more",
+   "narration": "Then a second missile. A third. Five.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker",
+    "color": "alarm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.14,
+    "focus": [
+     540,
+     800
+    ],
+    "shakeOnWord": "Five."
+   },
+   "objects": [
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 880,
+     "scale": 0.95,
+     "fireAt": 0,
+     "text": "LAUNCH|×2"
+    },
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 880,
+     "scale": 0.95,
+     "fireOnWord": "third.",
+     "text": "LAUNCH|×3",
+     "onWord": "third.",
+     "enter": "none"
+    },
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 880,
+     "scale": 0.95,
+     "fireOnWord": "Five.",
+     "text": "LAUNCH|×5",
+     "onWord": "Five.",
+     "enter": "none"
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 300,
+     "y": 1290,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "third."
+      },
+      {
+       "expression": "terrified",
+       "pose": "arms-up",
+       "sweat": true,
+       "onWord": "Five."
+      }
+     ]
+    },
+    {
+     "who": "operator",
+     "x": 820,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "Five."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "klaxon",
+     "gainDb": -14,
+     "onWord": "second"
+    },
+    {
+     "sfx": "klaxon",
+     "gainDb": -13,
+     "onWord": "third."
+    },
+    {
+     "sfx": "klaxon",
+     "gainDb": -11,
+     "onWord": "Five."
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "Five."
+    }
+   ],
+   "delivery": "action"
+  },
+  {
+   "id": "orders",
+   "narration": "His orders: report it.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker",
+    "color": "alarm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 720,
+     "y": 1100,
+     "scale": 0.95,
+     "variant": "order",
+     "text": "REPORT ANY|LAUNCH TO|HIGH COMMAND|AT ONCE.",
+     "onWord": "orders:",
+     "enter": "pop"
+    },
+    {
+     "kind": "phone",
+     "x": 800,
+     "y": 1290,
+     "scale": 1.0,
+     "fireOnWord": "report",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 280,
+     "y": 1290,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "pain",
+       "sweat": true,
+       "onWord": "report"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "orders:"
+    },
+    {
+     "sfx": "phone-ring",
+     "gainDb": -12,
+     "onWord": "report"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "fireback",
+   "narration": "Moscow would fire back. Millions would die.",
+   "transition": "cut",
+   "background": {
+    "kind": "night"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "mushroom",
+     "x": 250,
+     "y": 1250,
+     "scale": 0.7,
+     "onWord": "Millions",
+     "enter": "rise"
+    },
+    {
+     "kind": "mushroom",
+     "x": 560,
+     "y": 1250,
+     "scale": 0.9,
+     "onWord": "would#2",
+     "enter": "rise"
+    },
+    {
+     "kind": "mushroom",
+     "x": 850,
+     "y": 1250,
+     "scale": 0.7,
+     "onWord": "die.",
+     "enter": "rise"
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "missile-launch",
+     "gainDb": -12,
+     "onWord": "fire"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -12,
+     "onWord": "Millions"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "die."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "wrong",
+   "narration": "But something feels wrong.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker",
+    "color": "alarm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.6,
+     "facing": "right",
+     "expression": "terrified",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "scared",
+       "pop": false,
+       "onWord": "something"
+      },
+      {
+       "expression": "skeptical",
+       "onWord": "wrong."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "But"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "why",
+   "narration": "Why would America start a war with only five missiles?",
+   "transition": "cut",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "map": {
+    "land": [
+     {
+      "d": "M 0 900 Q 200 840 420 880 Q 600 920 720 1020 Q 700 1180 560 1220 Q 380 1260 180 1230 Q 60 1210 0 1240 Z",
+      "fill": "#E2CFA1",
+      "label": "USA",
+      "labelAt": [
+       300,
+       1100
+      ]
+     },
+     {
+      "d": "M 260 260 Q 520 180 820 220 Q 1040 260 1080 340 L 1080 640 Q 900 700 700 640 Q 480 600 360 540 Q 240 440 260 260 Z",
+      "fill": "#D9B48A",
+      "label": "USSR",
+      "labelAt": [
+       700,
+       430
+      ]
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        300,
+        1000
+       ],
+       [
+        250,
+        820
+       ],
+       [
+        400,
+        600
+       ]
+      ],
+      "onWord": "start",
+      "duration": 0.8
+     },
+     {
+      "points": [
+       [
+        340,
+        1000
+       ],
+       [
+        310,
+        820
+       ],
+       [
+        470,
+        600
+       ]
+      ],
+      "onWord": "war",
+      "duration": 0.8
+     },
+     {
+      "points": [
+       [
+        380,
+        1000
+       ],
+       [
+        370,
+        820
+       ],
+       [
+        540,
+        600
+       ]
+      ],
+      "onWord": "with",
+      "duration": 0.8
+     },
+     {
+      "points": [
+       [
+        420,
+        1000
+       ],
+       [
+        430,
+        820
+       ],
+       [
+        610,
+        600
+       ]
+      ],
+      "onWord": "only",
+      "duration": 0.8
+     },
+     {
+      "points": [
+       [
+        460,
+        1000
+       ],
+       [
+        490,
+        820
+       ],
+       [
+        680,
+        600
+       ]
+      ],
+      "onWord": "five",
+      "duration": 0.8
+     }
+    ]
+   },
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 900,
+     "y": 1290,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "skeptical",
+       "pose": "shrug",
+       "onWord": "five"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "A REAL FIRST STRIKE",
+     "title": "= HUNDREDS",
+     "onWord": "only",
+     "hold": 2.0,
+     "y": 300
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "blip",
+     "gainDb": -12,
+     "onWord": "five"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "radar",
+   "narration": "And ground radar sees nothing.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "radar",
+     "x": 540,
+     "y": 1080,
+     "scale": 1.4
+    }
+   ],
+   "characters": [
+    {
+     "who": "operator",
+     "x": 860,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "nothing."
+      }
+     ]
+    },
+    {
+     "who": "petrov",
+     "x": 220,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "skeptical",
+     "react": [
+      {
+       "expression": "hopeful",
+       "onWord": "nothing."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "GROUND RADAR",
+     "title": "NOTHING",
+     "onWord": "nothing.",
+     "hold": 1.6,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sonar-ping",
+     "gainDb": -14,
+     "onWord": "radar"
+    },
+    {
+     "sfx": "sonar-ping",
+     "gainDb": -16,
+     "onWord": "nothing."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "call",
+   "narration": "He picks up the phone... and says: false alarm.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker",
+    "color": "alarm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     480,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "phone",
+     "x": 800,
+     "y": 1290,
+     "scale": 1.0,
+     "variant": "lifted",
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.45,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true,
+     "talking": false,
+     "react": [
+      {
+       "expression": "determined",
+       "sweat": false,
+       "onWord": "and"
+      },
+      {
+       "expression": "determined",
+       "pose": "point",
+       "onWord": "false"
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "FALSE ALARM",
+    "onWord": "false",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -16,
+     "onWord": "picks"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "false"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "wait",
+   "narration": "Then he waits. Twenty-three minutes. Nothing hits.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 880,
+     "scale": 0.95,
+     "variant": "off"
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 320,
+     "y": 1290,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "exhausted",
+       "sweat": true,
+       "pop": false,
+       "onWord": "Twenty-three"
+      },
+      {
+       "expression": "relieved",
+       "sweat": false,
+       "tears": true,
+       "onWord": "Nothing"
+      }
+     ]
+    },
+    {
+     "who": "operator",
+     "x": 820,
+     "y": 1290,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "terrified",
+     "react": [
+      {
+       "expression": "scared",
+       "pop": false,
+       "onWord": "minutes."
+      },
+      {
+       "expression": "happy",
+       "onWord": "hits."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "23",
+    "sub": "minutes",
+    "onWord": "Twenty-three",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -9,
+     "onWord": "waits."
+    },
+    {
+     "sfx": "heartbeat",
+     "gainDb": -11,
+     "onWord": "minutes."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "hits."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "clouds",
+   "narration": "The satellite had mistaken sunlight on clouds for rockets.",
+   "transition": "whip",
+   "background": {
+    "kind": "space"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "satellite",
+     "x": 540,
+     "y": 700,
+     "scale": 1.2,
+     "fireOnWord": "sunlight"
+    },
+    {
+     "kind": "sunclouds",
+     "x": 540,
+     "y": 1560,
+     "scale": 1.0,
+     "fireOnWord": "sunlight"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SUNLIGHT ON CLOUDS",
+     "title": "READ AS ROCKETS",
+     "onWord": "clouds",
+     "hold": 2.0,
+     "y": 900
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "sunlight"
+    },
+    {
+     "sfx": "blip",
+     "gainDb": -12,
+     "onWord": "rockets."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "reprimand",
+   "narration": "Petrov got no medal. Only a reprimand.",
+   "transition": "ink",
+   "background": {
+    "kind": "bunker"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "characters": [
+    {
+     "who": "general",
+     "x": 760,
+     "y": 1290,
+     "scale": 1.3,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "anger": true,
+       "onWord": "Only"
+      }
+     ]
+    },
+    {
+     "who": "petrov",
+     "x": 320,
+     "y": 1290,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "no"
+      },
+      {
+       "expression": "grief",
+       "onWord": "reprimand."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "REPRIMAND",
+    "sub": "no medal",
+    "onWord": "reprimand.",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "reprimand."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "machine",
+   "narration": "The machine said launch.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker",
+    "color": "alarm"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     800
+    ]
+   },
+   "objects": [
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 900,
+     "scale": 0.95,
+     "fireAt": 0,
+     "text": "LAUNCH"
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "determined",
+       "pop": false,
+       "onWord": "said"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "klaxon",
+     "gainDb": -16,
+     "onWord": "machine"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "One man said... no.",
+   "transition": "cut",
+   "background": {
+    "kind": "bunker"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 900,
+     "scale": 0.8,
+     "fireAt": 0,
+     "text": "LAUNCH"
+    },
+    {
+     "kind": "warnscreen",
+     "x": 540,
+     "y": 900,
+     "scale": 0.8,
+     "variant": "off",
+     "onWord": "no.",
+     "enter": "none"
+    }
+   ],
+   "characters": [
+    {
+     "who": "petrov",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "determined",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "no."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "NO.",
+    "onWord": "no.",
+    "y": 300
+   },
+   "sfx": [
+    {
+     "sfx": "impact-boom",
+     "gainDb": -10,
+     "onWord": "no."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+[
+{
+"text": "April",
+"start": 0.15,
+"end": 0.7
+},
+{
+"text": "1970.",
+"start": 0.7,
+"end": 2.133
+},
+{
+"text": "Apollo",
+"start": 2.141,
+"end": 2.831
+},
+{
+"text": "13",
+"start": 2.861,
+"end": 3.571
+},
+{
+"text": "is",
+"start": 3.581,
+"end": 3.791
+},
+{
+"text": "two",
+"start": 3.901,
+"end": 4.291
+},
+{
+"text": "hundred",
+"start": 4.301,
+"end": 4.671
+},
+{
+"text": "thousand",
+"start": 4.781,
+"end": 5.411
+},
+{
+"text": "miles",
+"start": 5.421,
+"end": 5.951
+},
+{
+"text": "from",
+"start": 5.981,
+"end": 6.151
+},
+{
+"text": "Earth.",
+"start": 6.221,
+"end": 6.641
+},
+{
+"text": "Then...",
+"start": 6.938,
+"end": 7.368
+},
+{
+"text": "a",
+"start": 7.755,
+"end": 8.025
+},
+{
+"text": "bang.",
+"start": 8.075,
+"end": 8.66
+},
+{
+"text": "\"Houston,",
+"start": 8.827,
+"end": 9.417
+},
+{
+"text": "we've",
+"start": 9.503,
+"end": 9.753
+},
+{
+"text": "had",
+"start": 9.753,
+"end": 9.933
+},
+{
+"text": "a",
+"start": 9.993,
+"end": 10.363
+},
+{
+"text": "problem.\"",
+"start": 10.454,
+"end": 10.454
+},
+{
+"text": "An",
+"start": 10.454,
+"end": 10.586
+},
+{
+"text": "oxygen",
+"start": 10.596,
+"end": 11.376
+},
+{
+"text": "tank",
+"start": 11.396,
+"end": 11.706
+},
+{
+"text": "has",
+"start": 11.716,
+"end": 11.956
+},
+{
+"text": "exploded.",
+"start": 11.956,
+"end": 12.636
+},
+{
+"text": "The",
+"start": 13.03,
+"end": 13.18
+},
+{
+"text": "ship",
+"start": 13.19,
+"end": 13.56
+},
+{
+"text": "is",
+"start": 13.59,
+"end": 13.74
+},
+{
+"text": "losing",
+"start": 13.75,
+"end": 14.24
+},
+{
+"text": "air",
+"start": 14.31,
+"end": 14.83
+},
+{
+"text": "and",
+"start": 14.87,
+"end": 15.18
+},
+{
+"text": "power.",
+"start": 15.19,
+"end": 15.43
+},
+{
+"text": "The",
+"start": 15.585,
+"end": 15.785
+},
+{
+"text": "Moon",
+"start": 15.795,
+"end": 16.185
+},
+{
+"text": "landing",
+"start": 16.195,
+"end": 16.825
+},
+{
+"text": "is",
+"start": 16.835,
+"end": 17.315
+},
+{
+"text": "over.",
+"start": 17.315,
+"end": 17.405
+},
+{
+"text": "Now",
+"start": 17.654,
+"end": 17.964
+},
+{
+"text": "there's",
+"start": 17.974,
+"end": 18.444
+},
+{
+"text": "one",
+"start": 18.454,
+"end": 18.774
+},
+{
+"text": "mission:",
+"start": 18.774,
+"end": 19.244
+},
+{
+"text": "get",
+"start": 19.353,
+"end": 19.713
+},
+{
+"text": "home",
+"start": 19.833,
+"end": 20.463
+},
+{
+"text": "alive.",
+"start": 20.473,
+"end": 21.173
+},
+{
+"text": "The",
+"start": 21.554,
+"end": 21.784
+},
+{
+"text": "three",
+"start": 21.794,
+"end": 22.024
+},
+{
+"text": "astronauts",
+"start": 22.034,
+"end": 22.834
+},
+{
+"text": "squeeze",
+"start": 22.834,
+"end": 23.384
+},
+{
+"text": "into",
+"start": 23.394,
+"end": 23.624
+},
+{
+"text": "the",
+"start": 23.634,
+"end": 23.674
+},
+{
+"text": "tiny",
+"start": 23.794,
+"end": 24.354
+},
+{
+"text": "lunar",
+"start": 24.354,
+"end": 24.834
+},
+{
+"text": "module.",
+"start": 24.834,
+"end": 25.517
+},
+{
+"text": "A",
+"start": 25.527,
+"end": 25.767
+},
+{
+"text": "lifeboat",
+"start": 25.767,
+"end": 26.317
+},
+{
+"text": "built",
+"start": 26.407,
+"end": 26.727
+},
+{
+"text": "for",
+"start": 26.727,
+"end": 26.877
+},
+{
+"text": "two",
+"start": 26.887,
+"end": 27.117
+},
+{
+"text": "men,",
+"start": 27.127,
+"end": 27.757
+},
+{
+"text": "for",
+"start": 27.767,
+"end": 28.087
+},
+{
+"text": "two",
+"start": 28.087,
+"end": 28.567
+},
+{
+"text": "days.",
+"start": 28.567,
+"end": 28.887
+},
+{
+"text": "Now",
+"start": 29.076,
+"end": 29.386
+},
+{
+"text": "it",
+"start": 29.396,
+"end": 29.566
+},
+{
+"text": "must",
+"start": 29.636,
+"end": 29.956
+},
+{
+"text": "keep",
+"start": 29.956,
+"end": 30.156
+},
+{
+"text": "three",
+"start": 30.196,
+"end": 30.826
+},
+{
+"text": "alive",
+"start": 30.836,
+"end": 31.465
+},
+{
+"text": "for",
+"start": 31.465,
+"end": 31.785
+},
+{
+"text": "four.",
+"start": 31.785,
+"end": 32.115
+},
+{
+"text": "It",
+"start": 32.293,
+"end": 32.466
+},
+{
+"text": "gets",
+"start": 32.476,
+"end": 32.786
+},
+{
+"text": "freezing",
+"start": 32.796,
+"end": 33.756
+},
+{
+"text": "cold.",
+"start": 33.756,
+"end": 33.983
+},
+{
+"text": "Then",
+"start": 34.416,
+"end": 34.726
+},
+{
+"text": "the",
+"start": 34.736,
+"end": 34.886
+},
+{
+"text": "air",
+"start": 34.896,
+"end": 35.296
+},
+{
+"text": "turns",
+"start": 35.296,
+"end": 35.626
+},
+{
+"text": "poisonous.",
+"start": 35.696,
+"end": 36.426
+},
+{
+"text": "The",
+"start": 36.571,
+"end": 36.809
+},
+{
+"text": "spare",
+"start": 36.809,
+"end": 37.239
+},
+{
+"text": "filters",
+"start": 37.289,
+"end": 37.739
+},
+{
+"text": "are",
+"start": 37.825,
+"end": 38.077
+},
+{
+"text": "square.",
+"start": 38.087,
+"end": 38.567
+},
+{
+"text": "The",
+"start": 38.767,
+"end": 38.956
+},
+{
+"text": "holes",
+"start": 38.966,
+"end": 39.566
+},
+{
+"text": "are",
+"start": 39.656,
+"end": 39.886
+},
+{
+"text": "round.",
+"start": 39.896,
+"end": 40.397
+},
+{
+"text": "So",
+"start": 40.745,
+"end": 40.985
+},
+{
+"text": "on",
+"start": 40.985,
+"end": 41.185
+},
+{
+"text": "Earth,",
+"start": 41.225,
+"end": 41.767
+},
+{
+"text": "engineers",
+"start": 41.777,
+"end": 42.647
+},
+{
+"text": "use",
+"start": 42.657,
+"end": 42.737
+},
+{
+"text": "only",
+"start": 42.897,
+"end": 43.207
+},
+{
+"text": "what",
+"start": 43.217,
+"end": 43.447
+},
+{
+"text": "the",
+"start": 43.457,
+"end": 43.577
+},
+{
+"text": "crew",
+"start": 43.617,
+"end": 44.327
+},
+{
+"text": "has.",
+"start": 44.337,
+"end": 44.457
+},
+{
+"text": "Plastic",
+"start": 44.616,
+"end": 45.152
+},
+{
+"text": "bags.",
+"start": 45.282,
+"end": 45.742
+},
+{
+"text": "Cardboard.",
+"start": 45.897,
+"end": 46.695
+},
+{
+"text": "A",
+"start": 46.848,
+"end": 47.142
+},
+{
+"text": "sock.",
+"start": 47.152,
+"end": 47.582
+},
+{
+"text": "Duct",
+"start": 47.74,
+"end": 48.144
+},
+{
+"text": "tape.",
+"start": 48.144,
+"end": 48.444
+},
+{
+"text": "It",
+"start": 48.603,
+"end": 49.073
+},
+{
+"text": "works.",
+"start": 49.083,
+"end": 49.423
+},
+{
+"text": "Days",
+"start": 49.586,
+"end": 50.146
+},
+{
+"text": "later,",
+"start": 50.146,
+"end": 50.306
+},
+{
+"text": "three",
+"start": 50.417,
+"end": 50.807
+},
+{
+"text": "parachutes",
+"start": 50.817,
+"end": 51.557
+},
+{
+"text": "open",
+"start": 51.697,
+"end": 52.007
+},
+{
+"text": "over",
+"start": 52.097,
+"end": 52.247
+},
+{
+"text": "the",
+"start": 52.257,
+"end": 52.347
+},
+{
+"text": "Pacific.",
+"start": 52.417,
+"end": 52.947
+},
+{
+"text": "All",
+"start": 53.125,
+"end": 53.595
+},
+{
+"text": "three",
+"start": 53.605,
+"end": 53.765
+},
+{
+"text": "came",
+"start": 53.857,
+"end": 54.197
+},
+{
+"text": "home.",
+"start": 54.207,
+"end": 54.357
+}
+]

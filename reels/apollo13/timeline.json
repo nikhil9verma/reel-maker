@@ -1,0 +1,2511 @@
+{
+  "id": "apollo13",
+  "fps": 30,
+  "duration": 53.666666666666664,
+  "words": [
+    {
+      "text": "April",
+      "start": 0.146,
+      "end": 0.68
+    },
+    {
+      "text": "1970.",
+      "start": 0.68,
+      "end": 2.071
+    },
+    {
+      "text": "Apollo",
+      "start": 2.079,
+      "end": 2.749
+    },
+    {
+      "text": "13",
+      "start": 2.778,
+      "end": 3.467
+    },
+    {
+      "text": "is",
+      "start": 3.477,
+      "end": 3.681
+    },
+    {
+      "text": "two",
+      "start": 3.787,
+      "end": 4.166
+    },
+    {
+      "text": "hundred",
+      "start": 4.176,
+      "end": 4.535
+    },
+    {
+      "text": "thousand",
+      "start": 4.642,
+      "end": 5.253
+    },
+    {
+      "text": "miles",
+      "start": 5.263,
+      "end": 5.778
+    },
+    {
+      "text": "from",
+      "start": 5.807,
+      "end": 5.972
+    },
+    {
+      "text": "Earth.",
+      "start": 6.04,
+      "end": 6.448
+    },
+    {
+      "text": "Then...",
+      "start": 6.736,
+      "end": 7.153
+    },
+    {
+      "text": "a",
+      "start": 7.529,
+      "end": 7.791
+    },
+    {
+      "text": "bang.",
+      "start": 7.84,
+      "end": 8.408
+    },
+    {
+      "text": "\"Houston,",
+      "start": 8.57,
+      "end": 9.143
+    },
+    {
+      "text": "we've",
+      "start": 9.226,
+      "end": 9.469
+    },
+    {
+      "text": "had",
+      "start": 9.469,
+      "end": 9.644
+    },
+    {
+      "text": "a",
+      "start": 9.702,
+      "end": 10.061
+    },
+    {
+      "text": "problem.\"",
+      "start": 10.15,
+      "end": 10.15
+    },
+    {
+      "text": "An",
+      "start": 10.15,
+      "end": 10.278
+    },
+    {
+      "text": "oxygen",
+      "start": 10.287,
+      "end": 11.045
+    },
+    {
+      "text": "tank",
+      "start": 11.064,
+      "end": 11.365
+    },
+    {
+      "text": "has",
+      "start": 11.375,
+      "end": 11.608
+    },
+    {
+      "text": "exploded.",
+      "start": 11.608,
+      "end": 12.268
+    },
+    {
+      "text": "The",
+      "start": 12.65,
+      "end": 12.796
+    },
+    {
+      "text": "ship",
+      "start": 12.806,
+      "end": 13.165
+    },
+    {
+      "text": "is",
+      "start": 13.194,
+      "end": 13.34
+    },
+    {
+      "text": "losing",
+      "start": 13.35,
+      "end": 13.825
+    },
+    {
+      "text": "air",
+      "start": 13.893,
+      "end": 14.398
+    },
+    {
+      "text": "and",
+      "start": 14.437,
+      "end": 14.738
+    },
+    {
+      "text": "power.",
+      "start": 14.748,
+      "end": 14.981
+    },
+    {
+      "text": "The",
+      "start": 15.131,
+      "end": 15.325
+    },
+    {
+      "text": "Moon",
+      "start": 15.335,
+      "end": 15.714
+    },
+    {
+      "text": "landing",
+      "start": 15.723,
+      "end": 16.335
+    },
+    {
+      "text": "is",
+      "start": 16.345,
+      "end": 16.811
+    },
+    {
+      "text": "over.",
+      "start": 16.811,
+      "end": 16.898
+    },
+    {
+      "text": "Now",
+      "start": 17.14,
+      "end": 17.441
+    },
+    {
+      "text": "there's",
+      "start": 17.45,
+      "end": 17.907
+    },
+    {
+      "text": "one",
+      "start": 17.917,
+      "end": 18.227
+    },
+    {
+      "text": "mission:",
+      "start": 18.227,
+      "end": 18.683
+    },
+    {
+      "text": "get",
+      "start": 18.789,
+      "end": 19.139
+    },
+    {
+      "text": "home",
+      "start": 19.255,
+      "end": 19.867
+    },
+    {
+      "text": "alive.",
+      "start": 19.877,
+      "end": 20.556
+    },
+    {
+      "text": "The",
+      "start": 20.926,
+      "end": 21.15
+    },
+    {
+      "text": "three",
+      "start": 21.159,
+      "end": 21.383
+    },
+    {
+      "text": "astronauts",
+      "start": 21.392,
+      "end": 22.169
+    },
+    {
+      "text": "squeeze",
+      "start": 22.169,
+      "end": 22.703
+    },
+    {
+      "text": "into",
+      "start": 22.713,
+      "end": 22.936
+    },
+    {
+      "text": "the",
+      "start": 22.946,
+      "end": 22.984
+    },
+    {
+      "text": "tiny",
+      "start": 23.101,
+      "end": 23.645
+    },
+    {
+      "text": "lunar",
+      "start": 23.645,
+      "end": 24.111
+    },
+    {
+      "text": "module.",
+      "start": 24.111,
+      "end": 24.774
+    },
+    {
+      "text": "A",
+      "start": 24.783,
+      "end": 25.017
+    },
+    {
+      "text": "lifeboat",
+      "start": 25.017,
+      "end": 25.55
+    },
+    {
+      "text": "built",
+      "start": 25.638,
+      "end": 25.949
+    },
+    {
+      "text": "for",
+      "start": 25.949,
+      "end": 26.094
+    },
+    {
+      "text": "two",
+      "start": 26.104,
+      "end": 26.327
+    },
+    {
+      "text": "men,",
+      "start": 26.337,
+      "end": 26.949
+    },
+    {
+      "text": "for",
+      "start": 26.958,
+      "end": 27.269
+    },
+    {
+      "text": "two",
+      "start": 27.269,
+      "end": 27.735
+    },
+    {
+      "text": "days.",
+      "start": 27.735,
+      "end": 28.046
+    },
+    {
+      "text": "Now",
+      "start": 28.229,
+      "end": 28.53
+    },
+    {
+      "text": "it",
+      "start": 28.54,
+      "end": 28.705
+    },
+    {
+      "text": "must",
+      "start": 28.773,
+      "end": 29.083
+    },
+    {
+      "text": "keep",
+      "start": 29.083,
+      "end": 29.278
+    },
+    {
+      "text": "three",
+      "start": 29.317,
+      "end": 29.928
+    },
+    {
+      "text": "alive",
+      "start": 29.938,
+      "end": 30.549
+    },
+    {
+      "text": "for",
+      "start": 30.549,
+      "end": 30.859
+    },
+    {
+      "text": "four.",
+      "start": 30.859,
+      "end": 31.18
+    },
+    {
+      "text": "It",
+      "start": 31.352,
+      "end": 31.52
+    },
+    {
+      "text": "gets",
+      "start": 31.53,
+      "end": 31.831
+    },
+    {
+      "text": "freezing",
+      "start": 31.841,
+      "end": 32.773
+    },
+    {
+      "text": "cold.",
+      "start": 32.773,
+      "end": 32.993
+    },
+    {
+      "text": "Then",
+      "start": 33.414,
+      "end": 33.715
+    },
+    {
+      "text": "the",
+      "start": 33.724,
+      "end": 33.87
+    },
+    {
+      "text": "air",
+      "start": 33.88,
+      "end": 34.268
+    },
+    {
+      "text": "turns",
+      "start": 34.268,
+      "end": 34.588
+    },
+    {
+      "text": "poisonous.",
+      "start": 34.656,
+      "end": 35.365
+    },
+    {
+      "text": "The",
+      "start": 35.506,
+      "end": 35.737
+    },
+    {
+      "text": "spare",
+      "start": 35.737,
+      "end": 36.154
+    },
+    {
+      "text": "filters",
+      "start": 36.203,
+      "end": 36.64
+    },
+    {
+      "text": "are",
+      "start": 36.723,
+      "end": 36.968
+    },
+    {
+      "text": "square.",
+      "start": 36.978,
+      "end": 37.444
+    },
+    {
+      "text": "The",
+      "start": 37.638,
+      "end": 37.821
+    },
+    {
+      "text": "holes",
+      "start": 37.831,
+      "end": 38.414
+    },
+    {
+      "text": "are",
+      "start": 38.501,
+      "end": 38.724
+    },
+    {
+      "text": "round.",
+      "start": 38.734,
+      "end": 39.22
+    },
+    {
+      "text": "So",
+      "start": 39.558,
+      "end": 39.791
+    },
+    {
+      "text": "on",
+      "start": 39.791,
+      "end": 39.985
+    },
+    {
+      "text": "Earth,",
+      "start": 40.024,
+      "end": 40.55
+    },
+    {
+      "text": "engineers",
+      "start": 40.56,
+      "end": 41.405
+    },
+    {
+      "text": "use",
+      "start": 41.415,
+      "end": 41.492
+    },
+    {
+      "text": "only",
+      "start": 41.648,
+      "end": 41.949
+    },
+    {
+      "text": "what",
+      "start": 41.958,
+      "end": 42.182
+    },
+    {
+      "text": "the",
+      "start": 42.191,
+      "end": 42.308
+    },
+    {
+      "text": "crew",
+      "start": 42.347,
+      "end": 43.036
+    },
+    {
+      "text": "has.",
+      "start": 43.046,
+      "end": 43.162
+    },
+    {
+      "text": "Plastic",
+      "start": 43.317,
+      "end": 43.837
+    },
+    {
+      "text": "bags.",
+      "start": 43.963,
+      "end": 44.41
+    },
+    {
+      "text": "Cardboard.",
+      "start": 44.56,
+      "end": 45.335
+    },
+    {
+      "text": "A",
+      "start": 45.483,
+      "end": 45.769
+    },
+    {
+      "text": "sock.",
+      "start": 45.779,
+      "end": 46.196
+    },
+    {
+      "text": "Duct",
+      "start": 46.35,
+      "end": 46.742
+    },
+    {
+      "text": "tape.",
+      "start": 46.742,
+      "end": 47.033
+    },
+    {
+      "text": "It",
+      "start": 47.187,
+      "end": 47.644
+    },
+    {
+      "text": "works.",
+      "start": 47.653,
+      "end": 47.983
+    },
+    {
+      "text": "Days",
+      "start": 48.142,
+      "end": 48.685
+    },
+    {
+      "text": "later,",
+      "start": 48.685,
+      "end": 48.841
+    },
+    {
+      "text": "three",
+      "start": 48.949,
+      "end": 49.327
+    },
+    {
+      "text": "parachutes",
+      "start": 49.337,
+      "end": 50.055
+    },
+    {
+      "text": "open",
+      "start": 50.191,
+      "end": 50.492
+    },
+    {
+      "text": "over",
+      "start": 50.58,
+      "end": 50.725
+    },
+    {
+      "text": "the",
+      "start": 50.735,
+      "end": 50.822
+    },
+    {
+      "text": "Pacific.",
+      "start": 50.89,
+      "end": 51.405
+    },
+    {
+      "text": "All",
+      "start": 51.578,
+      "end": 52.034
+    },
+    {
+      "text": "three",
+      "start": 52.044,
+      "end": 52.199
+    },
+    {
+      "text": "came",
+      "start": 52.288,
+      "end": 52.618
+    },
+    {
+      "text": "home.",
+      "start": 52.628,
+      "end": 52.774
+    }
+  ],
+  "keywords": [
+    "1970.",
+    "bang.",
+    "problem.\"",
+    "exploded.",
+    "over.",
+    "alive.",
+    "tiny",
+    "two",
+    "four.",
+    "cold.",
+    "poisonous.",
+    "square.",
+    "round.",
+    "tape.",
+    "works.",
+    "home."
+  ],
+  "keywordsAlt": [
+    "Apollo",
+    "13",
+    "\"Houston,",
+    "mission:",
+    "three",
+    "Earth,",
+    "Plastic",
+    "Cardboard.",
+    "sock.",
+    "parachutes"
+  ],
+  "cast": {
+    "lovell": {
+      "name": "Jim Lovell",
+      "role": "COMMANDER",
+      "skin": "#F0CFAE",
+      "outfit": "#EDEBE4",
+      "outfitDark": "#BDB8AC",
+      "trim": "#2F4F8A",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#8A6A4A",
+      "height": 1.05
+    },
+    "haise": {
+      "name": "Fred Haise",
+      "skin": "#EAC7A4",
+      "outfit": "#EDEBE4",
+      "outfitDark": "#BDB8AC",
+      "trim": "#2F4F8A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#4A3424",
+      "height": 1
+    },
+    "swigert": {
+      "name": "Jack Swigert",
+      "skin": "#F2D2B2",
+      "outfit": "#EDEBE4",
+      "outfitDark": "#BDB8AC",
+      "trim": "#2F4F8A",
+      "eyeColor": "#4A6A8A",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#C9A26A",
+      "height": 1
+    },
+    "engineer": {
+      "name": "Engineer",
+      "skin": "#EAC7A4",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#3A3E48",
+      "trim": "#2F4F8A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#2A2420",
+      "height": 1
+    },
+    "engineer2": {
+      "name": "Engineer",
+      "skin": "#F0CFAE",
+      "outfit": "#F4F1EA",
+      "outfitDark": "#3A3E48",
+      "trim": "#C8323A",
+      "eyeColor": "#2B2B33",
+      "headgear": "none",
+      "hair": "short",
+      "hairColor": "#6A4A2E",
+      "height": 0.95
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "April 1970. Apollo 13 is two hundred thousand miles from Earth.",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "globe",
+          "x": 860,
+          "y": 600,
+          "scale": 0.45
+        },
+        {
+          "kind": "capsule",
+          "x": 500,
+          "y": 1150,
+          "scale": 1.3,
+          "drift": -12
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "APRIL 1970",
+          "title": "APOLLO 13",
+          "onWord": "April",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "stamp": {
+        "text": "200,000",
+        "sub": "miles from Earth",
+        "onWord": "miles",
+        "y": 1480
+      },
+      "sfx": [
+        {
+          "sfx": "quindar",
+          "gainDb": -16,
+          "at": 0.2
+        },
+        {
+          "sfx": "stamp",
+          "gainDb": -12,
+          "onWord": "miles"
+        }
+      ],
+      "delivery": "normal",
+      "start": 0,
+      "end": 6.616,
+      "words": [
+        {
+          "text": "April",
+          "start": 0.146,
+          "end": 0.68
+        },
+        {
+          "text": "1970.",
+          "start": 0.68,
+          "end": 2.071
+        },
+        {
+          "text": "Apollo",
+          "start": 2.079,
+          "end": 2.749
+        },
+        {
+          "text": "13",
+          "start": 2.778,
+          "end": 3.467
+        },
+        {
+          "text": "is",
+          "start": 3.477,
+          "end": 3.681
+        },
+        {
+          "text": "two",
+          "start": 3.787,
+          "end": 4.166
+        },
+        {
+          "text": "hundred",
+          "start": 4.176,
+          "end": 4.535
+        },
+        {
+          "text": "thousand",
+          "start": 4.642,
+          "end": 5.253
+        },
+        {
+          "text": "miles",
+          "start": 5.263,
+          "end": 5.778
+        },
+        {
+          "text": "from",
+          "start": 5.807,
+          "end": 5.972
+        },
+        {
+          "text": "Earth.",
+          "start": 6.04,
+          "end": 6.448
+        }
+      ],
+      "t": {
+        "label:0": 0.146,
+        "stamp": 5.263
+      }
+    },
+    {
+      "id": "bang",
+      "narration": "Then... a bang.",
+      "transition": "cut",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.14,
+        "focus": [
+          540,
+          1100
+        ],
+        "shakeOnWord": "bang."
+      },
+      "objects": [
+        {
+          "kind": "capsule",
+          "x": 540,
+          "y": 1200,
+          "scale": 1.25,
+          "fireOnWord": "bang."
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "Then..."
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -6,
+          "onWord": "bang."
+        },
+        {
+          "sfx": "ship-explosion",
+          "gainDb": -14,
+          "onWord": "bang."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 6.616,
+      "end": 8.450000000000001,
+      "words": [
+        {
+          "text": "Then...",
+          "start": 6.736,
+          "end": 7.153
+        },
+        {
+          "text": "a",
+          "start": 7.529,
+          "end": 7.791
+        },
+        {
+          "text": "bang.",
+          "start": 7.84,
+          "end": 8.408
+        }
+      ],
+      "t": {
+        "fire:0": 7.84,
+        "shake": 7.84
+      }
+    },
+    {
+      "id": "houston",
+      "narration": "\"Houston, we've had a problem.\"",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "characters": [
+        {
+          "who": "lovell",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "scared",
+          "talking": true,
+          "sweat": true,
+          "react": [
+            {
+              "expression": "determined",
+              "pop": false,
+              "onWord": "problem.\""
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "JIM LOVELL · COMMANDER",
+          "title": "\"HOUSTON...\"",
+          "onWord": "\"Houston,",
+          "hold": 2.6,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "quindar",
+          "gainDb": -14,
+          "onWord": "\"Houston,"
+        },
+        {
+          "sfx": "radio-static",
+          "gainDb": -20,
+          "onWord": "problem.\""
+        }
+      ],
+      "delivery": "weighty",
+      "start": 8.450000000000001,
+      "end": 10.030000000000001,
+      "words": [
+        {
+          "text": "\"Houston,",
+          "start": 8.57,
+          "end": 9.143
+        },
+        {
+          "text": "we've",
+          "start": 9.226,
+          "end": 9.469
+        },
+        {
+          "text": "had",
+          "start": 9.469,
+          "end": 9.644
+        },
+        {
+          "text": "a",
+          "start": 9.702,
+          "end": 10.061
+        },
+        {
+          "text": "problem.\"",
+          "start": 10.15,
+          "end": 10.15
+        }
+      ],
+      "t": {
+        "label:0": 8.57,
+        "react:0:0": 10.15
+      }
+    },
+    {
+      "id": "tank",
+      "narration": "An oxygen tank has exploded. The ship is losing air and power.",
+      "transition": "whip",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "capsule",
+          "x": 540,
+          "y": 1200,
+          "scale": 1.25,
+          "fireAt": 0
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "OXYGEN TANK 2",
+          "title": "EXPLODED",
+          "onWord": "oxygen",
+          "hold": 2.2,
+          "y": 420
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -18,
+          "onWord": "losing"
+        },
+        {
+          "sfx": "klaxon",
+          "gainDb": -20,
+          "onWord": "air"
+        }
+      ],
+      "delivery": "tense",
+      "start": 10.030000000000001,
+      "end": 15.011000000000001,
+      "words": [
+        {
+          "text": "An",
+          "start": 10.15,
+          "end": 10.278
+        },
+        {
+          "text": "oxygen",
+          "start": 10.287,
+          "end": 11.045
+        },
+        {
+          "text": "tank",
+          "start": 11.064,
+          "end": 11.365
+        },
+        {
+          "text": "has",
+          "start": 11.375,
+          "end": 11.608
+        },
+        {
+          "text": "exploded.",
+          "start": 11.608,
+          "end": 12.268
+        },
+        {
+          "text": "The",
+          "start": 12.65,
+          "end": 12.796
+        },
+        {
+          "text": "ship",
+          "start": 12.806,
+          "end": 13.165
+        },
+        {
+          "text": "is",
+          "start": 13.194,
+          "end": 13.34
+        },
+        {
+          "text": "losing",
+          "start": 13.35,
+          "end": 13.825
+        },
+        {
+          "text": "air",
+          "start": 13.893,
+          "end": 14.398
+        },
+        {
+          "text": "and",
+          "start": 14.437,
+          "end": 14.738
+        },
+        {
+          "text": "power.",
+          "start": 14.748,
+          "end": 14.981
+        }
+      ],
+      "t": {
+        "label:0": 10.287,
+        "fire:0": 10.030000000000001
+      }
+    },
+    {
+      "id": "over",
+      "narration": "The Moon landing is over.",
+      "transition": "cut",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.08
+      },
+      "objects": [
+        {
+          "kind": "moon",
+          "x": 540,
+          "y": 1250,
+          "scale": 1
+        }
+      ],
+      "stamp": {
+        "text": "CANCELLED",
+        "sub": "no landing",
+        "onWord": "over.",
+        "y": 560
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "gainDb": -8,
+          "onWord": "over."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 15.011000000000001,
+      "end": 17.02,
+      "words": [
+        {
+          "text": "The",
+          "start": 15.131,
+          "end": 15.325
+        },
+        {
+          "text": "Moon",
+          "start": 15.335,
+          "end": 15.714
+        },
+        {
+          "text": "landing",
+          "start": 15.723,
+          "end": 16.335
+        },
+        {
+          "text": "is",
+          "start": 16.345,
+          "end": 16.811
+        },
+        {
+          "text": "over.",
+          "start": 16.811,
+          "end": 16.898
+        }
+      ],
+      "t": {
+        "stamp": 16.811
+      }
+    },
+    {
+      "id": "mission",
+      "narration": "Now there's one mission: get home alive.",
+      "transition": "cut",
+      "background": {
+        "kind": "space"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "globe",
+          "x": 540,
+          "y": 1250,
+          "scale": 1.1
+        }
+      ],
+      "punch": {
+        "text": "GET HOME ALIVE",
+        "onWord": "home",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "gainDb": -14,
+          "onWord": "mission:"
+        },
+        {
+          "sfx": "impact-boom",
+          "gainDb": -14,
+          "onWord": "alive."
+        }
+      ],
+      "delivery": "tense",
+      "start": 17.02,
+      "end": 20.805999999999997,
+      "words": [
+        {
+          "text": "Now",
+          "start": 17.14,
+          "end": 17.441
+        },
+        {
+          "text": "there's",
+          "start": 17.45,
+          "end": 17.907
+        },
+        {
+          "text": "one",
+          "start": 17.917,
+          "end": 18.227
+        },
+        {
+          "text": "mission:",
+          "start": 18.227,
+          "end": 18.683
+        },
+        {
+          "text": "get",
+          "start": 18.789,
+          "end": 19.139
+        },
+        {
+          "text": "home",
+          "start": 19.255,
+          "end": 19.867
+        },
+        {
+          "text": "alive.",
+          "start": 19.877,
+          "end": 20.556
+        }
+      ],
+      "t": {
+        "punch": 19.255
+      }
+    },
+    {
+      "id": "squeeze",
+      "narration": "The three astronauts squeeze into the tiny lunar module.",
+      "transition": "ink",
+      "background": {
+        "kind": "subinterior",
+        "color": "calm"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08
+      },
+      "characters": [
+        {
+          "who": "haise",
+          "x": 300,
+          "y": 1300,
+          "scale": 1,
+          "facing": "right",
+          "expression": "scared",
+          "sweat": true
+        },
+        {
+          "who": "lovell",
+          "x": 540,
+          "y": 1290,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "determined"
+        },
+        {
+          "who": "swigert",
+          "x": 780,
+          "y": 1300,
+          "scale": 1,
+          "facing": "left",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "exhausted",
+              "pop": false,
+              "onWord": "tiny"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "LUNAR MODULE \"AQUARIUS\"",
+          "title": "THE LIFEBOAT",
+          "onWord": "lunar",
+          "hold": 2.4,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "hull-creak",
+          "gainDb": -16,
+          "onWord": "squeeze"
+        }
+      ],
+      "delivery": "normal",
+      "start": 20.805999999999997,
+      "end": 24.663,
+      "words": [
+        {
+          "text": "The",
+          "start": 20.926,
+          "end": 21.15
+        },
+        {
+          "text": "three",
+          "start": 21.159,
+          "end": 21.383
+        },
+        {
+          "text": "astronauts",
+          "start": 21.392,
+          "end": 22.169
+        },
+        {
+          "text": "squeeze",
+          "start": 22.169,
+          "end": 22.703
+        },
+        {
+          "text": "into",
+          "start": 22.713,
+          "end": 22.936
+        },
+        {
+          "text": "the",
+          "start": 22.946,
+          "end": 22.984
+        },
+        {
+          "text": "tiny",
+          "start": 23.101,
+          "end": 23.645
+        },
+        {
+          "text": "lunar",
+          "start": 23.645,
+          "end": 24.111
+        },
+        {
+          "text": "module.",
+          "start": 24.111,
+          "end": 24.774
+        }
+      ],
+      "t": {
+        "label:0": 23.645,
+        "react:2:0": 23.101
+      }
+    },
+    {
+      "id": "lifeboat",
+      "narration": "A lifeboat built for two men, for two days. Now it must keep three alive for four.",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior",
+        "color": "calm"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "characters": [
+        {
+          "who": "haise",
+          "x": 330,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "scared",
+              "sweat": true,
+              "onWord": "three"
+            }
+          ]
+        },
+        {
+          "who": "lovell",
+          "x": 540,
+          "y": 1290,
+          "scale": 1.1,
+          "facing": "right",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "four."
+            }
+          ]
+        },
+        {
+          "who": "swigert",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "scared",
+              "sweat": true,
+              "onWord": "three"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "BUILT FOR",
+          "title": "2 MEN · 2 DAYS",
+          "onWord": "two",
+          "hold": 2,
+          "y": 340
+        },
+        {
+          "kicker": "NOW",
+          "title": "3 MEN · 4 DAYS",
+          "onWord": "three",
+          "hold": 2.4,
+          "y": 340
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "blip",
+          "gainDb": -16,
+          "onWord": "two"
+        },
+        {
+          "sfx": "blip",
+          "gainDb": -14,
+          "onWord": "three"
+        }
+      ],
+      "delivery": "tense",
+      "start": 24.663,
+      "end": 31.232,
+      "words": [
+        {
+          "text": "A",
+          "start": 24.783,
+          "end": 25.017
+        },
+        {
+          "text": "lifeboat",
+          "start": 25.017,
+          "end": 25.55
+        },
+        {
+          "text": "built",
+          "start": 25.638,
+          "end": 25.949
+        },
+        {
+          "text": "for",
+          "start": 25.949,
+          "end": 26.094
+        },
+        {
+          "text": "two",
+          "start": 26.104,
+          "end": 26.327
+        },
+        {
+          "text": "men,",
+          "start": 26.337,
+          "end": 26.949
+        },
+        {
+          "text": "for",
+          "start": 26.958,
+          "end": 27.269
+        },
+        {
+          "text": "two",
+          "start": 27.269,
+          "end": 27.735
+        },
+        {
+          "text": "days.",
+          "start": 27.735,
+          "end": 28.046
+        },
+        {
+          "text": "Now",
+          "start": 28.229,
+          "end": 28.53
+        },
+        {
+          "text": "it",
+          "start": 28.54,
+          "end": 28.705
+        },
+        {
+          "text": "must",
+          "start": 28.773,
+          "end": 29.083
+        },
+        {
+          "text": "keep",
+          "start": 29.083,
+          "end": 29.278
+        },
+        {
+          "text": "three",
+          "start": 29.317,
+          "end": 29.928
+        },
+        {
+          "text": "alive",
+          "start": 29.938,
+          "end": 30.549
+        },
+        {
+          "text": "for",
+          "start": 30.549,
+          "end": 30.859
+        },
+        {
+          "text": "four.",
+          "start": 30.859,
+          "end": 31.18
+        }
+      ],
+      "t": {
+        "label:0": 26.104,
+        "label:1": 29.317,
+        "react:0:0": 29.317,
+        "react:1:0": 30.859,
+        "react:2:0": 29.317
+      }
+    },
+    {
+      "id": "cold",
+      "narration": "It gets freezing cold.",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior",
+        "color": "calm"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "thermometer",
+          "x": 860,
+          "y": 1240,
+          "scale": 0.8,
+          "text": "3"
+        }
+      ],
+      "characters": [
+        {
+          "who": "lovell",
+          "x": 380,
+          "y": 1300,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "exhausted",
+          "react": [
+            {
+              "expression": "pain",
+              "sweat": false,
+              "onWord": "cold."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "wind",
+          "gainDb": -14,
+          "onWord": "freezing"
+        }
+      ],
+      "delivery": "weighty",
+      "start": 31.232,
+      "end": 33.294000000000004,
+      "words": [
+        {
+          "text": "It",
+          "start": 31.352,
+          "end": 31.52
+        },
+        {
+          "text": "gets",
+          "start": 31.53,
+          "end": 31.831
+        },
+        {
+          "text": "freezing",
+          "start": 31.841,
+          "end": 32.773
+        },
+        {
+          "text": "cold.",
+          "start": 32.773,
+          "end": 32.993
+        }
+      ],
+      "t": {
+        "react:0:0": 32.773
+      }
+    },
+    {
+      "id": "poison",
+      "narration": "Then the air turns poisonous.",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12
+      },
+      "characters": [
+        {
+          "who": "swigert",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.35,
+          "facing": "right",
+          "expression": "scared",
+          "react": [
+            {
+              "expression": "terrified",
+              "sweat": true,
+              "onWord": "poisonous."
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "CARBON DIOXIDE",
+          "title": "RISING",
+          "onWord": "poisonous.",
+          "hold": 2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "klaxon",
+          "gainDb": -14,
+          "onWord": "poisonous."
+        },
+        {
+          "sfx": "heartbeat",
+          "gainDb": -12,
+          "onWord": "air"
+        }
+      ],
+      "delivery": "tense",
+      "start": 33.294000000000004,
+      "end": 35.386,
+      "words": [
+        {
+          "text": "Then",
+          "start": 33.414,
+          "end": 33.715
+        },
+        {
+          "text": "the",
+          "start": 33.724,
+          "end": 33.87
+        },
+        {
+          "text": "air",
+          "start": 33.88,
+          "end": 34.268
+        },
+        {
+          "text": "turns",
+          "start": 34.268,
+          "end": 34.588
+        },
+        {
+          "text": "poisonous.",
+          "start": 34.656,
+          "end": 35.365
+        }
+      ],
+      "t": {
+        "label:0": 34.656,
+        "react:0:0": 34.656
+      }
+    },
+    {
+      "id": "square",
+      "narration": "The spare filters are square. The holes are round.",
+      "transition": "cut",
+      "background": {
+        "kind": "subinterior",
+        "color": "calm"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "co2filter",
+          "x": 540,
+          "y": 1150,
+          "scale": 1.2
+        }
+      ],
+      "characters": [
+        {
+          "who": "haise",
+          "x": 820,
+          "y": 1310,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "skeptical",
+              "pose": "shrug",
+              "onWord": "round."
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "thud",
+          "gainDb": -14,
+          "onWord": "square."
+        },
+        {
+          "sfx": "boing-soft",
+          "gainDb": -16,
+          "onWord": "round."
+        }
+      ],
+      "delivery": "normal",
+      "start": 35.386,
+      "end": 39.438,
+      "words": [
+        {
+          "text": "The",
+          "start": 35.506,
+          "end": 35.737
+        },
+        {
+          "text": "spare",
+          "start": 35.737,
+          "end": 36.154
+        },
+        {
+          "text": "filters",
+          "start": 36.203,
+          "end": 36.64
+        },
+        {
+          "text": "are",
+          "start": 36.723,
+          "end": 36.968
+        },
+        {
+          "text": "square.",
+          "start": 36.978,
+          "end": 37.444
+        },
+        {
+          "text": "The",
+          "start": 37.638,
+          "end": 37.821
+        },
+        {
+          "text": "holes",
+          "start": 37.831,
+          "end": 38.414
+        },
+        {
+          "text": "are",
+          "start": 38.501,
+          "end": 38.724
+        },
+        {
+          "text": "round.",
+          "start": 38.734,
+          "end": 39.22
+        }
+      ],
+      "t": {
+        "react:0:0": 38.734
+      }
+    },
+    {
+      "id": "engineers",
+      "narration": "So on Earth, engineers use only what the crew has.",
+      "transition": "whip",
+      "background": {
+        "kind": "office",
+        "color": "APR|14"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "console",
+          "x": 540,
+          "y": 1840,
+          "scale": 1.1,
+          "behind": false
+        }
+      ],
+      "crowds": [
+        {
+          "who": "engineer2",
+          "x": 140,
+          "y": 1150,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 260,
+          "scale": 0.6,
+          "facing": "right",
+          "expression": "skeptical"
+        }
+      ],
+      "characters": [
+        {
+          "who": "engineer",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "skeptical",
+          "react": [
+            {
+              "expression": "determined",
+              "onWord": "only"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "MISSION CONTROL",
+          "title": "HOUSTON",
+          "onWord": "Earth,",
+          "hold": 2.2,
+          "y": 370
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-murmur",
+          "gainDb": -18,
+          "onWord": "engineers"
+        }
+      ],
+      "delivery": "normal",
+      "start": 39.438,
+      "end": 43.197,
+      "words": [
+        {
+          "text": "So",
+          "start": 39.558,
+          "end": 39.791
+        },
+        {
+          "text": "on",
+          "start": 39.791,
+          "end": 39.985
+        },
+        {
+          "text": "Earth,",
+          "start": 40.024,
+          "end": 40.55
+        },
+        {
+          "text": "engineers",
+          "start": 40.56,
+          "end": 41.405
+        },
+        {
+          "text": "use",
+          "start": 41.415,
+          "end": 41.492
+        },
+        {
+          "text": "only",
+          "start": 41.648,
+          "end": 41.949
+        },
+        {
+          "text": "what",
+          "start": 41.958,
+          "end": 42.182
+        },
+        {
+          "text": "the",
+          "start": 42.191,
+          "end": 42.308
+        },
+        {
+          "text": "crew",
+          "start": 42.347,
+          "end": 43.036
+        },
+        {
+          "text": "has.",
+          "start": 43.046,
+          "end": 43.162
+        }
+      ],
+      "t": {
+        "label:0": 40.024,
+        "react:0:0": 41.648
+      }
+    },
+    {
+      "id": "parts",
+      "narration": "Plastic bags. Cardboard. A sock. Duct tape.",
+      "transition": "cut",
+      "background": {
+        "kind": "office",
+        "color": "APR|14"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "co2filter",
+          "x": 540,
+          "y": 1200,
+          "scale": 1.2,
+          "variant": "fixed",
+          "onWord": "Duct",
+          "enter": "pop"
+        },
+        {
+          "kind": "co2filter",
+          "x": 540,
+          "y": 1200,
+          "scale": 1.2
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "1",
+          "title": "PLASTIC BAGS",
+          "onWord": "Plastic",
+          "hold": 0.9,
+          "y": 360
+        },
+        {
+          "kicker": "2",
+          "title": "CARDBOARD",
+          "onWord": "Cardboard.",
+          "hold": 0.9,
+          "y": 360
+        },
+        {
+          "kicker": "3",
+          "title": "A SOCK",
+          "onWord": "sock.",
+          "hold": 0.9,
+          "y": 360
+        },
+        {
+          "kicker": "4",
+          "title": "DUCT TAPE",
+          "onWord": "Duct",
+          "hold": 1.4,
+          "y": 360
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tape-rip",
+          "gainDb": -14,
+          "onWord": "Plastic"
+        },
+        {
+          "sfx": "scribble",
+          "gainDb": -14,
+          "onWord": "Cardboard."
+        },
+        {
+          "sfx": "pop",
+          "gainDb": -14,
+          "onWord": "sock."
+        },
+        {
+          "sfx": "tape-rip",
+          "gainDb": -10,
+          "onWord": "Duct"
+        }
+      ],
+      "delivery": "action",
+      "start": 43.197,
+      "end": 47.067,
+      "words": [
+        {
+          "text": "Plastic",
+          "start": 43.317,
+          "end": 43.837
+        },
+        {
+          "text": "bags.",
+          "start": 43.963,
+          "end": 44.41
+        },
+        {
+          "text": "Cardboard.",
+          "start": 44.56,
+          "end": 45.335
+        },
+        {
+          "text": "A",
+          "start": 45.483,
+          "end": 45.769
+        },
+        {
+          "text": "sock.",
+          "start": 45.779,
+          "end": 46.196
+        },
+        {
+          "text": "Duct",
+          "start": 46.35,
+          "end": 46.742
+        },
+        {
+          "text": "tape.",
+          "start": 46.742,
+          "end": 47.033
+        }
+      ],
+      "t": {
+        "label:0": 43.317,
+        "label:1": 44.56,
+        "label:2": 45.779,
+        "label:3": 46.35,
+        "obj:0": 46.35
+      }
+    },
+    {
+      "id": "works",
+      "narration": "It works.",
+      "transition": "cut",
+      "background": {
+        "kind": "office",
+        "color": "APR|14"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "crowds": [
+        {
+          "who": "engineer2",
+          "x": 140,
+          "y": 1150,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 260,
+          "scale": 0.6,
+          "facing": "right",
+          "expression": "happy"
+        }
+      ],
+      "characters": [
+        {
+          "who": "engineer",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "hopeful",
+          "react": [
+            {
+              "expression": "happy",
+              "pose": "arms-up",
+              "onWord": "works."
+            }
+          ]
+        }
+      ],
+      "punch": {
+        "text": "IT WORKS",
+        "onWord": "works.",
+        "y": 440
+      },
+      "sfx": [
+        {
+          "sfx": "crowd-cheer",
+          "gainDb": -12,
+          "onWord": "works."
+        }
+      ],
+      "delivery": "punchline",
+      "start": 47.067,
+      "end": 48.022000000000006,
+      "words": [
+        {
+          "text": "It",
+          "start": 47.187,
+          "end": 47.644
+        },
+        {
+          "text": "works.",
+          "start": 47.653,
+          "end": 47.983
+        }
+      ],
+      "t": {
+        "punch": 47.653,
+        "react:0:0": 47.653
+      }
+    },
+    {
+      "id": "chutes",
+      "narration": "Days later, three parachutes open over the Pacific.",
+      "transition": "ink",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.06
+      },
+      "objects": [
+        {
+          "kind": "capsule",
+          "x": 540,
+          "y": 800,
+          "scale": 0.9,
+          "variant": "chutes",
+          "fall": 55
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "17 APRIL 1970",
+          "title": "SPLASHDOWN",
+          "onWord": "Pacific.",
+          "hold": 2,
+          "y": 330
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "gainDb": -14,
+          "onWord": "parachutes"
+        },
+        {
+          "sfx": "water-splash",
+          "gainDb": -12,
+          "onWord": "Pacific."
+        }
+      ],
+      "delivery": "light",
+      "start": 48.022000000000006,
+      "end": 51.458000000000006,
+      "words": [
+        {
+          "text": "Days",
+          "start": 48.142,
+          "end": 48.685
+        },
+        {
+          "text": "later,",
+          "start": 48.685,
+          "end": 48.841
+        },
+        {
+          "text": "three",
+          "start": 48.949,
+          "end": 49.327
+        },
+        {
+          "text": "parachutes",
+          "start": 49.337,
+          "end": 50.055
+        },
+        {
+          "text": "open",
+          "start": 50.191,
+          "end": 50.492
+        },
+        {
+          "text": "over",
+          "start": 50.58,
+          "end": 50.725
+        },
+        {
+          "text": "the",
+          "start": 50.735,
+          "end": 50.822
+        },
+        {
+          "text": "Pacific.",
+          "start": 50.89,
+          "end": 51.405
+        }
+      ],
+      "t": {
+        "label:0": 50.89
+      }
+    },
+    {
+      "id": "home",
+      "narration": "All three came home.",
+      "transition": "cut",
+      "background": {
+        "kind": "sea"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1
+      },
+      "objects": [
+        {
+          "kind": "flag",
+          "x": 880,
+          "y": 1180,
+          "variant": "us",
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "haise",
+          "x": 300,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "relieved",
+          "tears": true
+        },
+        {
+          "who": "lovell",
+          "x": 530,
+          "y": 1290,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "tender",
+          "react": [
+            {
+              "expression": "relieved",
+              "tears": true,
+              "onWord": "home."
+            }
+          ]
+        },
+        {
+          "who": "swigert",
+          "x": 760,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "happy"
+        }
+      ],
+      "punch": {
+        "text": "ALL 3 HOME",
+        "onWord": "home.",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "ding",
+          "gainDb": -14,
+          "onWord": "home."
+        }
+      ],
+      "delivery": "weighty",
+      "start": 51.458000000000006,
+      "end": 53.666666666666664,
+      "words": [
+        {
+          "text": "All",
+          "start": 51.578,
+          "end": 52.034
+        },
+        {
+          "text": "three",
+          "start": 52.044,
+          "end": 52.199
+        },
+        {
+          "text": "came",
+          "start": 52.288,
+          "end": 52.618
+        },
+        {
+          "text": "home.",
+          "start": 52.628,
+          "end": 52.774
+        }
+      ],
+      "t": {
+        "punch": 52.628,
+        "react:1:0": 52.628
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "quindar",
+      "at": 0.2,
+      "gainDb": -16
+    },
+    {
+      "file": "stamp",
+      "at": 5.263,
+      "gainDb": -12
+    },
+    {
+      "file": "heartbeat",
+      "at": 6.736,
+      "gainDb": -12
+    },
+    {
+      "file": "impact-boom",
+      "at": 7.84,
+      "gainDb": -6
+    },
+    {
+      "file": "ship-explosion",
+      "at": 7.84,
+      "gainDb": -14
+    },
+    {
+      "file": "quindar",
+      "at": 8.57,
+      "gainDb": -14
+    },
+    {
+      "file": "radio-static",
+      "at": 10.15,
+      "gainDb": -20
+    },
+    {
+      "file": "wind",
+      "at": 13.35,
+      "gainDb": -18
+    },
+    {
+      "file": "klaxon",
+      "at": 13.893,
+      "gainDb": -20
+    },
+    {
+      "file": "stamp",
+      "at": 16.811,
+      "gainDb": -8
+    },
+    {
+      "file": "riser-short",
+      "at": 18.227,
+      "gainDb": -14
+    },
+    {
+      "file": "impact-boom",
+      "at": 19.877,
+      "gainDb": -14
+    },
+    {
+      "file": "hull-creak",
+      "at": 22.169,
+      "gainDb": -16
+    },
+    {
+      "file": "blip",
+      "at": 26.104,
+      "gainDb": -16
+    },
+    {
+      "file": "blip",
+      "at": 29.317,
+      "gainDb": -14
+    },
+    {
+      "file": "wind",
+      "at": 31.841,
+      "gainDb": -14
+    },
+    {
+      "file": "heartbeat",
+      "at": 33.88,
+      "gainDb": -12
+    },
+    {
+      "file": "klaxon",
+      "at": 34.656,
+      "gainDb": -14
+    },
+    {
+      "file": "thud",
+      "at": 36.978,
+      "gainDb": -14
+    },
+    {
+      "file": "boing-soft",
+      "at": 38.734,
+      "gainDb": -16
+    },
+    {
+      "file": "crowd-murmur",
+      "at": 40.56,
+      "gainDb": -18
+    },
+    {
+      "file": "tape-rip",
+      "at": 43.317,
+      "gainDb": -14
+    },
+    {
+      "file": "scribble",
+      "at": 44.56,
+      "gainDb": -14
+    },
+    {
+      "file": "pop",
+      "at": 45.779,
+      "gainDb": -14
+    },
+    {
+      "file": "tape-rip",
+      "at": 46.35,
+      "gainDb": -10
+    },
+    {
+      "file": "crowd-cheer",
+      "at": 47.653,
+      "gainDb": -12
+    },
+    {
+      "file": "whoosh",
+      "at": 49.337,
+      "gainDb": -14
+    },
+    {
+      "file": "water-splash",
+      "at": 50.89,
+      "gainDb": -12
+    },
+    {
+      "file": "ding",
+      "at": 52.628,
+      "gainDb": -14
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "space",
+      "from": "hook",
+      "to": "hook",
+      "gainDb": -20,
+      "fadeIn": 0.5,
+      "fadeOut": 0.4,
+      "start": 0,
+      "end": 6.616
+    },
+    {
+      "track": "epic-tension",
+      "from": "houston",
+      "to": "mission",
+      "gainDb": -22,
+      "fadeIn": 0.2,
+      "fadeOut": 0.8,
+      "start": 8.450000000000001,
+      "end": 20.805999999999997
+    },
+    {
+      "track": "spy-pulse",
+      "from": "squeeze",
+      "to": "square",
+      "gainDb": -22,
+      "fadeIn": 0.5,
+      "fadeOut": 0.6,
+      "start": 20.805999999999997,
+      "end": 39.438
+    },
+    {
+      "track": "battle",
+      "from": "engineers",
+      "to": "parts",
+      "gainDb": -22,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 39.438,
+      "end": 47.067
+    },
+    {
+      "track": "triumph",
+      "from": "works",
+      "to": "home",
+      "gainDb": -19,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "start": 47.067,
+      "end": 53.666666666666664
+    }
+  ],
+  "audio": "reels/apollo13/mix.wav",
+  "showSafeArea": false
+}

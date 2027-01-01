@@ -1,0 +1,631 @@
+{
+ "words": [
+  {
+   "text": "Midnight.",
+   "start": 0.32,
+   "end": 1.29
+  },
+  {
+   "text": "A",
+   "start": 1.84,
+   "end": 2.07
+  },
+  {
+   "text": "siren",
+   "start": 2.08,
+   "end": 2.96
+  },
+  {
+   "text": "screams.",
+   "start": 2.96,
+   "end": 3.8
+  },
+  {
+   "text": "The",
+   "start": 4.48,
+   "end": 4.71
+  },
+  {
+   "text": "screen",
+   "start": 4.72,
+   "end": 5.27
+  },
+  {
+   "text": "flashes",
+   "start": 5.28,
+   "end": 6.0
+  },
+  {
+   "text": "one",
+   "start": 6.0,
+   "end": 6.31
+  },
+  {
+   "text": "word:",
+   "start": 6.32,
+   "end": 6.87
+  },
+  {
+   "text": "LAUNCH.",
+   "start": 7.52,
+   "end": 8.34
+  },
+  {
+   "text": "America",
+   "start": 9.28,
+   "end": 10.0
+  },
+  {
+   "text": "has",
+   "start": 10.0,
+   "end": 10.19
+  },
+  {
+   "text": "fired",
+   "start": 10.24,
+   "end": 10.63
+  },
+  {
+   "text": "a",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "text": "nuclear",
+   "start": 10.8,
+   "end": 11.27
+  },
+  {
+   "text": "missile",
+   "start": 11.28,
+   "end": 11.84
+  },
+  {
+   "text": "at",
+   "start": 11.84,
+   "end": 11.89
+  },
+  {
+   "text": "the",
+   "start": 11.92,
+   "end": 12.07
+  },
+  {
+   "text": "Soviet",
+   "start": 12.08,
+   "end": 12.79
+  },
+  {
+   "text": "Union.",
+   "start": 12.8,
+   "end": 13.19
+  },
+  {
+   "text": "September",
+   "start": 14.16,
+   "end": 14.88
+  },
+  {
+   "text": "1983.",
+   "start": 14.88,
+   "end": 15.76
+  },
+  {
+   "text": "Weeks",
+   "start": 16.88,
+   "end": 17.33
+  },
+  {
+   "text": "earlier,",
+   "start": 17.36,
+   "end": 17.9
+  },
+  {
+   "text": "the",
+   "start": 18.0,
+   "end": 18.15
+  },
+  {
+   "text": "Soviets",
+   "start": 18.16,
+   "end": 18.71
+  },
+  {
+   "text": "shot",
+   "start": 18.72,
+   "end": 18.92
+  },
+  {
+   "text": "down",
+   "start": 19.04,
+   "end": 19.19
+  },
+  {
+   "text": "a",
+   "start": 19.2,
+   "end": 19.27
+  },
+  {
+   "text": "passenger",
+   "start": 19.36,
+   "end": 20.07
+  },
+  {
+   "text": "jet.",
+   "start": 20.08,
+   "end": 20.32
+  },
+  {
+   "text": "The",
+   "start": 20.96,
+   "end": 21.19
+  },
+  {
+   "text": "world",
+   "start": 21.2,
+   "end": 21.69
+  },
+  {
+   "text": "is",
+   "start": 21.76,
+   "end": 22.07
+  },
+  {
+   "text": "on",
+   "start": 22.08,
+   "end": 22.39
+  },
+  {
+   "text": "edge.",
+   "start": 22.4,
+   "end": 22.91
+  },
+  {
+   "text": "In",
+   "start": 23.92,
+   "end": 24.15
+  },
+  {
+   "text": "a",
+   "start": 24.16,
+   "end": 24.31
+  },
+  {
+   "text": "bunker",
+   "start": 24.32,
+   "end": 24.79
+  },
+  {
+   "text": "near",
+   "start": 24.8,
+   "end": 25.03
+  },
+  {
+   "text": "Moscow,",
+   "start": 25.04,
+   "end": 25.7
+  },
+  {
+   "text": "the",
+   "start": 26.0,
+   "end": 26.15
+  },
+  {
+   "text": "officer",
+   "start": 26.16,
+   "end": 26.71
+  },
+  {
+   "text": "on",
+   "start": 26.72,
+   "end": 26.95
+  },
+  {
+   "text": "duty",
+   "start": 26.96,
+   "end": 27.2
+  },
+  {
+   "text": "is",
+   "start": 27.36,
+   "end": 27.51
+  },
+  {
+   "text": "Stanislav",
+   "start": 27.52,
+   "end": 28.42
+  },
+  {
+   "text": "Petrov.",
+   "start": 28.48,
+   "end": 29.27
+  },
+  {
+   "text": "Then",
+   "start": 30.24,
+   "end": 30.47
+  },
+  {
+   "text": "a",
+   "start": 30.48,
+   "end": 30.71
+  },
+  {
+   "text": "second",
+   "start": 30.72,
+   "end": 31.03
+  },
+  {
+   "text": "missile.",
+   "start": 31.04,
+   "end": 31.51
+  },
+  {
+   "text": "A",
+   "start": 32.08,
+   "end": 32.2
+  },
+  {
+   "text": "third.",
+   "start": 32.24,
+   "end": 32.83
+  },
+  {
+   "text": "Five.",
+   "start": 33.44,
+   "end": 34.17
+  },
+  {
+   "text": "His",
+   "start": 34.96,
+   "end": 35.27
+  },
+  {
+   "text": "orders:",
+   "start": 35.28,
+   "end": 35.77
+  },
+  {
+   "text": "report",
+   "start": 36.08,
+   "end": 36.63
+  },
+  {
+   "text": "it.",
+   "start": 36.64,
+   "end": 36.79
+  },
+  {
+   "text": "Moscow",
+   "start": 37.28,
+   "end": 37.91
+  },
+  {
+   "text": "would",
+   "start": 37.92,
+   "end": 38.08
+  },
+  {
+   "text": "fire",
+   "start": 38.16,
+   "end": 38.68
+  },
+  {
+   "text": "back.",
+   "start": 38.72,
+   "end": 39.52
+  },
+  {
+   "text": "Millions",
+   "start": 39.52,
+   "end": 40.45
+  },
+  {
+   "text": "would",
+   "start": 40.48,
+   "end": 40.79
+  },
+  {
+   "text": "die.",
+   "start": 40.8,
+   "end": 41.14
+  },
+  {
+   "text": "But",
+   "start": 42.24,
+   "end": 42.79
+  },
+  {
+   "text": "something",
+   "start": 42.8,
+   "end": 43.05
+  },
+  {
+   "text": "feels",
+   "start": 43.12,
+   "end": 43.75
+  },
+  {
+   "text": "wrong.",
+   "start": 43.76,
+   "end": 44.24
+  },
+  {
+   "text": "Why",
+   "start": 44.96,
+   "end": 45.27
+  },
+  {
+   "text": "would",
+   "start": 45.28,
+   "end": 45.43
+  },
+  {
+   "text": "America",
+   "start": 45.44,
+   "end": 46.0
+  },
+  {
+   "text": "start",
+   "start": 46.0,
+   "end": 46.23
+  },
+  {
+   "text": "a",
+   "start": 46.24,
+   "end": 46.39
+  },
+  {
+   "text": "war",
+   "start": 46.4,
+   "end": 46.67
+  },
+  {
+   "text": "with",
+   "start": 46.72,
+   "end": 46.95
+  },
+  {
+   "text": "only",
+   "start": 46.96,
+   "end": 47.15
+  },
+  {
+   "text": "five",
+   "start": 47.28,
+   "end": 47.75
+  },
+  {
+   "text": "missiles?",
+   "start": 47.76,
+   "end": 48.3
+  },
+  {
+   "text": "And",
+   "start": 48.8,
+   "end": 49.03
+  },
+  {
+   "text": "ground",
+   "start": 49.04,
+   "end": 49.43
+  },
+  {
+   "text": "radar",
+   "start": 49.44,
+   "end": 49.91
+  },
+  {
+   "text": "sees",
+   "start": 49.92,
+   "end": 50.49
+  },
+  {
+   "text": "nothing.",
+   "start": 50.56,
+   "end": 50.81
+  },
+  {
+   "text": "He",
+   "start": 51.84,
+   "end": 51.89
+  },
+  {
+   "text": "picks",
+   "start": 52.08,
+   "end": 52.47
+  },
+  {
+   "text": "up",
+   "start": 52.48,
+   "end": 52.52
+  },
+  {
+   "text": "the",
+   "start": 52.64,
+   "end": 52.92
+  },
+  {
+   "text": "phone...",
+   "start": 52.96,
+   "end": 53.18
+  },
+  {
+   "text": "and",
+   "start": 53.84,
+   "end": 54.15
+  },
+  {
+   "text": "says:",
+   "start": 54.16,
+   "end": 54.57
+  },
+  {
+   "text": "false",
+   "start": 55.44,
+   "end": 56.15
+  },
+  {
+   "text": "alarm.",
+   "start": 56.16,
+   "end": 56.37
+  },
+  {
+   "text": "Then",
+   "start": 58.0,
+   "end": 58.31
+  },
+  {
+   "text": "he",
+   "start": 58.32,
+   "end": 58.47
+  },
+  {
+   "text": "waits.",
+   "start": 58.48,
+   "end": 59.0
+  },
+  {
+   "text": "Twenty-three",
+   "start": 59.84,
+   "end": 60.79
+  },
+  {
+   "text": "minutes.",
+   "start": 60.96,
+   "end": 61.45
+  },
+  {
+   "text": "Nothing",
+   "start": 62.64,
+   "end": 63.02
+  },
+  {
+   "text": "hits.",
+   "start": 63.2,
+   "end": 63.69
+  },
+  {
+   "text": "The",
+   "start": 65.12,
+   "end": 65.36
+  },
+  {
+   "text": "satellite",
+   "start": 65.36,
+   "end": 66.0
+  },
+  {
+   "text": "had",
+   "start": 66.0,
+   "end": 66.15
+  },
+  {
+   "text": "mistaken",
+   "start": 66.16,
+   "end": 66.72
+  },
+  {
+   "text": "sunlight",
+   "start": 66.72,
+   "end": 67.36
+  },
+  {
+   "text": "on",
+   "start": 67.36,
+   "end": 67.58
+  },
+  {
+   "text": "clouds",
+   "start": 67.6,
+   "end": 68.15
+  },
+  {
+   "text": "for",
+   "start": 68.16,
+   "end": 68.4
+  },
+  {
+   "text": "rockets.",
+   "start": 68.4,
+   "end": 68.9
+  },
+  {
+   "text": "Petrov",
+   "start": 69.92,
+   "end": 70.72
+  },
+  {
+   "text": "got",
+   "start": 70.72,
+   "end": 70.95
+  },
+  {
+   "text": "no",
+   "start": 70.96,
+   "end": 71.1
+  },
+  {
+   "text": "medal.",
+   "start": 71.12,
+   "end": 71.57
+  },
+  {
+   "text": "Only",
+   "start": 72.32,
+   "end": 72.63
+  },
+  {
+   "text": "a",
+   "start": 72.64,
+   "end": 72.87
+  },
+  {
+   "text": "reprimand.",
+   "start": 72.88,
+   "end": 73.71
+  },
+  {
+   "text": "The",
+   "start": 74.96,
+   "end": 75.19
+  },
+  {
+   "text": "machine",
+   "start": 75.2,
+   "end": 75.91
+  },
+  {
+   "text": "said",
+   "start": 75.92,
+   "end": 76.31
+  },
+  {
+   "text": "launch.",
+   "start": 76.32,
+   "end": 76.9
+  },
+  {
+   "text": "One",
+   "start": 78.16,
+   "end": 78.63
+  },
+  {
+   "text": "man",
+   "start": 78.64,
+   "end": 79.16
+  },
+  {
+   "text": "said...",
+   "start": 79.2,
+   "end": 79.42
+  },
+  {
+   "text": "no.",
+   "start": 80.48,
+   "end": 81.11
+  }
+ ],
+ "heard": "Midnight. A siren screams. The screen flashes one word: launch. America has fired a nuclear missile at the Soviet Union. September 1983. Weeks earlier, the Soviets shot down a passenger jet. The world is on edge. In a bunker near Moscow, the officer on duty is Stanislav Petrov. Then a second missile. A third. Five. His orders report it. Moscow would fire back. Millions would die. But something feels wrong. Why would America start a war with only five missiles? And ground radar sees nothing? He picks up the phone and says, false alarm. Then he waits. Twenty-three minutes. Nothing hits. The satellite had mistaken sunlight on clouds for rockets. Petrov got no medal, only a reprimand. The machine said launch. One man said no.",
+ "missed": 0
+}

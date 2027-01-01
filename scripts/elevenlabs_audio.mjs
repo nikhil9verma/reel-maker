@@ -29,7 +29,7 @@ async function call(endpoint, body) {
 
 for (const item of manifest) {
   if (only.size && !only.has(item.name)) continue;
-  const dir = path.join(ROOT, 'audio-library', item.kind, 'elevenlabs');
+  const dir = path.join(ROOT, 'audio-library', item.dir ?? item.kind, 'elevenlabs');
   fs.mkdirSync(dir, {recursive: true});
   const out = path.join(dir, `${item.name}.mp3`);
   if (fs.existsSync(out) && !a.force) continue;

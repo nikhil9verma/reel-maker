@@ -1,0 +1,676 @@
+{
+ "words": [
+  {
+   "text": "This",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "text": "captain",
+   "start": 0.32,
+   "end": 0.71
+  },
+  {
+   "text": "is",
+   "start": 0.72,
+   "end": 0.95
+  },
+  {
+   "text": "about",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "text": "to",
+   "start": 1.12,
+   "end": 1.3
+  },
+  {
+   "text": "fire...",
+   "start": 1.36,
+   "end": 1.83
+  },
+  {
+   "text": "a",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "text": "nuclear",
+   "start": 2.48,
+   "end": 3.2
+  },
+  {
+   "text": "torpedo.",
+   "start": 3.28,
+   "end": 4.06
+  },
+  {
+   "text": "And",
+   "start": 4.72,
+   "end": 4.96
+  },
+  {
+   "text": "only",
+   "start": 4.96,
+   "end": 5.51
+  },
+  {
+   "text": "one",
+   "start": 5.52,
+   "end": 5.81
+  },
+  {
+   "text": "man...",
+   "start": 5.84,
+   "end": 5.88
+  },
+  {
+   "text": "can",
+   "start": 6.16,
+   "end": 6.63
+  },
+  {
+   "text": "stop",
+   "start": 6.64,
+   "end": 6.94
+  },
+  {
+   "text": "him.",
+   "start": 7.12,
+   "end": 7.16
+  },
+  {
+   "text": "October",
+   "start": 7.76,
+   "end": 8.47
+  },
+  {
+   "text": "1962.",
+   "start": 8.48,
+   "end": 9.38
+  },
+  {
+   "text": "The",
+   "start": 10.08,
+   "end": 10.31
+  },
+  {
+   "text": "world",
+   "start": 10.32,
+   "end": 10.63
+  },
+  {
+   "text": "is",
+   "start": 10.64,
+   "end": 10.85
+  },
+  {
+   "text": "one",
+   "start": 10.88,
+   "end": 11.11
+  },
+  {
+   "text": "mistake",
+   "start": 11.12,
+   "end": 11.67
+  },
+  {
+   "text": "away",
+   "start": 11.68,
+   "end": 11.99
+  },
+  {
+   "text": "from",
+   "start": 12.0,
+   "end": 12.23
+  },
+  {
+   "text": "nuclear",
+   "start": 12.24,
+   "end": 12.88
+  },
+  {
+   "text": "war.",
+   "start": 12.88,
+   "end": 13.07
+  },
+  {
+   "text": "Near",
+   "start": 13.52,
+   "end": 13.84
+  },
+  {
+   "text": "Cuba,",
+   "start": 13.84,
+   "end": 14.33
+  },
+  {
+   "text": "a",
+   "start": 14.48,
+   "end": 14.63
+  },
+  {
+   "text": "Soviet",
+   "start": 14.64,
+   "end": 15.19
+  },
+  {
+   "text": "submarine",
+   "start": 15.2,
+   "end": 15.75
+  },
+  {
+   "text": "hides,",
+   "start": 15.76,
+   "end": 16.26
+  },
+  {
+   "text": "cut",
+   "start": 16.4,
+   "end": 16.71
+  },
+  {
+   "text": "off",
+   "start": 16.72,
+   "end": 16.95
+  },
+  {
+   "text": "from",
+   "start": 16.96,
+   "end": 17.11
+  },
+  {
+   "text": "Moscow.",
+   "start": 17.12,
+   "end": 17.61
+  },
+  {
+   "text": "American",
+   "start": 18.08,
+   "end": 18.55
+  },
+  {
+   "text": "warships",
+   "start": 18.56,
+   "end": 19.11
+  },
+  {
+   "text": "drop",
+   "start": 19.12,
+   "end": 19.41
+  },
+  {
+   "text": "explosives",
+   "start": 19.44,
+   "end": 20.07
+  },
+  {
+   "text": "to",
+   "start": 20.08,
+   "end": 20.22
+  },
+  {
+   "text": "force",
+   "start": 20.24,
+   "end": 20.55
+  },
+  {
+   "text": "it",
+   "start": 20.56,
+   "end": 20.77
+  },
+  {
+   "text": "up.",
+   "start": 20.8,
+   "end": 20.85
+  },
+  {
+   "text": "Is",
+   "start": 21.28,
+   "end": 21.43
+  },
+  {
+   "text": "it",
+   "start": 21.44,
+   "end": 21.6
+  },
+  {
+   "text": "a",
+   "start": 21.6,
+   "end": 21.66
+  },
+  {
+   "text": "warning...",
+   "start": 21.76,
+   "end": 22.08
+  },
+  {
+   "text": "or",
+   "start": 22.56,
+   "end": 22.83
+  },
+  {
+   "text": "war?",
+   "start": 22.96,
+   "end": 23.28
+  },
+  {
+   "text": "Inside:",
+   "start": 23.84,
+   "end": 24.48
+  },
+  {
+   "text": "fifty",
+   "start": 24.8,
+   "end": 25.27
+  },
+  {
+   "text": "degrees.",
+   "start": 25.28,
+   "end": 25.85
+  },
+  {
+   "text": "Air",
+   "start": 26.16,
+   "end": 26.55
+  },
+  {
+   "text": "running",
+   "start": 26.56,
+   "end": 26.95
+  },
+  {
+   "text": "out.",
+   "start": 26.96,
+   "end": 27.11
+  },
+  {
+   "text": "Sailors",
+   "start": 27.44,
+   "end": 28.0
+  },
+  {
+   "text": "faint,",
+   "start": 28.0,
+   "end": 28.71
+  },
+  {
+   "text": "one",
+   "start": 28.72,
+   "end": 28.95
+  },
+  {
+   "text": "by",
+   "start": 28.96,
+   "end": 29.19
+  },
+  {
+   "text": "one.",
+   "start": 29.2,
+   "end": 29.35
+  },
+  {
+   "text": "The",
+   "start": 29.76,
+   "end": 30.0
+  },
+  {
+   "text": "captain",
+   "start": 30.0,
+   "end": 30.47
+  },
+  {
+   "text": "snaps:",
+   "start": 30.48,
+   "end": 30.99
+  },
+  {
+   "text": "\"The",
+   "start": 31.2,
+   "end": 31.35
+  },
+  {
+   "text": "war",
+   "start": 31.36,
+   "end": 31.67
+  },
+  {
+   "text": "may",
+   "start": 31.68,
+   "end": 31.84
+  },
+  {
+   "text": "have",
+   "start": 31.84,
+   "end": 32.0
+  },
+  {
+   "text": "started.",
+   "start": 32.0,
+   "end": 32.71
+  },
+  {
+   "text": "We",
+   "start": 32.72,
+   "end": 32.88
+  },
+  {
+   "text": "will",
+   "start": 32.88,
+   "end": 33.04
+  },
+  {
+   "text": "die...",
+   "start": 33.04,
+   "end": 33.49
+  },
+  {
+   "text": "but",
+   "start": 33.68,
+   "end": 33.84
+  },
+  {
+   "text": "we'll",
+   "start": 33.84,
+   "end": 34.07
+  },
+  {
+   "text": "sink",
+   "start": 34.08,
+   "end": 34.47
+  },
+  {
+   "text": "them",
+   "start": 34.48,
+   "end": 34.63
+  },
+  {
+   "text": "all!\"",
+   "start": 34.64,
+   "end": 34.9
+  },
+  {
+   "text": "He",
+   "start": 35.28,
+   "end": 35.43
+  },
+  {
+   "text": "orders",
+   "start": 35.44,
+   "end": 35.84
+  },
+  {
+   "text": "the",
+   "start": 35.84,
+   "end": 35.91
+  },
+  {
+   "text": "nuclear",
+   "start": 35.92,
+   "end": 36.39
+  },
+  {
+   "text": "torpedo",
+   "start": 36.4,
+   "end": 37.04
+  },
+  {
+   "text": "ready.",
+   "start": 37.04,
+   "end": 37.24
+  },
+  {
+   "text": "But",
+   "start": 37.6,
+   "end": 37.75
+  },
+  {
+   "text": "he",
+   "start": 37.76,
+   "end": 37.91
+  },
+  {
+   "text": "needs",
+   "start": 37.92,
+   "end": 38.17
+  },
+  {
+   "text": "two",
+   "start": 38.24,
+   "end": 38.47
+  },
+  {
+   "text": "officers",
+   "start": 38.48,
+   "end": 39.04
+  },
+  {
+   "text": "to",
+   "start": 39.04,
+   "end": 39.2
+  },
+  {
+   "text": "agree.",
+   "start": 39.2,
+   "end": 39.55
+  },
+  {
+   "text": "The",
+   "start": 39.92,
+   "end": 40.13
+  },
+  {
+   "text": "political",
+   "start": 40.16,
+   "end": 40.63
+  },
+  {
+   "text": "officer...",
+   "start": 40.64,
+   "end": 41.09
+  },
+  {
+   "text": "yes.",
+   "start": 41.52,
+   "end": 41.94
+  },
+  {
+   "text": "One",
+   "start": 42.32,
+   "end": 42.71
+  },
+  {
+   "text": "man",
+   "start": 42.72,
+   "end": 43.04
+  },
+  {
+   "text": "left.",
+   "start": 43.04,
+   "end": 43.41
+  },
+  {
+   "text": "Vasili",
+   "start": 43.41,
+   "end": 44.273
+  },
+  {
+   "text": "Arkhipov.",
+   "start": 44.349,
+   "end": 45.5
+  },
+  {
+   "text": "He",
+   "start": 45.6,
+   "end": 45.84
+  },
+  {
+   "text": "says...",
+   "start": 45.84,
+   "end": 46.16
+  },
+  {
+   "text": "no.",
+   "start": 46.64,
+   "end": 46.88
+  },
+  {
+   "text": "He",
+   "start": 47.36,
+   "end": 47.41
+  },
+  {
+   "text": "calms",
+   "start": 47.52,
+   "end": 48.0
+  },
+  {
+   "text": "the",
+   "start": 48.0,
+   "end": 48.15
+  },
+  {
+   "text": "captain.",
+   "start": 48.16,
+   "end": 48.49
+  },
+  {
+   "text": "The",
+   "start": 48.96,
+   "end": 49.11
+  },
+  {
+   "text": "submarine",
+   "start": 49.12,
+   "end": 49.68
+  },
+  {
+   "text": "surfaces.",
+   "start": 49.68,
+   "end": 50.28
+  },
+  {
+   "text": "No",
+   "start": 50.64,
+   "end": 50.87
+  },
+  {
+   "text": "shot",
+   "start": 50.88,
+   "end": 51.35
+  },
+  {
+   "text": "is",
+   "start": 51.36,
+   "end": 51.5
+  },
+  {
+   "text": "fired.",
+   "start": 51.52,
+   "end": 51.94
+  },
+  {
+   "text": "The",
+   "start": 52.24,
+   "end": 52.47
+  },
+  {
+   "text": "world",
+   "start": 52.48,
+   "end": 52.71
+  },
+  {
+   "text": "learns",
+   "start": 52.72,
+   "end": 53.1
+  },
+  {
+   "text": "this",
+   "start": 53.12,
+   "end": 53.36
+  },
+  {
+   "text": "forty",
+   "start": 53.36,
+   "end": 53.84
+  },
+  {
+   "text": "years",
+   "start": 53.84,
+   "end": 54.05
+  },
+  {
+   "text": "later.",
+   "start": 54.08,
+   "end": 54.36
+  },
+  {
+   "text": "He'd",
+   "start": 54.88,
+   "end": 55.19
+  },
+  {
+   "text": "already",
+   "start": 55.2,
+   "end": 55.59
+  },
+  {
+   "text": "died.",
+   "start": 55.6,
+   "end": 55.88
+  },
+  {
+   "text": "One",
+   "start": 56.32,
+   "end": 56.79
+  },
+  {
+   "text": "man.",
+   "start": 56.8,
+   "end": 56.96
+  },
+  {
+   "text": "One",
+   "start": 57.44,
+   "end": 57.84
+  },
+  {
+   "text": "word.",
+   "start": 57.84,
+   "end": 58.17
+  },
+  {
+   "text": "And",
+   "start": 58.48,
+   "end": 58.63
+  },
+  {
+   "text": "you're",
+   "start": 58.64,
+   "end": 58.95
+  },
+  {
+   "text": "alive...",
+   "start": 58.96,
+   "end": 59.24
+  },
+  {
+   "text": "because",
+   "start": 59.6,
+   "end": 59.91
+  },
+  {
+   "text": "of",
+   "start": 59.92,
+   "end": 60.06
+  },
+  {
+   "text": "it.",
+   "start": 60.08,
+   "end": 60.31
+  }
+ ],
+ "heard": "This captain is about to fire! A nuclear torpedo. And only one man can stop him. October 1962. The world is one mistake away from nuclear war. Near Cuba, a Soviet submarine hides, cut off from Moscow. American warships drop explosives to force it up. Is it a warning or war? Inside, 50 degrees. Air running out. Sailors faint one by one. The captain snaps. The war may have started. We will die, but we'll sink them all. He orders the nuclear torpedo ready. But he needs two officers to agree. The political officer? Yes. One man left. Vasily Arkipov. He says, no. He calms the captain. The submarine surfaces. No shot is fired. The world learns this 40 years later. He'd already died. One man, one word, and you're alive because of it.",
+ "missed": 2
+}

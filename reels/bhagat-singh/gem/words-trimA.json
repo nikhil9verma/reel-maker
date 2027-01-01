@@ -1,0 +1,582 @@
+[
+{
+"text": "Delhi,",
+"start": 0.15,
+"end": 0.75
+},
+{
+"text": "April",
+"start": 0.953,
+"end": 1.463
+},
+{
+"text": "8th,",
+"start": 1.513,
+"end": 2.303
+},
+{
+"text": "1929.",
+"start": 2.303,
+"end": 3.916
+},
+{
+"text": "The",
+"start": 4.077,
+"end": 4.317
+},
+{
+"text": "Central",
+"start": 4.317,
+"end": 4.877
+},
+{
+"text": "Legislative",
+"start": 4.877,
+"end": 5.667
+},
+{
+"text": "Assembly",
+"start": 5.677,
+"end": 6.307
+},
+{
+"text": "is",
+"start": 6.317,
+"end": 6.547
+},
+{
+"text": "in",
+"start": 6.557,
+"end": 6.787
+},
+{
+"text": "session.",
+"start": 6.797,
+"end": 7.307
+},
+{
+"text": "Two",
+"start": 7.829,
+"end": 8.229
+},
+{
+"text": "young",
+"start": 8.229,
+"end": 8.619
+},
+{
+"text": "men",
+"start": 8.629,
+"end": 9.029
+},
+{
+"text": "stand",
+"start": 9.029,
+"end": 9.419
+},
+{
+"text": "up",
+"start": 9.429,
+"end": 9.619
+},
+{
+"text": "in",
+"start": 9.669,
+"end": 9.819
+},
+{
+"text": "the",
+"start": 9.829,
+"end": 9.979
+},
+{
+"text": "visitors'",
+"start": 9.989,
+"end": 10.619
+},
+{
+"text": "gallery.",
+"start": 10.629,
+"end": 11.059
+},
+{
+"text": "One",
+"start": 11.355,
+"end": 11.825
+},
+{
+"text": "is",
+"start": 11.835,
+"end": 12.092
+},
+{
+"text": "Bhagat",
+"start": 12.102,
+"end": 12.822
+},
+{
+"text": "Singh,",
+"start": 12.822,
+"end": 13.192
+},
+{
+"text": "from",
+"start": 13.319,
+"end": 13.469
+},
+{
+"text": "Punjab.",
+"start": 13.479,
+"end": 14.289
+},
+{
+"text": "He",
+"start": 14.577,
+"end": 14.727
+},
+{
+"text": "is",
+"start": 14.737,
+"end": 14.967
+},
+{
+"text": "twenty-one.",
+"start": 15.057,
+"end": 15.917
+},
+{
+"text": "They",
+"start": 16.523,
+"end": 16.753
+},
+{
+"text": "throw",
+"start": 16.763,
+"end": 17.163
+},
+{
+"text": "two",
+"start": 17.243,
+"end": 17.553
+},
+{
+"text": "bombs...",
+"start": 17.563,
+"end": 18.263
+},
+{
+"text": "onto",
+"start": 18.443,
+"end": 18.843
+},
+{
+"text": "empty",
+"start": 18.923,
+"end": 19.313
+},
+{
+"text": "benches.",
+"start": 19.323,
+"end": 19.973
+},
+{
+"text": "Nobody",
+"start": 20.176,
+"end": 20.646
+},
+{
+"text": "is",
+"start": 20.656,
+"end": 20.816
+},
+{
+"text": "killed.",
+"start": 20.896,
+"end": 21.276
+},
+{
+"text": "That",
+"start": 21.468,
+"end": 21.698
+},
+{
+"text": "is",
+"start": 21.708,
+"end": 21.938
+},
+{
+"text": "the",
+"start": 21.948,
+"end": 22.258
+},
+{
+"text": "plan.",
+"start": 22.268,
+"end": 22.86
+},
+{
+"text": "Leaflets",
+"start": 22.88,
+"end": 23.63
+},
+{
+"text": "float",
+"start": 23.68,
+"end": 24.23
+},
+{
+"text": "down:",
+"start": 24.24,
+"end": 24.718
+},
+{
+"text": "It",
+"start": 24.728,
+"end": 24.878
+},
+{
+"text": "takes",
+"start": 24.888,
+"end": 25.208
+},
+{
+"text": "a",
+"start": 25.208,
+"end": 25.438
+},
+{
+"text": "loud",
+"start": 25.448,
+"end": 25.838
+},
+{
+"text": "voice",
+"start": 25.848,
+"end": 26.238
+},
+{
+"text": "to",
+"start": 26.248,
+"end": 26.398
+},
+{
+"text": "make",
+"start": 26.408,
+"end": 26.578
+},
+{
+"text": "the",
+"start": 26.648,
+"end": 26.798
+},
+{
+"text": "deaf",
+"start": 26.808,
+"end": 27.368
+},
+{
+"text": "hear.",
+"start": 27.368,
+"end": 27.718
+},
+{
+"text": "They",
+"start": 27.902,
+"end": 28.085
+},
+{
+"text": "do",
+"start": 28.095,
+"end": 28.325
+},
+{
+"text": "not",
+"start": 28.335,
+"end": 28.525
+},
+{
+"text": "run.",
+"start": 28.575,
+"end": 29.205
+},
+{
+"text": "They",
+"start": 29.215,
+"end": 29.445
+},
+{
+"text": "shout:",
+"start": 29.455,
+"end": 29.885
+},
+{
+"text": "Inquilab",
+"start": 29.885,
+"end": 30.741
+},
+{
+"text": "Zindabad.",
+"start": 30.815,
+"end": 31.705
+},
+{
+"text": "Long",
+"start": 32.095,
+"end": 32.485
+},
+{
+"text": "live",
+"start": 32.495,
+"end": 32.895
+},
+{
+"text": "the",
+"start": 32.895,
+"end": 33.045
+},
+{
+"text": "revolution.",
+"start": 33.055,
+"end": 33.955
+},
+{
+"text": "In",
+"start": 34.376,
+"end": 34.616
+},
+{
+"text": "court,",
+"start": 34.616,
+"end": 35.056
+},
+{
+"text": "Bhagat",
+"start": 35.056,
+"end": 35.608
+},
+{
+"text": "Singh",
+"start": 35.656,
+"end": 36.136
+},
+{
+"text": "turns",
+"start": 36.136,
+"end": 36.366
+},
+{
+"text": "his",
+"start": 36.376,
+"end": 36.476
+},
+{
+"text": "trial",
+"start": 36.536,
+"end": 37.086
+},
+{
+"text": "into",
+"start": 37.096,
+"end": 37.326
+},
+{
+"text": "a",
+"start": 37.336,
+"end": 37.486
+},
+{
+"text": "stage,",
+"start": 37.496,
+"end": 38.096
+},
+{
+"text": "and",
+"start": 38.296,
+"end": 38.526
+},
+{
+"text": "newspapers",
+"start": 38.536,
+"end": 39.216
+},
+{
+"text": "print",
+"start": 39.256,
+"end": 39.526
+},
+{
+"text": "every",
+"start": 39.678,
+"end": 40.238
+},
+{
+"text": "word.",
+"start": 40.238,
+"end": 40.598
+},
+{
+"text": "He",
+"start": 40.988,
+"end": 41.038
+},
+{
+"text": "is",
+"start": 41.148,
+"end": 41.378
+},
+{
+"text": "also",
+"start": 41.388,
+"end": 41.618
+},
+{
+"text": "convicted",
+"start": 41.628,
+"end": 42.098
+},
+{
+"text": "of",
+"start": 42.108,
+"end": 42.218
+},
+{
+"text": "killing",
+"start": 42.268,
+"end": 42.578
+},
+{
+"text": "a",
+"start": 42.588,
+"end": 42.698
+},
+{
+"text": "British",
+"start": 42.748,
+"end": 43.038
+},
+{
+"text": "police",
+"start": 43.068,
+"end": 43.458
+},
+{
+"text": "officer",
+"start": 43.468,
+"end": 43.868
+},
+{
+"text": "in",
+"start": 43.868,
+"end": 44.028
+},
+{
+"text": "Lahore.",
+"start": 44.028,
+"end": 44.618
+},
+{
+"text": "March",
+"start": 44.816,
+"end": 45.266
+},
+{
+"text": "23rd,",
+"start": 45.296,
+"end": 46.066
+},
+{
+"text": "1931.",
+"start": 46.29,
+"end": 47.32
+},
+{
+"text": "Lahore",
+"start": 47.652,
+"end": 48.362
+},
+{
+"text": "jail.",
+"start": 48.372,
+"end": 48.722
+},
+{
+"text": "Bhagat",
+"start": 48.722,
+"end": 49.627
+},
+{
+"text": "Singh,",
+"start": 49.721,
+"end": 50.071
+},
+{
+"text": "Rajguru",
+"start": 50.071,
+"end": 51.098
+},
+{
+"text": "and",
+"start": 51.204,
+"end": 51.274
+},
+{
+"text": "Sukhdev",
+"start": 51.284,
+"end": 52.154
+},
+{
+"text": "are",
+"start": 52.164,
+"end": 52.404
+},
+{
+"text": "hanged,",
+"start": 52.404,
+"end": 52.854
+},
+{
+"text": "a",
+"start": 52.956,
+"end": 53.111
+},
+{
+"text": "day",
+"start": 53.121,
+"end": 53.361
+},
+{
+"text": "earlier",
+"start": 53.441,
+"end": 53.991
+},
+{
+"text": "than",
+"start": 54.001,
+"end": 54.241
+},
+{
+"text": "planned.",
+"start": 54.241,
+"end": 54.661
+},
+{
+"text": "Bhagat",
+"start": 54.661,
+"end": 55.273
+},
+{
+"text": "Singh",
+"start": 55.387,
+"end": 55.547
+},
+{
+"text": "was",
+"start": 55.785,
+"end": 55.947
+},
+{
+"text": "twenty-three.",
+"start": 55.957,
+"end": 56.577
+}
+]

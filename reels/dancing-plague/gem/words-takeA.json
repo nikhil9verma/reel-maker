@@ -1,0 +1,621 @@
+{
+ "words": [
+  {
+   "text": "Strasbourg,",
+   "start": 0.32,
+   "end": 1.29
+  },
+  {
+   "text": "July",
+   "start": 2.0,
+   "end": 2.72
+  },
+  {
+   "text": "1518.",
+   "start": 2.72,
+   "end": 3.67
+  },
+  {
+   "text": "A",
+   "start": 5.52,
+   "end": 5.75
+  },
+  {
+   "text": "woman",
+   "start": 5.76,
+   "end": 6.31
+  },
+  {
+   "text": "steps",
+   "start": 6.32,
+   "end": 6.87
+  },
+  {
+   "text": "into",
+   "start": 6.88,
+   "end": 7.19
+  },
+  {
+   "text": "the",
+   "start": 7.2,
+   "end": 7.51
+  },
+  {
+   "text": "street...",
+   "start": 7.52,
+   "end": 7.94
+  },
+  {
+   "text": "and",
+   "start": 8.8,
+   "end": 9.27
+  },
+  {
+   "text": "starts",
+   "start": 9.28,
+   "end": 9.83
+  },
+  {
+   "text": "to",
+   "start": 9.92,
+   "end": 10.23
+  },
+  {
+   "text": "dance.",
+   "start": 10.24,
+   "end": 11.04
+  },
+  {
+   "text": "No",
+   "start": 12.0,
+   "end": 12.47
+  },
+  {
+   "text": "music.",
+   "start": 12.48,
+   "end": 12.96
+  },
+  {
+   "text": "No",
+   "start": 13.68,
+   "end": 14.15
+  },
+  {
+   "text": "joy.",
+   "start": 14.16,
+   "end": 14.64
+  },
+  {
+   "text": "She",
+   "start": 15.6,
+   "end": 15.92
+  },
+  {
+   "text": "simply",
+   "start": 15.92,
+   "end": 16.63
+  },
+  {
+   "text": "cannot",
+   "start": 16.64,
+   "end": 17.43
+  },
+  {
+   "text": "stop.",
+   "start": 17.68,
+   "end": 17.92
+  },
+  {
+   "text": "She",
+   "start": 18.96,
+   "end": 19.19
+  },
+  {
+   "text": "dances",
+   "start": 19.2,
+   "end": 19.92
+  },
+  {
+   "text": "for",
+   "start": 19.92,
+   "end": 20.15
+  },
+  {
+   "text": "days,",
+   "start": 20.16,
+   "end": 20.79
+  },
+  {
+   "text": "collapses...",
+   "start": 21.04,
+   "end": 22.08
+  },
+  {
+   "text": "then",
+   "start": 22.4,
+   "end": 22.63
+  },
+  {
+   "text": "gets",
+   "start": 22.72,
+   "end": 23.03
+  },
+  {
+   "text": "up",
+   "start": 23.04,
+   "end": 23.35
+  },
+  {
+   "text": "and",
+   "start": 23.36,
+   "end": 23.5
+  },
+  {
+   "text": "dances",
+   "start": 23.52,
+   "end": 24.47
+  },
+  {
+   "text": "again.",
+   "start": 24.48,
+   "end": 24.85
+  },
+  {
+   "text": "Within",
+   "start": 25.76,
+   "end": 26.23
+  },
+  {
+   "text": "a",
+   "start": 26.24,
+   "end": 26.47
+  },
+  {
+   "text": "week,",
+   "start": 26.48,
+   "end": 27.27
+  },
+  {
+   "text": "more",
+   "start": 27.28,
+   "end": 27.68
+  },
+  {
+   "text": "than",
+   "start": 27.68,
+   "end": 27.86
+  },
+  {
+   "text": "thirty",
+   "start": 27.92,
+   "end": 28.43
+  },
+  {
+   "text": "people",
+   "start": 28.56,
+   "end": 28.87
+  },
+  {
+   "text": "have",
+   "start": 28.88,
+   "end": 29.16
+  },
+  {
+   "text": "joined",
+   "start": 29.2,
+   "end": 29.81
+  },
+  {
+   "text": "her.",
+   "start": 29.84,
+   "end": 29.89
+  },
+  {
+   "text": "Within",
+   "start": 30.72,
+   "end": 31.19
+  },
+  {
+   "text": "a",
+   "start": 31.2,
+   "end": 31.51
+  },
+  {
+   "text": "month...",
+   "start": 31.52,
+   "end": 31.79
+  },
+  {
+   "text": "about",
+   "start": 32.64,
+   "end": 33.11
+  },
+  {
+   "text": "four",
+   "start": 33.11,
+   "end": 34.023
+  },
+  {
+   "text": "hundred.",
+   "start": 34.103,
+   "end": 35.701
+  },
+  {
+   "text": "The",
+   "start": 35.84,
+   "end": 36.07
+  },
+  {
+   "text": "city's",
+   "start": 36.08,
+   "end": 36.63
+  },
+  {
+   "text": "doctors",
+   "start": 36.64,
+   "end": 37.2
+  },
+  {
+   "text": "have",
+   "start": 37.2,
+   "end": 37.43
+  },
+  {
+   "text": "a",
+   "start": 37.44,
+   "end": 37.68
+  },
+  {
+   "text": "cure.",
+   "start": 37.68,
+   "end": 38.13
+  },
+  {
+   "text": "More",
+   "start": 38.96,
+   "end": 39.52
+  },
+  {
+   "text": "dancing.",
+   "start": 39.52,
+   "end": 40.44
+  },
+  {
+   "text": "So",
+   "start": 41.52,
+   "end": 41.75
+  },
+  {
+   "text": "the",
+   "start": 41.76,
+   "end": 41.91
+  },
+  {
+   "text": "council",
+   "start": 41.92,
+   "end": 42.47
+  },
+  {
+   "text": "builds",
+   "start": 42.48,
+   "end": 42.79
+  },
+  {
+   "text": "a",
+   "start": 42.8,
+   "end": 42.95
+  },
+  {
+   "text": "wooden",
+   "start": 42.96,
+   "end": 43.43
+  },
+  {
+   "text": "stage,",
+   "start": 43.44,
+   "end": 44.06
+  },
+  {
+   "text": "and",
+   "start": 44.08,
+   "end": 44.39
+  },
+  {
+   "text": "hires",
+   "start": 44.4,
+   "end": 44.79
+  },
+  {
+   "text": "musicians",
+   "start": 44.8,
+   "end": 45.64
+  },
+  {
+   "text": "to",
+   "start": 45.68,
+   "end": 46.0
+  },
+  {
+   "text": "keep",
+   "start": 46.0,
+   "end": 46.23
+  },
+  {
+   "text": "them",
+   "start": 46.24,
+   "end": 46.55
+  },
+  {
+   "text": "moving.",
+   "start": 46.56,
+   "end": 46.93
+  },
+  {
+   "text": "It",
+   "start": 48.16,
+   "end": 48.39
+  },
+  {
+   "text": "only",
+   "start": 48.4,
+   "end": 48.71
+  },
+  {
+   "text": "makes",
+   "start": 48.72,
+   "end": 49.27
+  },
+  {
+   "text": "things",
+   "start": 49.28,
+   "end": 49.59
+  },
+  {
+   "text": "worse.",
+   "start": 49.6,
+   "end": 50.55
+  },
+  {
+   "text": "Dancers",
+   "start": 50.56,
+   "end": 51.15
+  },
+  {
+   "text": "faint",
+   "start": 51.2,
+   "end": 51.68
+  },
+  {
+   "text": "in",
+   "start": 51.68,
+   "end": 51.84
+  },
+  {
+   "text": "the",
+   "start": 51.84,
+   "end": 51.91
+  },
+  {
+   "text": "summer",
+   "start": 51.92,
+   "end": 52.31
+  },
+  {
+   "text": "heat,",
+   "start": 52.32,
+   "end": 52.89
+  },
+  {
+   "text": "and",
+   "start": 52.96,
+   "end": 53.11
+  },
+  {
+   "text": "one",
+   "start": 53.12,
+   "end": 53.35
+  },
+  {
+   "text": "chronicle",
+   "start": 53.36,
+   "end": 54.0
+  },
+  {
+   "text": "says",
+   "start": 54.0,
+   "end": 54.39
+  },
+  {
+   "text": "some",
+   "start": 54.4,
+   "end": 54.63
+  },
+  {
+   "text": "danced",
+   "start": 54.64,
+   "end": 55.43
+  },
+  {
+   "text": "until",
+   "start": 55.44,
+   "end": 56.01
+  },
+  {
+   "text": "they",
+   "start": 56.08,
+   "end": 56.39
+  },
+  {
+   "text": "died.",
+   "start": 56.4,
+   "end": 56.93
+  },
+  {
+   "text": "At",
+   "start": 58.4,
+   "end": 58.79
+  },
+  {
+   "text": "last,",
+   "start": 58.8,
+   "end": 59.41
+  },
+  {
+   "text": "the",
+   "start": 59.44,
+   "end": 59.48
+  },
+  {
+   "text": "dancers",
+   "start": 59.6,
+   "end": 60.23
+  },
+  {
+   "text": "are",
+   "start": 60.24,
+   "end": 60.29
+  },
+  {
+   "text": "carted",
+   "start": 60.4,
+   "end": 60.82
+  },
+  {
+   "text": "to",
+   "start": 60.88,
+   "end": 61.0
+  },
+  {
+   "text": "a",
+   "start": 61.04,
+   "end": 61.19
+  },
+  {
+   "text": "shrine",
+   "start": 61.2,
+   "end": 61.68
+  },
+  {
+   "text": "of",
+   "start": 61.68,
+   "end": 61.84
+  },
+  {
+   "text": "Saint",
+   "start": 61.84,
+   "end": 62.11
+  },
+  {
+   "text": "Vitus,",
+   "start": 62.16,
+   "end": 63.0
+  },
+  {
+   "text": "for",
+   "start": 63.04,
+   "end": 63.27
+  },
+  {
+   "text": "red",
+   "start": 63.28,
+   "end": 63.68
+  },
+  {
+   "text": "shoes",
+   "start": 63.68,
+   "end": 64.4
+  },
+  {
+   "text": "and",
+   "start": 64.4,
+   "end": 64.72
+  },
+  {
+   "text": "prayers.",
+   "start": 64.72,
+   "end": 65.28
+  },
+  {
+   "text": "And",
+   "start": 66.64,
+   "end": 66.68
+  },
+  {
+   "text": "slowly...",
+   "start": 66.8,
+   "end": 67.6
+  },
+  {
+   "text": "the",
+   "start": 68.56,
+   "end": 68.79
+  },
+  {
+   "text": "dancing",
+   "start": 68.8,
+   "end": 69.72
+  },
+  {
+   "text": "stops.",
+   "start": 69.76,
+   "end": 70.38
+  },
+  {
+   "text": "Five",
+   "start": 72.24,
+   "end": 72.87
+  },
+  {
+   "text": "hundred",
+   "start": 72.88,
+   "end": 73.51
+  },
+  {
+   "text": "years",
+   "start": 73.52,
+   "end": 73.83
+  },
+  {
+   "text": "later,",
+   "start": 73.84,
+   "end": 74.72
+  },
+  {
+   "text": "nobody",
+   "start": 74.72,
+   "end": 75.27
+  },
+  {
+   "text": "knows",
+   "start": 75.28,
+   "end": 75.75
+  },
+  {
+   "text": "for",
+   "start": 75.76,
+   "end": 76.08
+  },
+  {
+   "text": "sure",
+   "start": 76.08,
+   "end": 76.34
+  },
+  {
+   "text": "why",
+   "start": 76.4,
+   "end": 76.71
+  },
+  {
+   "text": "it",
+   "start": 76.72,
+   "end": 77.03
+  },
+  {
+   "text": "started.",
+   "start": 77.12,
+   "end": 77.56
+  }
+ ],
+ "heard": "Strasbourg, July 1518. A woman steps into the street and starts to dance. No music, no joy. She simply cannot stop. She dances for days, collapses, then gets up and dances again. Within a week, more than 30 people have joined her. Within a month, about 400. The city's doctors have a cure. More dancing so the council builds a wooden stage and hires musicians to keep them moving. It only makes things worse. Dancers faint in the summer heat, and one chronicle says some danced until they died. At last, the dancers are carted to a shrine of Saint Vitus for red shoes and prayers. And slowly, the dancing stops. Five hundred years later, nobody knows for sure why it started.",
+ "missed": 2
+}

@@ -1,0 +1,1298 @@
+{
+ "id": "christmas-truce",
+ "title": "The night the war stopped for Christmas (Christmas Truce, 1914)",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "1914.",
+  "frozen.",
+  "shot.",
+  "lights.",
+  "Candles.",
+  "Silent",
+  "Night.",
+  "Unarmed.",
+  "Nobody",
+  "fires.",
+  "hands.",
+  "dead,",
+  "football.",
+  "furious.",
+  "never",
+  "four",
+  "men."
+ ],
+ "keywordsAlt": [
+  "Christmas",
+  "trees,",
+  "sing",
+  "chocolate",
+  "cigarettes.",
+  "generals",
+  "enemies"
+ ],
+ "score": [
+  {
+   "track": "somber",
+   "from": "hook",
+   "to": "nomans",
+   "gainDb": -22,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "silent-night",
+   "from": "lights",
+   "to": "singback",
+   "gainDb": -18,
+   "fadeIn": 1.0,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "tension-drone",
+   "from": "dawn",
+   "to": "nofire",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "silent-night-reprise",
+   "from": "meet",
+   "to": "football",
+   "gainDb": -19,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "battle",
+   "from": "generals",
+   "to": "war",
+   "gainDb": -22,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "track": "silent-night",
+   "from": "end",
+   "to": "end",
+   "gainDb": -18,
+   "fadeIn": 0.8,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "tommy": {
+   "name": "British soldier",
+   "skin": "#EAC7A4",
+   "outfit": "#8A7A4E",
+   "outfitDark": "#5E5434",
+   "trim": "#5E5434",
+   "eyeColor": "#4A5A6A",
+   "headgear": "peaked-cap",
+   "headgearColor": "#7A6C44",
+   "hair": "short",
+   "hairColor": "#6A4A2E",
+   "beard": "mustache",
+   "height": 1.0,
+   "prop": "rifle"
+  },
+  "tommy2": {
+   "name": "British soldier",
+   "skin": "#F0CFAE",
+   "outfit": "#8A7A4E",
+   "outfitDark": "#5E5434",
+   "trim": "#5E5434",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#7A6C44",
+   "hair": "short",
+   "hairColor": "#B07A3A",
+   "height": 0.95
+  },
+  "fritz": {
+   "name": "German soldier",
+   "skin": "#EBC9A8",
+   "outfit": "#7A8070",
+   "outfitDark": "#565C4E",
+   "trim": "#C8323A",
+   "eyeColor": "#5B7DAF",
+   "headgear": "pickelhaube",
+   "headgearColor": "#8A8670",
+   "hair": "short",
+   "hairColor": "#C9A26A",
+   "beard": "mustache",
+   "height": 1.0
+  },
+  "fritz2": {
+   "name": "German soldier",
+   "skin": "#F2D2B2",
+   "outfit": "#7A8070",
+   "outfitDark": "#565C4E",
+   "trim": "#C8323A",
+   "eyeColor": "#2B2B33",
+   "headgear": "pickelhaube",
+   "headgearColor": "#8A8670",
+   "hair": "short",
+   "hairColor": "#4A3424",
+   "height": 0.95
+  },
+  "general": {
+   "name": "General",
+   "skin": "#E2B898",
+   "outfit": "#8A7A4E",
+   "outfitDark": "#5E5434",
+   "trim": "#D7372B",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#D7372B",
+   "hair": "short",
+   "hairColor": "#B8B2A8",
+   "beard": "mustache",
+   "height": 1.1,
+   "girth": 1.2
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Christmas Eve, 1914. Belgium. The trenches are frozen.",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "wire",
+     "x": 540,
+     "y": 1060,
+     "scale": 1.0
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1420,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.25,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "exhausted",
+       "pop": false,
+       "onWord": "trenches"
+      }
+     ]
+    },
+    {
+     "who": "tommy2",
+     "x": 720,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "sad",
+       "pop": false,
+       "onWord": "frozen."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "24 DECEMBER 1914",
+     "title": "THE WESTERN FRONT",
+     "onWord": "Christmas",
+     "hold": 2.6,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "wind",
+     "gainDb": -18,
+     "at": 0
+    },
+    {
+     "sfx": "shell",
+     "gainDb": -22,
+     "onWord": "Belgium."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "nomans",
+   "narration": "Between the British and German lines lies no man's land. Step into it, and you're shot.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "drift"
+   },
+   "objects": [
+    {
+     "kind": "trench",
+     "x": 200,
+     "y": 1420,
+     "scale": 1.0,
+     "behind": false
+    },
+    {
+     "kind": "trench",
+     "x": 880,
+     "y": 1420,
+     "scale": 1.0,
+     "behind": false
+    },
+    {
+     "kind": "wire",
+     "x": 540,
+     "y": 1200,
+     "scale": 0.8
+    },
+    {
+     "kind": "flag",
+     "x": 150,
+     "y": 1180,
+     "variant": "uk",
+     "scale": 0.8,
+     "onWord": "British"
+    },
+    {
+     "kind": "flag",
+     "x": 930,
+     "y": 1180,
+     "variant": "de",
+     "facing": "left",
+     "scale": 0.8,
+     "onWord": "German"
+    },
+    {
+     "kind": "burst",
+     "x": 540,
+     "y": 1260,
+     "scale": 0.8,
+     "fireOnWord": "you're"
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 220,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "you're"
+      }
+     ]
+    },
+    {
+     "who": "fritz",
+     "x": 860,
+     "y": 1300,
+     "scale": 0.95,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "terrified",
+       "sweat": true,
+       "onWord": "you're"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "NO MAN'S LAND",
+     "title": "DEATH ZONE",
+     "onWord": "man's",
+     "hold": 2.4,
+     "y": 820
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "gunfire",
+     "gainDb": -12,
+     "onWord": "you're"
+    },
+    {
+     "sfx": "impact-boom",
+     "gainDb": -14,
+     "onWord": "shot."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "lights",
+   "narration": "Then, in the dark, the British see lights. Candles.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "xmastree",
+     "x": 300,
+     "y": 1080,
+     "scale": 0.45,
+     "onWord": "lights.",
+     "enter": "pop",
+     "variant": "lit"
+    },
+    {
+     "kind": "xmastree",
+     "x": 760,
+     "y": 1070,
+     "scale": 0.45,
+     "onWord": "Candles.",
+     "enter": "pop",
+     "variant": "lit"
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1420,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.3,
+     "facing": "right",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "lights."
+      },
+      {
+       "expression": "hopeful",
+       "pop": false,
+       "onWord": "Candles."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "lights."
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "Candles."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "trees",
+   "narration": "Little Christmas trees, glowing along the German trench.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "xmastree",
+     "x": 130,
+     "y": 1120,
+     "scale": 0.6,
+     "variant": "lit",
+     "onWord": "Little",
+     "enter": "pop"
+    },
+    {
+     "kind": "xmastree",
+     "x": 330,
+     "y": 1120,
+     "scale": 0.6,
+     "variant": "lit",
+     "onWord": "Christmas",
+     "enter": "pop"
+    },
+    {
+     "kind": "xmastree",
+     "x": 540,
+     "y": 1120,
+     "scale": 0.6,
+     "variant": "lit",
+     "onWord": "trees,",
+     "enter": "pop"
+    },
+    {
+     "kind": "xmastree",
+     "x": 750,
+     "y": 1120,
+     "scale": 0.6,
+     "variant": "lit",
+     "onWord": "glowing",
+     "enter": "pop"
+    },
+    {
+     "kind": "xmastree",
+     "x": 950,
+     "y": 1120,
+     "scale": 0.6,
+     "variant": "lit",
+     "onWord": "along",
+     "enter": "pop"
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1430,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "fritz",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "German"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "ALONG THE GERMAN LINE",
+     "title": "CHRISTMAS TREES",
+     "onWord": "Little",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "song",
+   "narration": "A song drifts across. Silent Night.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "xmastree",
+     "x": 150,
+     "y": 1080,
+     "scale": 0.55,
+     "variant": "lit"
+    },
+    {
+     "kind": "xmastree",
+     "x": 330,
+     "y": 1080,
+     "scale": 0.55,
+     "variant": "lit"
+    },
+    {
+     "kind": "xmastree",
+     "x": 520,
+     "y": 1080,
+     "scale": 0.55,
+     "variant": "lit"
+    },
+    {
+     "kind": "xmastree",
+     "x": 720,
+     "y": 1080,
+     "scale": 0.55,
+     "variant": "lit"
+    },
+    {
+     "kind": "xmastree",
+     "x": 910,
+     "y": 1080,
+     "scale": 0.55,
+     "variant": "lit"
+    },
+    {
+     "kind": "notes",
+     "x": 540,
+     "y": 1000,
+     "scale": 1.0,
+     "onWord": "song",
+     "enter": "none"
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1430,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "fritz",
+     "x": 360,
+     "y": 1310,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "tender",
+     "talking": true
+    },
+    {
+     "who": "fritz2",
+     "x": 720,
+     "y": 1310,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "tender",
+     "talking": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "\"STILLE NACHT\"",
+     "title": "SILENT NIGHT",
+     "onWord": "Silent",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "singback",
+   "narration": "The British sing back.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "notes",
+     "x": 540,
+     "y": 980,
+     "scale": 1.0,
+     "enter": "none"
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1430,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 360,
+     "y": 1310,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "hopeful",
+     "talking": true,
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "sing"
+      }
+     ]
+    },
+    {
+     "who": "tommy2",
+     "x": 720,
+     "y": 1310,
+     "scale": 1.05,
+     "facing": "left",
+     "expression": "tender",
+     "talking": true,
+     "react": [
+      {
+       "expression": "happy",
+       "onWord": "back."
+      }
+     ]
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "dawn",
+   "narration": "At dawn, a German soldier climbs out. Unarmed.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "dawn"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "wire",
+     "x": 540,
+     "y": 1150,
+     "scale": 0.9
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1430,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "fritz",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "scared",
+     "onWord": "climbs",
+     "enter": "pop",
+     "react": [
+      {
+       "expression": "scared",
+       "pose": "arms-up",
+       "sweat": true,
+       "onWord": "Unarmed."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "CHRISTMAS MORNING",
+     "title": "",
+     "onWord": "dawn,",
+     "hold": 1.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -10,
+     "onWord": "climbs"
+    },
+    {
+     "sfx": "footstep",
+     "gainDb": -14,
+     "onWord": "out."
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "nofire",
+   "narration": "Nobody fires.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "dawn"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.15,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.6,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "fires."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -9,
+     "onWord": "Nobody"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "meet",
+   "narration": "Soon, hundreds of men meet in the middle. They shake hands.",
+   "transition": "whip",
+   "background": {
+    "kind": "snow",
+    "color": "dawn"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.08
+   },
+   "crowds": [
+    {
+     "who": "tommy2",
+     "x": 120,
+     "y": 1080,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 110,
+     "scale": 0.5,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "fritz2",
+     "x": 620,
+     "y": 1080,
+     "rows": 1,
+     "cols": 4,
+     "spacingX": 110,
+     "scale": 0.5,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "point",
+       "onWord": "shake"
+      }
+     ]
+    },
+    {
+     "who": "fritz",
+     "x": 700,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "point",
+       "onWord": "shake"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -16,
+     "onWord": "hundreds"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "swap",
+   "narration": "Swap chocolate and cigarettes.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "gift",
+     "x": 430,
+     "y": 1080,
+     "scale": 1.0,
+     "variant": "tin",
+     "onWord": "chocolate",
+     "enter": "pop"
+    },
+    {
+     "kind": "gift",
+     "x": 650,
+     "y": 1080,
+     "scale": 0.9,
+     "onWord": "cigarettes.",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "happy",
+     "pose": "hold"
+    },
+    {
+     "who": "fritz",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "hold",
+       "onWord": "cigarettes."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "chocolate"
+    },
+    {
+     "sfx": "pop",
+     "gainDb": -16,
+     "onWord": "cigarettes."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "bury",
+   "narration": "Bury their dead, side by side.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "tombs",
+     "x": 540,
+     "y": 1180,
+     "scale": 1.3
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 360,
+     "y": 1310,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "onWord": "side"
+      }
+     ]
+    },
+    {
+     "who": "fritz",
+     "x": 720,
+     "y": 1310,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "tears": true,
+       "onWord": "side"
+      }
+     ]
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "football",
+   "narration": "Someone even kicks a football.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "day"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "football",
+     "x": 470,
+     "y": 1150,
+     "scale": 1.2,
+     "onWord": "kicks",
+     "enter": "pop",
+     "drift": 70,
+     "bob": true
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy2",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "kicks"
+      }
+     ]
+    },
+    {
+     "who": "fritz2",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "happy",
+       "pose": "arms-up",
+       "onWord": "football."
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "thud",
+     "gainDb": -10,
+     "onWord": "kicks"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -16,
+     "onWord": "football."
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "generals",
+   "narration": "The generals were furious. It was never allowed to happen again.",
+   "transition": "ink",
+   "background": {
+    "kind": "parchment"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "newspaper",
+     "x": 720,
+     "y": 1150,
+     "scale": 0.95,
+     "variant": "order",
+     "text": "NO TRUCE.|NO TALKING|WITH THE|ENEMY.",
+     "onWord": "never",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "general",
+     "x": 320,
+     "y": 1300,
+     "scale": 1.35,
+     "facing": "right",
+     "expression": "angry",
+     "react": [
+      {
+       "expression": "angry",
+       "pose": "point",
+       "anger": true,
+       "onWord": "furious."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "FORBIDDEN",
+    "sub": "by order",
+    "onWord": "again.",
+    "y": 520
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -8,
+     "onWord": "again."
+    },
+    {
+     "sfx": "scribble",
+     "gainDb": -16,
+     "onWord": "never"
+    }
+   ],
+   "delivery": "tense"
+  },
+  {
+   "id": "war",
+   "narration": "The war went on for four more years.",
+   "transition": "cut",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "burst",
+     "x": 260,
+     "y": 1150,
+     "scale": 0.8,
+     "fireOnWord": "war"
+    },
+    {
+     "kind": "burst",
+     "x": 800,
+     "y": 1120,
+     "scale": 0.7,
+     "fireOnWord": "four"
+    },
+    {
+     "kind": "flare",
+     "x": 700,
+     "y": 700,
+     "scale": 0.7,
+     "enter": "none"
+    },
+    {
+     "kind": "trench",
+     "x": 540,
+     "y": 1430,
+     "scale": 1.6,
+     "behind": false
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 540,
+     "y": 1310,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "scared",
+     "sweat": true,
+     "react": [
+      {
+       "expression": "grief",
+       "pop": false,
+       "onWord": "years."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "1918",
+    "sub": "four more years",
+    "onWord": "four",
+    "y": 560
+   },
+   "sfx": [
+    {
+     "sfx": "shell",
+     "gainDb": -12,
+     "onWord": "war"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -14,
+     "onWord": "four"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -10,
+     "onWord": "four"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "But for one Christmas... enemies were just men.",
+   "transition": "ink",
+   "background": {
+    "kind": "snow",
+    "color": "night"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1000
+    ]
+   },
+   "objects": [
+    {
+     "kind": "xmastree",
+     "x": 540,
+     "y": 1080,
+     "scale": 0.7,
+     "variant": "lit"
+    },
+    {
+     "kind": "notes",
+     "x": 540,
+     "y": 960,
+     "scale": 0.8,
+     "enter": "none"
+    }
+   ],
+   "characters": [
+    {
+     "who": "tommy",
+     "x": 340,
+     "y": 1310,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "enemies"
+      }
+     ]
+    },
+    {
+     "who": "fritz",
+     "x": 740,
+     "y": 1310,
+     "scale": 1.2,
+     "facing": "left",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "tender",
+       "pop": false,
+       "onWord": "men."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "JUST MEN",
+    "onWord": "men.",
+    "y": 380
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "men."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

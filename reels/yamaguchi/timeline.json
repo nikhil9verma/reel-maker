@@ -1,0 +1,2633 @@
+{
+  "id": "yamaguchi",
+  "fps": 30,
+  "duration": 58.6,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.16,
+      "end": 0.39
+    },
+    {
+      "text": "man",
+      "start": 0.4,
+      "end": 0.79
+    },
+    {
+      "text": "survives",
+      "start": 0.8,
+      "end": 1.36
+    },
+    {
+      "text": "an",
+      "start": 1.36,
+      "end": 1.51
+    },
+    {
+      "text": "atomic",
+      "start": 1.52,
+      "end": 1.95
+    },
+    {
+      "text": "bomb.",
+      "start": 2.08,
+      "end": 2.36
+    },
+    {
+      "text": "Then",
+      "start": 3.12,
+      "end": 3.35
+    },
+    {
+      "text": "he",
+      "start": 3.36,
+      "end": 3.51
+    },
+    {
+      "text": "takes",
+      "start": 3.52,
+      "end": 3.82
+    },
+    {
+      "text": "the",
+      "start": 3.84,
+      "end": 4
+    },
+    {
+      "text": "train",
+      "start": 4,
+      "end": 4.48
+    },
+    {
+      "text": "home...",
+      "start": 4.48,
+      "end": 4.68
+    },
+    {
+      "text": "to",
+      "start": 4.96,
+      "end": 5.01
+    },
+    {
+      "text": "Nagasaki.",
+      "start": 5.2,
+      "end": 5.97
+    },
+    {
+      "text": "Tsutomu",
+      "start": 5.97,
+      "end": 7.175
+    },
+    {
+      "text": "Yamaguchi.",
+      "start": 7.28,
+      "end": 7.84
+    },
+    {
+      "text": "Twenty-nine.",
+      "start": 8.48,
+      "end": 9.23
+    },
+    {
+      "text": "A",
+      "start": 9.68,
+      "end": 9.92
+    },
+    {
+      "text": "ship",
+      "start": 9.92,
+      "end": 10.31
+    },
+    {
+      "text": "engineer,",
+      "start": 10.32,
+      "end": 10.78
+    },
+    {
+      "text": "on",
+      "start": 11.04,
+      "end": 11.35
+    },
+    {
+      "text": "his",
+      "start": 11.36,
+      "end": 11.59
+    },
+    {
+      "text": "last",
+      "start": 11.6,
+      "end": 11.84
+    },
+    {
+      "text": "day",
+      "start": 11.84,
+      "end": 12.15
+    },
+    {
+      "text": "in",
+      "start": 12.16,
+      "end": 12.31
+    },
+    {
+      "text": "Hiroshima.",
+      "start": 12.32,
+      "end": 12.96
+    },
+    {
+      "text": "Tomorrow,",
+      "start": 13.6,
+      "end": 14.25
+    },
+    {
+      "text": "he",
+      "start": 14.4,
+      "end": 14.55
+    },
+    {
+      "text": "goes",
+      "start": 14.56,
+      "end": 14.79
+    },
+    {
+      "text": "home",
+      "start": 14.8,
+      "end": 15.11
+    },
+    {
+      "text": "to",
+      "start": 15.12,
+      "end": 15.27
+    },
+    {
+      "text": "his",
+      "start": 15.28,
+      "end": 15.51
+    },
+    {
+      "text": "wife",
+      "start": 15.52,
+      "end": 15.85
+    },
+    {
+      "text": "and",
+      "start": 15.92,
+      "end": 16.07
+    },
+    {
+      "text": "baby",
+      "start": 16.08,
+      "end": 16.63
+    },
+    {
+      "text": "son.",
+      "start": 16.64,
+      "end": 16.79
+    },
+    {
+      "text": "Eight",
+      "start": 17.45,
+      "end": 17.315
+    },
+    {
+      "text": "fifteen",
+      "start": 17.361,
+      "end": 18.096
+    },
+    {
+      "text": "in",
+      "start": 18.16,
+      "end": 18.31
+    },
+    {
+      "text": "the",
+      "start": 18.32,
+      "end": 18.47
+    },
+    {
+      "text": "morning.",
+      "start": 18.48,
+      "end": 18.63
+    },
+    {
+      "text": "A",
+      "start": 19.2,
+      "end": 19.43
+    },
+    {
+      "text": "flash...",
+      "start": 19.44,
+      "end": 19.98
+    },
+    {
+      "text": "brighter",
+      "start": 20.24,
+      "end": 20.79
+    },
+    {
+      "text": "than",
+      "start": 20.8,
+      "end": 20.95
+    },
+    {
+      "text": "the",
+      "start": 20.96,
+      "end": 21.19
+    },
+    {
+      "text": "sun.",
+      "start": 21.2,
+      "end": 21.37
+    },
+    {
+      "text": "His",
+      "start": 22.32,
+      "end": 22.54
+    },
+    {
+      "text": "eardrums",
+      "start": 22.56,
+      "end": 23.17
+    },
+    {
+      "text": "burst.",
+      "start": 23.28,
+      "end": 23.78
+    },
+    {
+      "text": "His",
+      "start": 24.08,
+      "end": 24.32
+    },
+    {
+      "text": "face",
+      "start": 24.32,
+      "end": 24.71
+    },
+    {
+      "text": "and",
+      "start": 24.72,
+      "end": 24.87
+    },
+    {
+      "text": "arms",
+      "start": 24.88,
+      "end": 25.27
+    },
+    {
+      "text": "are",
+      "start": 25.28,
+      "end": 25.45
+    },
+    {
+      "text": "burned.",
+      "start": 25.52,
+      "end": 25.98
+    },
+    {
+      "text": "He",
+      "start": 26.4,
+      "end": 26.55
+    },
+    {
+      "text": "crosses",
+      "start": 26.56,
+      "end": 27.11
+    },
+    {
+      "text": "a",
+      "start": 27.12,
+      "end": 27.27
+    },
+    {
+      "text": "river",
+      "start": 27.28,
+      "end": 27.67
+    },
+    {
+      "text": "of",
+      "start": 27.68,
+      "end": 27.91
+    },
+    {
+      "text": "bodies,",
+      "start": 27.92,
+      "end": 28.4
+    },
+    {
+      "text": "and",
+      "start": 28.56,
+      "end": 28.77
+    },
+    {
+      "text": "takes",
+      "start": 28.8,
+      "end": 29.03
+    },
+    {
+      "text": "the",
+      "start": 29.04,
+      "end": 29.19
+    },
+    {
+      "text": "night",
+      "start": 29.2,
+      "end": 29.59
+    },
+    {
+      "text": "train",
+      "start": 29.6,
+      "end": 29.99
+    },
+    {
+      "text": "home.",
+      "start": 30,
+      "end": 30.14
+    },
+    {
+      "text": "Three",
+      "start": 30.64,
+      "end": 30.95
+    },
+    {
+      "text": "days",
+      "start": 30.96,
+      "end": 31.27
+    },
+    {
+      "text": "later,",
+      "start": 31.28,
+      "end": 31.68
+    },
+    {
+      "text": "bandaged,",
+      "start": 31.92,
+      "end": 32.56
+    },
+    {
+      "text": "he's",
+      "start": 32.72,
+      "end": 33.03
+    },
+    {
+      "text": "back",
+      "start": 33.04,
+      "end": 33.19
+    },
+    {
+      "text": "at",
+      "start": 33.2,
+      "end": 33.44
+    },
+    {
+      "text": "work,",
+      "start": 33.44,
+      "end": 33.67
+    },
+    {
+      "text": "telling",
+      "start": 33.92,
+      "end": 34.24
+    },
+    {
+      "text": "his",
+      "start": 34.24,
+      "end": 34.37
+    },
+    {
+      "text": "boss:",
+      "start": 34.4,
+      "end": 34.76
+    },
+    {
+      "text": "one",
+      "start": 35.12,
+      "end": 35.44
+    },
+    {
+      "text": "bomb...",
+      "start": 35.44,
+      "end": 35.88
+    },
+    {
+      "text": "destroyed",
+      "start": 36,
+      "end": 36.63
+    },
+    {
+      "text": "a",
+      "start": 36.64,
+      "end": 36.87
+    },
+    {
+      "text": "whole",
+      "start": 36.88,
+      "end": 37.28
+    },
+    {
+      "text": "city.",
+      "start": 37.28,
+      "end": 37.57
+    },
+    {
+      "text": "His",
+      "start": 38.08,
+      "end": 38.27
+    },
+    {
+      "text": "boss",
+      "start": 38.32,
+      "end": 38.68
+    },
+    {
+      "text": "doesn't",
+      "start": 38.72,
+      "end": 39.03
+    },
+    {
+      "text": "believe",
+      "start": 39.04,
+      "end": 39.42
+    },
+    {
+      "text": "him.",
+      "start": 39.44,
+      "end": 39.49
+    },
+    {
+      "text": "And",
+      "start": 40,
+      "end": 40.24
+    },
+    {
+      "text": "then...",
+      "start": 40.24,
+      "end": 40.51
+    },
+    {
+      "text": "the",
+      "start": 40.8,
+      "end": 41.03
+    },
+    {
+      "text": "room",
+      "start": 41.04,
+      "end": 41.44
+    },
+    {
+      "text": "turns",
+      "start": 41.44,
+      "end": 41.99
+    },
+    {
+      "text": "white.",
+      "start": 42,
+      "end": 42.79
+    },
+    {
+      "text": "Again.",
+      "start": 42.8,
+      "end": 43.32
+    },
+    {
+      "text": "He",
+      "start": 43.6,
+      "end": 43.83
+    },
+    {
+      "text": "runs",
+      "start": 43.84,
+      "end": 44.15
+    },
+    {
+      "text": "home.",
+      "start": 44.16,
+      "end": 44.49
+    },
+    {
+      "text": "His",
+      "start": 44.72,
+      "end": 44.95
+    },
+    {
+      "text": "house",
+      "start": 44.96,
+      "end": 45.27
+    },
+    {
+      "text": "is",
+      "start": 45.28,
+      "end": 45.51
+    },
+    {
+      "text": "half",
+      "start": 45.52,
+      "end": 45.83
+    },
+    {
+      "text": "rubble.",
+      "start": 45.84,
+      "end": 46.23
+    },
+    {
+      "text": "But",
+      "start": 46.56,
+      "end": 46.71
+    },
+    {
+      "text": "his",
+      "start": 46.72,
+      "end": 46.87
+    },
+    {
+      "text": "wife",
+      "start": 46.88,
+      "end": 47.27
+    },
+    {
+      "text": "and",
+      "start": 47.28,
+      "end": 47.5
+    },
+    {
+      "text": "son...",
+      "start": 47.52,
+      "end": 47.79
+    },
+    {
+      "text": "are",
+      "start": 48,
+      "end": 48.24
+    },
+    {
+      "text": "alive.",
+      "start": 48.24,
+      "end": 48.65
+    },
+    {
+      "text": "She'd",
+      "start": 49.12,
+      "end": 49.39
+    },
+    {
+      "text": "gone",
+      "start": 49.44,
+      "end": 49.67
+    },
+    {
+      "text": "out",
+      "start": 49.68,
+      "end": 49.83
+    },
+    {
+      "text": "to",
+      "start": 49.84,
+      "end": 49.99
+    },
+    {
+      "text": "find",
+      "start": 50,
+      "end": 50.15
+    },
+    {
+      "text": "medicine...",
+      "start": 50.16,
+      "end": 50.65
+    },
+    {
+      "text": "for",
+      "start": 50.8,
+      "end": 51.03
+    },
+    {
+      "text": "his",
+      "start": 51.04,
+      "end": 51.24
+    },
+    {
+      "text": "burns.",
+      "start": 51.28,
+      "end": 51.79
+    },
+    {
+      "text": "The",
+      "start": 52.16,
+      "end": 52.4
+    },
+    {
+      "text": "first",
+      "start": 52.4,
+      "end": 52.7
+    },
+    {
+      "text": "bomb",
+      "start": 52.72,
+      "end": 53.15
+    },
+    {
+      "text": "burned",
+      "start": 53.2,
+      "end": 53.66
+    },
+    {
+      "text": "him.",
+      "start": 53.68,
+      "end": 53.72
+    },
+    {
+      "text": "And",
+      "start": 54.24,
+      "end": 54.4
+    },
+    {
+      "text": "those",
+      "start": 54.4,
+      "end": 54.63
+    },
+    {
+      "text": "burns...",
+      "start": 54.64,
+      "end": 55.19
+    },
+    {
+      "text": "saved",
+      "start": 55.44,
+      "end": 55.89
+    },
+    {
+      "text": "his",
+      "start": 55.92,
+      "end": 56.09
+    },
+    {
+      "text": "family",
+      "start": 56.16,
+      "end": 56.53
+    },
+    {
+      "text": "from",
+      "start": 56.56,
+      "end": 56.79
+    },
+    {
+      "text": "the",
+      "start": 56.8,
+      "end": 56.95
+    },
+    {
+      "text": "second.",
+      "start": 56.96,
+      "end": 57.41
+    }
+  ],
+  "keywords": [
+    "atomic",
+    "Nagasaki.",
+    "flash...",
+    "sun.",
+    "burst.",
+    "burned.",
+    "bodies,",
+    "white.",
+    "Again.",
+    "rubble.",
+    "burns.",
+    "second."
+  ],
+  "keywordsAlt": [
+    "Tsutomu",
+    "Yamaguchi.",
+    "Hiroshima.",
+    "wife",
+    "son.",
+    "alive.",
+    "medicine...",
+    "saved",
+    "family"
+  ],
+  "cast": {
+    "yamaguchi": {
+      "name": "Tsutomu Yamaguchi",
+      "role": "SHIP ENGINEER, 29",
+      "skin": "#EFC7A0",
+      "outfit": "#A89260",
+      "outfitDark": "#7A6840",
+      "trim": "#F1EEE6",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#1E1E26",
+      "height": 1.05
+    },
+    "boss": {
+      "name": "His boss",
+      "skin": "#E8BE96",
+      "outfit": "#5E667A",
+      "outfitDark": "#3E4558",
+      "trim": "#F1EEE6",
+      "eyeColor": "#2B2B33",
+      "hair": "short",
+      "hairColor": "#8A8A90",
+      "beard": "mustache",
+      "girth": 1.12,
+      "height": 1
+    },
+    "hisako": {
+      "name": "Hisako",
+      "skin": "#F0C9A6",
+      "outfit": "#7B6A9A",
+      "outfitDark": "#55477A",
+      "trim": "#E9B44C",
+      "eyeColor": "#2B2B33",
+      "hair": "bun",
+      "hairColor": "#1E1E26",
+      "height": 0.95
+    },
+    "baby": {
+      "name": "Katsutoshi",
+      "skin": "#F6D2B4",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#9ED8F5",
+      "eyeColor": "#2B2B33",
+      "hair": "none",
+      "height": 0.5,
+      "girth": 1.1
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "This man survives an atomic bomb.",
+      "background": {
+        "kind": "town",
+        "color": "ruins"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1000
+        ],
+        "shakeOnWord": "atomic"
+      },
+      "objects": [
+        {
+          "kind": "mushroom",
+          "x": 360,
+          "y": 1180,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 720,
+          "y": 1274,
+          "scale": 1.35,
+          "facing": "right",
+          "expression": "terrified",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "exhausted",
+              "onWord": "survives",
+              "pop": false
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "impact-boom",
+          "at": 0,
+          "gainDb": -4
+        },
+        {
+          "sfx": "tension-drone",
+          "at": 0.2,
+          "gainDb": -14,
+          "dur": 3
+        }
+      ],
+      "delivery": "weighty",
+      "start": 0,
+      "end": 3,
+      "words": [
+        {
+          "text": "This",
+          "start": 0.16,
+          "end": 0.39
+        },
+        {
+          "text": "man",
+          "start": 0.4,
+          "end": 0.79
+        },
+        {
+          "text": "survives",
+          "start": 0.8,
+          "end": 1.36
+        },
+        {
+          "text": "an",
+          "start": 1.36,
+          "end": 1.51
+        },
+        {
+          "text": "atomic",
+          "start": 1.52,
+          "end": 1.95
+        },
+        {
+          "text": "bomb.",
+          "start": 2.08,
+          "end": 2.36
+        }
+      ],
+      "t": {
+        "react:0:0": 0.8,
+        "shake": 1.52
+      }
+    },
+    {
+      "id": "hook2",
+      "narration": "Then he takes the train home... to Nagasaki.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "night"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "objects": [
+        {
+          "kind": "train",
+          "x": 460,
+          "y": 1230,
+          "scale": 1,
+          "variant": "night",
+          "drift": 60
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 820,
+          "y": 1298,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "exhausted",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "hopeful",
+              "onWord": "home..."
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "NAGASAKI",
+        "sub": "his hometown",
+        "onWord": "Nagasaki",
+        "x": 540,
+        "y": 460
+      },
+      "sfx": [
+        {
+          "sfx": "steam-whistle",
+          "onWord": "train",
+          "gainDb": -12
+        },
+        {
+          "sfx": "stamp",
+          "onWord": "Nagasaki",
+          "gainDb": -3
+        },
+        {
+          "sfx": "heartbeat",
+          "onWord": "Nagasaki",
+          "gainDb": -9,
+          "dur": 1.4
+        }
+      ],
+      "delivery": "weighty",
+      "start": 3,
+      "end": 5.85,
+      "words": [
+        {
+          "text": "Then",
+          "start": 3.12,
+          "end": 3.35
+        },
+        {
+          "text": "he",
+          "start": 3.36,
+          "end": 3.51
+        },
+        {
+          "text": "takes",
+          "start": 3.52,
+          "end": 3.82
+        },
+        {
+          "text": "the",
+          "start": 3.84,
+          "end": 4
+        },
+        {
+          "text": "train",
+          "start": 4,
+          "end": 4.48
+        },
+        {
+          "text": "home...",
+          "start": 4.48,
+          "end": 4.68
+        },
+        {
+          "text": "to",
+          "start": 4.96,
+          "end": 5.01
+        },
+        {
+          "text": "Nagasaki.",
+          "start": 5.2,
+          "end": 5.97
+        }
+      ],
+      "t": {
+        "stamp": 5.2,
+        "react:0:0": 4.48
+      }
+    },
+    {
+      "id": "intro",
+      "narration": "Tsutomu Yamaguchi. Twenty-nine. A ship engineer, on his last day in Hiroshima.",
+      "transition": "ink",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.08,
+        "focus": [
+          540,
+          1300
+        ]
+      },
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 540,
+          "y": 1274,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "neutral",
+          "pose": "idle",
+          "react": [
+            {
+              "expression": "happy",
+              "onWord": "last",
+              "pose": "wave"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "ship engineer, 29",
+          "title": "TSUTOMU YAMAGUCHI",
+          "onWord": "Tsutomu",
+          "x": 90,
+          "y": 300,
+          "hold": 3.2
+        }
+      ],
+      "stamp": {
+        "text": "HIROSHIMA",
+        "sub": "6 august 1945",
+        "onWord": "Hiroshima",
+        "x": 540,
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "whoosh",
+          "at": 0,
+          "gainDb": -10
+        },
+        {
+          "sfx": "stamp",
+          "onWord": "Hiroshima",
+          "gainDb": -3
+        }
+      ],
+      "delivery": "normal",
+      "start": 5.85,
+      "end": 13.48,
+      "words": [
+        {
+          "text": "Tsutomu",
+          "start": 5.97,
+          "end": 7.175
+        },
+        {
+          "text": "Yamaguchi.",
+          "start": 7.28,
+          "end": 7.84
+        },
+        {
+          "text": "Twenty-nine.",
+          "start": 8.48,
+          "end": 9.23
+        },
+        {
+          "text": "A",
+          "start": 9.68,
+          "end": 9.92
+        },
+        {
+          "text": "ship",
+          "start": 9.92,
+          "end": 10.31
+        },
+        {
+          "text": "engineer,",
+          "start": 10.32,
+          "end": 10.78
+        },
+        {
+          "text": "on",
+          "start": 11.04,
+          "end": 11.35
+        },
+        {
+          "text": "his",
+          "start": 11.36,
+          "end": 11.59
+        },
+        {
+          "text": "last",
+          "start": 11.6,
+          "end": 11.84
+        },
+        {
+          "text": "day",
+          "start": 11.84,
+          "end": 12.15
+        },
+        {
+          "text": "in",
+          "start": 12.16,
+          "end": 12.31
+        },
+        {
+          "text": "Hiroshima.",
+          "start": 12.32,
+          "end": 12.96
+        }
+      ],
+      "t": {
+        "label:0": 5.97,
+        "stamp": 12.32,
+        "react:0:0": 11.6
+      }
+    },
+    {
+      "id": "family",
+      "narration": "Tomorrow, he goes home to his wife and baby son.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "letter",
+          "x": 540,
+          "y": 1000,
+          "scale": 1.05,
+          "onWord": "wife",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 540,
+          "y": 1298,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "hopeful",
+          "pose": "hold",
+          "react": [
+            {
+              "expression": "tender",
+              "onWord": "wife"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "pop",
+          "onWord": "wife",
+          "gainDb": -12
+        }
+      ],
+      "delivery": "light",
+      "start": 13.48,
+      "end": 17.33,
+      "words": [
+        {
+          "text": "Tomorrow,",
+          "start": 13.6,
+          "end": 14.25
+        },
+        {
+          "text": "he",
+          "start": 14.4,
+          "end": 14.55
+        },
+        {
+          "text": "goes",
+          "start": 14.56,
+          "end": 14.79
+        },
+        {
+          "text": "home",
+          "start": 14.8,
+          "end": 15.11
+        },
+        {
+          "text": "to",
+          "start": 15.12,
+          "end": 15.27
+        },
+        {
+          "text": "his",
+          "start": 15.28,
+          "end": 15.51
+        },
+        {
+          "text": "wife",
+          "start": 15.52,
+          "end": 15.85
+        },
+        {
+          "text": "and",
+          "start": 15.92,
+          "end": 16.07
+        },
+        {
+          "text": "baby",
+          "start": 16.08,
+          "end": 16.63
+        },
+        {
+          "text": "son.",
+          "start": 16.64,
+          "end": 16.79
+        }
+      ],
+      "t": {
+        "react:0:0": 15.52,
+        "obj:0": 15.52
+      }
+    },
+    {
+      "id": "flash",
+      "narration": "Eight fifteen in the morning. A flash... brighter than the sun.",
+      "transition": "cut",
+      "background": {
+        "kind": "town"
+      },
+      "camera": {
+        "move": "rise",
+        "shakeOnWord": "brighter"
+      },
+      "objects": [
+        {
+          "kind": "plane",
+          "x": -100,
+          "y": 520,
+          "scale": 0.8,
+          "drift": 260
+        },
+        {
+          "kind": "parachute",
+          "x": 640,
+          "y": 560,
+          "scale": 0.8,
+          "onWord": "morning",
+          "enter": "none",
+          "fall": 70
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 380,
+          "y": 1290,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "morning"
+            },
+            {
+              "expression": "terrified",
+              "onWord": "flash...",
+              "pose": "arms-up"
+            }
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "6 august 1945",
+          "title": "8:15 AM",
+          "onWord": "Eight",
+          "x": 90,
+          "y": 300,
+          "hold": 2
+        }
+      ],
+      "whiteoutOnWord": "flash...",
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "onWord": "A",
+          "gainDb": -10
+        },
+        {
+          "sfx": "impact-boom",
+          "onWord": "flash...",
+          "gainDb": -1
+        }
+      ],
+      "delivery": "tense",
+      "start": 17.33,
+      "end": 22.2,
+      "words": [
+        {
+          "text": "Eight",
+          "start": 17.45,
+          "end": 17.315
+        },
+        {
+          "text": "fifteen",
+          "start": 17.361,
+          "end": 18.096
+        },
+        {
+          "text": "in",
+          "start": 18.16,
+          "end": 18.31
+        },
+        {
+          "text": "the",
+          "start": 18.32,
+          "end": 18.47
+        },
+        {
+          "text": "morning.",
+          "start": 18.48,
+          "end": 18.63
+        },
+        {
+          "text": "A",
+          "start": 19.2,
+          "end": 19.43
+        },
+        {
+          "text": "flash...",
+          "start": 19.44,
+          "end": 19.98
+        },
+        {
+          "text": "brighter",
+          "start": 20.24,
+          "end": 20.79
+        },
+        {
+          "text": "than",
+          "start": 20.8,
+          "end": 20.95
+        },
+        {
+          "text": "the",
+          "start": 20.96,
+          "end": 21.19
+        },
+        {
+          "text": "sun.",
+          "start": 21.2,
+          "end": 21.37
+        }
+      ],
+      "t": {
+        "label:0": 17.45,
+        "whiteout": 19.44,
+        "react:0:0": 18.48,
+        "react:0:1": 19.44,
+        "obj:1": 18.48,
+        "shake": 20.24
+      }
+    },
+    {
+      "id": "hurt",
+      "narration": "His eardrums burst. His face and arms are burned.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "ruins"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          1250
+        ],
+        "shakeOnWord": "burst."
+      },
+      "objects": [
+        {
+          "kind": "smoke",
+          "x": 200,
+          "y": 1200,
+          "scale": 1.4
+        },
+        {
+          "kind": "smoke",
+          "x": 880,
+          "y": 1200,
+          "scale": 1.2
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 540,
+          "y": 1282,
+          "scale": 1.5,
+          "facing": "right",
+          "expression": "pain",
+          "pose": "idle",
+          "react": [
+            {
+              "expression": "grief",
+              "onWord": "burned.",
+              "pose": "idle",
+              "tears": true,
+              "pop": false
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "tension-drone",
+          "at": 0,
+          "gainDb": -12,
+          "dur": 3.6
+        }
+      ],
+      "delivery": "weighty",
+      "start": 22.2,
+      "end": 26.279999999999998,
+      "words": [
+        {
+          "text": "His",
+          "start": 22.32,
+          "end": 22.54
+        },
+        {
+          "text": "eardrums",
+          "start": 22.56,
+          "end": 23.17
+        },
+        {
+          "text": "burst.",
+          "start": 23.28,
+          "end": 23.78
+        },
+        {
+          "text": "His",
+          "start": 24.08,
+          "end": 24.32
+        },
+        {
+          "text": "face",
+          "start": 24.32,
+          "end": 24.71
+        },
+        {
+          "text": "and",
+          "start": 24.72,
+          "end": 24.87
+        },
+        {
+          "text": "arms",
+          "start": 24.88,
+          "end": 25.27
+        },
+        {
+          "text": "are",
+          "start": 25.28,
+          "end": 25.45
+        },
+        {
+          "text": "burned.",
+          "start": 25.52,
+          "end": 25.98
+        }
+      ],
+      "t": {
+        "react:0:0": 25.52,
+        "shake": 23.28
+      }
+    },
+    {
+      "id": "river",
+      "narration": "He crosses a river of bodies, and takes the night train home.",
+      "transition": "ink",
+      "background": {
+        "kind": "town",
+        "color": "night"
+      },
+      "camera": {
+        "move": "pan-left"
+      },
+      "objects": [
+        {
+          "kind": "train",
+          "x": 1500,
+          "y": 1230,
+          "scale": 1,
+          "variant": "night",
+          "onWord": "train",
+          "enter": "slide-right"
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 380,
+          "y": 1290,
+          "scale": 1.2,
+          "facing": "right",
+          "expression": "grief",
+          "walk": true,
+          "tears": true,
+          "bandage": true,
+          "react": [
+            {
+              "expression": "exhausted",
+              "onWord": "night",
+              "tears": false,
+              "pop": false
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "steam-whistle",
+          "onWord": "train",
+          "gainDb": -14
+        }
+      ],
+      "delivery": "weighty",
+      "start": 26.279999999999998,
+      "end": 30.52,
+      "words": [
+        {
+          "text": "He",
+          "start": 26.4,
+          "end": 26.55
+        },
+        {
+          "text": "crosses",
+          "start": 26.56,
+          "end": 27.11
+        },
+        {
+          "text": "a",
+          "start": 27.12,
+          "end": 27.27
+        },
+        {
+          "text": "river",
+          "start": 27.28,
+          "end": 27.67
+        },
+        {
+          "text": "of",
+          "start": 27.68,
+          "end": 27.91
+        },
+        {
+          "text": "bodies,",
+          "start": 27.92,
+          "end": 28.4
+        },
+        {
+          "text": "and",
+          "start": 28.56,
+          "end": 28.77
+        },
+        {
+          "text": "takes",
+          "start": 28.8,
+          "end": 29.03
+        },
+        {
+          "text": "the",
+          "start": 29.04,
+          "end": 29.19
+        },
+        {
+          "text": "night",
+          "start": 29.2,
+          "end": 29.59
+        },
+        {
+          "text": "train",
+          "start": 29.6,
+          "end": 29.99
+        },
+        {
+          "text": "home.",
+          "start": 30,
+          "end": 30.14
+        }
+      ],
+      "t": {
+        "react:0:0": 29.2,
+        "obj:0": 29.6
+      }
+    },
+    {
+      "id": "work",
+      "narration": "Three days later, bandaged, he's back at work, telling his boss: one bomb... destroyed a whole city.",
+      "transition": "ink",
+      "background": {
+        "kind": "office"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 320,
+          "y": 1274,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "determined",
+          "bandage": true,
+          "talking": true,
+          "pose": "point",
+          "react": [
+            {
+              "expression": "scared",
+              "onWord": "destroyed",
+              "pose": "arms-up",
+              "sweat": true
+            }
+          ]
+        },
+        {
+          "who": "boss",
+          "x": 800,
+          "y": 1274,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "neutral",
+          "react": [
+            {
+              "expression": "skeptical",
+              "onWord": "bomb...",
+              "pop": false
+            }
+          ]
+        }
+      ],
+      "stamp": {
+        "text": "9 AUG 1945",
+        "sub": "nagasaki",
+        "onWord": "later,",
+        "x": 540,
+        "y": 330
+      },
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "later,",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "normal",
+      "start": 30.52,
+      "end": 37.96,
+      "words": [
+        {
+          "text": "Three",
+          "start": 30.64,
+          "end": 30.95
+        },
+        {
+          "text": "days",
+          "start": 30.96,
+          "end": 31.27
+        },
+        {
+          "text": "later,",
+          "start": 31.28,
+          "end": 31.68
+        },
+        {
+          "text": "bandaged,",
+          "start": 31.92,
+          "end": 32.56
+        },
+        {
+          "text": "he's",
+          "start": 32.72,
+          "end": 33.03
+        },
+        {
+          "text": "back",
+          "start": 33.04,
+          "end": 33.19
+        },
+        {
+          "text": "at",
+          "start": 33.2,
+          "end": 33.44
+        },
+        {
+          "text": "work,",
+          "start": 33.44,
+          "end": 33.67
+        },
+        {
+          "text": "telling",
+          "start": 33.92,
+          "end": 34.24
+        },
+        {
+          "text": "his",
+          "start": 34.24,
+          "end": 34.37
+        },
+        {
+          "text": "boss:",
+          "start": 34.4,
+          "end": 34.76
+        },
+        {
+          "text": "one",
+          "start": 35.12,
+          "end": 35.44
+        },
+        {
+          "text": "bomb...",
+          "start": 35.44,
+          "end": 35.88
+        },
+        {
+          "text": "destroyed",
+          "start": 36,
+          "end": 36.63
+        },
+        {
+          "text": "a",
+          "start": 36.64,
+          "end": 36.87
+        },
+        {
+          "text": "whole",
+          "start": 36.88,
+          "end": 37.28
+        },
+        {
+          "text": "city.",
+          "start": 37.28,
+          "end": 37.57
+        }
+      ],
+      "t": {
+        "stamp": 31.28,
+        "react:0:0": 36,
+        "react:1:0": 35.44
+      }
+    },
+    {
+      "id": "boss",
+      "narration": "His boss doesn't believe him.",
+      "transition": "cut",
+      "background": {
+        "kind": "office"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          800,
+          1300
+        ]
+      },
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 320,
+          "y": 1274,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "sad",
+          "bandage": true
+        },
+        {
+          "who": "boss",
+          "x": 800,
+          "y": 1274,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "skeptical",
+          "pose": "arms-crossed",
+          "react": [
+            {
+              "expression": "smug",
+              "onWord": "believe",
+              "pose": "shrug"
+            }
+          ]
+        }
+      ],
+      "delivery": "punchline",
+      "start": 37.96,
+      "end": 39.88,
+      "words": [
+        {
+          "text": "His",
+          "start": 38.08,
+          "end": 38.27
+        },
+        {
+          "text": "boss",
+          "start": 38.32,
+          "end": 38.68
+        },
+        {
+          "text": "doesn't",
+          "start": 38.72,
+          "end": 39.03
+        },
+        {
+          "text": "believe",
+          "start": 39.04,
+          "end": 39.42
+        },
+        {
+          "text": "him.",
+          "start": 39.44,
+          "end": 39.49
+        }
+      ],
+      "t": {
+        "react:1:0": 39.04
+      }
+    },
+    {
+      "id": "flash2",
+      "narration": "And then... the room turns white. Again.",
+      "transition": "cut",
+      "background": {
+        "kind": "office"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ],
+        "shakeOnWord": "white."
+      },
+      "objects": [
+        {
+          "kind": "mushroom",
+          "x": 540,
+          "y": 850,
+          "scale": 0.34,
+          "onWord": "white.",
+          "enter": "none"
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 320,
+          "y": 1274,
+          "scale": 1.25,
+          "facing": "right",
+          "expression": "sad",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "then..."
+            },
+            {
+              "expression": "terrified",
+              "onWord": "white.",
+              "pose": "arms-up"
+            }
+          ]
+        },
+        {
+          "who": "boss",
+          "x": 800,
+          "y": 1274,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "skeptical",
+          "pose": "arms-crossed",
+          "react": [
+            {
+              "expression": "shocked",
+              "onWord": "then..."
+            },
+            {
+              "expression": "terrified",
+              "onWord": "white.",
+              "pose": "arms-up"
+            }
+          ]
+        }
+      ],
+      "whiteoutOnWord": "white.",
+      "punch": {
+        "text": "AGAIN.",
+        "onWord": "Again.",
+        "y": 560,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "riser-short",
+          "onWord": "And",
+          "gainDb": -11
+        },
+        {
+          "sfx": "heartbeat",
+          "onWord": "then...",
+          "gainDb": -8,
+          "dur": 1.3
+        },
+        {
+          "sfx": "impact-boom",
+          "onWord": "white.",
+          "gainDb": -1
+        }
+      ],
+      "delivery": "weighty",
+      "start": 39.88,
+      "end": 43.480000000000004,
+      "words": [
+        {
+          "text": "And",
+          "start": 40,
+          "end": 40.24
+        },
+        {
+          "text": "then...",
+          "start": 40.24,
+          "end": 40.51
+        },
+        {
+          "text": "the",
+          "start": 40.8,
+          "end": 41.03
+        },
+        {
+          "text": "room",
+          "start": 41.04,
+          "end": 41.44
+        },
+        {
+          "text": "turns",
+          "start": 41.44,
+          "end": 41.99
+        },
+        {
+          "text": "white.",
+          "start": 42,
+          "end": 42.79
+        },
+        {
+          "text": "Again.",
+          "start": 42.8,
+          "end": 43.32
+        }
+      ],
+      "t": {
+        "punch": 42.8,
+        "whiteout": 42,
+        "react:0:0": 40.24,
+        "react:0:1": 42,
+        "react:1:0": 40.24,
+        "react:1:1": 42,
+        "obj:0": 42,
+        "shake": 42
+      }
+    },
+    {
+      "id": "run",
+      "narration": "He runs home. His house is half rubble.",
+      "transition": "whip",
+      "background": {
+        "kind": "town",
+        "color": "rubble"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "objects": [
+        {
+          "kind": "rubble",
+          "x": 700,
+          "y": 1290,
+          "scale": 1.1
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 300,
+          "y": 1298,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "scared",
+          "walk": true,
+          "enter": "slide-left",
+          "bandage": true,
+          "sweat": true,
+          "react": [
+            {
+              "expression": "terrified",
+              "onWord": "rubble.",
+              "sweat": false
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "footsteps-march",
+          "at": 0,
+          "gainDb": -12,
+          "dur": 1.6
+        },
+        {
+          "sfx": "thud",
+          "onWord": "rubble.",
+          "gainDb": -8
+        }
+      ],
+      "delivery": "tense",
+      "start": 43.480000000000004,
+      "end": 46.440000000000005,
+      "words": [
+        {
+          "text": "He",
+          "start": 43.6,
+          "end": 43.83
+        },
+        {
+          "text": "runs",
+          "start": 43.84,
+          "end": 44.15
+        },
+        {
+          "text": "home.",
+          "start": 44.16,
+          "end": 44.49
+        },
+        {
+          "text": "His",
+          "start": 44.72,
+          "end": 44.95
+        },
+        {
+          "text": "house",
+          "start": 44.96,
+          "end": 45.27
+        },
+        {
+          "text": "is",
+          "start": 45.28,
+          "end": 45.51
+        },
+        {
+          "text": "half",
+          "start": 45.52,
+          "end": 45.83
+        },
+        {
+          "text": "rubble.",
+          "start": 45.84,
+          "end": 46.23
+        }
+      ],
+      "t": {
+        "react:0:0": 45.84
+      }
+    },
+    {
+      "id": "alive",
+      "narration": "But his wife and son... are alive.",
+      "transition": "cut",
+      "background": {
+        "kind": "town",
+        "color": "rubble"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1300
+        ]
+      },
+      "objects": [
+        {
+          "kind": "rubble",
+          "x": 900,
+          "y": 1270,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 330,
+          "y": 1290,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "grief",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "relieved",
+              "onWord": "alive.",
+              "tears": true
+            }
+          ]
+        },
+        {
+          "who": "hisako",
+          "x": 720,
+          "y": 1290,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "relieved",
+          "onWord": "son...",
+          "enter": "pop",
+          "tears": true
+        },
+        {
+          "who": "baby",
+          "x": 860,
+          "y": 1294,
+          "scale": 1.2,
+          "facing": "left",
+          "expression": "happy",
+          "onWord": "son...",
+          "enter": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "pop",
+          "onWord": "son...",
+          "gainDb": -14
+        }
+      ],
+      "delivery": "weighty",
+      "start": 46.440000000000005,
+      "end": 49,
+      "words": [
+        {
+          "text": "But",
+          "start": 46.56,
+          "end": 46.71
+        },
+        {
+          "text": "his",
+          "start": 46.72,
+          "end": 46.87
+        },
+        {
+          "text": "wife",
+          "start": 46.88,
+          "end": 47.27
+        },
+        {
+          "text": "and",
+          "start": 47.28,
+          "end": 47.5
+        },
+        {
+          "text": "son...",
+          "start": 47.52,
+          "end": 47.79
+        },
+        {
+          "text": "are",
+          "start": 48,
+          "end": 48.24
+        },
+        {
+          "text": "alive.",
+          "start": 48.24,
+          "end": 48.65
+        }
+      ],
+      "t": {
+        "react:0:0": 48.24,
+        "char:1": 47.52,
+        "char:2": 47.52
+      }
+    },
+    {
+      "id": "medicine",
+      "narration": "She'd gone out to find medicine... for his burns.",
+      "transition": "ink",
+      "background": {
+        "kind": "tunnel"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1300
+        ]
+      },
+      "objects": [
+        {
+          "kind": "ointment",
+          "x": 430,
+          "y": 1310,
+          "scale": 1.2,
+          "onWord": "medicine...",
+          "enter": "pop",
+          "behind": false
+        }
+      ],
+      "characters": [
+        {
+          "who": "hisako",
+          "x": 600,
+          "y": 1290,
+          "scale": 1.3,
+          "facing": "left",
+          "expression": "scared",
+          "pose": "hold",
+          "react": [
+            {
+              "expression": "tender",
+              "onWord": "burns.",
+              "pop": false
+            }
+          ]
+        },
+        {
+          "who": "baby",
+          "x": 820,
+          "y": 1298,
+          "scale": 1.15,
+          "facing": "left",
+          "expression": "neutral"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "her shelter",
+          "title": "A TUNNEL",
+          "onWord": "gone",
+          "x": 90,
+          "y": 300,
+          "hold": 2
+        }
+      ],
+      "delivery": "weighty",
+      "start": 49,
+      "end": 52.04,
+      "words": [
+        {
+          "text": "She'd",
+          "start": 49.12,
+          "end": 49.39
+        },
+        {
+          "text": "gone",
+          "start": 49.44,
+          "end": 49.67
+        },
+        {
+          "text": "out",
+          "start": 49.68,
+          "end": 49.83
+        },
+        {
+          "text": "to",
+          "start": 49.84,
+          "end": 49.99
+        },
+        {
+          "text": "find",
+          "start": 50,
+          "end": 50.15
+        },
+        {
+          "text": "medicine...",
+          "start": 50.16,
+          "end": 50.65
+        },
+        {
+          "text": "for",
+          "start": 50.8,
+          "end": 51.03
+        },
+        {
+          "text": "his",
+          "start": 51.04,
+          "end": 51.24
+        },
+        {
+          "text": "burns.",
+          "start": 51.28,
+          "end": 51.79
+        }
+      ],
+      "t": {
+        "label:0": 49.44,
+        "react:0:0": 51.28,
+        "obj:0": 50.16
+      }
+    },
+    {
+      "id": "end",
+      "narration": "The first bomb burned him. And those burns... saved his family from the second.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1300
+        ]
+      },
+      "objects": [
+        {
+          "kind": "mushroom",
+          "x": 230,
+          "y": 1150,
+          "scale": 0.45,
+          "variant": "far",
+          "onWord": "first",
+          "enter": "pop"
+        },
+        {
+          "kind": "mushroom",
+          "x": 850,
+          "y": 1150,
+          "scale": 0.45,
+          "variant": "far",
+          "onWord": "second.",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "who": "yamaguchi",
+          "x": 380,
+          "y": 1298,
+          "scale": 1.3,
+          "facing": "right",
+          "expression": "grief",
+          "bandage": true,
+          "react": [
+            {
+              "expression": "tender",
+              "onWord": "saved",
+              "pop": false
+            }
+          ]
+        },
+        {
+          "who": "hisako",
+          "x": 680,
+          "y": 1298,
+          "scale": 1.25,
+          "facing": "left",
+          "expression": "sad",
+          "react": [
+            {
+              "expression": "tender",
+              "onWord": "saved",
+              "pop": false
+            }
+          ]
+        },
+        {
+          "who": "baby",
+          "x": 830,
+          "y": 1302,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "happy"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "1916 – 2010",
+          "title": "TSUTOMU YAMAGUCHI",
+          "onWord": "second.",
+          "x": 90,
+          "y": 300,
+          "hold": 2.5
+        }
+      ],
+      "pauseAfter": 1.2,
+      "delivery": "weighty",
+      "start": 52.04,
+      "end": 58.6,
+      "words": [
+        {
+          "text": "The",
+          "start": 52.16,
+          "end": 52.4
+        },
+        {
+          "text": "first",
+          "start": 52.4,
+          "end": 52.7
+        },
+        {
+          "text": "bomb",
+          "start": 52.72,
+          "end": 53.15
+        },
+        {
+          "text": "burned",
+          "start": 53.2,
+          "end": 53.66
+        },
+        {
+          "text": "him.",
+          "start": 53.68,
+          "end": 53.72
+        },
+        {
+          "text": "And",
+          "start": 54.24,
+          "end": 54.4
+        },
+        {
+          "text": "those",
+          "start": 54.4,
+          "end": 54.63
+        },
+        {
+          "text": "burns...",
+          "start": 54.64,
+          "end": 55.19
+        },
+        {
+          "text": "saved",
+          "start": 55.44,
+          "end": 55.89
+        },
+        {
+          "text": "his",
+          "start": 55.92,
+          "end": 56.09
+        },
+        {
+          "text": "family",
+          "start": 56.16,
+          "end": 56.53
+        },
+        {
+          "text": "from",
+          "start": 56.56,
+          "end": 56.79
+        },
+        {
+          "text": "the",
+          "start": 56.8,
+          "end": 56.95
+        },
+        {
+          "text": "second.",
+          "start": 56.96,
+          "end": 57.41
+        }
+      ],
+      "t": {
+        "label:0": 56.96,
+        "react:0:0": 55.44,
+        "react:1:0": 55.44,
+        "obj:0": 52.4,
+        "obj:1": 56.96
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "impact-boom",
+      "at": 0,
+      "gainDb": -4
+    },
+    {
+      "file": "tension-drone",
+      "at": 0.2,
+      "gainDb": -14,
+      "dur": 3
+    },
+    {
+      "file": "steam-whistle",
+      "at": 4,
+      "gainDb": -12
+    },
+    {
+      "file": "stamp",
+      "at": 5.2,
+      "gainDb": -3
+    },
+    {
+      "file": "heartbeat",
+      "at": 5.2,
+      "gainDb": -9,
+      "dur": 1.4
+    },
+    {
+      "file": "whoosh",
+      "at": 5.85,
+      "gainDb": -10
+    },
+    {
+      "file": "stamp",
+      "at": 12.32,
+      "gainDb": -3
+    },
+    {
+      "file": "pop",
+      "at": 15.52,
+      "gainDb": -12
+    },
+    {
+      "file": "riser-short",
+      "at": 19.2,
+      "gainDb": -10
+    },
+    {
+      "file": "impact-boom",
+      "at": 19.44,
+      "gainDb": -1
+    },
+    {
+      "file": "tension-drone",
+      "at": 22.2,
+      "gainDb": -12,
+      "dur": 3.6
+    },
+    {
+      "file": "steam-whistle",
+      "at": 29.6,
+      "gainDb": -14
+    },
+    {
+      "file": "stamp",
+      "at": 31.28,
+      "gainDb": -4
+    },
+    {
+      "file": "riser-short",
+      "at": 40,
+      "gainDb": -11
+    },
+    {
+      "file": "heartbeat",
+      "at": 40.24,
+      "gainDb": -8,
+      "dur": 1.3
+    },
+    {
+      "file": "impact-boom",
+      "at": 42,
+      "gainDb": -1
+    },
+    {
+      "file": "footsteps-march",
+      "at": 43.480000000000004,
+      "gainDb": -12,
+      "dur": 1.6
+    },
+    {
+      "file": "thud",
+      "at": 45.84,
+      "gainDb": -8
+    },
+    {
+      "file": "pop",
+      "at": 47.52,
+      "gainDb": -14
+    }
+  ],
+  "scoreLufs": -14,
+  "score": [
+    {
+      "track": "score-thumba-mystery",
+      "from": "hook",
+      "to": "hook2",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6,
+      "start": 0,
+      "end": 5.85
+    },
+    {
+      "track": "score-story-intro",
+      "from": "intro",
+      "to": "family",
+      "gainDb": -21,
+      "fadeIn": 0.6,
+      "fadeOut": 0.3,
+      "start": 5.85,
+      "end": 17.33
+    },
+    {
+      "track": "somber",
+      "from": "hurt",
+      "to": "river",
+      "gainDb": -19,
+      "fadeIn": 1,
+      "fadeOut": 0.8,
+      "start": 22.2,
+      "end": 30.52
+    },
+    {
+      "track": "score-war-looms",
+      "from": "work",
+      "to": "boss",
+      "gainDb": -22,
+      "fadeIn": 0.6,
+      "fadeOut": 0.2,
+      "start": 30.52,
+      "end": 39.88
+    },
+    {
+      "track": "score-escalation",
+      "from": "run",
+      "to": "run",
+      "gainDb": -21,
+      "fadeIn": 0.4,
+      "fadeOut": 0.4,
+      "start": 43.480000000000004,
+      "end": 46.440000000000005
+    },
+    {
+      "track": "score-resolution",
+      "from": "alive",
+      "to": "end",
+      "gainDb": -19,
+      "fadeIn": 0.6,
+      "fadeOut": 1.8,
+      "start": 46.440000000000005,
+      "end": 58.6
+    }
+  ],
+  "audio": "reels/yamaguchi/mix.wav",
+  "showSafeArea": false
+}

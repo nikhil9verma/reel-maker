@@ -1,0 +1,1314 @@
+{
+ "id": "duleep-singh",
+ "title": "Duleep Singh: the boy king who lost Punjab and the Koh-i-Noor",
+ "autoSfx": false,
+ "scoreLufs": -14,
+ "keywords": [
+  "Lahore,",
+  "1843.",
+  "five-year-old",
+  "Maharaja",
+  "Singh.",
+  "British",
+  "war.",
+  "ten,",
+  "kingdom...",
+  "Koh-i-Noor",
+  "mother,",
+  "England.",
+  "1854,",
+  "diamond,",
+  "hands",
+  "thirteen",
+  "blind.",
+  "really",
+  "1886,",
+  "stop",
+  "Paris...",
+  "last",
+  "home."
+ ],
+ "keywordsAlt": [
+  "Punjab.",
+  "Duleep",
+  "signs",
+  "diamond.",
+  "Jindan,",
+  "guardian,",
+  "Victoria",
+  "smaller",
+  "holds",
+  "mother.",
+  "meet,",
+  "Punjab.",
+  "never"
+ ],
+ "score": [
+  {
+   "track": "wonder",
+   "from": "hook",
+   "to": "boy",
+   "gainDb": -22,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "epic-tension",
+   "from": "war",
+   "to": "mother",
+   "gainDb": -21,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "somber",
+   "from": "england",
+   "to": "tells",
+   "gainDb": -20,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "track": "requiem",
+   "from": "sails",
+   "to": "end",
+   "gainDb": -20,
+   "fadeIn": 0.4,
+   "fadeOut": 1.5
+  }
+ ],
+ "cast": {
+  "duleepBoy": {
+   "name": "Duleep Singh",
+   "role": "MAHARAJA OF PUNJAB",
+   "skin": "#C99A70",
+   "outfit": "#E2BE52",
+   "outfitDark": "#B08A2A",
+   "trim": "#B0303A",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "height": 0.75
+  },
+  "duleepTeen": {
+   "name": "Duleep Singh",
+   "role": "MAHARAJA OF PUNJAB",
+   "skin": "#C99A70",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1A1E26",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "height": 0.95
+  },
+  "duleep": {
+   "name": "Duleep Singh",
+   "role": "MAHARAJA OF PUNJAB",
+   "skin": "#C99A70",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1A1E26",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "height": 1.0,
+   "beard": "short",
+   "hairColor": "#1A1620"
+  },
+  "duleepSikh": {
+   "name": "Duleep Singh",
+   "role": "MAHARAJA OF PUNJAB",
+   "skin": "#C99A70",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#2F4A8A",
+   "hair": "none",
+   "height": 1.0,
+   "beard": "long",
+   "hairColor": "#1A1620"
+  },
+  "duleepOld": {
+   "name": "Duleep Singh",
+   "role": "MAHARAJA OF PUNJAB",
+   "skin": "#C99A70",
+   "outfit": "#2A2E3A",
+   "outfitDark": "#1A1E26",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "height": 1.0,
+   "beard": "long",
+   "hairColor": "#C9C3B4"
+  },
+  "jindan": {
+   "name": "Rani Jindan",
+   "role": "HIS MOTHER",
+   "skin": "#C99A70",
+   "outfit": "#B0303A",
+   "outfitDark": "#7A1E26",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "hood",
+   "headgearColor": "#E2BE52",
+   "hair": "none",
+   "height": 0.95
+  },
+  "jindanOld": {
+   "name": "Rani Jindan",
+   "role": "HIS MOTHER",
+   "skin": "#B88A64",
+   "outfit": "#F4F1EA",
+   "outfitDark": "#C9C3B4",
+   "trim": "#C9C3B4",
+   "eyeColor": "#9AA0A8",
+   "headgear": "hood",
+   "headgearColor": "#F4F1EA",
+   "hair": "none",
+   "height": 0.9
+  },
+  "courtier": {
+   "name": "Courtier",
+   "skin": "#C99A70",
+   "outfit": "#2F6B45",
+   "outfitDark": "#1F4B30",
+   "trim": "#E2BE52",
+   "eyeColor": "#2B2B33",
+   "headgear": "turban",
+   "headgearColor": "#E8A030",
+   "hair": "none",
+   "beard": "long",
+   "hairColor": "#1A1620",
+   "height": 1.0
+  },
+  "redcoat": {
+   "name": "British soldier",
+   "skin": "#EAC29C",
+   "outfit": "#B0303A",
+   "outfitDark": "#7A1E26",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "peaked-cap",
+   "headgearColor": "#1A1A26",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "height": 1.0
+  },
+  "officer": {
+   "name": "British officer",
+   "skin": "#EAC29C",
+   "outfit": "#B0303A",
+   "outfitDark": "#7A1E26",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "bicorne",
+   "headgearColor": "#1A1A26",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "height": 1.0,
+   "beard": "mustache"
+  },
+  "guardian": {
+   "name": "Guardian",
+   "skin": "#EAC29C",
+   "outfit": "#3A3A4A",
+   "outfitDark": "#2A2A34",
+   "trim": "#F4F1EA",
+   "eyeColor": "#2B2B33",
+   "headgear": "top-hat",
+   "headgearColor": "#1A1A26",
+   "hair": "short",
+   "hairColor": "#7A5A3A",
+   "beard": "short",
+   "height": 1.05
+  },
+  "victoria": {
+   "name": "Queen Victoria",
+   "role": "QUEEN",
+   "skin": "#F0D0B0",
+   "outfit": "#1A1A26",
+   "outfitDark": "#0E0E16",
+   "trim": "#F4F1EA",
+   "eyeColor": "#4A6A8A",
+   "headgear": "crown",
+   "headgearColor": "#E2BE52",
+   "hair": "bun",
+   "hairColor": "#5A3A2A",
+   "height": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "narration": "Lahore, 1843.",
+   "background": {
+    "kind": "interior",
+    "color": "#E8C890",
+    "ground": "#8A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.1
+    }
+   ],
+   "crowds": [
+    {
+     "who": "courtier",
+     "x": 150,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "courtier",
+     "x": 760,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "LAHORE",
+     "title": "1843",
+     "onWord": "Lahore,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "crowd-murmur",
+     "gainDb": -22,
+     "at": 0
+    }
+   ],
+   "delivery": "light"
+  },
+  {
+   "id": "boy",
+   "narration": "A five-year-old boy becomes Maharaja of Punjab. Duleep Singh.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8C890",
+    "ground": "#8A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.1
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepBoy",
+     "x": 540,
+     "y": 1230,
+     "scale": 0.95,
+     "facing": "right",
+     "expression": "happy",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "Maharaja"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "who": "courtier",
+     "x": 120,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "who": "courtier",
+     "x": 800,
+     "y": 1310,
+     "rows": 1,
+     "cols": 2,
+     "spacingX": 170,
+     "scale": 0.72,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "MAHARAJA OF PUNJAB",
+     "title": "DULEEP SINGH",
+     "onWord": "Duleep",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "AGE 5",
+    "onWord": "five-year-old",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "five-year-old"
+    },
+    {
+     "sfx": "crowd-cheer",
+     "gainDb": -18,
+     "onWord": "Maharaja"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "war",
+   "narration": "Six years later, the British win the war.",
+   "transition": "whip",
+   "background": {
+    "kind": "sky",
+    "color": "#CFE2EA",
+    "ground": "#B89A5A",
+    "addDressing": [
+     "smoke-far"
+    ]
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08,
+    "shakeOnWord": "war."
+   },
+   "objects": [
+    {
+     "kind": "flag",
+     "x": 800,
+     "y": 1150,
+     "variant": "uk",
+     "scale": 0.9
+    },
+    {
+     "kind": "cannon",
+     "x": 260,
+     "y": 1280,
+     "scale": 0.8
+    },
+    {
+     "kind": "smoke",
+     "x": 300,
+     "y": 1080,
+     "scale": 0.8
+    }
+   ],
+   "crowds": [
+    {
+     "who": "redcoat",
+     "x": 420,
+     "y": 1310,
+     "rows": 1,
+     "cols": 3,
+     "spacingX": 200,
+     "scale": 0.78,
+     "facing": "right",
+     "expression": "determined",
+     "march": true
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SIX YEARS LATER",
+     "title": "THE BRITISH WIN",
+     "onWord": "British",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "cannon",
+     "gainDb": -12,
+     "onWord": "British"
+    },
+    {
+     "sfx": "gunfire",
+     "gainDb": -16,
+     "onWord": "war."
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "signs",
+   "narration": "At ten, he signs away his kingdom... and the Koh-i-Noor diamond.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8C890",
+    "ground": "#8A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12
+   },
+   "objects": [
+    {
+     "kind": "desk",
+     "x": 360,
+     "y": 1310,
+     "scale": 0.8
+    },
+    {
+     "kind": "letter",
+     "x": 360,
+     "y": 1130,
+     "scale": 0.55,
+     "text": "TREATY"
+    },
+    {
+     "kind": "diamond",
+     "x": 820,
+     "y": 1120,
+     "scale": 0.9,
+     "onWord": "Koh-i-Noor",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepBoy",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "sad",
+       "tears": true,
+       "onWord": "signs"
+      }
+     ]
+    },
+    {
+     "who": "officer",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "sly",
+       "onWord": "diamond."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "AT TEN",
+     "title": "HE SIGNS IT ALL AWAY",
+     "onWord": "signs",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "stamp": {
+    "text": "KOH-I-NOOR",
+    "sub": "the diamond",
+    "onWord": "diamond.",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "scribble",
+     "gainDb": -14,
+     "onWord": "signs"
+    },
+    {
+     "sfx": "ding",
+     "gainDb": -12,
+     "onWord": "Koh-i-Noor"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "mother",
+   "narration": "They take his mother, Rani Jindan, away from him.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8C890",
+    "ground": "#8A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "duleepBoy",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.0,
+     "facing": "right",
+     "expression": "scared",
+     "pose": "arms-up",
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "away"
+      }
+     ]
+    },
+    {
+     "who": "jindan",
+     "x": 620,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "scared",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "away"
+      }
+     ]
+    },
+    {
+     "who": "redcoat",
+     "x": 860,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "determined"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HIS MOTHER",
+     "title": "RANI JINDAN",
+     "onWord": "Jindan,",
+     "hold": 2.2,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -14,
+     "onWord": "take"
+    },
+    {
+     "sfx": "thud",
+     "gainDb": -14,
+     "onWord": "away"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "england",
+   "narration": "The boy is raised by a British guardian, and sent to England.",
+   "transition": "ink",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.06
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 700,
+     "y": 1180,
+     "scale": 0.7,
+     "variant": "carpathia",
+     "text": ""
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepTeen",
+     "x": 420,
+     "y": 1300,
+     "scale": 1.05,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "neutral",
+       "onWord": "England."
+      }
+     ]
+    },
+    {
+     "who": "guardian",
+     "x": 220,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "tender"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "SENT TO",
+     "title": "ENGLAND",
+     "onWord": "England.",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "gainDb": -22,
+     "at": 0
+    },
+    {
+     "sfx": "hull-creak",
+     "gainDb": -18,
+     "onWord": "sent"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "victoria",
+   "narration": "In 1854, Queen Victoria shows him the diamond, cut smaller now.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#D9C9A8",
+    "ground": "#5A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "pedestal",
+     "x": 540,
+     "y": 1310,
+     "scale": 0.7,
+     "text": "KOH-I-NOOR"
+    },
+    {
+     "kind": "diamond",
+     "x": 540,
+     "y": 1080,
+     "scale": 0.8,
+     "variant": "cut",
+     "onWord": "diamond,",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "victoria",
+     "x": 800,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "smug",
+     "react": [
+      {
+       "expression": "sly",
+       "onWord": "diamond,"
+      }
+     ]
+    },
+    {
+     "who": "duleepTeen",
+     "x": 270,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "smaller"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1854",
+     "title": "QUEEN VICTORIA",
+     "onWord": "Victoria",
+     "hold": 2.4,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -14,
+     "onWord": "diamond,"
+    },
+    {
+     "sfx": "tension-drone",
+     "gainDb": -18,
+     "onWord": "smaller"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "hands",
+   "narration": "He holds it... and hands it back to her.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#D9C9A8",
+    "ground": "#5A3A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.18,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "diamond",
+     "x": 540,
+     "y": 1100,
+     "scale": 0.7,
+     "variant": "cut"
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepTeen",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "sad",
+     "pose": "hold",
+     "react": [
+      {
+       "expression": "grief",
+       "onWord": "holds"
+      },
+      {
+       "expression": "determined",
+       "onWord": "hands"
+      }
+     ]
+    },
+    {
+     "who": "victoria",
+     "x": 780,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "her."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "HANDS IT BACK",
+    "onWord": "hands",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -12,
+     "onWord": "holds"
+    },
+    {
+     "sfx": "swoosh-ink",
+     "gainDb": -14,
+     "onWord": "hands"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "years",
+   "narration": "For thirteen years, he does not see his mother.",
+   "transition": "ink",
+   "background": {
+    "kind": "night",
+    "ground": "#3A4A3A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 780,
+     "y": 1150,
+     "scale": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleep",
+     "x": 380,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "sad",
+     "react": [
+      {
+       "expression": "grief",
+       "tears": true,
+       "onWord": "mother."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "13 YEARS",
+    "sub": "without his mother",
+    "onWord": "thirteen",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "stamp",
+     "gainDb": -12,
+     "onWord": "thirteen"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "meet",
+   "narration": "When they finally meet, she is nearly blind.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8D8B8",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.1
+   },
+   "characters": [
+    {
+     "who": "duleep",
+     "x": 360,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "blind."
+      }
+     ]
+    },
+    {
+     "who": "jindanOld",
+     "x": 730,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "tender",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "blind."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "THEY FINALLY MEET",
+     "title": "NEARLY BLIND",
+     "onWord": "blind.",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -18,
+     "onWord": "meet,"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "tells",
+   "narration": "And she tells him who he really is.",
+   "transition": "cut",
+   "background": {
+    "kind": "interior",
+    "color": "#E8D8B8",
+    "ground": "#6A4A2A"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.16,
+    "focus": [
+     540,
+     1050
+    ]
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 540,
+     "y": 1100,
+     "scale": 0.6,
+     "onWord": "really",
+     "enter": "pop"
+    },
+    {
+     "kind": "diamond",
+     "x": 540,
+     "y": 850,
+     "scale": 0.5,
+     "onWord": "really",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleep",
+     "x": 330,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "neutral",
+     "react": [
+      {
+       "expression": "shocked",
+       "onWord": "who"
+      },
+      {
+       "expression": "determined",
+       "onWord": "is."
+      }
+     ]
+    },
+    {
+     "who": "jindanOld",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.1,
+     "facing": "left",
+     "expression": "tender"
+    }
+   ],
+   "punch": {
+    "text": "WHO HE REALLY IS",
+    "onWord": "really",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "riser-short",
+     "gainDb": -14,
+     "onWord": "who"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "sails",
+   "narration": "In 1886, he sails for Punjab.",
+   "transition": "whip",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "pan-right",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 620,
+     "y": 1180,
+     "scale": 0.75,
+     "variant": "carpathia",
+     "text": ""
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepSikh",
+     "x": 280,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "hopeful"
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "1886",
+     "title": "HE SAILS FOR PUNJAB",
+     "onWord": "sails",
+     "hold": 2.0,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "sea-night",
+     "gainDb": -22,
+     "at": 0
+    },
+    {
+     "sfx": "whoosh",
+     "gainDb": -16,
+     "onWord": "sails"
+    }
+   ],
+   "delivery": "normal"
+  },
+  {
+   "id": "stopped",
+   "narration": "The British stop him on the way.",
+   "transition": "cut",
+   "background": {
+    "kind": "sea"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.12,
+    "shakeOnWord": "stop"
+   },
+   "objects": [
+    {
+     "kind": "liner",
+     "x": 620,
+     "y": 1180,
+     "scale": 0.75,
+     "variant": "carpathia",
+     "text": ""
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepSikh",
+     "x": 300,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "right",
+     "expression": "hopeful",
+     "react": [
+      {
+       "expression": "angry",
+       "anger": true,
+       "onWord": "stop"
+      }
+     ]
+    },
+    {
+     "who": "officer",
+     "x": 760,
+     "y": 1300,
+     "scale": 1.15,
+     "facing": "left",
+     "expression": "determined",
+     "pose": "point",
+     "react": [
+      {
+       "expression": "smug",
+       "onWord": "way."
+      }
+     ]
+    }
+   ],
+   "punch": {
+    "text": "STOPPED",
+    "onWord": "stop",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "record-scratch",
+     "gainDb": -14,
+     "onWord": "stop"
+    },
+    {
+     "sfx": "stamp",
+     "gainDb": -14,
+     "onWord": "way."
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "paris",
+   "narration": "He dies in Paris...",
+   "transition": "ink",
+   "background": {
+    "kind": "paris"
+   },
+   "camera": {
+    "move": "push-in",
+    "amount": 1.08
+   },
+   "objects": [
+    {
+     "kind": "letter",
+     "x": 820,
+     "y": 1180,
+     "scale": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepOld",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.2,
+     "facing": "right",
+     "expression": "exhausted",
+     "react": [
+      {
+       "expression": "sad",
+       "onWord": "Paris..."
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "kicker": "HE DIES IN",
+     "title": "PARIS",
+     "onWord": "Paris...",
+     "hold": 1.8,
+     "y": 370
+    }
+   ],
+   "sfx": [
+    {
+     "sfx": "heartbeat",
+     "gainDb": -16,
+     "onWord": "dies"
+    }
+   ],
+   "delivery": "weighty"
+  },
+  {
+   "id": "end",
+   "narration": "the last Maharaja of Punjab, who never came home.",
+   "transition": "cut",
+   "background": {
+    "kind": "sunset",
+    "ground": "#8A6A3A"
+   },
+   "camera": {
+    "move": "pull-out",
+    "amount": 1.1,
+    "focus": [
+     540,
+     1100
+    ]
+   },
+   "objects": [
+    {
+     "kind": "throne",
+     "x": 540,
+     "y": 1290,
+     "scale": 1.0
+    }
+   ],
+   "characters": [
+    {
+     "who": "duleepOld",
+     "x": 540,
+     "y": 1170,
+     "scale": 0.8,
+     "facing": "right",
+     "expression": "sad",
+     "ghost": true,
+     "react": [
+      {
+       "expression": "tender",
+       "onWord": "home."
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "THE LAST MAHARAJA",
+    "sub": "of Punjab",
+    "onWord": "last",
+    "y": 470
+   },
+   "sfx": [
+    {
+     "sfx": "ding",
+     "gainDb": -16,
+     "onWord": "home."
+    }
+   ],
+   "delivery": "weighty"
+  }
+ ]
+}

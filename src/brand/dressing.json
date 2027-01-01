@@ -1,0 +1,321 @@
+{
+  "_doc": "Set dressing: detail layers drawn on top of a background (scripts/qa_sync.mjs and src/components/Dressing.tsx both read this file). A background gets the default packs for its kind unless the storyboard sets background.dressing (replaces) or background.addDressing (adds). 'none' turns dressing off.",
+  "defaults": {
+    "sky": [
+      "trees",
+      "grass",
+      "birds"
+    ],
+    "sunset": [
+      "trees",
+      "grass",
+      "birds"
+    ],
+    "night": [
+      "trees",
+      "grass",
+      "fireflies"
+    ],
+    "sea": [
+      "gulls",
+      "waves-fg"
+    ],
+    "jungle": [
+      "grass",
+      "ferns",
+      "motes"
+    ],
+    "town": [
+      "poles",
+      "debris-light"
+    ],
+    "paris": [
+      "poles"
+    ],
+    "parchment": [
+      "ink-vignette"
+    ],
+    "flat": [],
+    "interior": [
+      "frames",
+      "lamp"
+    ],
+    "office": [
+      "frames",
+      "papers"
+    ],
+    "study": [
+      "motes"
+    ],
+    "cell": [
+      "motes"
+    ],
+    "bunker": [
+      "motes"
+    ],
+    "tunnel": [
+      "motes"
+    ],
+    "subinterior": [
+      "motes"
+    ],
+    "snow": [
+      "snowfall"
+    ],
+    "underwater": [
+      "bubbles",
+      "seaweed"
+    ],
+    "space": [],
+    "lunar": [],
+    "image": []
+  },
+  "layers": {
+    "trees": "back",
+    "palms": "back",
+    "canopy": "back",
+    "grass": "back",
+    "rocks": "back",
+    "poles": "back",
+    "skyline": "back",
+    "dunes": "back",
+    "smoke-far": "back",
+    "ice-floes": "back",
+    "frames": "back",
+    "lamp": "back",
+    "papers": "back",
+    "seaweed": "back",
+    "ink-vignette": "back",
+    "debris-light": "back",
+    "birds": "back",
+    "gulls": "back",
+    "ferns": "front",
+    "vines": "front",
+    "rain": "front",
+    "snowfall": "front",
+    "fog": "front",
+    "fireflies": "front",
+    "motes": "front",
+    "embers": "front",
+    "bubbles": "front",
+    "sandbags": "front",
+    "barbed": "front",
+    "waves-fg": "front",
+    "debris": "front"
+  },
+  "shows": {
+    "trees": [
+      "tree",
+      "trees",
+      "forest",
+      "woods",
+      "countryside",
+      "field",
+      "fields"
+    ],
+    "palms": [
+      "palm",
+      "palms",
+      "oasis",
+      "island",
+      "tropical"
+    ],
+    "canopy": [
+      "amazon",
+      "jungle",
+      "rainforest",
+      "forest",
+      "canopy",
+      "trees"
+    ],
+    "grass": [
+      "field",
+      "fields",
+      "grass",
+      "meadow",
+      "countryside"
+    ],
+    "rocks": [
+      "rock",
+      "rocks",
+      "stone",
+      "stones",
+      "boulder",
+      "cliff"
+    ],
+    "poles": [
+      "telegraph",
+      "wires",
+      "road",
+      "railway"
+    ],
+    "skyline": [
+      "city",
+      "town",
+      "capital",
+      "skyline",
+      "streets"
+    ],
+    "dunes": [
+      "desert",
+      "sahara",
+      "sand",
+      "dunes",
+      "dune"
+    ],
+    "smoke-far": [
+      "war",
+      "battle",
+      "burning",
+      "fires",
+      "bombing",
+      "smoke"
+    ],
+    "ice-floes": [
+      "ice",
+      "floe",
+      "floes",
+      "pack",
+      "antarctic",
+      "antarctica",
+      "frozen"
+    ],
+    "frames": [
+      "office",
+      "room",
+      "home",
+      "house"
+    ],
+    "lamp": [
+      "room",
+      "night",
+      "lamp",
+      "light"
+    ],
+    "papers": [
+      "papers",
+      "plans",
+      "documents",
+      "office",
+      "report",
+      "reports",
+      "files"
+    ],
+    "seaweed": [
+      "sea",
+      "ocean",
+      "underwater",
+      "seabed"
+    ],
+    "ink-vignette": [],
+    "debris-light": [
+      "street",
+      "streets"
+    ],
+    "debris": [
+      "ruins",
+      "rubble",
+      "destroyed",
+      "wreck",
+      "wreckage",
+      "debris",
+      "crash"
+    ],
+    "birds": [
+      "birds",
+      "sky"
+    ],
+    "gulls": [
+      "sea",
+      "harbour",
+      "harbor",
+      "coast",
+      "port",
+      "gulls"
+    ],
+    "ferns": [
+      "jungle",
+      "forest",
+      "rainforest",
+      "amazon"
+    ],
+    "vines": [
+      "jungle",
+      "rainforest",
+      "amazon",
+      "vines"
+    ],
+    "rain": [
+      "rain",
+      "storm",
+      "monsoon",
+      "downpour",
+      "rained",
+      "raining",
+      "wet"
+    ],
+    "snowfall": [
+      "snow",
+      "snowing",
+      "blizzard",
+      "winter",
+      "freezing",
+      "frozen"
+    ],
+    "fog": [
+      "fog",
+      "mist",
+      "smoke",
+      "haze",
+      "dawn"
+    ],
+    "fireflies": [
+      "night",
+      "fireflies"
+    ],
+    "motes": [],
+    "embers": [
+      "fire",
+      "fires",
+      "burning",
+      "burned",
+      "burnt",
+      "flames",
+      "blaze",
+      "embers"
+    ],
+    "bubbles": [
+      "underwater",
+      "sinking",
+      "sank",
+      "drowning",
+      "deep"
+    ],
+    "sandbags": [
+      "trench",
+      "trenches",
+      "front",
+      "line",
+      "battle",
+      "war"
+    ],
+    "barbed": [
+      "wire",
+      "trench",
+      "trenches",
+      "camp",
+      "front",
+      "no-man's",
+      "border"
+    ],
+    "waves-fg": [
+      "sea",
+      "ocean",
+      "waves",
+      "storm",
+      "sail",
+      "sailed",
+      "boat"
+    ]
+  }
+}

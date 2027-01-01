@@ -1,0 +1,1246 @@
+{
+  "id": "bicycle-rocket",
+  "title": "India's first rocket rode a bicycle (Thumba, 1963)",
+  "autoSfx": false,
+  "keywords": [
+    "rocket",
+    "bicycle",
+    "church",
+    "President",
+    "rockets",
+    "laugh",
+    "Amen",
+    "lab",
+    "wrong",
+    "fit",
+    "hand",
+    "arms",
+    "Lift-off",
+    "dream",
+    "bicycle."
+  ],
+  "keywordsAlt": [
+    "space",
+    "space.",
+    "India",
+    "India's",
+    "Thumba",
+    "Kerala",
+    "Sarabhai",
+    "Kalam",
+    "orange"
+  ],
+  "score": [
+    {
+      "track": "score-thumba-mystery",
+      "from": "hook-bike",
+      "to": "problem",
+      "gainDb": -21,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "track": "score-thumba-church",
+      "from": "bishop",
+      "to": "lab",
+      "gainDb": -19,
+      "fadeIn": 1.0,
+      "fadeOut": 0.6,
+      "shift": -0.5
+    },
+    {
+      "track": "score-thumba-countdown",
+      "from": "launch-eve",
+      "to": "count-2",
+      "gainDb": -21,
+      "fadeIn": 0.6,
+      "fadeOut": 0.1
+    },
+    {
+      "track": "score-thumba-triumph",
+      "from": "liftoff",
+      "to": "moral",
+      "gainDb": -19,
+      "fadeIn": 0.1,
+      "fadeOut": 1.5
+    }
+  ],
+  "cast": {
+    "kalam": {
+      "name": "A.P.J. Abdul Kalam",
+      "role": "YOUNG ENGINEER",
+      "skin": "#9C6A45",
+      "outfit": "#5E8FC9",
+      "outfitDark": "#3F6AA3",
+      "trim": "#F4E7C8",
+      "eyeColor": "#4A3324",
+      "hair": "short",
+      "hairColor": "#2B2B33"
+    },
+    "sarabhai": {
+      "name": "Vikram Sarabhai",
+      "role": "SCIENTIST",
+      "skin": "#C98F64",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#2F4A8A",
+      "eyeColor": "#4A3324",
+      "hair": "curly",
+      "hairColor": "#3A3A44",
+      "height": 1.05
+    },
+    "bishop": {
+      "name": "Bishop Peter Bernard Pereira",
+      "role": "BISHOP",
+      "skin": "#C98F64",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#7B45C2",
+      "trim": "#F2B33D",
+      "eyeColor": "#4A3324",
+      "headgear": "mitre",
+      "headgearColor": "#FBF6EA",
+      "hair": "short",
+      "hairColor": "#9AA0A8",
+      "height": 1.08
+    },
+    "fisher": {
+      "name": "Villager",
+      "skin": "#9C6A45",
+      "outfit": "#3E9C5A",
+      "outfitDark": "#2A6E3E",
+      "trim": "#F4E7C8",
+      "eyeColor": "#3A2A20",
+      "hair": "short",
+      "hairColor": "#1E1E26"
+    },
+    "fisher2": {
+      "name": "Villager",
+      "skin": "#C98F64",
+      "outfit": "#E7A93A",
+      "outfitDark": "#B67C1C",
+      "trim": "#F4E7C8",
+      "eyeColor": "#3A2A20",
+      "hair": "bun",
+      "hairColor": "#1E1E26"
+    },
+    "critic": {
+      "name": "Critic",
+      "skin": "#F6D2B4",
+      "outfit": "#5E667A",
+      "outfitDark": "#3F4556",
+      "trim": "#E8EBF2",
+      "eyeColor": "#5B8DEF",
+      "headgear": "top-hat",
+      "headgearColor": "#2B2F45",
+      "hair": "short",
+      "hairColor": "#A0522D",
+      "beard": "mustache"
+    },
+    "engineer": {
+      "name": "Engineer",
+      "skin": "#9C6A45",
+      "outfit": "#F1EEE6",
+      "outfitDark": "#C9C3B4",
+      "trim": "#FF9933",
+      "eyeColor": "#3A2A20",
+      "hair": "short",
+      "hairColor": "#1E1E26"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-bike",
+      "narration": "This rocket is going to space. And right now... it's riding on a bicycle.",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          520,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1240,
+          "scale": 1.0
+        },
+        {
+          "kind": "palm",
+          "x": 980,
+          "y": 1200,
+          "scale": 0.8,
+          "facing": "left"
+        },
+        {
+          "kind": "bicycle",
+          "variant": "cargo",
+          "x": 520,
+          "y": 1310,
+          "scale": 1.45,
+          "enter": "none"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 830,
+          "y": 1310,
+          "scale": 1.1,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "hold",
+          "walk": false,
+          "enter": "none",
+          "react": {
+            "expression": "happy",
+            "onWord": "bicycle"
+          }
+        }
+      ],
+      "punch": {
+        "text": "BICYCLE?!",
+        "onWord": "bicycle",
+        "y": 470
+      },
+      "sfx": [
+        {
+          "sfx": "bicycle-bell",
+          "onWord": "bicycle",
+          "gainDb": -4
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "hook-church",
+      "narration": "Its lab? A church.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 110,
+          "y": 1250,
+          "scale": 0.9
+        },
+        {
+          "kind": "church",
+          "x": 560,
+          "y": 1240,
+          "scale": 1.15,
+          "onWord": "church",
+          "enter": "rise"
+        }
+      ],
+      "characters": [
+        {
+          "who": "bishop",
+          "x": 860,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "wave",
+          "enter": "pop"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "the lab",
+          "title": "A church",
+          "onWord": "church",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "church-bell",
+          "onWord": "church",
+          "gainDb": -9,
+          "dur": 1.6
+        }
+      ],
+      "delivery": "light"
+    },
+    {
+      "id": "hook-kalam",
+      "narration": "And one young engineer here... will one day become President of India.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#F7D8A8"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.18,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.5,
+          "facing": "right",
+          "expression": "neutral",
+          "react": {
+            "expression": "smug",
+            "onWord": "President",
+            "pose": "arms-crossed"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "young engineer",
+          "title": "Abdul Kalam",
+          "onWord": "engineer",
+          "x": 90,
+          "y": 300,
+          "hold": 1.3
+        }
+      ],
+      "punch": {
+        "text": "PRESIDENT",
+        "onWord": "President",
+        "y": 420
+      },
+      "sfx": [
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "President",
+          "gainDb": -5
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "poor",
+      "narration": "1962. India can barely feed itself.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "pan-right"
+      },
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 180,
+          "y": 1180,
+          "rows": 2,
+          "cols": 5,
+          "spacingX": 160,
+          "scale": 0.55,
+          "expression": "sad"
+        }
+      ],
+      "stamp": {
+        "text": "1962",
+        "sub": "india",
+        "onWord": "1962",
+        "x": 540,
+        "y": 470
+      },
+      "delivery": "normal"
+    },
+    {
+      "id": "dream",
+      "narration": "But Vikram Sarabhai wants... rockets.",
+      "transition": "whip",
+      "background": {
+        "kind": "night"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "characters": [
+        {
+          "who": "sarabhai",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.4,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "rockets",
+            "pose": "point"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "scientist",
+          "title": "Vikram Sarabhai",
+          "onWord": "Vikram",
+          "x": 90,
+          "y": 300,
+          "hold": 2.0
+        }
+      ],
+      "punch": {
+        "text": "ROCKETS!",
+        "onWord": "rockets",
+        "y": 560
+      },
+      "delivery": "normal"
+    },
+    {
+      "id": "laugh",
+      "narration": "People laugh.",
+      "transition": "cut",
+      "background": {
+        "kind": "flat",
+        "color": "#E8EBF2"
+      },
+      "camera": {
+        "move": "drift"
+      },
+      "crowds": [
+        {
+          "who": "critic",
+          "x": 150,
+          "y": 1150,
+          "rows": 2,
+          "cols": 5,
+          "spacingX": 170,
+          "scale": 0.55,
+          "expression": "smug"
+        }
+      ],
+      "characters": [
+        {
+          "who": "critic",
+          "x": 540,
+          "y": 1330,
+          "scale": 1.15,
+          "facing": "right",
+          "expression": "smug",
+          "pose": "point"
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "crowd-laugh",
+          "at": 0.0,
+          "gainDb": -10,
+          "dur": 2.2
+        }
+      ],
+      "delivery": "light"
+    },
+    {
+      "id": "thumba",
+      "narration": "He picks Thumba, a fishing village in Kerala.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "objects": [
+        {
+          "kind": "island",
+          "x": 760,
+          "y": 1250,
+          "scale": 0.6
+        },
+        {
+          "kind": "palm",
+          "x": 140,
+          "y": 1330,
+          "scale": 1.0
+        },
+        {
+          "kind": "palm",
+          "x": 940,
+          "y": 1300,
+          "scale": 0.85,
+          "facing": "left"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 330,
+          "y": 1310,
+          "rows": 1,
+          "cols": 3,
+          "spacingX": 180,
+          "scale": 0.6,
+          "expression": "happy"
+        }
+      ],
+      "stamp": {
+        "text": "THUMBA",
+        "sub": "kerala",
+        "onWord": "Thumba",
+        "x": 540,
+        "y": 470
+      },
+      "labels": [],
+      "delivery": "normal",
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "Thumba",
+          "gainDb": -3
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "narration": "But right in the middle... stands a church.",
+      "transition": "whip",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.2,
+        "focus": [
+          540,
+          950
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 130,
+          "y": 1260,
+          "scale": 0.9
+        },
+        {
+          "kind": "palm",
+          "x": 960,
+          "y": 1240,
+          "scale": 0.8,
+          "facing": "left"
+        },
+        {
+          "kind": "church",
+          "x": 540,
+          "y": 1270,
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "church-bell",
+          "onWord": "church",
+          "gainDb": -5
+        }
+      ],
+      "delivery": "tense",
+      "labels": [
+        {
+          "kicker": "st mary magdalene",
+          "title": "Thumba church",
+          "onWord": "church",
+          "x": 90,
+          "y": 300,
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "id": "bishop",
+      "narration": "The bishop asks his people.",
+      "transition": "ink",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "pan-left"
+      },
+      "characters": [
+        {
+          "who": "sarabhai",
+          "x": 330,
+          "y": 1220,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "neutral"
+        },
+        {
+          "who": "bishop",
+          "x": 720,
+          "y": 1220,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "neutral",
+          "react": {
+            "expression": "determined",
+            "onWord": "asks",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 60,
+          "y": 1420,
+          "rows": 1,
+          "cols": 6,
+          "spacingX": 190,
+          "scale": 0.6,
+          "expression": "neutral"
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "bishop of trivandrum",
+          "title": "Peter Bernard Pereira",
+          "onWord": "bishop",
+          "x": 90,
+          "y": 300,
+          "hold": 2.0
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "children",
+      "narration": "\"My children... a scientist wants our church.\"",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          540,
+          950
+        ]
+      },
+      "characters": [
+        {
+          "who": "bishop",
+          "x": 540,
+          "y": 1300,
+          "scale": 1.45,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "arms-up",
+          "talking": true
+        }
+      ],
+      "delivery": "weighty"
+    },
+    {
+      "id": "amen",
+      "narration": "[pause 0.7] The whole church answers... \"Amen.\"",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.15,
+        "focus": [
+          540,
+          1250
+        ]
+      },
+      "crowds": [
+        {
+          "who": "fisher",
+          "x": 90,
+          "y": 1140,
+          "rows": 3,
+          "cols": 6,
+          "spacingX": 170,
+          "spacingY": 95,
+          "scale": 0.55,
+          "expression": "neutral"
+        },
+        {
+          "who": "fisher2",
+          "x": 175,
+          "y": 1185,
+          "rows": 2,
+          "cols": 5,
+          "spacingX": 170,
+          "spacingY": 95,
+          "scale": 0.55,
+          "expression": "happy"
+        }
+      ],
+      "punch": {
+        "text": "AMEN.",
+        "onWord": "Amen",
+        "y": 520,
+        "color": "#2EC4B6"
+      },
+      "sfx": [
+        {
+          "sfx": "church-bell",
+          "onWord": "Amen",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "punchline"
+    },
+    {
+      "id": "lab",
+      "narration": "The prayer hall becomes a rocket lab.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          1000
+        ]
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1180,
+          "scale": 0.8,
+          "enter": "rise",
+          "onWord": "rocket"
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 260,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "right",
+          "expression": "happy",
+          "pose": "point"
+        },
+        {
+          "who": "engineer",
+          "x": 820,
+          "y": 1330,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "determined",
+          "pose": "hold"
+        }
+      ],
+      "punch": {
+        "text": "ROCKET LAB",
+        "onWord": "lab",
+        "y": 420
+      },
+      "delivery": "action"
+    },
+    {
+      "id": "launch-eve",
+      "narration": "November 21st, 1963. And everything goes wrong.",
+      "transition": "ink",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "rise"
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1330,
+          "scale": 1.0
+        },
+        {
+          "kind": "palm",
+          "x": 960,
+          "y": 1300,
+          "scale": 0.8,
+          "facing": "left"
+        },
+        {
+          "kind": "rocket",
+          "x": 560,
+          "y": 1300,
+          "scale": 1.0
+        }
+      ],
+      "stamp": {
+        "text": "1963",
+        "sub": "21 november",
+        "onWord": "November",
+        "x": 540,
+        "y": 430
+      },
+      "labels": [],
+      "delivery": "tense",
+      "sfx": [
+        {
+          "sfx": "stamp",
+          "onWord": "November",
+          "gainDb": -3
+        },
+        {
+          "sfx": "dramatic-hit",
+          "onWord": "wrong",
+          "gainDb": -6
+        }
+      ],
+      "punch": {
+        "text": "EVERYTHING GOES WRONG",
+        "onWord": "wrong",
+        "y": 760,
+        "color": "#D7372B"
+      }
+    },
+    {
+      "id": "payload",
+      "narration": "The payload doesn't fit. Kalam and his team scrape it down by hand.",
+      "transition": "cut",
+      "background": {
+        "kind": "interior",
+        "color": "#E9DCC0",
+        "ground": "#8A5B3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.12,
+        "focus": [
+          540,
+          1050
+        ]
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 560,
+          "y": 1180,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 300,
+          "y": 1330,
+          "scale": 1.05,
+          "facing": "right",
+          "expression": "determined",
+          "pose": "hold"
+        },
+        {
+          "who": "engineer",
+          "x": 820,
+          "y": 1330,
+          "scale": 0.95,
+          "facing": "left",
+          "expression": "scared",
+          "pose": "facepalm",
+          "react": {
+            "expression": "determined",
+            "onWord": "scrape",
+            "pose": "hold"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "kicker": "young engineer",
+          "title": "Abdul Kalam",
+          "onWord": "Kalam",
+          "x": 90,
+          "y": 300,
+          "hold": 1.6
+        }
+      ],
+      "punch": {
+        "text": "DOESN'T FIT",
+        "onWord": "fit",
+        "y": 560,
+        "color": "#D7372B"
+      },
+      "sfx": [
+        {
+          "sfx": "scribble",
+          "onWord": "scrape",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "action"
+    },
+    {
+      "id": "crane",
+      "narration": "The crane leaks. So they lift the rocket... with their own arms.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "rise"
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1330,
+          "scale": 1.0
+        },
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1250,
+          "scale": 0.95
+        }
+      ],
+      "characters": [
+        {
+          "who": "engineer",
+          "x": 300,
+          "y": 1360,
+          "scale": 0.9,
+          "facing": "right",
+          "expression": "scared",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "lift",
+            "pose": "arms-up"
+          }
+        },
+        {
+          "who": "kalam",
+          "x": 790,
+          "y": 1360,
+          "scale": 0.9,
+          "facing": "left",
+          "expression": "shocked",
+          "pose": "idle",
+          "react": {
+            "expression": "determined",
+            "onWord": "lift",
+            "pose": "arms-up"
+          }
+        }
+      ],
+      "punch": {
+        "text": "BY HAND",
+        "onWord": "arms",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "thud",
+          "onWord": "leaks",
+          "gainDb": -6
+        }
+      ],
+      "delivery": "action"
+    },
+    {
+      "id": "count-0",
+      "narration": "Three.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "static",
+        "amount": 1.15
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.0
+        }
+      ],
+      "punch": {
+        "text": "THREE",
+        "onWord": "Three",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "countdown-beep",
+          "at": 0.0,
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "count-1",
+      "narration": "Two.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "static",
+        "amount": 1.3
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.12
+        }
+      ],
+      "punch": {
+        "text": "TWO",
+        "onWord": "Two",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "countdown-beep",
+          "at": 0.0,
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "count-2",
+      "narration": "One.",
+      "transition": "cut",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "static",
+        "amount": 1.45
+      },
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.24
+        }
+      ],
+      "punch": {
+        "text": "ONE",
+        "onWord": "One",
+        "y": 520
+      },
+      "sfx": [
+        {
+          "sfx": "countdown-beep",
+          "at": 0.0,
+          "gainDb": -6
+        }
+      ],
+      "delivery": "tense"
+    },
+    {
+      "id": "liftoff",
+      "narration": "Lift-off!",
+      "transition": "flash",
+      "background": {
+        "kind": "sunset",
+        "ground": "#C9A77C"
+      },
+      "camera": {
+        "move": "pull-out",
+        "amount": 1.2,
+        "focus": [
+          540,
+          900
+        ],
+        "shakeOnWord": "Lift-off"
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1330,
+          "scale": 1.0
+        },
+        {
+          "kind": "rocket",
+          "x": 540,
+          "y": 1320,
+          "scale": 1.0,
+          "fireAt": 0.0
+        }
+      ],
+      "sfx": [
+        {
+          "sfx": "rocket-launch",
+          "at": 0.0,
+          "gainDb": -3,
+          "dur": 2.4
+        }
+      ],
+      "pauseAfter": 0.5,
+      "delivery": {
+        "speed": 1.08,
+        "stability": 0.35,
+        "style": 0.5,
+        "gapScale": 0.7,
+        "gainDb": 5
+      }
+    },
+    {
+      "id": "glow",
+      "narration": "Minutes later, an orange cloud glows over the sea. India... has reached space.",
+      "transition": "cut",
+      "background": {
+        "kind": "night",
+        "ground": "#2F4A3A"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.1,
+        "focus": [
+          540,
+          700
+        ]
+      },
+      "objects": [
+        {
+          "kind": "glowcloud",
+          "x": 540,
+          "y": 900,
+          "scale": 1.2,
+          "onWord": "orange",
+          "enter": "none"
+        },
+        {
+          "kind": "palm",
+          "x": 130,
+          "y": 1330,
+          "scale": 1.0
+        },
+        {
+          "kind": "palm",
+          "x": 950,
+          "y": 1300,
+          "scale": 0.85,
+          "facing": "left"
+        }
+      ],
+      "crowds": [
+        {
+          "who": "engineer",
+          "x": 250,
+          "y": 1240,
+          "rows": 1,
+          "cols": 4,
+          "spacingX": 180,
+          "scale": 0.6,
+          "expression": "happy"
+        }
+      ],
+      "punch": {
+        "text": "SPACE",
+        "onWord": "space",
+        "y": 1050,
+        "color": "#FFB347"
+      },
+      "delivery": "weighty"
+    },
+    {
+      "id": "moral",
+      "narration": "So the next time someone laughs at your dream... remember: India's first rocket rode a bicycle.",
+      "transition": "ink",
+      "background": {
+        "kind": "sky",
+        "ground": "#E9C98B"
+      },
+      "camera": {
+        "move": "push-in",
+        "amount": 1.15,
+        "focus": [
+          600,
+          1150
+        ]
+      },
+      "objects": [
+        {
+          "kind": "palm",
+          "x": 120,
+          "y": 1240,
+          "scale": 1.0
+        },
+        {
+          "kind": "bicycle",
+          "variant": "cargo",
+          "x": 520,
+          "y": 1310,
+          "scale": 1.45
+        }
+      ],
+      "characters": [
+        {
+          "who": "kalam",
+          "x": 830,
+          "y": 1300,
+          "scale": 1.05,
+          "facing": "left",
+          "expression": "happy",
+          "pose": "hold"
+        }
+      ],
+      "delivery": "weighty"
+    }
+  ],
+  "voiceSpeed": 1.12,
+  "scoreLufs": -14
+}

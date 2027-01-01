@@ -1,0 +1,596 @@
+{
+ "words": [
+  {
+   "text": "April",
+   "start": 0.32,
+   "end": 0.87
+  },
+  {
+   "text": "1970.",
+   "start": 0.87,
+   "end": 2.719
+  },
+  {
+   "text": "Apollo",
+   "start": 2.88,
+   "end": 3.57
+  },
+  {
+   "text": "13",
+   "start": 3.6,
+   "end": 4.31
+  },
+  {
+   "text": "is",
+   "start": 4.32,
+   "end": 4.53
+  },
+  {
+   "text": "two",
+   "start": 4.64,
+   "end": 5.03
+  },
+  {
+   "text": "hundred",
+   "start": 5.04,
+   "end": 5.41
+  },
+  {
+   "text": "thousand",
+   "start": 5.52,
+   "end": 6.15
+  },
+  {
+   "text": "miles",
+   "start": 6.16,
+   "end": 6.69
+  },
+  {
+   "text": "from",
+   "start": 6.72,
+   "end": 6.89
+  },
+  {
+   "text": "Earth.",
+   "start": 6.96,
+   "end": 7.38
+  },
+  {
+   "text": "Then...",
+   "start": 8.48,
+   "end": 8.91
+  },
+  {
+   "text": "a",
+   "start": 9.6,
+   "end": 9.87
+  },
+  {
+   "text": "bang.",
+   "start": 9.92,
+   "end": 10.55
+  },
+  {
+   "text": "\"Houston,",
+   "start": 12.48,
+   "end": 13.07
+  },
+  {
+   "text": "we've",
+   "start": 13.52,
+   "end": 13.84
+  },
+  {
+   "text": "had",
+   "start": 13.84,
+   "end": 14.02
+  },
+  {
+   "text": "a",
+   "start": 14.08,
+   "end": 14.45
+  },
+  {
+   "text": "problem.\"",
+   "start": 14.64,
+   "end": 14.68
+  },
+  {
+   "text": "An",
+   "start": 15.84,
+   "end": 16.07
+  },
+  {
+   "text": "oxygen",
+   "start": 16.08,
+   "end": 16.86
+  },
+  {
+   "text": "tank",
+   "start": 16.88,
+   "end": 17.19
+  },
+  {
+   "text": "has",
+   "start": 17.2,
+   "end": 17.44
+  },
+  {
+   "text": "exploded.",
+   "start": 17.44,
+   "end": 18.12
+  },
+  {
+   "text": "The",
+   "start": 18.72,
+   "end": 18.87
+  },
+  {
+   "text": "ship",
+   "start": 18.88,
+   "end": 19.25
+  },
+  {
+   "text": "is",
+   "start": 19.28,
+   "end": 19.43
+  },
+  {
+   "text": "losing",
+   "start": 19.44,
+   "end": 19.93
+  },
+  {
+   "text": "air",
+   "start": 20.0,
+   "end": 20.52
+  },
+  {
+   "text": "and",
+   "start": 20.56,
+   "end": 20.87
+  },
+  {
+   "text": "power.",
+   "start": 20.88,
+   "end": 21.12
+  },
+  {
+   "text": "The",
+   "start": 21.84,
+   "end": 22.07
+  },
+  {
+   "text": "Moon",
+   "start": 22.08,
+   "end": 22.47
+  },
+  {
+   "text": "landing",
+   "start": 22.48,
+   "end": 23.11
+  },
+  {
+   "text": "is",
+   "start": 23.12,
+   "end": 23.6
+  },
+  {
+   "text": "over.",
+   "start": 23.6,
+   "end": 23.69
+  },
+  {
+   "text": "Now",
+   "start": 24.8,
+   "end": 25.11
+  },
+  {
+   "text": "there's",
+   "start": 25.12,
+   "end": 25.59
+  },
+  {
+   "text": "one",
+   "start": 25.6,
+   "end": 25.92
+  },
+  {
+   "text": "mission:",
+   "start": 25.92,
+   "end": 26.39
+  },
+  {
+   "text": "get",
+   "start": 27.6,
+   "end": 27.96
+  },
+  {
+   "text": "home",
+   "start": 28.08,
+   "end": 28.71
+  },
+  {
+   "text": "alive.",
+   "start": 28.72,
+   "end": 29.42
+  },
+  {
+   "text": "The",
+   "start": 30.72,
+   "end": 30.95
+  },
+  {
+   "text": "three",
+   "start": 30.96,
+   "end": 31.19
+  },
+  {
+   "text": "astronauts",
+   "start": 31.2,
+   "end": 32.0
+  },
+  {
+   "text": "squeeze",
+   "start": 32.0,
+   "end": 32.55
+  },
+  {
+   "text": "into",
+   "start": 32.56,
+   "end": 32.79
+  },
+  {
+   "text": "the",
+   "start": 32.8,
+   "end": 32.84
+  },
+  {
+   "text": "tiny",
+   "start": 32.96,
+   "end": 33.52
+  },
+  {
+   "text": "lunar",
+   "start": 33.52,
+   "end": 34.0
+  },
+  {
+   "text": "module.",
+   "start": 34.0,
+   "end": 34.79
+  },
+  {
+   "text": "A",
+   "start": 34.8,
+   "end": 35.04
+  },
+  {
+   "text": "lifeboat",
+   "start": 35.04,
+   "end": 35.59
+  },
+  {
+   "text": "built",
+   "start": 35.68,
+   "end": 36.0
+  },
+  {
+   "text": "for",
+   "start": 36.0,
+   "end": 36.15
+  },
+  {
+   "text": "two",
+   "start": 36.16,
+   "end": 36.39
+  },
+  {
+   "text": "men,",
+   "start": 36.4,
+   "end": 37.03
+  },
+  {
+   "text": "for",
+   "start": 37.04,
+   "end": 37.36
+  },
+  {
+   "text": "two",
+   "start": 37.36,
+   "end": 37.84
+  },
+  {
+   "text": "days.",
+   "start": 37.84,
+   "end": 38.16
+  },
+  {
+   "text": "Now",
+   "start": 39.12,
+   "end": 39.43
+  },
+  {
+   "text": "it",
+   "start": 39.44,
+   "end": 39.61
+  },
+  {
+   "text": "must",
+   "start": 39.68,
+   "end": 40.0
+  },
+  {
+   "text": "keep",
+   "start": 40.0,
+   "end": 40.2
+  },
+  {
+   "text": "three",
+   "start": 40.24,
+   "end": 40.87
+  },
+  {
+   "text": "alive",
+   "start": 40.88,
+   "end": 41.68
+  },
+  {
+   "text": "for",
+   "start": 41.68,
+   "end": 42.0
+  },
+  {
+   "text": "four.",
+   "start": 42.0,
+   "end": 42.33
+  },
+  {
+   "text": "It",
+   "start": 43.84,
+   "end": 44.07
+  },
+  {
+   "text": "gets",
+   "start": 44.08,
+   "end": 44.39
+  },
+  {
+   "text": "freezing",
+   "start": 44.4,
+   "end": 45.36
+  },
+  {
+   "text": "cold.",
+   "start": 45.36,
+   "end": 45.62
+  },
+  {
+   "text": "Then",
+   "start": 46.48,
+   "end": 46.79
+  },
+  {
+   "text": "the",
+   "start": 46.8,
+   "end": 46.95
+  },
+  {
+   "text": "air",
+   "start": 46.96,
+   "end": 47.36
+  },
+  {
+   "text": "turns",
+   "start": 47.36,
+   "end": 47.69
+  },
+  {
+   "text": "poisonous.",
+   "start": 47.76,
+   "end": 48.49
+  },
+  {
+   "text": "The",
+   "start": 49.28,
+   "end": 49.52
+  },
+  {
+   "text": "spare",
+   "start": 49.52,
+   "end": 49.95
+  },
+  {
+   "text": "filters",
+   "start": 50.0,
+   "end": 50.45
+  },
+  {
+   "text": "are",
+   "start": 50.96,
+   "end": 51.43
+  },
+  {
+   "text": "square.",
+   "start": 51.44,
+   "end": 51.92
+  },
+  {
+   "text": "The",
+   "start": 53.04,
+   "end": 53.27
+  },
+  {
+   "text": "holes",
+   "start": 53.28,
+   "end": 53.88
+  },
+  {
+   "text": "are",
+   "start": 54.96,
+   "end": 55.19
+  },
+  {
+   "text": "round.",
+   "start": 55.2,
+   "end": 55.75
+  },
+  {
+   "text": "So",
+   "start": 57.28,
+   "end": 57.52
+  },
+  {
+   "text": "on",
+   "start": 57.52,
+   "end": 57.72
+  },
+  {
+   "text": "Earth,",
+   "start": 57.76,
+   "end": 58.47
+  },
+  {
+   "text": "engineers",
+   "start": 58.48,
+   "end": 59.35
+  },
+  {
+   "text": "use",
+   "start": 59.36,
+   "end": 59.44
+  },
+  {
+   "text": "only",
+   "start": 59.6,
+   "end": 59.91
+  },
+  {
+   "text": "what",
+   "start": 59.92,
+   "end": 60.15
+  },
+  {
+   "text": "the",
+   "start": 60.16,
+   "end": 60.28
+  },
+  {
+   "text": "crew",
+   "start": 60.32,
+   "end": 61.03
+  },
+  {
+   "text": "has.",
+   "start": 61.04,
+   "end": 61.16
+  },
+  {
+   "text": "Plastic",
+   "start": 62.0,
+   "end": 62.59
+  },
+  {
+   "text": "bags.",
+   "start": 62.72,
+   "end": 63.18
+  },
+  {
+   "text": "Cardboard.",
+   "start": 63.84,
+   "end": 64.66
+  },
+  {
+   "text": "A",
+   "start": 65.28,
+   "end": 65.59
+  },
+  {
+   "text": "sock.",
+   "start": 65.6,
+   "end": 66.03
+  },
+  {
+   "text": "Duct",
+   "start": 67.2,
+   "end": 67.68
+  },
+  {
+   "text": "tape.",
+   "start": 67.68,
+   "end": 67.98
+  },
+  {
+   "text": "It",
+   "start": 69.84,
+   "end": 70.31
+  },
+  {
+   "text": "works.",
+   "start": 70.32,
+   "end": 70.66
+  },
+  {
+   "text": "Days",
+   "start": 72.4,
+   "end": 73.04
+  },
+  {
+   "text": "later,",
+   "start": 73.04,
+   "end": 73.2
+  },
+  {
+   "text": "three",
+   "start": 74.0,
+   "end": 74.47
+  },
+  {
+   "text": "parachutes",
+   "start": 74.48,
+   "end": 75.22
+  },
+  {
+   "text": "open",
+   "start": 75.36,
+   "end": 75.67
+  },
+  {
+   "text": "over",
+   "start": 75.76,
+   "end": 75.91
+  },
+  {
+   "text": "the",
+   "start": 75.92,
+   "end": 76.01
+  },
+  {
+   "text": "Pacific.",
+   "start": 76.08,
+   "end": 76.61
+  },
+  {
+   "text": "All",
+   "start": 78.48,
+   "end": 78.95
+  },
+  {
+   "text": "three",
+   "start": 78.96,
+   "end": 79.12
+  },
+  {
+   "text": "came",
+   "start": 79.92,
+   "end": 80.31
+  },
+  {
+   "text": "home.",
+   "start": 80.32,
+   "end": 80.47
+  }
+ ],
+ "heard": "April nineteen. Apollo thirteen is two hundred thousand miles from Earth. Then a bang. Houston, we've had a problem. An oxygen tank has exploded. The ship is losing air and power. The moon landing is over. Now there's one mission: get home alive. The three astronauts squeeze into the tiny lunar module, a lifeboat built for two men for two days. Now it must keep three alive for four. It gets freezing cold. Then the air turns poisonous. The spare filters are square. The holes are round. So on Earth, engineers use only what the crew has: plastic bags, cardboard, a sock, duct tape. It works. Days later, three parachutes open over the Pacific. All three came home.",
+ "missed": 1
+}

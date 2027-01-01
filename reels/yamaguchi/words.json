@@ -1,0 +1,677 @@
+[
+ {
+  "text": "This",
+  "start": 0.16,
+  "end": 0.39
+ },
+ {
+  "text": "man",
+  "start": 0.4,
+  "end": 0.79
+ },
+ {
+  "text": "survives",
+  "start": 0.8,
+  "end": 1.36
+ },
+ {
+  "text": "an",
+  "start": 1.36,
+  "end": 1.51
+ },
+ {
+  "text": "atomic",
+  "start": 1.52,
+  "end": 1.95
+ },
+ {
+  "text": "bomb.",
+  "start": 2.08,
+  "end": 2.36
+ },
+ {
+  "text": "Then",
+  "start": 3.12,
+  "end": 3.35
+ },
+ {
+  "text": "he",
+  "start": 3.36,
+  "end": 3.51
+ },
+ {
+  "text": "takes",
+  "start": 3.52,
+  "end": 3.82
+ },
+ {
+  "text": "the",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "text": "train",
+  "start": 4.0,
+  "end": 4.48
+ },
+ {
+  "text": "home...",
+  "start": 4.48,
+  "end": 4.68
+ },
+ {
+  "text": "to",
+  "start": 4.96,
+  "end": 5.01
+ },
+ {
+  "text": "Nagasaki.",
+  "start": 5.2,
+  "end": 5.97
+ },
+ {
+  "text": "Tsutomu",
+  "start": 5.97,
+  "end": 7.175
+ },
+ {
+  "text": "Yamaguchi.",
+  "start": 7.28,
+  "end": 7.84
+ },
+ {
+  "text": "Twenty-nine.",
+  "start": 8.48,
+  "end": 9.23
+ },
+ {
+  "text": "A",
+  "start": 9.68,
+  "end": 9.92
+ },
+ {
+  "text": "ship",
+  "start": 9.92,
+  "end": 10.31
+ },
+ {
+  "text": "engineer,",
+  "start": 10.32,
+  "end": 10.78
+ },
+ {
+  "text": "on",
+  "start": 11.04,
+  "end": 11.35
+ },
+ {
+  "text": "his",
+  "start": 11.36,
+  "end": 11.59
+ },
+ {
+  "text": "last",
+  "start": 11.6,
+  "end": 11.84
+ },
+ {
+  "text": "day",
+  "start": 11.84,
+  "end": 12.15
+ },
+ {
+  "text": "in",
+  "start": 12.16,
+  "end": 12.31
+ },
+ {
+  "text": "Hiroshima.",
+  "start": 12.32,
+  "end": 12.96
+ },
+ {
+  "text": "Tomorrow,",
+  "start": 13.6,
+  "end": 14.25
+ },
+ {
+  "text": "he",
+  "start": 14.4,
+  "end": 14.55
+ },
+ {
+  "text": "goes",
+  "start": 14.56,
+  "end": 14.79
+ },
+ {
+  "text": "home",
+  "start": 14.8,
+  "end": 15.11
+ },
+ {
+  "text": "to",
+  "start": 15.12,
+  "end": 15.27
+ },
+ {
+  "text": "his",
+  "start": 15.28,
+  "end": 15.51
+ },
+ {
+  "text": "wife",
+  "start": 15.52,
+  "end": 15.85
+ },
+ {
+  "text": "and",
+  "start": 15.92,
+  "end": 16.07
+ },
+ {
+  "text": "baby",
+  "start": 16.08,
+  "end": 16.63
+ },
+ {
+  "text": "son.",
+  "start": 16.64,
+  "end": 16.79
+ },
+ {
+  "text": "Eight",
+  "start": 17.45,
+  "end": 17.315
+ },
+ {
+  "text": "fifteen",
+  "start": 17.361,
+  "end": 18.096
+ },
+ {
+  "text": "in",
+  "start": 18.16,
+  "end": 18.31
+ },
+ {
+  "text": "the",
+  "start": 18.32,
+  "end": 18.47
+ },
+ {
+  "text": "morning.",
+  "start": 18.48,
+  "end": 18.63
+ },
+ {
+  "text": "A",
+  "start": 19.2,
+  "end": 19.43
+ },
+ {
+  "text": "flash...",
+  "start": 19.44,
+  "end": 19.98
+ },
+ {
+  "text": "brighter",
+  "start": 20.24,
+  "end": 20.79
+ },
+ {
+  "text": "than",
+  "start": 20.8,
+  "end": 20.95
+ },
+ {
+  "text": "the",
+  "start": 20.96,
+  "end": 21.19
+ },
+ {
+  "text": "sun.",
+  "start": 21.2,
+  "end": 21.37
+ },
+ {
+  "text": "His",
+  "start": 22.32,
+  "end": 22.54
+ },
+ {
+  "text": "eardrums",
+  "start": 22.56,
+  "end": 23.17
+ },
+ {
+  "text": "burst.",
+  "start": 23.28,
+  "end": 23.78
+ },
+ {
+  "text": "His",
+  "start": 24.08,
+  "end": 24.32
+ },
+ {
+  "text": "face",
+  "start": 24.32,
+  "end": 24.71
+ },
+ {
+  "text": "and",
+  "start": 24.72,
+  "end": 24.87
+ },
+ {
+  "text": "arms",
+  "start": 24.88,
+  "end": 25.27
+ },
+ {
+  "text": "are",
+  "start": 25.28,
+  "end": 25.45
+ },
+ {
+  "text": "burned.",
+  "start": 25.52,
+  "end": 25.98
+ },
+ {
+  "text": "He",
+  "start": 26.4,
+  "end": 26.55
+ },
+ {
+  "text": "crosses",
+  "start": 26.56,
+  "end": 27.11
+ },
+ {
+  "text": "a",
+  "start": 27.12,
+  "end": 27.27
+ },
+ {
+  "text": "river",
+  "start": 27.28,
+  "end": 27.67
+ },
+ {
+  "text": "of",
+  "start": 27.68,
+  "end": 27.91
+ },
+ {
+  "text": "bodies,",
+  "start": 27.92,
+  "end": 28.4
+ },
+ {
+  "text": "and",
+  "start": 28.56,
+  "end": 28.77
+ },
+ {
+  "text": "takes",
+  "start": 28.8,
+  "end": 29.03
+ },
+ {
+  "text": "the",
+  "start": 29.04,
+  "end": 29.19
+ },
+ {
+  "text": "night",
+  "start": 29.2,
+  "end": 29.59
+ },
+ {
+  "text": "train",
+  "start": 29.6,
+  "end": 29.99
+ },
+ {
+  "text": "home.",
+  "start": 30.0,
+  "end": 30.14
+ },
+ {
+  "text": "Three",
+  "start": 30.64,
+  "end": 30.95
+ },
+ {
+  "text": "days",
+  "start": 30.96,
+  "end": 31.27
+ },
+ {
+  "text": "later,",
+  "start": 31.28,
+  "end": 31.68
+ },
+ {
+  "text": "bandaged,",
+  "start": 31.92,
+  "end": 32.56
+ },
+ {
+  "text": "he's",
+  "start": 32.72,
+  "end": 33.03
+ },
+ {
+  "text": "back",
+  "start": 33.04,
+  "end": 33.19
+ },
+ {
+  "text": "at",
+  "start": 33.2,
+  "end": 33.44
+ },
+ {
+  "text": "work,",
+  "start": 33.44,
+  "end": 33.67
+ },
+ {
+  "text": "telling",
+  "start": 33.92,
+  "end": 34.24
+ },
+ {
+  "text": "his",
+  "start": 34.24,
+  "end": 34.37
+ },
+ {
+  "text": "boss:",
+  "start": 34.4,
+  "end": 34.76
+ },
+ {
+  "text": "one",
+  "start": 35.12,
+  "end": 35.44
+ },
+ {
+  "text": "bomb...",
+  "start": 35.44,
+  "end": 35.88
+ },
+ {
+  "text": "destroyed",
+  "start": 36.0,
+  "end": 36.63
+ },
+ {
+  "text": "a",
+  "start": 36.64,
+  "end": 36.87
+ },
+ {
+  "text": "whole",
+  "start": 36.88,
+  "end": 37.28
+ },
+ {
+  "text": "city.",
+  "start": 37.28,
+  "end": 37.57
+ },
+ {
+  "text": "His",
+  "start": 38.08,
+  "end": 38.27
+ },
+ {
+  "text": "boss",
+  "start": 38.32,
+  "end": 38.68
+ },
+ {
+  "text": "doesn't",
+  "start": 38.72,
+  "end": 39.03
+ },
+ {
+  "text": "believe",
+  "start": 39.04,
+  "end": 39.42
+ },
+ {
+  "text": "him.",
+  "start": 39.44,
+  "end": 39.49
+ },
+ {
+  "text": "And",
+  "start": 40.0,
+  "end": 40.24
+ },
+ {
+  "text": "then...",
+  "start": 40.24,
+  "end": 40.51
+ },
+ {
+  "text": "the",
+  "start": 40.8,
+  "end": 41.03
+ },
+ {
+  "text": "room",
+  "start": 41.04,
+  "end": 41.44
+ },
+ {
+  "text": "turns",
+  "start": 41.44,
+  "end": 41.99
+ },
+ {
+  "text": "white.",
+  "start": 42.0,
+  "end": 42.79
+ },
+ {
+  "text": "Again.",
+  "start": 42.8,
+  "end": 43.32
+ },
+ {
+  "text": "He",
+  "start": 43.6,
+  "end": 43.83
+ },
+ {
+  "text": "runs",
+  "start": 43.84,
+  "end": 44.15
+ },
+ {
+  "text": "home.",
+  "start": 44.16,
+  "end": 44.49
+ },
+ {
+  "text": "His",
+  "start": 44.72,
+  "end": 44.95
+ },
+ {
+  "text": "house",
+  "start": 44.96,
+  "end": 45.27
+ },
+ {
+  "text": "is",
+  "start": 45.28,
+  "end": 45.51
+ },
+ {
+  "text": "half",
+  "start": 45.52,
+  "end": 45.83
+ },
+ {
+  "text": "rubble.",
+  "start": 45.84,
+  "end": 46.23
+ },
+ {
+  "text": "But",
+  "start": 46.56,
+  "end": 46.71
+ },
+ {
+  "text": "his",
+  "start": 46.72,
+  "end": 46.87
+ },
+ {
+  "text": "wife",
+  "start": 46.88,
+  "end": 47.27
+ },
+ {
+  "text": "and",
+  "start": 47.28,
+  "end": 47.5
+ },
+ {
+  "text": "son...",
+  "start": 47.52,
+  "end": 47.79
+ },
+ {
+  "text": "are",
+  "start": 48.0,
+  "end": 48.24
+ },
+ {
+  "text": "alive.",
+  "start": 48.24,
+  "end": 48.65
+ },
+ {
+  "text": "She'd",
+  "start": 49.12,
+  "end": 49.39
+ },
+ {
+  "text": "gone",
+  "start": 49.44,
+  "end": 49.67
+ },
+ {
+  "text": "out",
+  "start": 49.68,
+  "end": 49.83
+ },
+ {
+  "text": "to",
+  "start": 49.84,
+  "end": 49.99
+ },
+ {
+  "text": "find",
+  "start": 50.0,
+  "end": 50.15
+ },
+ {
+  "text": "medicine...",
+  "start": 50.16,
+  "end": 50.65
+ },
+ {
+  "text": "for",
+  "start": 50.8,
+  "end": 51.03
+ },
+ {
+  "text": "his",
+  "start": 51.04,
+  "end": 51.24
+ },
+ {
+  "text": "burns.",
+  "start": 51.28,
+  "end": 51.79
+ },
+ {
+  "text": "The",
+  "start": 52.16,
+  "end": 52.4
+ },
+ {
+  "text": "first",
+  "start": 52.4,
+  "end": 52.7
+ },
+ {
+  "text": "bomb",
+  "start": 52.72,
+  "end": 53.15
+ },
+ {
+  "text": "burned",
+  "start": 53.2,
+  "end": 53.66
+ },
+ {
+  "text": "him.",
+  "start": 53.68,
+  "end": 53.72
+ },
+ {
+  "text": "And",
+  "start": 54.24,
+  "end": 54.4
+ },
+ {
+  "text": "those",
+  "start": 54.4,
+  "end": 54.63
+ },
+ {
+  "text": "burns...",
+  "start": 54.64,
+  "end": 55.19
+ },
+ {
+  "text": "saved",
+  "start": 55.44,
+  "end": 55.89
+ },
+ {
+  "text": "his",
+  "start": 55.92,
+  "end": 56.09
+ },
+ {
+  "text": "family",
+  "start": 56.16,
+  "end": 56.53
+ },
+ {
+  "text": "from",
+  "start": 56.56,
+  "end": 56.79
+ },
+ {
+  "text": "the",
+  "start": 56.8,
+  "end": 56.95
+ },
+ {
+  "text": "second.",
+  "start": 56.96,
+  "end": 57.41
+ }
+]
