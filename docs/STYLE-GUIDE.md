@@ -222,6 +222,7 @@ Rules taken from the references: exaggerate. Tears that fly when running, a huge
 ### 5.4 Poses and motion
 
 - Poses: idle, point, arms-up, arms-crossed, wave, hold, facepalm, shrug, walk cycle.
+- **The body acts the emotion, not only the face:** a shaking hand, a slow turn, a step back, slumped shoulders (2027-01-01).
 - Always alive: breathing (1–2% vertical squash at about 0.4 Hz), blinking, small head tilts. Never a frozen character for more than 1 s.
 - Lip flap while that character "speaks" a quoted line.
 - Reactions use **squash and stretch**: 1.15 → 1.0 over about 6 frames.
@@ -251,6 +252,7 @@ Rules taken from the references: exaggerate. Tears that fly when running, a huge
 - **Three planes minimum:** far (sky and hills, low contrast, no outline), middle (buildings, ships, 3–4 px ink-soft lines), near (characters and props, full ink lines).
 - **Vertical framing:** horizon at 55–62% of height (y about 1050–1200) so characters' feet sit around y 1150–1330 and the sky gives room for labels.
 - **One location prop** that identifies the place in under a second.
+- **A set built for this story.** Don't reuse the default sun, grass field or furnished room from other reels. Change the light, the architecture, the furniture and the time of day to fit this story (2027-01-01).
 - **Texture and set dressing:** paper grain on everything, plus the set-dressing layers in section 15.4 (horizon trees, ground tufts and stones, weather, interior clutter). Scenes must look like a real place, not a flat colour field.
 - **AI image backgrounds** (when OpenAI credits exist): environment plates only, never characters, prompted with the brand style prefix, and toned to the scene palette in 4.3.
 - **Cross-sections and cutaways** are encouraged for "inside" stories (a mine, a ship's hull, a fortress wall, a borewell).
@@ -338,7 +340,7 @@ Rules taken from the references: exaggerate. Tears that fly when running, a huge
 
 Rules: every shot has some motion (camera or character). Ease everything (no linear moves). Use a **punch-in** (an instant 1.0 → 1.25 cut) on a key word instead of a new image when the story needs emphasis but not a new location. Keep the subject inside the safe box at the end of every move.
 
-**Shot sizes for vertical:** wide (whole scene, characters ≈ 20–30% of the height), medium (one or two pawns, ≈ 40–55%), close-up (face fills the middle third), extreme close-up (eyes or a prop, for the climax). Plan at least one close-up per 10 s.
+**Shot sizes for vertical:** wide (whole scene, characters ≈ 20–30% of the height), medium (one or two pawns, ≈ 40–55%), close-up (face fills the middle third), extreme close-up (eyes or a prop, for the climax). Plan at least one close-up per 10 s. At the emotional peak the face fills about half the frame. Don't run more than two wide shots in a row, and cut in details (a hand, a letter, a door) (2027-01-01, editing-style.md 17.2).
 
 ---
 
@@ -423,6 +425,11 @@ For every scene: duration, narration, characters (with expression and pose), act
 ## 14. Quick checklist before rendering
 
 - [ ] Scene 1 is a hook taken from the story itself (its most striking moment in one line), then the story continues from its start (nikhi rule, 2026-12-12; editing-style.md 15a).
+- [ ] Frame 1 shows the hook event itself. Second surprise by about 6 s, first "but" by about 10 s, no setup-only line in the first 15 s (editing-style.md 17.1).
+- [ ] nikhi approved one still per shot before animation (17.3).
+- [ ] Contact sheet checked: a face fills about half the frame at the emotional peak; no more than two wide shots in a row; no set reused from another reel; nobody floats, nothing cuts through anything, captions cover no face or body.
+- [ ] The last line gives a specific person a reason to send the reel (17.3).
+- [ ] AI-generated flag is on for the Instagram post (17.4).
 
 - [ ] 1080×1920, 30 fps, 30–60 s, watermark on.
 - [ ] Every character has a reference sheet and the same kit in every shot.
